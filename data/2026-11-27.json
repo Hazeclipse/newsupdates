@@ -1,0 +1,410 @@
+{
+ "date": "2026-11-27",
+ "updated": "Nov 28, 18:37 UTC",
+ "stories": [
+  {
+   "cat": "tech",
+   "date": "2026-11-27",
+   "title": "Black Friday Deals Overview: Savings on Apple and Google Products",
+   "sum": "Black Friday presents significant discounts on various tech products, including Apple and Google items. Consumers can find deals on AirPods, MacBooks, iPads, and smartphones from leading brands.",
+   "more": "The Verge highlights the savings on Apple products, particularly in light of recent price increases. Android Central focuses on Google Pixel devices, showcasing offers on smartphones and accessories. Business Insider provides detailed information about discounts on iPads and smartphone deals, including substantial savings on Samsung and Google phones. There is a consistent theme of capturing low prices across multiple retailers for this year's Black Friday.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "The best Black Friday deals on AirPods, MacBooks, and other Apple gear",
+     "title_en": "The best Black Friday deals on AirPods, MacBooks, and other Apple gear.",
+     "url": "https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Android Central",
+     "title": "The 9 best Google Pixel Black Friday deals: Folds, Buds, Watches and more",
+     "title_en": "The 9 best Google Pixel Black Friday deals: Folds, Buds, Watches and more.",
+     "url": "https://www.androidcentral.com/phones/the-best-google-pixel-black-friday-deals-folds-buds-watches-and-more",
+     "bias": null,
+     "src": "none"
+    },
+    {
+     "outlet": "Business Insider",
+     "title": "The best Black Friday iPad deals: Save $100 on latest Mini and Pros",
+     "title_en": "The best Black Friday iPad deals: Save $100 on latest Mini and Pros.",
+     "url": "https://www.businessinsider.com/guides/deals/best-black-friday-ipad-deals-2026-11-27",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "MacRumors",
+     "title": "The 60+ Best Black Friday Accessory Deals on iPhone Chargers, TVs, Headphones, and More",
+     "title_en": "The 60+ Best Black Friday Accessory Deals on iPhone Chargers, TVs, Headphones, and More.",
+     "url": "https://www.macrumors.com/2026/11/27/60-best-black-friday-accessory-deals/",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-11-27",
+   "title": "Best Kindle and E-Reader Black Friday Deals (2026)",
+   "sum": "Black Friday offers significant discounts on Kindle and other e-readers, with savings reaching up to $180. It's an ideal time for consumers to consider new e-readers, especially if they want alternatives to Amazon's products.",
+   "more": "The article emphasizes the opportunity to find great deals on e-readers during Black Friday. It highlights not just Kindle devices but also options that help users move away from Amazon\u2019s ecosystem. Different outlets may highlight various brand deals or specific models, affecting how consumers perceive the shopping landscape during this event.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "Best Kindle and E-Reader Black Friday Deals (2026): Up to $180 Off",
+     "title_en": "Best Kindle and E-Reader Black Friday Deals (2026): Up to $180 Off",
+     "url": "https://www.wired.com/story/best-kindle-ereader-black-friday-deals-11-2026/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-11-27",
+   "title": "Kenyan Cult Leader Found Guilty of Additional Deaths",
+   "sum": "Paul Mackenzie, the leader of a Kenyan doomsday cult, has been convicted for the deaths of 123 followers. This conviction follows his recent imprisonment for the mass murder of children.",
+   "more": "The news highlights the disturbing nature of Mackenzie's cult and the tragic outcomes of his influence on followers. Different outlets may emphasize the cult aspects, while others focus on the legal ramifications of Mackenzie's actions. There may also be variations in how the stories address the broader social implications of such cults in Kenya.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Kenyan doomsday cult leader convicted over further 123 deaths",
+     "title_en": "Kenyan doomsday cult leader convicted over further 123 deaths",
+     "url": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-11-27",
+   "title": "Kenyan Man Wrongly Sentenced Over Attack Claims Met Police Ruined His Life",
+   "sum": "Ali Kololo, a Kenyan man, claims that the Metropolitan Police ruined his life after he was wrongly convicted for an attack on a UK couple. He was convicted based on evidence provided by a British police officer related to a 2011 incident in Lamu, Kenya.",
+   "more": "The case highlights serious concerns about the accuracy of the evidence used in Kololo's conviction. Kololo's allegations reflect broader issues regarding the reliability of foreign police testimonies in legal proceedings. Different outlets may vary in their emphasis on the systemic failures of the justice system versus the specifics of Kololo's personal narrative.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Met Police ruined my life, says Kenyan man wrongly sentenced over attack on UK couple",
+     "title_en": "Met Police ruined my life, says Kenyan man wrongly sentenced over attack on UK couple.",
+     "url": "https://www.bbc.co.uk/news/articles/cqvg2nlr8kd8o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-11-27",
+   "title": "Former Deputy Secretary of State Strobe Talbott Dies at 80",
+   "sum": "Strobe Talbott, a former Time magazine reporter and deputy secretary of state, has passed away at the age of 80. He was also known for his leadership at the Brookings Institution.",
+   "more": "NPR highlighted Talbott's career trajectory from journalism to significant political roles, noting his influence in U.S.-Russia relations during the Clinton administration. Fox News emphasized his advisory role to Bill Clinton specifically on Russian affairs and his tenure as president of the Brookings Institution. Both outlets reported his age and contributions but varied slightly in the details of his career focus.",
+   "coverage": [
+    {
+     "outlet": "NPR",
+     "title": "Strobe Talbott, former Time magazine reporter and deputy secretary of state, has died",
+     "title_en": "Strobe Talbott, former Time magazine reporter and deputy secretary of state, has died",
+     "url": "https://www.npr.org/2026/11/27/g-s1-155990/strobe-talbott-obit",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Fox News",
+     "title": "Strobe Talbott, former deputy secretary of state and Brookings Institution president, dies at 80",
+     "title_en": "Strobe Talbott, former deputy secretary of state and Brookings Institution president, dies at 80",
+     "url": "https://www.foxnews.com/politics/strobe-talbott-former-deputy-secretary-state-brookings-institution-president-dies-80",
+     "bias": "Lean Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-11-27",
+   "title": "G\u00e9rard Depardieu to Stand Trial for Rape and Sexual Assault",
+   "sum": "French cinema icon G\u00e9rard Depardieu has been ordered to stand trial for allegations of rape and sexual assault. The case highlights ongoing issues of sexual violence in France, particularly within the arts sector.",
+   "more": "Depardieu is accused of raping actress Charlotte Arnould in 2018 when she was 22 years old. The case is significant as it reflects the broader challenges faced by the #MeToo movement in France, which has encountered resistance in various fields. While NPR emphasizes the prominence of this case in the context of France's reckoning with sexual violence, Fox News focuses on the specifics of the allegations and the identity of the accuser.",
+   "coverage": [
+    {
+     "outlet": "NPR",
+     "title": "French cinema star G\u00e9rard Depardieu ordered to stand trial for rape and sexual assault",
+     "title_en": "French cinema star G\u00e9rard Depardieu ordered to stand trial for rape and sexual assault.",
+     "url": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Fox News",
+     "title": "French cinema star Gerard Depardieu to face trial for rape of young actress, lawyer says",
+     "title_en": "French cinema star Gerard Depardieu to face trial for rape of young actress, lawyer says.",
+     "url": "https://www.foxnews.com/entertainment/french-cinema-star-gerard-depardieu-face-trial-rape-young-actress-lawyer-says",
+     "bias": "Lean Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-11-27",
+   "title": "Morning News Brief: Thanksgiving Storm and Black Friday Spending",
+   "sum": "A Thanksgiving storm is affecting the East Coast, while Americans are anticipated to spend a record amount on Black Friday. Meanwhile, rival factions in Israel are exploring deals to establish a new government.",
+   "more": "The Thanksgiving storm is impacting travel plans for many in the East, making conditions challenging. As for Black Friday, consumer expectations indicate significant spending, highlighting changing shopping habits in the wake of holiday tradition. In Israel, the negotiations among rival factions reflect a complex political landscape and the urgency of forming a stable government amid ongoing challenges.",
+   "coverage": [
+    {
+     "outlet": "NPR",
+     "title": "Morning news brief",
+     "title_en": "Thanksgiving storm pummels the East Coast",
+     "url": "https://www.npr.org/2026/11/27/nx-s1-6047116/morning-news-brief",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-11-27",
+   "title": "Department for Work and Pensions Suspends Online Services Following Cyber Incident",
+   "sum": "The Department for Work and Pensions has temporarily taken some services offline as a precautionary measure. This action affects multiple online systems, including pensions and universal credit applications.",
+   "more": "Nearly all online systems operated by the Department have been disabled. This includes critical services for pensions, universal credit, and Personal Independence Payment (PIP) applications. The decision to take services offline appears to be a precaution in response to a cyber incident, although specific details about the incident have not been disclosed.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Department for Work and Pensions takes some services offline after 'cyber incident'",
+     "title_en": "Department for Work and Pensions takes some services offline after 'cyber incident'",
+     "url": "https://www.bbc.co.uk/news/articles/c8wy5p6pv2e2o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "southasia",
+   "date": "2026-11-27",
+   "title": "Mohibuz Zaman Reelected President of Pharmaceutical Executive Club Limited",
+   "sum": "Mohibuz Zaman has been re-elected as president of the Pharmaceutical Executive Club Limited (PECL) for the term 2026-27. He is also the chief operating officer of ACI PLC.",
+   "more": "The re-election of Zaman highlights the trust and support he has garnered within the organization. PECL serves as a network for management professionals in the pharmaceutical industry to collaborate and share ideas. Zaman's leadership is expected to continue guiding the club through the upcoming year. This continuity in leadership may also reflect stability within the organization.",
+   "coverage": [
+    {
+     "outlet": "The Daily Star",
+     "title": "Mohibuz Zaman re-elected PECL president",
+     "title_en": "Mohibuz Zaman re-elected PECL president.",
+     "url": "https://www.thedailystar.net/business/organisation-news/news/mohibuz-zaman-re-elected-pecl-president-4332376",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-11-27",
+   "title": "Sifuna's US Trip Disrupts Linda Mwananchi's Campaign",
+   "sum": "Sifuna's trip to the United States has affected the momentum of Linda Mwananchi's campaign. The interruption may have implications for the ongoing political landscape.",
+   "more": "The article discusses how Sifuna's absence due to his trip has impacted campaign activities. There is a suggestion that this disruption could alter the trajectory of Linda Mwananchi's campaign efforts. Different outlets may emphasize the importance of timing in political campaigns, particularly in relation to Sifuna's absence.",
+   "coverage": [
+    {
+     "outlet": "Nation.africa",
+     "title": "How Sifuna\u2019s US trip has slowed Linda Mwananchi momentum",
+     "title_en": "How Sifuna\u2019s US trip has slowed Linda Mwananchi momentum",
+     "url": "https://nation.africa/kenya/news/politics/how-sifuna-s-us-trip-has-slowed-linda-mwananchi-momentum-5685764",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-11-27",
+   "title": "Albert Ojwang's Death: DIG Lagat Triumphs in Ouster Bid",
+   "sum": "A judge has ruled that the stepping aside of DIG Lagat did not create a vacancy in his position. This decision comes in the context of Albert Ojwang's death.",
+   "more": "The ruling has implications for the leadership within the organization, affirming Lagat's continued role despite the circumstances surrounding Ojwang's demise. Different outlets may frame the ruling in terms of its impact on stability or potential controversies. However, the core of the decision remains focused on the interpretation of vacancy in leadership roles following a significant event.",
+   "coverage": [
+    {
+     "outlet": "Nation.africa",
+     "title": "Albert Ojwang's death: DIG Lagat wins ouster bid",
+     "title_en": "Albert Ojwang's death: DIG Lagat wins ouster bid.",
+     "url": "https://nation.africa/kenya/news/albert-ojwang-s-death-dig-lagat-wins-ouster-bid--5685832",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-11-27",
+   "title": "Eisenkot Accuses Netanyahu's Party of Delaying Coalition Talks",
+   "sum": "Israel's Eisenkot claims that Netanyahu's party is hindering coalition negotiations. The Yashar party leader alleges that the Likud party aims to push Israel into another election.",
+   "more": "The accusations come amid ongoing discussions about forming a new government in Israel. Eisenkot's assertion highlights the tensions between political parties as they navigate coalition dynamics. There is a concern that prolonged negotiations could lead to instability and another election, emphasizing the critical political landscape.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Israel\u2019s Eisenkot accuses Netanyahu\u2019s party of stalling coalition talks",
+     "title_en": "Israel\u2019s Eisenkot accuses Netanyahu\u2019s party of stalling coalition talks",
+     "url": "https://www.aljazeera.com/news/2026/11/27/israels-eisenkot-accuses-netanyahus-party-of-stalling-coalition-talks",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-11-27",
+   "title": "Serbia's Student Movement Nominates Chemistry Professor for President",
+   "sum": "Radomir Saicic, a chemistry professor at Belgrade University, has been nominated for the presidency by a student-led movement in Serbia. He was one of the initial university professors to support the movement.",
+   "more": "The nomination highlights the involvement of academia in political activism, particularly among younger generations in Serbia. Al Jazeera focuses on the professor's role within the student movement and the growing demand for change among students. This reflects a broader trend where educational figures are increasingly engaging in national political discourse, showcasing the significant influence of students in the political landscape.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Serbia\u2019s student-led movement nominates chemistry professor for presidency",
+     "title_en": "Serbia's student-led movement nominates chemistry professor for presidency.",
+     "url": "https://www.aljazeera.com/news/2026/11/27/serbias-student-led-movement-nominates-chemistry-professor-for-presidency",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-11-27",
+   "title": "Spain's Pedro Sanchez Targets Left-Wing Voter Increase Ahead of Elections",
+   "sum": "Prime Minister Pedro Sanchez is making a final effort to overcome election polls that favor right-wing parties. He is betting on a surge in left-wing voter turnout before the Spanish elections on Sunday.",
+   "more": "The article suggests that Sanchez's strategy focuses on energizing his base to counter the anticipated right-wing advantage. It highlights the political landscape in Spain, where left-wing parties are under pressure from right-wing opponents. Other outlets may emphasize the potential impact of voter turnout more significantly, framing it as a critical factor for Sanchez's success.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Spain\u2019s Pedro Sanchez bets on left-wing voting surge to defy election polls",
+     "title_en": "Spain\u2019s Pedro Sanchez bets on left-wing voting surge to defy election polls",
+     "url": "https://www.aljazeera.com/news/2026/11/27/spains-pedro-sanchez-bets-on-left-wing-voting-surge-to-defy-election-polls",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-11-27",
+   "title": "Spain\u2019s 2026 Election Explained",
+   "sum": "Spaniards are set to vote in a snap general election on November 29, 2026. This article outlines the electoral system, the political parties involved, and the key issues at stake.",
+   "more": "The article presents a detailed overview of the electoral process in Spain, utilizing maps and charts to clarify complex information. It highlights the different political parties participating in the election and discusses the prominent issues that may influence voters' decisions. While the emphasis is on the electoral process, different outlets may vary in their focus on specific parties or issues.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Spain\u2019s 2026 election explained in maps and charts",
+     "title_en": "Spain\u2019s 2026 election explained in maps and charts",
+     "url": "https://www.aljazeera.com/news/2026/11/27/spains-2026-election-explained-in-maps-and-charts",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-11-27",
+   "title": "UK Preppers Embrace Mainstream Awareness Amid Government Warnings",
+   "sum": "The UK government is urging citizens to stockpile supplies in anticipation of extreme weather events and potential cyber attacks. Meanwhile, preppers in the UK are seeing their lifestyle gain mainstream recognition.",
+   "more": "The government's warnings about the need for preparedness have resonated with many, prompting a shift in public perception regarding preppers. Some outlets may emphasize the fear surrounding the government's warnings, while others focus on the cultural shift towards preparedness. The discussion highlights how societal attitudes towards crisis readiness are changing as emergencies become more prevalent.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "\u2018It\u2019s broken people's normalcy bias\u2019: The UK Goes Fully Prep Mode",
+     "title_en": "\u2018It\u2019s broken people's normalcy bias\u2019: The UK Goes Fully Prep Mode",
+     "url": "https://www.wired.com/story/its-broken-peoples-normalcy-bias-the-uk-goes-fully-prep-mode/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-11-27",
+   "title": "France Enters Technical Recession Following GDP Contraction",
+   "sum": "France has entered a technical recession after confirming GDP contractions in the second and third quarters. This comes amidst rising financing costs and ongoing political uncertainty.",
+   "more": "According to Diariobitcoin.com, the economic situation is compounded by high financing costs and political instability, while El Mundo notes the challenge of achieving a modest GDP increase of 0.5% by year-end, which would require a significant growth of 1.4% in the last quarter. This projection is deemed highly unlikely. The articles highlight different aspects of the economic crisis, with one focusing on external factors and the other on recovery challenges.",
+   "coverage": [
+    {
+     "outlet": "Diariobitcoin.com",
+     "title": "Francia entra en recesi\u00f3n t\u00e9cnica tras la \u00faltima contracci\u00f3n del PIB",
+     "title_en": "France enters technical recession after latest GDP contraction.",
+     "url": "https://www.diariobitcoin.com/europa/francia-entra-en-recesion-tecnica-tras-la-ultima-contraccion-del-pib/",
+     "bias": null,
+     "src": "none"
+    },
+    {
+     "outlet": "El Mundo",
+     "title": "Francia entra en recesi\u00f3n t\u00e9cnica tras la ca\u00edda del PIB por segundo trimestre consecutivo",
+     "title_en": "France enters technical recession after GDP falls for second consecutive quarter.",
+     "url": "https://www.elmundo.es/economia/2026/11/27/6b09a09021efa02d428b459b.html",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-11-27",
+   "title": "Exploring Hacker News Culture and Dynamics",
+   "sum": "The article discusses the unique culture and community dynamics of Hacker News. It reflects on why the platform operates the way it does.",
+   "more": "The commentary suggests that Hacker News has developed a distinctive set of norms and behaviors among its users. Various user perspectives are shared, highlighting both the positive and negative aspects of the community's culture. There is an exploration of how these dynamics impact discussions and the sharing of information on the platform.",
+   "coverage": [
+    {
+     "outlet": "Drewdevault.com",
+     "title": "Why is Hacker News like that?",
+     "title_en": "Why is Hacker News like that?",
+     "url": "https://drewdevault.com/blog/Why-is-HN-like-that/#",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-11-27",
+   "title": "Call for Ban on Self-Improving AI Development by Incoming US Congress",
+   "sum": "The article argues that the incoming US Congress should prohibit the advancement of self-improving AI technologies. Voter demand for increased oversight necessitates that political leaders maintain human control over AI development.",
+   "more": "The piece emphasizes the importance of public sentiment regarding AI and the need for legislative action to ensure safety and accountability. It suggests that allowing self-improving AI could jeopardize human oversight and decision-making. By addressing potential risks, lawmakers can align technological progress with public interests.",
+   "coverage": [
+    {
+     "outlet": "Nature.com",
+     "title": "Why the incoming US Congress should ban the development of self-improving AI",
+     "title_en": "Why the incoming US Congress should ban the development of self-improving AI.",
+     "url": "https://www.nature.com/articles/d41586-026-03849-8",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-11-27",
+   "title": "Gaza Encampments Inspire Global Movement",
+   "sum": "Protests ignited by the Gaza encampments have led to a significant increase in activism worldwide. Student demonstrators were initially cautioned that their anger could hinder progress, but ultimately their passion proved effective.",
+   "more": "Different media outlets may frame the protests in varied ways, highlighting either the grassroots nature of the movements or the increased political engagement among young people. Some emphasize the underlying causes of the protests, while others focus on the outcomes and responses from authorities. There may also be differing opinions about the effectiveness of anger as a catalyst for social change.",
+   "coverage": [
+    {
+     "outlet": "The Intercept",
+     "title": "How the Gaza Encampments Unleashed the Blue Tsunami and Helped Spark a Worldwide Movement",
+     "title_en": "How the Gaza Encampments Unleashed the Blue Tsunami and Helped Spark a Worldwide Movement",
+     "url": "https://theintercept.com/2026/11/27/midterms-columbia-palestine-student-protests/",
+     "bias": "Left",
+     "src": "table"
+    }
+   ]
+  }
+ ]
+}

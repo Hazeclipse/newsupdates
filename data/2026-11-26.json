@@ -1,6 +1,6 @@
 {
  "date": "2026-11-26",
- "updated": "Nov 27, 19:45 UTC",
+ "updated": "Nov 28, 18:37 UTC",
  "stories": [
   {
    "cat": "tech",
@@ -419,6 +419,271 @@
      "title_en": "Lincoln\u2019s Thanksgiving Lesson For Us Now: Don\u2019t Claim Victory Yet",
      "url": "https://www.rollingstone.com/politics/political-commentary/abraham-lincoln-gettysburg-lesson-dont-claim-victory-1235663971/",
      "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-11-26",
+   "title": "42 State Attorneys General Seek to Prevent Character.AI from Selling User Data",
+   "sum": "A coalition of 42 state attorneys general is attempting to block Character.AI from auctioning user chat data amid the company's Chapter 11 bankruptcy. Concerns have been raised regarding the potential sale of private chat histories from millions of accounts.",
+   "more": "The attorneys general have issued similar statements expressing their opposition to the sale of private data, highlighting potential risks to user privacy. Both The Verge and Business Insider report on the same coalition effort, with Business Insider emphasizing the scale of the data involved\u201421 million U.S. accounts. The framing in both articles underscores a unified stance among the state attorneys general against the perceived exploitation of user data during bankruptcy proceedings.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "42 state AGs are trying to stop Character.AI from selling users\u2019 chats",
+     "title_en": "42 state AGs are trying to stop Character.AI from selling users\u2019 chats.",
+     "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Business Insider",
+     "title": "42 state attorneys want to stop Character.ai from auctioning private chat histories to the highest bidder",
+     "title_en": "42 state attorneys want to stop Character.ai from auctioning private chat histories to the highest bidder.",
+     "url": "https://www.businessinsider.com/state-attorneys-want-to-stop-characterai-from-selling-private-chat-2026-11",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-11-26",
+   "title": "Severe Storms Disrupt Thanksgiving Travel and Power Supply",
+   "sum": "Severe storms have significantly affected Thanksgiving travel across the East Coast, causing concerns of coastal flooding and leaving many without power. A recent ruling also states that the FCC cannot penalize ABC for satirical content.",
+   "more": "Both NPR and NBC News report on the disruptions caused by storms during the holiday season. While NPR highlights the potential for coastal flooding and a judge's ruling regarding free speech, NBC News emphasizes the high winds and heavy rains that have left hundreds of thousands without power. This shows a difference in framing, with NPR focusing on legal implications and NBC News on the immediate impact of the weather. Overall, the severe weather has served as a major cause of distress for travelers and residents alike.",
+   "coverage": [
+    {
+     "outlet": "NPR",
+     "title": "Storms disrupt Thanksgiving travel. And, FCC violated ABC's free speech, judge says",
+     "title_en": "Storms disrupt Thanksgiving travel. And, FCC violated ABC's free speech, judge says.",
+     "url": "https://www.npr.org/2026/11/26/g-s1-155950/up-first-newsletter-thanksgiving-weather-travel-trump-tariffs-iowa-detonation-fcc-free-speech",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Severe storms upend Thanksgiving travel and leave hundreds of thousands without power",
+     "title_en": "Severe storms upend Thanksgiving travel and leave hundreds of thousands without power.",
+     "url": "https://www.nbcnews.com/news/us-news/much-country-thanksgiving-featured-nasty-weather-rcna611521",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-11-26",
+   "title": "Pablo Hern\u00e1ndez de Cos to Succeed Christine Lagarde as ECB President",
+   "sum": "Pablo Hern\u00e1ndez de Cos will become the first Spanish president of the European Central Bank, succeeding Christine Lagarde in February 2027. His appointment follows the withdrawal of the Dutch candidate.",
+   "more": "Hern\u00e1ndez de Cos, currently the general manager of the Bank for International Settlements, received backing from Eurozone leaders after defeating Dutch nominee Klaas Knot. While both articles confirm his future role, La Nacion highlights the timing alongside the withdrawal of the Dutch candidate, while Latercera.com emphasizes Hern\u00e1ndez de Cos's current position and the need for formalization of his appointment.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Pablo Hern\u00e1ndez de Cos suceder\u00e1 a Lagarde y ser\u00e1 el primer espa\u00f1ol en presidir el Banco Central Europeo",
+     "title_en": "Pablo Hern\u00e1ndez de Cos will succeed Lagarde and will be the first Spaniard to preside over the European Central Bank.",
+     "url": "https://www.lanacion.com.ar/el-mundo/pablo-hernandez-de-cos-sucedera-a-lagarde-y-sera-el-primer-espanol-en-presidir-el-banco-central-nid26112026/",
+     "bias": "Right",
+     "src": "ai"
+    },
+    {
+     "outlet": "Latercera.com",
+     "title": "Pablo Hern\u00e1ndez de Cos suceder\u00e1 a Christine Lagarde y ser\u00e1 el primer espa\u00f1ol en presidir el Banco Central Europeo",
+     "title_en": "Pablo Hern\u00e1ndez de Cos will succeed Christine Lagarde and will be the first Spaniard to preside over the European Central Bank.",
+     "url": "https://www.latercera.com/pulso/noticia/pablo-hernandez-de-cos-presidente-del-banco-central-europeo/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-11-26",
+   "title": "Debate on University Funding Looms in 2027 Budget",
+   "sum": "The article discusses the contentious university funding discussed in the context of the 2027 budget. University rectors, opposition blocks, and even some government allies are rejecting its approval due to a significant funding discrepancy.",
+   "more": "The difference between the approval and rejection stances amounts to four trillion pesos, highlighting the significant divide in perspectives. Protests have erupted in Congress as a result, adding to the tensions surrounding the budget discussions. Additionally, there appears to be ongoing judicial battles tied to this funding issue, indicating a complex situation ahead.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "El art\u00edculo del financiamiento universitario, con amplias chances de caer en el debate del presupuesto 2027",
+     "title_en": "The article on university funding has broad chances of entering the 2027 budget debate.",
+     "url": "https://www.lanacion.com.ar/politica/el-articulo-del-financiamiento-universitario-con-amplias-chances-de-caer-en-el-debate-del-nid26112026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-11-26",
+   "title": "Ra\u00fal Jalil Considers Third Term in Catamarca, Sparking Tensions in Peronism",
+   "sum": "Governor Ra\u00fal Jalil is contemplating a re-election bid in Catamarca, a move that has created unrest within the Peronist party. Initially aimed at a Senate seat, his shift has raised questions regarding his political alliances.",
+   "more": "The decision to pursue a third term could be seen as a challenge to established political norms within the Peronist faction. There are signs of internal conflict, particularly with fellow party member Saadi. Different outlets may focus on varying aspects of this tension, with some emphasizing Jalil's ties to Milei's administration and others spotlighting the implications for Peronism's unity.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Ra\u00fal Jalil amaga con ir por la re-reelecci\u00f3n en Catamarca y desata la tensi\u00f3n en el peronismo",
+     "title_en": "Ra\u00fal Jalil Threatens to Go for Re-re-election in Catamarca, Unleashing Tension in Peronism",
+     "url": "https://www.lanacion.com.ar/politica/raul-jalil-amaga-con-ir-por-la-re-reeleccion-en-catamarca-y-desata-la-tension-en-el-peronismo-nid26112026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-11-26",
+   "title": "New Eye Test Requirements Proposed for Drivers Over 70",
+   "sum": "New plans propose that drivers aged 70 and over must undergo eye tests every three years. Those who fail to meet the standards may lose their driving licenses.",
+   "more": "This initiative aims to enhance road safety for older drivers and other road users. The proposal has sparked discussions about the balance between safety and independence for elderly drivers. Some critics argue that this may disproportionately affect those who rely on driving for daily activities.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Drivers over 70 face eye tests every three years under new plans",
+     "title_en": "Drivers over 70 face eye tests every three years under new plans",
+     "url": "https://www.bbc.co.uk/news/articles/cjqlqerzv1eyo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-11-26",
+   "title": "Fresh Turmoil in ODM and UDA Over 2027 Power Pact",
+   "sum": "ODM and UDA are experiencing internal conflicts regarding a power agreement for the upcoming 2027 elections. The two parties are anticipated to reach a consensus on a shared manifesto.",
+   "more": "The situation highlights the challenges both parties face in solidifying their alliance as they prepare for the elections. Discussions around the power pact have sparked dissent among members, revealing differing views on strategy and collaboration. The outcome could significantly impact their positioning in the election.",
+   "coverage": [
+    {
+     "outlet": "Nation.africa",
+     "title": "Fresh turmoil in ODM and UDA over 2027 power pact",
+     "title_en": "Fresh turmoil in ODM and UDA over 2027 power pact",
+     "url": "https://nation.africa/kenya/news/politics/fresh-turmoil-in-odm-and-uda-over-2027-power-pact-5684482",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-11-26",
+   "title": "Increase in Police Officer-Involved Incidents Reported",
+   "sum": "A recent report indicates that crimes involving police officers have risen to 248 cases. This includes incidents where officers are pointing guns at colleagues and themselves.",
+   "more": "The report highlights a concerning trend within police departments that may indicate issues related to mental health or stress among officers. Varied reactions from law enforcement agencies emphasize the need for better training and mental health support. Some officials suggest that these incidents could reflect broader societal issues affecting police morale and safety. Different news outlets may approach the implications of these findings from distinct angles, focusing either on the need for reform or the challenges facing law enforcement.",
+   "coverage": [
+    {
+     "outlet": "Nation.africa",
+     "title": "The gun within: Crimes involving police officers rise to 248",
+     "title_en": "The gun within: Crimes involving police officers rise to 248",
+     "url": "https://nation.africa/kenya/news/the-gun-within-crimes-involving-police-officers-rise-to-248-5685434",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-11-26",
+   "title": "More Than 90 Parties May Be Excluded from 2027 Elections by IEBC",
+   "sum": "Over 90 political parties could face exclusion from the upcoming 2027 elections due to the requirements set by the Independent Electoral and Boundaries Commission (IEBC). The party primaries are crucial for major political parties as they determine candidacies.",
+   "more": "The IEBC's regulations on party primaries may lead to significant changes in the political landscape ahead of the elections. The implications of this potential exclusion are profound, impacting the representation of various political interests. Different news outlets may highlight the urgency of the situation or emphasize the potential consequences for democracy in the region.",
+   "coverage": [
+    {
+     "outlet": "Nation.africa",
+     "title": "Why more than 90 parties risk being locked out of 2027 polls by the IEBC",
+     "title_en": "Why more than 90 parties risk being locked out of 2027 polls by the IEBC",
+     "url": "https://nation.africa/kenya/news/politics/why-more-than-90-parties-risk-being-locked-out-of-2027-polls-by-the-iebc-5684718",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-11-26",
+   "title": "Macron Issues Ultimatum on EU Budget Negotiations",
+   "sum": "French President Emmanuel Macron has warned he may withdraw from discussions regarding the EU's 2028-2034 budget if a consensus is not achieved by the end of the year. This announcement comes ahead of a significant summit for EU leaders.",
+   "more": "The framing of Macron's warning varies slightly across different sources. Rt-english.com emphasizes the timeline by stating the deal must be reached by the end of the year. In contrast, Naturalnews.com highlights the high stakes involved, focusing on the potential impact of the negotiations on the European Union's future and mentions a different deadline of late 2026. Both articles underline the urgency of the situation but approach the implications of failure differently.",
+   "coverage": [
+    {
+     "outlet": "Rt-english.com",
+     "title": "Macron issues ultimatum to EU",
+     "title_en": "Macron issues ultimatum to EU.",
+     "url": "https://rt-english.com/news/649378-macron-france-eu-budget/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Naturalnews.com",
+     "title": "Macron Issues Ultimatum on EU Budget",
+     "title_en": "Macron Issues Ultimatum on EU Budget.",
+     "url": "https://www.naturalnews.com/2026-11-27-macron-issues-ultimatum-on-eu-budget.html",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-11-26",
+   "title": "YouTube Ad Blocker Development",
+   "sum": "A GitHub project named 'YouTube Ad Punisher' aims to bypass YouTube's anti-adblock measures. This extension is designed for Chrome and other browsers.",
+   "more": "The project encourages contributions from developers interested in combating intrusive ads on YouTube. By creating an account on GitHub, users can actively participate in the development. It reflects a growing community effort to improve user experience on the platform by addressing ad-blocking challenges.",
+   "coverage": [
+    {
+     "outlet": "Github.com",
+     "title": "YouTube Ad Punisher \u2013 Bypass anti-adblock",
+     "title_en": "YouTube Ad Punisher \u2013 Bypass anti-adblock",
+     "url": "https://github.com/antonpictures/youtube-punisher",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-11-26",
+   "title": "Rockstar's Union Vote Fails Despite Organizer Commitment to Continue Fighting",
+   "sum": "The historic union vote at Rockstar Games has failed, with 75% of voters against seeking formal union recognition. Organizers have stated their intention to persist in their efforts.",
+   "more": "The vote saw participation from around 1600 studio members, and it took place from November 12th to 26th. The International Workers of Great Britain announced the results, highlighting the significant opposition to unionization among the staff. Different outlets may frame the failure in various ways, focusing either on the defeat itself or on the commitment of organizers to continue their fights for workers' rights despite the setback.",
+   "coverage": [
+    {
+     "outlet": "Rock Paper Shotgun",
+     "title": "\"This isn't a sign to retreat\": Rockstar's historic union vote has failed, with 75% voting against, but the organisers are going to \"keep fighting\"",
+     "title_en": "This isn't a sign to retreat",
+     "url": "https://www.rockpapershotgun.com/this-isnt-a-sign-to-retreat-rockstars-historic-union-vote-has-failed-with-75-voting-against-but-the-organisers-are-going-to-keep-fighting",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-11-26",
+   "title": "FCC Approves SpaceX's Satellite Launch for Starmind Data Center Network",
+   "sum": "The FCC has authorized SpaceX to launch up to a million satellites for its Starmind data center network. This unique approval requires the company to begin launching data-processing satellites by 2033.",
+   "more": "This landmark authorization is the first of its kind and sets a precedent for satellite deployment in data processing. Other companies are reportedly eager to follow suit, highlighting the growing competition in the satellite network industry. The differing media outlets may emphasize varying aspects of this approval, such as its potential impact on satellite broadband services or the technological innovations involved.",
+   "coverage": [
+    {
+     "outlet": "GeekWire",
+     "title": "FCC clears SpaceX to put up to a million satellites in orbit for Starmind data center network",
+     "title_en": "FCC clears SpaceX to put up to a million satellites in orbit for Starmind data center network",
+     "url": "https://www.geekwire.com/2026/fcc-clears-spacex-million-satellites-starmind-data-center/",
+     "bias": "Center",
      "src": "ai"
     }
    ]
