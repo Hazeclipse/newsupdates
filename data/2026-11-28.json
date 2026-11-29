@@ -1,0 +1,480 @@
+{
+ "date": "2026-11-28",
+ "updated": "Nov 29, 18:59 UTC",
+ "stories": [
+  {
+   "cat": "tech",
+   "date": "2026-11-28",
+   "title": "Swift Observatory Concludes Its Mission After 22 Years",
+   "sum": "The Neil Gehrels Swift Observatory, initially designed for a two-year mission, operated for 22 years, observing significant astronomical events. It witnessed thousands of gamma-ray bursts and stars being disrupted by black holes.",
+   "more": "The article from Wired highlights the observatory's accomplishments over its extended mission, emphasizing its vital role in understanding cosmic phenomena. There may be different perspectives in other regions discussing the implications of its findings or the significance of its longevity in the field of astronomy. Overall, the framing centers on its scientific contributions before its demise upon re-entry to Earth\u2019s atmosphere.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "Swift Saw the Secrets of Space Before Falling to Earth",
+     "title_en": "Swift Saw the Secrets of Space Before Falling to Earth",
+     "url": "https://www.wired.com/story/swift-saw-the-secrets-of-space-before-falling-to-earth/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-11-28",
+   "title": "Best Buy and Kindle Black Friday Deals in 2026",
+   "sum": "Best Buy is offering significant discounts on tech products for Black Friday, while various Kindle and e-reader deals are also available. Shoppers can expect savings up to 65% at Best Buy and up to $180 off on Kindle devices.",
+   "more": "Both articles highlight the opportunity for customers to take advantage of substantial discounts during Black Friday. The Wired article on Best Buy emphasizes a variety of tech products tested by WIRED, whereas the Kindle article focuses on e-readers and the potential to escape Amazon's ecosystem. The framing differs in that one emphasizes a multi-product approach at Best Buy while the other highlights specific e-reader features and shopping benefits.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "17 Best Buy Black Friday Deals on Hot Tech (2026): Up to 65% Off",
+     "title_en": "17 Best Buy Black Friday Deals on Hot Tech (2026): Up to 65% Off",
+     "url": "https://www.wired.com/story/black-friday-best-buy-deals-11-28-2026/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-11-28",
+   "title": "Best Black Friday Deals of 2026",
+   "sum": "This year's Black Friday offers significant savings on streaming subscriptions and home essentials like pillows and bed cooling systems. Consumers are encouraged to take advantage of these limited-time deals.",
+   "more": "Wired highlights the top streaming deals from apps like Apple TV and Disney, emphasizing the importance of timing for the best offers. In contrast, Business Insider focuses on home comfort, showcasing deals on pillows and bed cooling systems, with recommendations based on product tests. The framing varies as Wired centers on digital entertainment while Business Insider addresses physical products for improved sleep.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "I Found the Best Black Friday Streaming Deals (2026): Apple TV, Disney, HBO Max",
+     "title_en": "I Found the Best Black Friday Streaming Deals (2026): Apple TV, Disney, HBO Max",
+     "url": "https://www.wired.com/story/black-friday-streaming-deals-11-28-2026/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Business Insider",
+     "title": "The best Black Friday pillow deals of 2026 on our tested favorites",
+     "title_en": "The best Black Friday pillow deals of 2026 on our tested favorites",
+     "url": "https://www.businessinsider.com/guides/deals/black-friday-pillow-deals-tested-favorites-2026-11-27",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-11-28",
+   "title": "The Rise and Fall of a Council Leader Convicted of Fraud",
+   "sum": "Jason Zadrozny, a former council leader in Ashfield, saw his political career crumble after being convicted of fraud. His downfall from a respected leader to a convicted felon is a significant story in local politics.",
+   "more": "Zadrozny had previously established a strong political presence in his community, which makes his conviction all the more surprising. The impact of his actions has sparked discussions about accountability in local government. Different outlets may emphasize the ramifications of his conviction for Ashfield's political climate, reflecting varying levels of public concern about corruption.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "How a once popular council leader became a convicted fraudster",
+     "title_en": "How a once popular council leader became a convicted fraudster",
+     "url": "https://www.bbc.co.uk/news/articles/c6x29900rn39o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-11-28",
+   "title": "EPA Reports No Toxic Lead Contamination After Iowa Detonation",
+   "sum": "Initial tests from the Environmental Protection Agency indicate that there is no toxic lead contamination in Iowa following a controlled detonation. Some critics have raised concerns about the Army's transparency regarding the event.",
+   "more": "The U.S. Army successfully conducted a controlled detonation of five tons of explosive lead azide at an Iowa ammunition plant, prompting immediate testing in nearby water bodies. The EPA reported that preliminary tests show no elevated lead levels in public water supplies after three days. While both NPR and CNN report similar outcomes regarding the safety of the water, NPR highlights criticisms about the Army's transparency, which CNN does not mention. This difference in framing emphasizes differing concerns surrounding the operation.",
+   "coverage": [
+    {
+     "outlet": "NPR",
+     "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
+     "title_en": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
+     "url": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Preliminary tests show no lead in water bodies near Iowa detonation, EPA says | CNN",
+     "title_en": "Preliminary tests show no lead in water bodies near Iowa detonation, EPA says",
+     "url": "https://www.cnn.com/2026/11/28/us/test-results-lead-iowa-detonation-hnk",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-11-28",
+   "title": "Construction of USS Doris Miller Aircraft Carrier Begins",
+   "sum": "The USS Doris Miller, named in honor of sailor Doris Miller, is set to begin construction next week. Miller is remembered for his bravery during the attack on Pearl Harbor.",
+   "more": "Doris Miller's actions during the attack on Pearl Harbor, where he carried wounded sailors to safety and operated a machine gun, have cemented his legacy as a hero. The naming of the aircraft carrier after him highlights the significance of recognizing contributions made by African American sailors during World War II. Different outlets may emphasize either the historical context of Miller's bravery or the contemporary importance of recognizing his contributions in the context of current discussions around race and military service.",
+   "coverage": [
+    {
+     "outlet": "NPR",
+     "title": "Perspective: A hero's name lives on",
+     "title_en": "Perspective: A hero's name lives on.",
+     "url": "https://www.npr.org/2026/11/28/nx-s1-6045586/perspective-a-heros-name-lives-on",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-11-28",
+   "title": "International Tribunal Rejects Argentina's Request to Halt Oil Activities in the Falklands",
+   "sum": "The International Tribunal has denied Argentina's request to stop oil exploitation activities in the Falkland Islands. This decision comes amid escalating tensions regarding the Sea Lion project led by Navitas Petroleum.",
+   "more": "Argentina, under the leadership of Foreign Minister Pablo Quirno, sought to halt the Sea Lion project, which is set to be developed by Israeli company Navitas Petroleum. The Tribunal's decision followed the presentation of four arguments by Argentina, all of which were rejected. This ruling is particularly significant as it underscores the legal challenges Argentina faces in asserting its claims over the disputed region. In contrast, La Nacion highlights the anticipation surrounding the Tribunal's decision prior to its announcement, spotlighting the divergent reactions from both countries involved.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Rev\u00e9s para Argentina: Tribunal del Mar rechaza pedido para que Reino Unido frene actividades petroleras en las Malvinas",
+     "title_en": "Setback for Argentina: Maritime Tribunal Rejects Request for UK to Halt Oil Activities in the Falklands",
+     "url": "https://www.latercera.com/mundo/noticia/reves-para-argentina-tribunal-del-mar-rechaza-pedido-para-que-reino-unido-frene-actividades-petroleras-en-las-malvinas/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "La Nacion",
+     "title": "El Tribunal del Mar define si acepta el reclamo argentino para frenar la explotaci\u00f3n petrolera en las Malvinas",
+     "title_en": "The Maritime Tribunal Decides Whether to Accept Argentina's Claim to Halt Oil Exploitation in the Falklands",
+     "url": "https://www.lanacion.com.ar/politica/el-tribunal-del-mar-define-si-acepta-el-reclamo-argentino-para-frenar-la-explotacion-petrolera-en-nid27112026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-11-28",
+   "title": "Milei's Suspension of Primaries Benefits Markets",
+   "sum": "Javier Milei's recent parliamentary victory has brought some calm to the markets. The buying pressure on the dollar decreased, and the country risk dropped after previously surpassing 1100 basis points.",
+   "more": "Milei's government has been under scrutiny, but this parliamentary win seems to stabilize investor confidence, at least temporarily. The reduction in dollar demand indicates a shift in market sentiment. While some outlets may emphasize the risks still present, others highlight the positive momentum generated by Milei's actions.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Cu\u00e1nto beneficia a Milei la suspensi\u00f3n de las PASO",
+     "title_en": "How Much Does the Suspension of the Primaries Benefit Milei?",
+     "url": "https://www.lanacion.com.ar/opinion/cuanto-beneficia-a-milei-la-suspension-de-las-paso-nid28112026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-11-28",
+   "title": "Javi Leads the Caste: The Value of Leadership",
+   "sum": "Javi has played a significant role in leadership with his recent actions, emphasizing the lack of money but the presence of votes. The government has managed to advance key laws despite uncertainties around the process and funding.",
+   "more": "The article highlights Javi's impact on political leadership within his party as he tackles pressing issues, such as the elimination of PASO. It notes that while financial resources are limited, the political will appears to be strong enough to facilitate crucial legislative changes. Different outlets may vary in their focus on either the improbability of this progress without funding or the strategic maneuvers employed by Javi and the government in securing votes. This contrast reflects varying interpretations of the effectiveness of Javi's leadership.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Javi puso en fila a la casta: qu\u00e9 grande sos, cu\u00e1nto val\u00e9s",
+     "title_en": "Javi Pushed the Caste into Line: How Great You Are, How Much You\u2019re Worth",
+     "url": "https://www.lanacion.com.ar/opinion/javi-puso-en-fila-a-la-casta-que-grande-sos-cuanto-vales-nid28112026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-11-28",
+   "title": "Peronism: An Electoral Machine for Power",
+   "sum": "The article discusses the political movement of Peronism in Argentina and its reliance on loyalty to leadership rather than a consistent doctrine. It draws parallels between key figures in the movement, including Per\u00f3n, Menem, and the Kirchners.",
+   "more": "The author suggests that the strength of Peronism lies in its ability to adapt to changing ideologies while maintaining a core commitment to its leaders. This flexibility allows it to effectively mobilize support during elections. It points out that the movement's historical figures have showcased a similar approach to governance and politics over the years.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "El peronismo, una m\u00e1quina electoral para ejercer el poder",
+     "title_en": "Peronism: An Electoral Machine for Power",
+     "url": "https://www.lanacion.com.ar/ideas/el-peronismo-una-maquina-electoral-para-ejercer-el-poder-nid28112026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-11-28",
+   "title": "Secularism in Uruguay",
+   "sum": "An article reflects on the state of secularism in Uruguay following the departure of Pope Leo XIII's influence. It encourages thoughtful discussions about fundamental principles in the context of everyday political and economic debates.",
+   "more": "The piece suggests that the unique spiritual state once influenced by the Pope has faded, prompting a return to typical political and economic issues that tend to be anecdotal or even folkloric in nature. It calls for deeper reflections on secular principles amidst these commonplace discussions. Notably, it highlights the ongoing relevance of secularism in shaping Uruguay's societal values.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Laicidad a la uruguaya",
+     "title_en": "Secularism in Uruguay",
+     "url": "https://www.lanacion.com.ar/opinion/laicidad-a-la-uruguaya-nid28112026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-11-28",
+   "title": "Argentina's Attempt to Halt Falkland Islands Oil Drilling Fails",
+   "sum": "Argentina's efforts to prevent oil drilling in the Falkland Islands have been dismissed. A joint venture involving UK-Israeli companies is preparing to explore the region for oil and gas.",
+   "more": "The refusal of Argentina's request highlights ongoing tensions over sovereignty claims regarding the Falkland Islands, which are controlled by the UK but claimed by Argentina. The drilling initiative, supported by foreign investments, may intensify debates surrounding the islands' status and resource rights. Different outlets might emphasize varying aspects of sovereignty disputes, with some focusing more on economic implications while others highlight geopolitical tensions.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Argentina's bid to stop Falkland Islands oil drilling rejected",
+     "title_en": "Argentina's bid to stop Falkland Islands oil drilling rejected.",
+     "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-11-28",
+   "title": "Dozens Killed in Myanmar Military Strikes",
+   "sum": "Recent airstrikes by Myanmar's military government have resulted in the deaths of dozens of civilians. Among the attacks was one that targeted a wedding ceremony.",
+   "more": "The military operations have raised concerns over the safety of civilians in the region. Various reports highlight the increasing frequency and intensity of these strikes. Some outlets emphasize the tragic impact on private events like weddings, while others focus on the broader consequences for civilian life in Myanmar.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Dozens killed in Myanmar military strikes, including attack on wedding",
+     "title_en": "Dozens killed in Myanmar military strikes, including attack on wedding",
+     "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-11-28",
+   "title": "From Political Leader to Convicted Fraudster",
+   "sum": "Jason Zadrozny, a former popular council leader in Ashfield, has been convicted of fraud. His rise and subsequent fall highlights a significant shift in his reputation.",
+   "more": "Zadrozny's political career was once thriving, with him building a substantial political presence in Ashfield. However, his conviction for fraud has led to his imprisonment, which starkly contrasts his previous status as a respected leader. The article details the circumstances surrounding his fall from grace and the implications of his fraudulent activities. This narrative serves as a cautionary tale about the vulnerabilities within political leadership.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "How a once popular council leader became a convicted fraudster",
+     "title_en": "How a once popular council leader became a convicted fraudster",
+     "url": "https://www.bbc.co.uk/news/articles/c6x29900rn39o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-11-28",
+   "title": "Orengo Addresses ODM's Political Future and Collaboration with Ruto",
+   "sum": "Orengo has brought attention back to discussions regarding the ODM's political direction. He emphasized his concern about the party's collaboration with Ruto.",
+   "more": "The comments from Orengo suggest a divide within the ODM regarding its alliance strategies. He reflects a cautionary stance, implying he had previously warned the party about potential pitfalls in collaborating with Ruto. This statement may resonate differently among party members, with some viewing it as a necessary warning while others may see it as a hindrance to unity.",
+   "coverage": [
+    {
+     "outlet": "Nation.africa",
+     "title": "Orengo to ODM on working with Ruto: 'I told you so'",
+     "title_en": "Orengo to ODM on working with Ruto: 'I told you so'",
+     "url": "https://nation.africa/kenya/news/politics/orengo-to-odm-on-working-with-ruto-i-told-you-so--5687074",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-11-28",
+   "title": "Data of 32 Million Kenyans Leaked on Dark Web",
+   "sum": "Hackers associated with eCitizen have started leaking the personal data of 32 million Kenyans online. This incident raises significant concerns regarding digital security and data privacy.",
+   "more": "The data leak is occurring on the dark web, which suggests that sensitive information could be accessed by malicious entities. Various news sources highlight the scale of the data breach, underlining its potential impact on the affected individuals. While some outlets focus on the implications for digital security in Kenya, others emphasize the need for stronger regulations to protect citizens' data.",
+   "coverage": [
+    {
+     "outlet": "Nation.africa",
+     "title": "eCitizen hackers begin leaking data of 32 million Kenyans on dark web",
+     "title_en": "eCitizen hackers begin leaking data of 32 million Kenyans on dark web",
+     "url": "https://nation.africa/kenya/news/ecitizen-hackers-begin-leaking-data-of-32-million-kenyans-on-dark-web-5687214",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-11-28",
+   "title": "Ongoing Conflict Between Del Monte and Local Community",
+   "sum": "Recent clashes between the agribusiness firm Del Monte and the local community have been reignited by the death of two young individuals. This situation suggests that the conflict is unlikely to resolve in the near future.",
+   "more": "The incident has intensified tensions and may lead to further violence as both sides hold strong positions. Local grievances against Del Monte, including land use and resource allocation, continue to escalate. Observers suggest that unless meaningful dialogue occurs between the company and the community, the cycle of conflict may persist.",
+   "coverage": [
+    {
+     "outlet": "Nation.africa",
+     "title": "Del Monte: Why deadly clashes might not be ending soon",
+     "title_en": "Del Monte: Why deadly clashes might not be ending soon",
+     "url": "https://nation.africa/kenya/news/del-monte-why-deadly-clashes-might-not-be-ending-soon-5687124",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-11-28",
+   "title": "Stalled Talks for Israel's Unity Government",
+   "sum": "Negotiations for a unity government in Israel are facing challenges as talks between Eisenkot and Netanyahu have stalled. Key issues include the rotation deal and necessary compromises for the coalition.",
+   "more": "The discussions are crucial for forming a stable government, but the inability to reach an agreement on these terms poses significant challenges. Different outlets might focus on varying aspects of the negotiations, such as the implications for political stability or the potential impact on legislative processes. The deadlock raises questions about the future of the coalition and governance in Israel.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Israel unity government talks stall: What happens now?",
+     "title_en": "Israel unity government talks stall: What happens now?",
+     "url": "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-11-28",
+   "title": "All Blacks Defeat England in Rainy Twickenham Match",
+   "sum": "New Zealand's All Blacks achieved a comfortable victory over England at Allianz Stadium, avenging their previous defeat. The match was played under rainy conditions.",
+   "more": "The BBC coverage highlights the All Blacks' strong performance and ability to bounce back after a defeat, contrasting their untidy play in the prior match. While the result reflects New Zealand's skill, the mention of the weather might suggest the challenges both teams faced. The focus remains on the All Blacks' successful revenge, with less emphasis on England's performance compared to their previous game.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "All Blacks take revenge on untidy England in Twickenham rain",
+     "title_en": "All Blacks take revenge on untidy England in Twickenham rain",
+     "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dv76yvgn5o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-11-28",
+   "title": "Violence Breaks Out at Anti-Government Protests in Albania",
+   "sum": "Violent clashes occurred during anti-government protests in Albania, where demonstrators called for the resignation of Prime Minister Edi Rama. Police responded with tear gas and water cannon against protesters.",
+   "more": "Multiple reports indicate that the protests were largely driven by student activists expressing discontent with the current government. While some sources focused on the violence and police response, others highlighted the demonstrators' demands for a transitional government to tackle political corruption. Reports show that the situation escalated as anti-government sentiment grew among the public. The framing mostly centers around the intensity of the clashes and the underlying calls for political change.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Violence erupts at anti-government protests in Albania",
+     "title_en": "Violence erupts at anti-government protests in Albania.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "RTE",
+     "title": "Protest against government turns violent in Albania",
+     "title_en": "Protest against government turns violent in Albania.",
+     "url": "https://www.rte.ie/news/europe/2026/1128/1601009-albania-europe-protests/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "The Punch",
+     "title": "Police clash with anti-govt protesters in Albania",
+     "title_en": "Police clash with anti-govt protesters in Albania.",
+     "url": "https://punchng.com/police-clash-with-anti-govt-protesters-in-albania/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "TheJournal.ie",
+     "title": "Violent clashes erupt during anti-government protests in Albania",
+     "title_en": "Violent clashes erupt during anti-government protests in Albania.",
+     "url": "https://www.thejournal.ie/albania-anti-7241750-Nov2026/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "DW (English)",
+     "title": "Manifestantes atacan edificios del gobierno en nuevas protestas en Albania",
+     "title_en": "Protesters attack government buildings in new protests in Albania.",
+     "url": "https://www.dw.com/es/manifestantes-atacan-edificios-del-gobierno-en-nuevas-protestas-en-albania/a-80087223",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-11-28",
+   "title": "Protests Outside Meta Offices in India Met with Water Cannons",
+   "sum": "Indian police used water cannons to disperse protesters from the Congress party outside Meta's offices. The protests are linked to ongoing tensions between the opposition and the government regarding Meta's role in media freedom.",
+   "more": "Reports indicate that the youth wing of the Congress party organized the protest, condemning the use of force by law enforcement. Activists claimed they were subjected to 'filthy' water during the dispersal efforts. The framing of these events highlights the opposition's view of government overreach in dealing with dissent. Both sources emphasize the tension surrounding Meta's relationship with the Indian government.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "Indian police reportedly turn water cannons on protesters outside Meta offices",
+     "title_en": "Indian police reportedly turn water cannons on protesters outside Meta offices",
+     "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "CNA",
+     "title": "Indian police disperse protest outside Meta offices with water cannon",
+     "title_en": "Indian police disperse protest outside Meta offices with water cannon",
+     "url": "https://www.channelnewsasia.com/asia/india-meta-police-protest-water-cannon-6589406",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-11-28",
+   "title": "Japanese Monk Allegedly Inserted Classified UFO Documents Into 90s Game",
+   "sum": "A Japanese monk has claimed that he embedded classified UFO documents from NASA into a 1996 PlayStation game. The game, titled Yaoi Junichi Gokuhi Project UFO Wotsuie!!, features interactive alien footage and has raised suspicions among believers about the origins of its material.",
+   "more": "This revelation has sparked curiosity and debate within the UFO community regarding the authenticity of the game's content. Some fans are intrigued by the possibility that hidden documents were integrated into video games without detection. The framing of this story differs slightly across outlets, with some emphasizing the monk's unusual claim while others focus on the implications for UFO enthusiasts.",
+   "coverage": [
+    {
+     "outlet": "Kotaku",
+     "title": "Japanese Monk Claims He Slipped Classified UFO Documents From NASA Into \u201990s PlayStation Game",
+     "title_en": "Japanese Monk Claims He Slipped Classified UFO Documents From NASA Into \u201990s PlayStation Game",
+     "url": "https://kotaku.com/japanese-monk-claims-he-slipped-classified-ufo-documents-from-nasa-into-90s-playstation-game-2001001573",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-11-28",
+   "title": "Impact of Supreme Court Decision on Job Opportunities for Black and Latino Students",
+   "sum": "Recent attacks on Diversity, Equity, and Inclusion (DEI) initiatives and affirmative action are leading to diminished job opportunities for Black and Latino students. The Supreme Court's admissions ruling has far-reaching consequences in an already challenging job market.",
+   "more": "The article discusses how the Supreme Court's decision regarding college admissions affects the employment prospects of marginalized communities. It highlights the intersection between educational policies and job market outcomes, raising concerns about equity. Different outlets may emphasize the implications of this ruling differently, particularly regarding its broader societal impacts and the importance of sustaining DEI initiatives.",
+   "coverage": [
+    {
+     "outlet": "The Good Men Project",
+     "title": "Job Pipelines for Black and Latino Students \u2018Dry Up\u2019 After Attacks on DEI and Affirmative Action",
+     "title_en": "Job Pipelines for Black and Latino Students \u2018Dry Up\u2019 After Attacks on DEI and Affirmative Action",
+     "url": "https://goodmenproject.com/featured-content/job-pipelines-for-black-and-latino-students-dry-up-after-attacks-on-dei-and-affirmative-action/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  }
+ ]
+}

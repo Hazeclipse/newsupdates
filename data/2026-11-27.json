@@ -1,6 +1,6 @@
 {
  "date": "2026-11-27",
- "updated": "Nov 28, 18:37 UTC",
+ "updated": "Nov 29, 18:59 UTC",
  "stories": [
   {
    "cat": "tech",
@@ -402,6 +402,189 @@
      "title_en": "How the Gaza Encampments Unleashed the Blue Tsunami and Helped Spark a Worldwide Movement",
      "url": "https://theintercept.com/2026/11/27/midterms-columbia-palestine-student-protests/",
      "bias": "Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-11-27",
+   "title": "Top Black Friday Deals on E-Bikes, Electric Scooters, and Bed Cooling Systems",
+   "sum": "This year's Black Friday promotions feature significant discounts on e-bikes and electric scooters, with savings up to $1,100. Additionally, various bed cooling systems are on sale, promising comfort and improved sleep quality.",
+   "more": "CNET highlights the wide range of e-bike and scooter options available, focusing on those that have been tested for quality. In contrast, Business Insider provides a more niche selection of bed cooling systems, emphasizing specific brands and models. The framing from CNET is broader, catering to general consumers interested in electric transportation, while Business Insider targets specific bedding products aimed at enhancing sleep. Both articles emphasize savings and recommendations, but their focus areas differ significantly.",
+   "coverage": [
+    {
+     "outlet": "CNET",
+     "title": "Best Black Friday E-Bike and Electric Scooter Deals: Save Up to $1,100",
+     "title_en": "Best Black Friday E-Bike and Electric Scooter Deals: Save Up to $1,100",
+     "url": "https://www.cnet.com/tech/best-black-friday-e-bike-and-electric-scooter-deals-save-up-to-1100/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Business Insider",
+     "title": "The best Black Friday bed cooling system deals of 2026",
+     "title_en": "The best Black Friday bed cooling system deals of 2026",
+     "url": "https://www.businessinsider.com/guides/deals/black-friday-bed-cooling-deals-2026-11-27",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-11-27",
+   "title": "Major Discounts on Headphones and Earbuds Ahead of Black Friday",
+   "sum": "Many popular headphones and earbuds are seeing significant price reductions in preparation for Black Friday. This includes discounts on top models from brands like Apple and Beats.",
+   "more": "Multiple retailers are offering substantial deals on wireless earbuds, over-ear headphones, and bone conduction headphones. The surge in discounts reflects a competitive market aimed at attracting consumers ahead of the holiday shopping season. Notably, the quality of brands available for discounts showcases the shift towards premium audio experiences at more accessible prices.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "Our favorite headphones and earbuds are cheaper than ever ahead of Black Friday",
+     "title_en": "Our favorite headphones and earbuds are cheaper than ever ahead of Black Friday",
+     "url": "https://www.theverge.com/gadgets/1040292/best-black-friday-headphone-earbud-deals-2026",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-11-27",
+   "title": "Venezuela to Repeal Law Banning Opposition from Office",
+   "sum": "Venezuela plans to repeal a law that has previously barred opposition figures from holding public office. This legislation has faced criticism for supporting political persecution since its implementation.",
+   "more": "The decision to repeal the law follows the return of opposition leader Maria Corina Machado to Venezuela, which may signal a shift in political dynamics. While both BBC News and Al Jazeera English report on the repeal, BBC highlights the law's role in enabling political persecution, while Al Jazeera focuses on its timing related to Machado's return. This difference illustrates varying editorial focuses on the implications of the law's repeal in the context of opposition activity in Venezuela.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Venezuela to scrap law that bars opposition from public office",
+     "title_en": "Venezuela to scrap law that bars opposition from public office",
+     "url": "https://www.bbc.co.uk/news/articles/c58j4pw9xjrlo",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Venezuela to repeal law that bans opposition figures from office",
+     "title_en": "Venezuela to repeal law that bans opposition figures from office",
+     "url": "https://www.aljazeera.com/news/2026/11/27/venezuela-to-repeal-law-that-bans-opposition-figures-from-office",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-11-27",
+   "title": "Thanksgiving Storm Hits East Coast and Record Black Friday Sales Expected",
+   "sum": "A significant storm has disrupted the East Coast, causing power outages for nearly one million customers and street flooding. Despite concerns about inflation, experts believe that American spending during the holiday season will remain strong.",
+   "more": "The storm has had a considerable impact on the region, with many facing power outages and continued severe weather conditions. The forecast for Black Friday suggests record sales, highlighting consumer resilience even amid economic challenges. Different media outlets emphasize either the severity of the storm or the optimistic outlook for holiday shopping, revealing varied focuses on immediate weather impacts versus long-term consumer behavior.",
+   "coverage": [
+    {
+     "outlet": "NPR",
+     "title": "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels",
+     "title_en": "Thanksgiving storm batters East Coast.",
+     "url": "https://www.npr.org/2026/11/27/g-s1-156004/up-first-newsletter-thanksgiving-storm-black-friday-shopping-asylum-supreme-court",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-11-27",
+   "title": "Cough Lozenges Disappearing from Pharmacies",
+   "sum": "Cough lozenges like Cachous, Valda, and Pulmoll are set to disappear from pharmacies due to recent regulatory changes. An official text has indicated that the category of pharmaceutical confectionery has been removed from the authorized sales list.",
+   "more": "Several media outlets are reporting on the recent update to the list of authorized products in pharmacies, indicating that popular cough lozenges will no longer be available. This regulatory change has raised questions among consumers about the future of such products. The framing from different sources varies slightly, with some emphasizing the surprise and backlash from the public while others focus on the regulatory reasons behind the decision.",
+   "coverage": [
+    {
+     "outlet": "Presse-citron",
+     "title": "Cachous, Valda, Pulmoll\u2026 les pastilles contre la toux disparaissent des pharmacies, voici pourquoi",
+     "title_en": "Cachous, Valda, Pulmoll\u2026 cough lozenges are disappearing from pharmacies, here\u2019s why.",
+     "url": "https://www.presse-citron.net/cachous-valda-pulmoll-les-pastilles-contre-la-toux-disparaissent-des-pharmacies-voici-pourquoi/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "20 Minutes",
+     "title": "Valda, Pulmoll, Vicks, Vichy\u2026 Pourquoi ces pastilles doivent dispara\u00eetre bient\u00f4t des pharmacies\u00a0?",
+     "title_en": "Valda, Pulmoll, Vicks, Vichy\u2026 Why will these lozenges soon disappear from pharmacies?",
+     "url": "https://www.20minutes.fr/sante/4266248-20261127-pulmoll-valda-vichy-pourquoi-pastilles-doivent-disparaitre-bientot-pharmacies",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-11-27",
+   "title": "Apple TV's 'Car\u00eame' Wins International Emmy for Best Drama",
+   "sum": "Apple TV's French-language drama 'Car\u00eame' has been awarded the Drama Series award at the 54th International Emmy Awards. This marks Apple's second win in this category.",
+   "more": "The series centers on a chef whose culinary ambitions drive the narrative forward. 'Car\u00eame' represents a significant achievement for French-language programming on a global platform. This win showcases Apple's growing influence in the international television landscape, particularly in non-English language series. Compared to past winners like 'Drops of God,' 'Car\u00eame' demonstrates the breadth of storytelling that Apple is supporting.",
+   "coverage": [
+    {
+     "outlet": "MacRumors",
+     "title": "Apple TV's 'Car\u00eame' Wins International Emmy for Best Drama",
+     "title_en": "Apple TV's 'Car\u00eame' wins the International Emmy for Best Drama",
+     "url": "https://www.macrumors.com/2026/11/27/careme-wins-emmy/",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-11-27",
+   "title": "Brazil Responds to Macron's Comments on Meat Quality",
+   "sum": "Brazil has pushed back against French President Macron's remarks describing its meat as 'doped'. This statement comes in the context of an EU ban on Brazilian beef and poultry products.",
+   "more": "Macron's comments were made during a discussion with French farming representatives, highlighting tensions between Brazil and France regarding agricultural standards. While Brazil asserts the quality of its meat products, the EU's decision to implement the ban reflects ongoing concerns over food safety and regulations. Reactions to Macron's statement vary by outlet, with some emphasizing Brazil's agricultural achievements and others focusing on the implications for international trade.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Brazil pushes back on Macron calling its meat 'doped'",
+     "title_en": "Brazil pushes back on Macron calling its meat 'doped'",
+     "url": "https://www.bbc.co.uk/news/articles/c6rrg28npvzeo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-11-27",
+   "title": "Understanding Taiwan's 'Nine-in-One' Elections",
+   "sum": "Taiwan's upcoming 'nine-in-one' elections have garnered significant attention due to potential implications for cross-strait relations. Analysts highlight concerns regarding possible interference from Beijing.",
+   "more": "The elections are a critical event in Taiwan's democratic processes, involving multiple local offices. As tensions between Taiwan and China remain high, these elections may reveal shifts in local political sentiments that could affect future interactions with Beijing. Various media outlets emphasize the importance of monitoring these elections as an indicator of Taiwan's response to growing Chinese influence.",
+   "coverage": [
+    {
+     "outlet": "ABC News (AU)",
+     "title": "What are Taiwan's 'nine-in-one' elections and why should we care?",
+     "title_en": "What are Taiwan's 'nine-in-one' elections and why should we care?",
+     "url": "https://www.abc.net.au/news/2026-11-28/what-are-taiwan-nine-in-one-elections/107433590",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-11-27",
+   "title": "Amnesty Advocates Urge Americans to Avoid the Term 'Amnesty'",
+   "sum": "Amnesty advocates are requesting that Americans, including Vice President JD Vance, refrain from using the word 'amnesty.' They believe that the term carries negative connotations that can hinder support for immigration reform.",
+   "more": "The pushback against the word 'amnesty' suggests a strategic shift in how advocates want to frame discussions around immigration policy. By avoiding this term, they hope to foster more positive dialogue and attract broader public support. Some media outlets may highlight this shift as a sign of evolving tactics within the immigration advocacy community, while others may frame it as an attempt to sanitize the conversation around a contentious issue.",
+   "coverage": [
+    {
+     "outlet": "Breitbart News",
+     "title": "Amnesty Advocates Tell Americans: Stop Saying 'Amnesty'",
+     "title_en": "Amnesty Advocates Tell Americans: Stop Saying 'Amnesty'",
+     "url": "https://www.breitbart.com/economy/2026/11/27/amnesty-advocates-tell-americans-stop-saying-amnesty/",
+     "bias": "Right",
      "src": "table"
     }
    ]
