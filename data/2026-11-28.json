@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "updated": "Nov 29, 18:59 UTC",
+ "updated": "Nov 30, 23:50 UTC",
  "stories": [
   {
    "cat": "tech",
@@ -472,6 +472,165 @@
      "title_en": "Job Pipelines for Black and Latino Students \u2018Dry Up\u2019 After Attacks on DEI and Affirmative Action",
      "url": "https://goodmenproject.com/featured-content/job-pipelines-for-black-and-latino-students-dry-up-after-attacks-on-dei-and-affirmative-action/",
      "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-11-28",
+   "title": "DWP Confirms Cyber Attack Disrupts Pension and Benefits Systems",
+   "sum": "The Department for Work and Pensions (DWP) has confirmed that a cyber attack has led to the shutdown of its pension and benefits systems. Work and Pensions Secretary Pat McFadden stated that services would be restored as soon as possible, though no specific timeline was provided.",
+   "more": "The confirmation of the cyber attack highlights concerns over the security of government digital infrastructure. While McFadden emphasized the urgency of restoring services, there remains uncertainty about the timeline for users who rely on these systems for support. Different media outlets may focus on the implications of such a breach or the potential vulnerabilities within the DWP's cybersecurity measures.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "DWP confirms confirms cyber attack forced it to take pension and benefits systems offline",
+     "title_en": "DWP confirms confirms cyber attack forced it to take pension and benefits systems offline",
+     "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-11-28",
+   "title": "Netanyahu Proposes Rotating Government with Eisenkot as Prime Minister",
+   "sum": "Israeli Prime Minister Netanyahu has proposed a unity government with rival Eisenkot serving as the first Prime Minister. Eisenkot has welcomed the proposal, inviting Netanyahu to engage in genuine and accelerated negotiations.",
+   "more": "The proposals for a rotating government structure highlight the ongoing tensions and negotiations within Israeli politics. Both leaders seem to be open to discussions, but the details and terms of such a government remain unclear. Different outlets emphasize the potential need for collaboration in the face of political challenges, while others focus on the individual ambitions of the politicians involved.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+     "title_en": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first.",
+     "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-11-28",
+   "title": "Labour MPs and Peers Urge New Assisted Dying Legislation",
+   "sum": "Over 50 Labour MPs and peers are advocating for the introduction of new assisted dying legislation. They are requesting that this legislation be implemented within the next decade.",
+   "more": "The call for new assisted dying laws reflects a growing discussion about end-of-life choices in the UK. The statement highlights a significant push from Labour politicians, indicating potentially changing attitudes toward assisted dying in Parliament. However, there may be variances in opinion on the ethical implications of assisted dying, which could affect future legislative efforts.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "More than 50 Labour MPs and peers call for new assisted dying legislation",
+     "title_en": "More than 50 Labour MPs and peers call for new assisted dying legislation.",
+     "url": "https://www.bbc.co.uk/news/articles/cqrkgjze48p2o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-11-28",
+   "title": "TSC Proposes Mandatory Practising Certificates for Teachers",
+   "sum": "The Teachers Service Commission (TSC) has a plan to introduce practising certificates that would require all registered teachers to engage in continuous professional development. This move is aimed at enhancing the professional standards within the teaching profession.",
+   "more": "Different outlets might emphasize various aspects of the proposal, such as the implications for teacher employment or the specific requirements for the continuous professional development. The focus tends to vary, with some highlighting potential challenges teachers may face in meeting new requirements, while others may discuss benefits such as improved teaching quality. Overall, there appears to be a general consensus on the need for enhanced professional standards.",
+   "coverage": [
+    {
+     "outlet": "Nation.africa",
+     "title": "Inside TSC plan to introduce practising certificates for teachers",
+     "title_en": "Inside TSC plan to introduce practising certificates for teachers",
+     "url": "https://nation.africa/kenya/news/education/inside-tsc-plan-to-introduce-practising-certificates-for-teachers-5687308",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-11-28",
+   "title": "Former Homa Bay MCA Dies Mysteriously After Testifying in Obado Case",
+   "sum": "A former member of the County Assembly (MCA) from Homa Bay, who testified in a case involving Obado, has died under mysterious circumstances. His death occurred months after he provided his testimony in court.",
+   "more": "The circumstances surrounding his death raise concerns and speculation regarding its timing in relation to his court appearance. There is no indication of foul play, but the situation remains unsettling for those involved in the case. Various news outlets have reported on this development, but framing differs slightly, with some emphasizing the mystery of his death and others focusing on the implications for the ongoing trial.",
+   "coverage": [
+    {
+     "outlet": "Nation.africa",
+     "title": "The ex-Homa Bay MCA who testified in Obado case then died mysteriously",
+     "title_en": "The ex-Homa Bay MCA who testified in Obado case then died mysteriously.",
+     "url": "https://nation.africa/kenya/news/the-ex-homa-bay-mca-who-testified-in-obado-case-then-died-mysteriously-5687144",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-11-28",
+   "title": "Pauline Ferrand-Pr\u00e9vot Chooses to Use Her Husband's Last Name",
+   "sum": "French champion cyclist Pauline Ferrand-Pr\u00e9vot has announced that she will no longer be using her maiden name. This decision follows her recent marriage to Dylan van Baarle.",
+   "more": "20 Minutes emphasizes that Ferrand-Pr\u00e9vot will use her husband's surname for the remainder of her career. Le HuffPost adds that she expressed this desire in Dutch media, highlighting the personal nature of her announcement. Both outlets agree on the significance of her name change in relation to her marriage, framing it as a personal choice following a major life event.",
+   "coverage": [
+    {
+     "outlet": "20 Minutes",
+     "title": "Pauline Ferrand-Pr\u00e9vot ne veut plus qu\u2019on l\u2019appelle par son nom de famille",
+     "title_en": "Pauline Ferrand-Pr\u00e9vot no longer wants to be called by her last name.",
+     "url": "https://www.20minutes.fr/sport/cyclisme/4266509-20261128-pauline-ferrand-prevot-veut-plus-appelle-nom-famille",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Le HuffPost",
+     "title": "Pauline Ferrand-Pr\u00e9vot ne veut plus se faire appeler Pauline Ferrand-Pr\u00e9vot",
+     "title_en": "Pauline Ferrand-Pr\u00e9vot does not want to be called Pauline Ferrand-Pr\u00e9vot anymore.",
+     "url": "https://www.huffingtonpost.fr/sport/article/pauline-ferrand-prevot-ne-veut-plus-se-faire-appeler-pauline-ferrand-prevot_366335.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-11-28",
+   "title": "Violent Clashes Erupt in Albania Amid Protests Demanding Prime Minister's Resignation",
+   "sum": "Protests in Albania escalated into violence as thousands gathered in the capital, Tirana, demanding the resignation of Prime Minister Edi Rama. Clashes occurred between police and demonstrators.",
+   "more": "The protests represent a continuation of anti-government sentiment in Albania, with demonstrators expressing dissatisfaction with Rama's leadership. Both CBC News and ABC News report on the violence and the large turnout, emphasizing the growing tension between law enforcement and protesters. Notably, while CBC highlights it as a 'student-led' protest, ABC News focuses more broadly on 'protesters' without specifying demographics. This difference illustrates varying emphases on who is driving the protest movement.",
+   "coverage": [
+    {
+     "outlet": "CBC News",
+     "title": "Student-led protests in Albania turn violent as thousands call for prime minister to resign",
+     "title_en": "Student-led protests in Albania turn violent as thousands call for prime minister to resign.",
+     "url": "https://www.cbc.ca/news/world/albania-student-protest-violence-9.7440320",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Abcnews.com",
+     "title": "Clashes erupt in Albania's capital as protesters call for Prime Minister Edi Rama to resign",
+     "title_en": "Clashes erupt in Albania's capital as protesters call for Prime Minister Edi Rama to resign.",
+     "url": "https://abcnews.com/International/wireStory/clashes-erupt-albanias-capital-protesters-call-prime-minister-138495276",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-11-28",
+   "title": "Karl Rove Urges GOP to Move Beyond Trump",
+   "sum": "Former adviser Karl Rove advises the Republican Party to prepare for a post-Trump era. He believes the country has moved past its peak support for Trump.",
+   "more": "Rove's comments highlight the need for the GOP to strategize for future elections, particularly as they approach 2028. He suggests that Republicans should focus on building a sustainable future independent of Trump's influence. This perspective may differ from more staunch Trump supporters within the party, who may feel confident in maintaining his legacy. Rove's call to action underscores a growing division in Republican strategies regarding Trump's impact on the party.",
+   "coverage": [
+    {
+     "outlet": "Radaronline.com",
+     "title": "Former Bush Adviser Karl Rove Warns GOP to Prepare for Life After The Don \u2014 as He Declares 'America Is Past Peak Trump'",
+     "title_en": "Former Bush Adviser Karl Rove Warns GOP to Prepare for Life After The Don \u2014 as He Declares 'America Is Past Peak Trump'",
+     "url": "https://radaronline.com/p/former-bush-adviser-karl-rove-gop-life-the-don-declares-america-is-past-peak-trump/",
+     "bias": "Lean Right",
      "src": "ai"
     }
    ]

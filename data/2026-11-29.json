@@ -1,0 +1,585 @@
+{
+ "date": "2026-11-29",
+ "updated": "Nov 30, 23:50 UTC",
+ "stories": [
+  {
+   "cat": "tech",
+   "date": "2026-11-29",
+   "title": "Reviving Vintage 1990s Screensavers on Mac",
+   "sum": "The free app Afterglow allows users to run classic 1990s screensavers on their Mac computers. This includes nostalgic visuals such as flying toasters, Looney Tunes characters, and 'Star Trek' graphics.",
+   "more": "Afterglow offers a simple way for Mac users to revisit favorite screensavers from the past. The app is designed to bring back the charm of vintage technology while being compatible with modern systems. The focus is on nostalgia and retro aesthetics, appealing to those longing for the simpler days of the 1990s. The framing emphasizes enjoyment and creativity in utilizing older software on contemporary devices.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "How to Run Your Favorite Vintage 1990s Screensavers on Your Mac",
+     "title_en": "How to Run Your Favorite Vintage 1990s Screensavers on Your Mac",
+     "url": "https://www.wired.com/story/how-to-run-vintage-1990s-screensavers-on-your-mac/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-11-29",
+   "title": "Nvidia CEO Jensen Huang to Testify Before Congress",
+   "sum": "Nvidia's CEO Jensen Huang is set to testify before both houses of Congress this week. Alongside him, Nvidia General Counsel Tim Teter will participate in a closed-door session with select House committees.",
+   "more": "The testimony is part of ongoing inquiries into the technology sector's practices and regulations. Different news outlets may emphasize varying aspects of the testimony, such as the implications for Nvidia's business strategy or the broader context of congressional scrutiny on tech companies. This week marks an important moment for Nvidia as it navigates potential regulatory challenges.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "Jensen Huang scheduled to testify before Congress this week",
+     "title_en": "Jensen Huang Scheduled to Testify Before Congress This Week",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-11-29",
+   "title": "Switching from Frame TV to Hisense on Black Friday",
+   "sum": "A consumer recounts their experience of purchasing a Hisense TV after their Frame TV broke on Black Friday. The decision was made amid the excitement of the holiday and college football.",
+   "more": "The article highlights the frustrations of dealing with a broken TV during a high-profile shopping day. The writer contrasts their previous experience with the Frame TV with their new purchase. The framing suggests a sense of urgency and disappointment that many consumers may relate to during holiday shopping.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
+     "title_en": "My Frame TV died on Black Friday, so I bought a Hisense instead",
+     "url": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-11-29",
+   "title": "Man Charged with Murder of 16-Year-Old Girl",
+   "sum": "Milon Matubber has been charged with the murder of a 16-year-old girl in east London. He is scheduled to appear before magistrates.",
+   "more": "The case highlights concerns over youth violence in urban areas. Local authorities and community leaders are expected to respond to this tragic event. There may be differing reactions depending on the local community's history and experiences with similar incidents.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Man charged with 16-year-old girl's murder",
+     "title_en": "Man charged with 16-year-old girl's murder.",
+     "url": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-11-29",
+   "title": "Rosie O'Donnell Reacts to Russell Brand Guilty Verdict",
+   "sum": "Actor and comedian Rosie O'Donnell expressed her shock at the guilty verdict for Russell Brand. She shared her reaction in an interview with the BBC.",
+   "more": "O'Donnell's statement highlights the emotional impact of the verdict on those in the entertainment industry. Her response reflects a broader concern about accountability in cases of misconduct. Various media outlets may provide differing perspectives on the implications of the verdict for Brand's career and the entertainment community at large.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Actor and comedian Rosie O'Donnell 'in shock' after Russell Brand guilty verdict",
+     "title_en": "Actor and comedian Rosie O'Donnell 'in shock' after Russell Brand guilty verdict",
+     "url": "https://www.bbc.co.uk/news/videos/c6vg2rjz7050o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-11-29",
+   "title": "Netanyahu and Eisenkot Discuss Unity Government But Fail to Reach Agreement",
+   "sum": "Israeli leaders Benjamin Netanyahu and Gadi Eisenkot engaged in discussions regarding a potential unity government. However, their meeting concluded without any agreement.",
+   "more": "Netanyahu expressed a willingness to have Eisenkot assume the position of prime minister first in a rotation under a unity deal. Despite this offer, a two-hour meeting on Sunday did not result in a consensus. Different news outlets emphasized the ongoing political deadlock and the urgency for a government formation following last month\u2019s elections. NBC News framed the discussions as a significant push for cooperation amid political rivalries.",
+   "coverage": [
+    {
+     "outlet": "NPR",
+     "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
+     "title_en": "Netanyahu and Eisenkot meet to discuss forming unity government",
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Israel\u2019s Netanyahu and Eisenkot hold talks in push for a unity government to break deadlock",
+     "title_en": "Israel\u2019s Netanyahu and Eisenkot hold talks in push for a unity government to break deadlock",
+     "url": "https://www.nbcnews.com/world/israel/israels-netanyahu-eisenkot-hold-talks-push-unity-government-break-dead-rcna611753",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-11-29",
+   "title": "Beach Boys Co-Founder Mike Love Passes Away at 85",
+   "sum": "Mike Love, a founding member of the Beach Boys, has died at the age of 85. He was known for his lead vocals on iconic songs such as 'Surfin' U.S.A.' and 'California Girls.'",
+   "more": "Both NPR and CNN confirmed the news of Love's passing, emphasizing his significant contributions to the music industry as a lead singer and songwriter for the Beach Boys. His death marks the loss of a pivotal figure in American pop music history. The framing in both outlets highlights his role as a frontman and his memorable songs, underscoring his legacy in the music world.",
+   "coverage": [
+    {
+     "outlet": "NPR",
+     "title": "Beach Boys co-founder Mike Love dies aged 85",
+     "title_en": "Beach Boys co-founder Mike Love dies aged 85.",
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Mike Love, Beach Boys\u2019 co-founder and singer, dies at 85 | CNN",
+     "title_en": "Mike Love, Beach Boys\u2019 co-founder and singer, dies at 85.",
+     "url": "https://www.cnn.com/2026/11/29/entertainment/mike-love-beach-boys-dies-hnk",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-11-29",
+   "title": "Trump Advocates for Golf Course Renovation Following Flooding",
+   "sum": "President Trump cited recent flooding at the East Potomac golf course as justification for his proposed renovations. He referred to the storm as 'an Act of God' and called on a federal judge to approve his plans.",
+   "more": "Both NBC News and CNN report on Trump's connection between the flooding and his renovation plans, highlighting his viewpoint that the storm strengthens his case. NBC emphasizes Trump's phrasing of the flooding as 'an Act of God', while CNN focuses on the widespread impact of the storm on Washington, D.C. areas. This framing shows both outlets capturing Trump's defensive rationale in light of the recent weather events.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Trump says flooding at East Potomac golf course should push courts to allow renovations",
+     "title_en": "Trump says flooding at East Potomac golf course should push courts to allow renovations",
+     "url": "https://www.nbcnews.com/politics/donald-trump/trump-says-flooding-east-potomac-golf-course-push-courts-allow-renovat-rcna611736",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump highlights flooding to make case for golf course renovation | CNN Politics",
+     "title_en": "Trump highlights flooding to make case for golf course renovation",
+     "url": "https://www.cnn.com/2026/11/28/politics/trump-golf-course-storm-flooding",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-11-29",
+   "title": "Spaniards Vote in Contentious Election Amid Far-Right Gains",
+   "sum": "Spain's controversial election sees Prime Minister Pedro S\u00e1nchez facing significant challenges. The outcome could bolster far-right political factions.",
+   "more": "The election has raised concerns about the potential shift in Spain's political landscape, particularly with the rise of far-right parties. There is a notable focus on S\u00e1nchez's efforts to maintain his position amid these pressures. While some outlets emphasize the threat to left-wing governance, others highlight the electorate's desire for change and stability as motivations for their votes.",
+   "coverage": [
+    {
+     "outlet": "NPR",
+     "title": "Spaniards vote in contentious election that could see far-right gains",
+     "title_en": "Spaniards vote in contentious election that could see far-right gains.",
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-11-29",
+   "title": "Pedro S\u00e1nchez Critiques Cuts to Public Services",
+   "sum": "Outgoing president and PSOE leader Pedro S\u00e1nchez expressed sadness over recent developments in Spain. He stated that he will oppose any efforts to cut public services and privatize them.",
+   "more": "S\u00e1nchez characterized the situation as a sad night for the country, suggesting a significant concern regarding the future of public services. His comments reflect a defensive stance against potential austerity measures. This framing presents S\u00e1nchez as a protector of public services amidst ongoing political turbulence in Spain.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Pedro S\u00e1nchez: \u201cCuando enciendan la motosierra para recortar los servicios p\u00fablicos y privatizar, estaremos enfrente\u201d",
+     "title_en": "Pedro S\u00e1nchez: 'When they turn on the chainsaw to cut public services and privatize, we will be in front.'",
+     "url": "https://www.lanacion.com.ar/el-mundo/pedro-sanchez-cuando-enciendan-la-motosierra-para-recortar-los-servicios-publicos-y-privatizar-nid29112026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-11-29",
+   "title": "Spain Elections 2026: S\u00e1nchez and Feij\u00f3o Compete for Presidency",
+   "sum": "Spain is preparing for election day as S\u00e1nchez and Feij\u00f3o vie for presidency. With over 38.6 million registered voters, the election will determine 350 deputies and 209 senators.",
+   "more": "The Popular Party is considered the favorite in this election, but it will need the support of the far-right to achieve an absolute majority. The live updates focus on the ongoing contest between the two main candidates and the implications of the election results. Different outlets may emphasize the potential coalition dynamics and the significance of far-right involvement differently.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Elecciones Espa\u00f1a 2026, EN VIVO: S\u00e1nchez y Feij\u00f3o disputan la presidencia y las \u00faltimas noticias del 29-N, voto a voto",
+     "title_en": "Spain Elections 2026, LIVE: S\u00e1nchez and Feij\u00f3o dispute the presidency and the latest news from November 29, vote by vote.",
+     "url": "https://www.lanacion.com.ar/el-mundo/elecciones-espana-2026-en-vivo-sanchez-y-feijoo-disputan-la-presidencia-y-las-ultimas-noticias-del-nid29112026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-11-29",
+   "title": "Political Turbulence Surrounds Patricia Bullrich",
+   "sum": "Patricia Bullrich is at the center of political rumors regarding the suspension of the mandatory open primaries for upcoming elections. This situation has sparked discussions about the implications for the electoral process.",
+   "more": "Different outlets may emphasize various aspects of Bullrich's role, with some focusing on the political consequences of the primary suspension, while others may explore the broader implications for the electoral system in the country. The framing around Bullrich's position could vary, reflecting differing editorial priorities and audience concerns. Overall, the political atmosphere seems charged with uncertainty and speculation about future developments.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Las razones de las turbulencias",
+     "title_en": "The reasons for the turbulence.",
+     "url": "https://www.lanacion.com.ar/opinion/las-razones-de-las-turbulencias-nid29112026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-11-29",
+   "title": "Economic Activity: A Reasonable Option Before 2027",
+   "sum": "Improving economic activity, even at some cost to the disinflation path, seems like a reasonable option today. This alternative will not be available as the electoral scenario approaches.",
+   "more": "The article suggests that focusing on enhancing economic activity is a pragmatic choice given current circumstances. It implies that as the elections near, policymakers may face limitations in pursuing this option. The framing highlights the urgency of addressing economic issues now before potential future constraints arise.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Actividad econ\u00f3mica: una opci\u00f3n razonable para tomar que no estar\u00e1 disponible en 2027",
+     "title_en": "Economic Activity: A Reasonable Option That Will Not Be Available in 2027",
+     "url": "https://www.lanacion.com.ar/economia/actividad-economica-una-opcion-razonable-para-tomar-que-no-estara-disponible-en-2027-nid29112026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-11-29",
+   "title": "Israeli Leadership Rivals Initiate Talks to Resolve Election Stalemate",
+   "sum": "Discussions are underway between Israeli leaders to find a solution to the ongoing electoral deadlock. Caretaker Prime Minister Benjamin Netanyahu has proposed forming a unity government with Gadi Eisenkot.",
+   "more": "The talks mark a significant move amidst political instability in Israel, with tensions running high among rival factions. Netanyahu's proposal aims to unite opposing parties in a bid to achieve a more stable governance structure. Different outlets may focus on the implications of this unity government, whether it strengthens Netanyahu's position or reflects a compromise among rivals.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Israeli leadership rivals begin talks to break election deadlock",
+     "title_en": "Israeli leadership rivals begin talks to break election deadlock",
+     "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-11-29",
+   "title": "Significance of Spain's General Election",
+   "sum": "Spain is holding a general election that may mark the end of Prime Minister Pedro S\u00e1nchez's eight-year tenure. The results could have significant implications for the country's political landscape.",
+   "more": "The election is seen as a crucial turning point for Spain, as millions participate in choosing their next leaders. Different media outlets emphasize the historical context and potential changes in governance that could arise from the election outcomes. Some frame this election as a referendum on S\u00e1nchez's policies, while others focus on the broader political implications for Spain's future.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Why Spain's election is so important",
+     "title_en": "Why Spain's election is so important.",
+     "url": "https://www.bbc.co.uk/news/videos/c60evx81zyy7o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "southasia",
+   "date": "2026-11-29",
+   "title": "Bangladesh Aims for Stronger Economic Partnership with Turkey",
+   "sum": "Bangladesh is looking to enhance its economic and strategic relationship with Turkey. The focus is shifting from traditional humanitarian aid to more extensive collaboration in various sectors.",
+   "more": "The initiative reflects a growing interest in diversifying trade relations and enhancing mutual investment opportunities. By moving into defense and industrial production, Bangladesh aims to establish a more comprehensive partnership. This approach contrasts with previous interactions centered primarily on humanitarian support.",
+   "coverage": [
+    {
+     "outlet": "The Daily Star",
+     "title": "Dhaka to seek deeper trade ties with Ankara",
+     "title_en": "Dhaka to seek deeper trade ties with Ankara",
+     "url": "https://www.thedailystar.net/business/economy/news/dhaka-seek-deeper-trade-ties-ankara-4335381",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-11-29",
+   "title": "Eisenkot and Netanyahu Meet to Discuss Unity Government",
+   "sum": "Discussions between Eisenkot and Netanyahu take place following the recent elections that resulted in no political bloc obtaining a majority. Eisenkot indicated he is open to joining a government once it's established.",
+   "more": "The talks occurred at a critical juncture where both leaders are exploring potential government formations after the October 27 elections. While Al Jazeera highlights the challenge of attaining a consensus for a unity government, Haaretz reports on the specifics of the meeting, including Netanyahu's proposal of a rotation deal. Eisenkot's position appears to lean toward flexibility, contingent on the formation of a government, which illustrates his cautious approach amidst political deadlock.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Eisenkot, Netanyahu hold talks: Can they agree on a unity government?",
+     "title_en": "Eisenkot, Netanyahu hold talks: Can they agree on a unity government?",
+     "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Haaretz",
+     "title": "Eisenkot ends talks with Netanyahu, says he can join once a government is formed",
+     "title_en": "Eisenkot ends talks with Netanyahu, says he can join once a government is formed.",
+     "url": "https://www.haaretz.com/israel-news/israel-politics/2026-11-29/ty-article/.premium/eisenkot-ends-talks-with-netanyahu-says-he-can-join-once-a-government-is-formed/000001a2-273a-d62c-adb7-2f7f942c0000",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-11-29",
+   "title": "India to Increase Lok Sabha Seats by 50 Percent",
+   "sum": "The Indian Parliament is set to hold a special session on November 30 to discuss a proposal to increase Lok Sabha seats by 50 percent. This change could have significant implications for the political landscape in India.",
+   "more": "The discussion is part of a broader conversation about electoral representation and governance in India. Different media outlets may frame the proposal in terms of its potential impact on political power dynamics, while others may focus on the logistical and administrative challenges of such an increase. Observers will be paying close attention to how this proposal may affect regional representation and voter influence across the country.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "India to increase Lok Sabha seats by 50 percent: What are the implications?",
+     "title_en": "India to increase Lok Sabha seats by 50 percent: What are the implications?",
+     "url": "https://www.aljazeera.com/news/2026/11/29/india-to-increase-lok-sabha-seats-by-50-percent-what-are-the-implications",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-11-29",
+   "title": "Spain Votes in Snap Election Focused on Housing and Immigration",
+   "sum": "Spain is holding a snap general election that highlights pressing issues such as housing and immigration. The outcome could potentially see the far right become part of the national government.",
+   "more": "The election has significant implications for Spain's political landscape, with concerns over housing affordability and immigration policy playing central roles in voter sentiment. Different outlets might emphasize the potential risks associated with a far-right government, while others could focus on voter turnout and engagement. The framing may also vary in terms of how these issues are perceived by various demographic groups across the country.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Spain votes in snap election dominated by housing and immigration issues",
+     "title_en": "Spain votes in snap election dominated by housing and immigration issues.",
+     "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-11-29",
+   "title": "Spanish Conservatives and Far Right Close to Majority, Exit Polls Show",
+   "sum": "An exit poll indicates that Spain's conservative and far-right parties are close to achieving a majority in the upcoming elections. The ruling Socialist party, led by Prime Minister Pedro Sanchez, is projected to finish in second place.",
+   "more": "The results of the exit poll suggest a significant shift in the political landscape of Spain, with conservative voters gaining traction. This potential change could impact future policies and governance in the country. While the conservatives and far right may gain power, opinions on the implications of this shift vary among political analysts and commentators.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Exit poll puts Spain\u2019s conservatives and far right within reach of majority",
+     "title_en": "Exit poll puts Spain\u2019s conservatives and far right within reach of majority.",
+     "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-11-29",
+   "title": "France Wins Nations Championship with Last-Minute Try",
+   "sum": "France secured a thrilling 40-34 victory over South Africa to win the inaugural Nations Championship. The dramatic win was capped off by a last-gasp try from Theo Attissogbe in the 85th minute.",
+   "more": "In a match that seemed to be leaning towards South Africa, a red card issued to wing Kurt-Lee Arendse in the first half shifted the dynamics. The BBC highlighted the intensity of Attissogbe\u2019s try, calling it one of the most dramatic in rugby history, while CNA focused on the significance of the victory for France. The framing of the match\u2019s pivotal moments varies, with the BBC emphasizing the sensational nature of the last try, and CNA providing context regarding South Africa's player disadvantage.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "France score sensational last-gasp try to win Nations Championship",
+     "title_en": "France score sensational last-gasp try to win Nations Championship",
+     "url": "https://www.bbc.co.uk/sport/rugby-union/videos/ckge35yqj8j5o",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "CNA",
+     "title": "France beat South Africa to win Nations Championship with late try by Attissogbe",
+     "title_en": "France beat South Africa to win Nations Championship with late try by Attissogbe",
+     "url": "https://www.channelnewsasia.com/sport/france-beat-south-africa-win-nations-championship-late-try-attissogbe-6591056",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-11-29",
+   "title": "Spain Holds Snap Election Amid Housing Concerns",
+   "sum": "Spaniards are participating in a snap election primarily focused on housing affordability issues. This election has the potential to allow the far right to enter the national government for the first time since Spain's dictatorship.",
+   "more": "The framing across outlets highlights the central role of housing affordability in the election. CBC News emphasizes the possibility of significant political changes, including the rise of the far right, which RTE also notes but does not elaborate on as extensively. Both outlets agree on the issue of housing concerns being pivotal but differ in the emphasis on potential political shifts associated with the far right's entry into governance.",
+   "coverage": [
+    {
+     "outlet": "CBC News",
+     "title": "Spain voting in snap election dominated by housing concerns, possible far-right gains",
+     "title_en": "Spaniards vote in snap election dominated by housing concerns, possible far-right gains.",
+     "url": "https://www.cbc.ca/news/world/spain-election-housing-9.7441027",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "RTE",
+     "title": "Spaniards vote in national election dominated by housing",
+     "title_en": "Spaniards vote in national election dominated by housing.",
+     "url": "https://www.rte.ie/news/2026/1129/1601031-spain-votes-election/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-11-29",
+   "title": "France vs South Africa in Nations Championship Final",
+   "sum": "The French national rugby team faces South Africa in the Nations Championship final. This match comes two weeks after their first encounter.",
+   "more": "The match held in London was a nail-biter, with France emerging victorious in a suspenseful game. According to Le HuffPost, the win followed an impressive journey through this inaugural edition of the Nations Championship. While both articles report on the same event, 20 Minutes focuses more on the motives behind wanting to win before the World Cup, while Le HuffPost emphasizes the thrilling nature of the match and France's success.",
+   "coverage": [
+    {
+     "outlet": "20 Minutes",
+     "title": "France - Afrique du Sud\u00a0: A-t-on vraiment envie de gagner ce Championnat des nations avant la Coupe du monde\u00a0?",
+     "title_en": "France - South Africa: Do we really want to win this Nations Championship before the World Cup?",
+     "url": "https://www.20minutes.fr/sport/rugby/4265874-20261129-france-afrique-sud-vraiment-envie-gagner-championnat-nations-avant-coupe-monde",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Le HuffPost",
+     "title": "France-Afrique du Sud\u00a0: le XV de France vainqueur sur le fil en finale du Championnat des nations",
+     "title_en": "France-South Africa: France's XV victorious in a nail-biting Nations Championship final.",
+     "url": "https://www.huffingtonpost.fr/sport/article/france-afrique-du-sud-le-xv-de-france-vainqueur-sur-le-fil-en-finale-du-championnat-des-nations_366962.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-11-29",
+   "title": "Myanmar Nationalists Protest ICJ Ruling on Rohingya Genocide",
+   "sum": "Hundreds of Myanmar nationalists, including Buddhist monks, have rallied against the International Court of Justice's ruling on the genocide of the Rohingya. The protests highlight ongoing tensions surrounding ethnic relations in the country.",
+   "more": "The demonstrations occurred in various locations, particularly in Bago, and were marked by strong nationalist sentiments. Different outlets emphasize the involvement of Buddhist monks, indicating a significant religious dimension to the protests. Moreover, while Al Jazeera and The Punch focus on the nationalists' rejection of the ruling, Free Malaysia Today highlights the broad participation in the protests, painting a picture of widespread dissent against international judgments.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
+     "title_en": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "The Punch",
+     "title": "Myanmar protesters reject ICJ genocide ruling on Rohingya",
+     "title_en": "Myanmar protesters reject ICJ genocide ruling on Rohingya",
+     "url": "https://punchng.com/myanmar-protesters-reject-icj-genocide-ruling-on-rohingya/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Free Malaysia Today",
+     "title": "Myanmar nationalists protest UN court\u2019s genocide ruling",
+     "title_en": "Myanmar nationalists protest UN court\u2019s genocide ruling",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/11/29/myanmar-nationalists-protest-un-court-s-genocide-ruling",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-11-29",
+   "title": "Violence Erupts in Bangladesh Ahead of Sheikh Hasina's Return",
+   "sum": "Two people have died in clashes in Bangladesh as tensions rise over the planned return of former Prime Minister Sheikh Hasina. Conflicts have emerged between her supporters and members of the governing BNP party.",
+   "more": "The situation escalated with one reported death being linked to an Awami League activist amidst the unrest. Reports from different outlets highlight the increasing violence surrounding political activities, with varying emphasis on the number of casualties. Al Jazeera mentions two fatalities, while CNA confirms one death connected to the altercations. The differing reports reflect the chaotic environment as political tensions intensify before Hasina\u2019s anticipated comeback in December.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Two killed in Bangladesh violence amid tensions over Hasina\u2019s return plan",
+     "title_en": "Two killed in Bangladesh violence amid tensions over Hasina\u2019s return plan.",
+     "url": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "CNA",
+     "title": "One killed in Bangladesh clashes ahead of ex-PM Hasina's avowed return",
+     "title_en": "One killed in Bangladesh clashes ahead of ex-PM Hasina's avowed return.",
+     "url": "https://www.channelnewsasia.com/asia/one-killed-in-bangladesh-clashes-ahead-ex-pm-hasinas-avowed-return-6590541",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-11-29",
+   "title": "Understanding Election Canvassing",
+   "sum": "This article explores the process of canvassing in elections, detailing the steps taken between casting ballots and certifying election results. It provides insights into the importance of this procedure in maintaining electoral integrity.",
+   "more": "The article emphasizes the critical role of canvassing in verifying election results and ensuring accuracy. It discusses how this process is often overlooked by the general public, despite being a vital component of democratic elections. Different outlets may vary in their focus on the complexities or transparency of the canvassing process, leading to a diverse range of perspectives on its significance.",
+   "coverage": [
+    {
+     "outlet": "The Good Men Project",
+     "title": "45 Degrees North: What\u2019s a Canvass?",
+     "title_en": "45 Degrees North: What\u2019s a Canvass?",
+     "url": "https://goodmenproject.com/featured-content/45-degrees-north-whats-a-canvass/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-11-29",
+   "title": "Georgia Representative Seeks New Election After Narrow Loss",
+   "sum": "A Georgia state representative, Soo Hong, is asking a judge to overturn her midterm election loss. She is requesting that the judge does not certify the results and instead orders a new election.",
+   "more": "Soo Hong lost her seat by a very small margin, prompting her legal action. Her request illustrates the contentious atmosphere surrounding recent elections. The outcome of her appeal could set a precedent for similar cases in the future.",
+   "coverage": [
+    {
+     "outlet": "Dailymail.com",
+     "title": "Georgia state representative demands judge throws out her midterm loss and orders a new election",
+     "title_en": "Georgia state representative demands judge throws out her midterm loss and orders a new election.",
+     "url": "https://www.dailymail.com/news/article-16330707/Georgia-state-representative-midterm-loss-new-election.html",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-11-29",
+   "title": "Steve Bannon Predicts 'Civil War' Within GOP Following Midterm Elections",
+   "sum": "Steve Bannon has indicated a looming conflict within the Republican Party, citing the recent midterm election losses attributed to Donald Trump. He urged supporters to prepare for an intensified struggle over the leadership of the MAGA movement.",
+   "more": "Bannon's remarks highlight a division within the GOP, as factions vie for influence in the wake of Trump's electoral defeat. Different media outlets may emphasize the urgency of Bannon's warning or the implications for the future strategy of the Republican Party. While some may focus on the potential fragmentation of the party, others could point to the opportunity for new leadership to emerge.",
+   "coverage": [
+    {
+     "outlet": "Radaronline.com",
+     "title": "'Strap In': Steve Bannon Warns of GOP 'Civil War' as Trump's Midterm Defeat Fuels Battle Over Who Will Lead MAGA Next",
+     "title_en": "'Strap In': Steve Bannon Warns of GOP 'Civil War' as Trump's Midterm Defeat Fuels Battle Over Who Will Lead MAGA Next",
+     "url": "https://radaronline.com/p/steve-bannon-warns-civil-war-trumps-midterm-defeat-battle-who-lead-maga/",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  }
+ ]
+}
