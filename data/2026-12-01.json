@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-01",
+ "updated": "Dec 02, 08:23 UTC",
+ "stories": [
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-12-01",
+   "title": "Joho Outlines Conditions for Mrima Hills Mining Project",
+   "sum": "Joho has established conditions for the Sh8 trillion mining project at Mrima Hills. Previous attempts to advance the project faced obstacles such as licensing disputes and environmental issues.",
+   "more": "The conditions set by Joho may aim to address the challenges that have hindered past efforts, reflecting a cautious approach to resource extraction. Different outlets may highlight varying aspects of the environmental concerns versus the economic benefits of the mining project. Additionally, some may emphasize the legal complexities that have stalled progress in the area.",
+   "coverage": [
+    {
+     "outlet": "Nation.africa",
+     "title": "Joho sets conditions for Sh8 trillion Mrima Hills mining project",
+     "title_en": "Joho sets conditions for Sh8 trillion Mrima Hills mining project",
+     "url": "https://nation.africa/kenya/news/joho-sets-conditions-for-sh8-trillion-mrima-hills-mining-project-5689862",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-12-01",
+   "title": "Court Orders Review of IEBC Tender Security Demand",
+   "sum": "A court has instructed a tribunal to reassess the Independent Electoral and Boundaries Commission's demand for a Sh40 million tender security. The case involves a tender related to electoral materials.",
+   "more": "The tender in question pertains to crucial election supplies such as ballot papers and voter registration documents, which are essential for the electoral process. This legal decision highlights ongoing disputes regarding the procurement processes associated with upcoming elections. Different media outlets may emphasize varying aspects of the tender's implications or the urgency of the tribunal's review.",
+   "coverage": [
+    {
+     "outlet": "Nation.africa",
+     "title": "Court orders tribunal to review IEBC's Sh40m tender security demand",
+     "title_en": "Court orders tribunal to review IEBC's Sh40m tender security demand",
+     "url": "https://nation.africa/kenya/news/court-orders-tribunal-to-review-iebc-s-sh40m-tender-security-demand-5690200",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-01",
+   "title": "Israel's Eisenkot Engages with Trump Amid Government Formation Efforts",
+   "sum": "Israel's former military chief, Gadi Eisenkot, has conversed with US President Donald Trump, marking their first known communication. The discussion included topics related to Iran.",
+   "more": "This interaction occurs as Israel attempts to establish a new government. The conversation may indicate ongoing collaboration between Israel and the United States, particularly in regard to military and strategic concerns involving Iran. There are no differing frames noted in the coverage from Al Jazeera.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Israel\u2019s Eisenkot speaks with Trump amid push to form government",
+     "title_en": "Israel\u2019s Eisenkot speaks with Trump amid push to form government",
+     "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-speaks-with-trump-amid-push-to-form-government",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-01",
+   "title": "Macron Urges Trump to Abstain from Interfering in French Elections",
+   "sum": "French President Emmanuel Macron has called on U.S. President Donald Trump to refrain from interfering in France's presidential elections. He emphasized the importance of mutual respect between nations.",
+   "more": "In an interview, Macron specifically addressed Trump's praise for far-right candidate Marine Le Pen, suggesting that foreign leaders should not influence the electoral processes of other countries. Both articles emphasize Macron's appeal for non-interference, but La Nacion highlights Trump's remarks about Le Pen more directly. DW focuses on the broader context of respect between nations while addressing Trump's comments. This presents a nuanced view of international relationships and electoral sovereignty.",
+   "coverage": [
+    {
+     "outlet": "DW (English)",
+     "title": "Emmanuel Macron pide a Donald Trump \"abstenerse de interferir\" en las elecciones de Francia",
+     "title_en": "Macron urges Trump to refrain from interfering in French elections",
+     "url": "https://www.dw.com/es/emmanuel-macron-pide-a-donald-trump-abstenerse-de-interferir-en-las-elecciones-de-francia/a-80102639",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "La Nacion",
+     "title": "Macron le pide a Trump que no \u201cinterfiera\u201d en las presidenciales de Francia",
+     "title_en": "Macron asks Trump not to 'interfere' in French presidential elections",
+     "url": "https://www.lanacion.com.ar/el-mundo/macron-le-pide-a-trump-que-no-interfiera-en-las-presidenciales-de-francia-nid30112026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  }
+ ]
+}

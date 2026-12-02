@@ -1,0 +1,944 @@
+{
+ "date": "2026-11-30",
+ "updated": "Dec 02, 08:23 UTC",
+ "stories": [
+  {
+   "cat": "tech",
+   "date": "2026-11-30",
+   "title": "Top Cyber Monday Deals on MacBooks and E-Bikes",
+   "sum": "Cyber Monday brings significant discounts on various products, including MacBooks and e-bikes. The offers provide notable savings across different models.",
+   "more": "Wired highlights discounts of up to $300 on several Apple MacBook models, emphasizing the MacBook Air and MacBook Neo. In contrast, CNET focuses on e-bikes and electric scooters, showcasing savings as high as $1,100 on a range of personal transportation options. While Wired is specifically centered on laptops, CNET offers a broader spectrum of products for commuting. The varying focuses of these outlets demonstrate the diversity of Cyber Monday promotions available this year.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "The Best Cyber Monday MacBook Deals Take Up to $300 Off",
+     "title_en": "The Best Cyber Monday MacBook Deals Take Up to $300 Off",
+     "url": "https://www.wired.com/story/best-cyber-monday-macbook-deals-11-30-2026/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "CNET",
+     "title": "Best Cyber Monday E-Bike and Electric Scooter Deals: Save Up to $1,100",
+     "title_en": "Best Cyber Monday E-Bike and Electric Scooter Deals: Save Up to $1,100",
+     "url": "https://www.cnet.com/tech/best-cyber-monday-e-bike-and-electric-scooter-deals-save-up-to-1100/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-11-30",
+   "title": "Google Introduces AI Training Opt-Out for Search History",
+   "sum": "Google is implementing a new option allowing users to prevent their search history from being used to train AI models. This change offers a compromise between retaining search history and privacy.",
+   "more": "The new feature enables users to keep their Search history active while opting out of data usage for AI training. Both Android Central and MacRumors have reported on this development, emphasizing the flexibility it provides to users. There is a consensus that this move addresses privacy concerns related to AI training data usage, with a focus on user control over personal information.",
+   "coverage": [
+    {
+     "outlet": "Android Central",
+     "title": "You can soon block Google's AI from training on your Search history",
+     "title_en": "You can soon block Google's AI from training on your Search history.",
+     "url": "https://www.androidcentral.com/apps-software/ai/you-can-soon-block-googles-ai-from-training-on-your-search-history",
+     "bias": null,
+     "src": "none"
+    },
+    {
+     "outlet": "MacRumors",
+     "title": "Google Adding AI Training Opt-Out for Search History",
+     "title_en": "Google Adding AI Training Opt-Out for Search History.",
+     "url": "https://www.macrumors.com/2026/11/30/google-search-history-ai-opt-out/",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-11-30",
+   "title": "Anthropic Postpones Pretraining of New AI Model for Enhanced Safety",
+   "sum": "Anthropic has decided to delay the pretraining of its new AI model, Claude, from November to January. This postponement is aimed at tightening security measures and ensuring the model operates as intended.",
+   "more": "Dario Amodei, CEO of Anthropic, emphasized the importance of developing laws to regulate AI advancements in his recent essays. While both articles mention the delay and the reason behind it, Slashdot.org highlights Amodei's call for regulatory measures which adds a layer of advocacy for responsible AI development. Conversely, MacRumors focuses more narrowly on the technical aspects of the delay without delving into the broader implications for AI governance.",
+   "coverage": [
+    {
+     "outlet": "MacRumors",
+     "title": "Anthropic Delays Next Claude Model, Wants Rivals to Follow",
+     "title_en": "Anthropic Delays Next Claude Model, Wants Rivals to Follow",
+     "url": "https://www.macrumors.com/2026/11/30/anthropic-ai-development-delay/",
+     "bias": null,
+     "src": "none"
+    },
+    {
+     "outlet": "Slashdot.org",
+     "title": "Anthropic Delays Its Next AI Model As Amodei Calls For Laws To Slow the Frontier",
+     "title_en": "Anthropic Delays Its Next AI Model As Amodei Calls For Laws To Slow the Frontier",
+     "url": "https://slashdot.org/story/26/11/30/1617220/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-11-30",
+   "title": "Nvidia CEO Jensen Huang to Testify Before Congress",
+   "sum": "Jensen Huang, the CEO of Nvidia, has been reinstated after a brief resignation and will testify before Congress soon. His return comes amid a controversy regarding his personal life and corporate governance.",
+   "more": "Huang's testimony follows his admission of an extramarital affair, raising questions about leadership integrity in the tech industry. Outlets like Yahoo Entertainment focus on the personal implications of his relationship, while BBC News emphasizes the broader implications for corporate governance and accountability. Both frame his appearance before Congress as a critical moment, though BBC News highlights the uncertain future for Huang amidst ongoing scrutiny.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Nvidia's CEO Jensen Huang is back on the job. His next stop is Capitol Hill.",
+     "title_en": "Nvidia CEO Jensen Huang is back on the job. His next stop is Capitol Hill.",
+     "url": "https://tech.yahoo.com/ai/article/jensen-huang-got-his-job-back-at-nvidia-heres-why-congress-still-wants-answers-165340722.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "BBC News",
+     "title": "Nvidia CEO Jensen Huang faces 3 big questions as he heads to Congress",
+     "title_en": "Nvidia CEO Jensen Huang faces 3 big questions as he heads to Congress.",
+     "url": "https://www.bbc.com/news/articles/c6174w90yr4eo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-11-30",
+   "title": "Introduction of a Homomorphic Encryption-Based AI Chatbot",
+   "sum": "Bel-0, the first large language model with fully homomorphic encryption, has been introduced. While it offers the potential for private AI tools, it is slow and has limited capabilities.",
+   "more": "The chatbot is hailed as the first of its kind to integrate fully homomorphic encryption technology, which could pave the way for more secure AI applications. However, its performance raises concerns, as users may find it impractical due to its slow response times and limited functionalities. Different outlets may emphasize either the groundbreaking security features or the challenges of usability, highlighting the trade-offs involved in developing such advanced technology.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived\u2014Sort Of",
+     "title_en": "An Actual End-to-End Encrypted AI Chatbot Has Arrived\u2014Sort Of",
+     "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-11-30",
+   "title": "Ex-President Duterte Pleads Not Guilty in Crimes Against Humanity Trial",
+   "sum": "Former Philippine President Rodrigo Duterte has pleaded not guilty to charges of crimes against humanity as his International Criminal Court trial begins. He faces accusations related to murders during his controversial anti-drug campaign.",
+   "more": "Duterte is charged with three counts of murder and attempted murder linked to his 'war on drugs,' which has faced severe criticism from human rights organizations for allegedly resulting in 30,000 deaths. Different outlets highlight his experienced defense team and the significance of this trial in an international context. BBC News emphasizes the formal opening of the trial, while Yahoo Entertainment focuses on Duterte's not guilty plea. Al Jazeera also stresses the human toll of Duterte's policies, underscoring the gravity of the allegations against him.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+     "title_en": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens.",
+     "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Former Philippine President Duterte pleads not guilty to crimes against humanity",
+     "title_en": "Former Philippine President Duterte pleads not guilty to crimes against humanity.",
+     "url": "https://www.yahoo.com/news/world/articles/duterte-rejects-crimes-against-humanity-092345969.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Ex-Philippine leader Duterte pleads not guilty at ICC trial",
+     "title_en": "Ex-Philippine leader Duterte pleads not guilty at ICC trial.",
+     "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-11-30",
+   "title": "Rihanna Discusses Traumatic Home Shooting Incident",
+   "sum": "Rihanna spoke about a traumatic home shooting incident during an event in Barbados. She expressed concerns about gun violence and the challenges of raising her sons in America.",
+   "more": "During her conversation with Barbadian Prime Minister Mia Mottley, Rihanna described the home shooting as 'terrifying', shedding light on the impact of gun violence. The event highlighted her personal experience and the broader implications for families, particularly those in America. Both articles convey the emotional weight of her experience but may differ in the emphasis placed on her advocacy against gun violence.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Watch: Rihanna opens up about \u2018terrifying\u2019 home shooting",
+     "title_en": "Watch: Rihanna opens up about \u2018terrifying\u2019 home shooting",
+     "url": "https://www.bbc.co.uk/news/videos/cmz6qneqwll9o",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Jezebel",
+     "title": "\u2018It Was Terrifying\u2019: Speaking to Barbadian PM, Rihanna Opens Up About LA Home Shooting",
+     "title_en": "\u2018It Was Terrifying\u2019: Speaking to Barbadian PM, Rihanna Opens Up About LA Home Shooting",
+     "url": "https://www.jezebel.com/it-was-terrifying-speaking-to-barbadian-pm-rihanna-opens-up-about-la-home-shooting",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-11-30",
+   "title": "Trial of Former Philippines President Rodrigo Duterte at the ICC",
+   "sum": "Former Philippine President Rodrigo Duterte is currently on trial at the International Criminal Court (ICC) after pleading not guilty. This high-profile trial is anticipated to be lengthy, lasting several months.",
+   "more": "According to BBC News, Duterte's trial is being described as the most high-profile case the ICC has encountered. Al Jazeera notes that the trial could extend into 2027, with a verdict not expected before 2028. The coverage highlights the significant duration and the implications of the trial, emphasizing the ongoing legal ramifications for Duterte.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
+     "title_en": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
+     "url": "https://www.bbc.co.uk/news/videos/c6wy45jpp0gxo",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Ex-Philippine leader Rodrigo Duterte on ICC trial: What should we expect?",
+     "title_en": "Ex-Philippine leader Rodrigo Duterte on ICC trial: What should we expect?",
+     "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-rodrigo-duterte-on-icc-trial-what-should-we-expect",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-11-30",
+   "title": "Fort Hood Shooter Nidal Hasan Appears in Court to Delay Execution",
+   "sum": "Nidal Hasan, convicted of a 2009 shooting at Fort Hood, Texas, is attempting to delay his execution scheduled for December 3. He argued in court that his execution should be postponed.",
+   "more": "Hasan's appearance in court was part of his effort to challenge the execution method set for him. Different outlets framed the situation by emphasizing either the court's role or Hasan's actions, reflecting a focus on either legal proceedings or the context of his conviction. The urgency of the execution date was also highlighted, indicating the serious nature of the proceedings.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Fort Hood shooter Nidal Hasan appears in court in bid to delay Dec. 3 execution",
+     "title_en": "Fort Hood shooter Nidal Hasan appears in court in bid to delay Dec. 3 execution.",
+     "url": "https://www.yahoo.com/news/us/article/fort-hood-shooter-nidal-hasan-appears-in-court-in-bid-to-delay-execution-by-firing-squad-190107894.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Abcnews.com",
+     "title": "Fort Hood shooter Nidal Hasan due in court in bid to delay execution",
+     "title_en": "Fort Hood shooter Nidal Hasan due in court in bid to delay execution.",
+     "url": "https://abcnews.com/US/fort-hood-shooter-nidal-hasan-due-court-bid/story?id=138527586",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-11-30",
+   "title": "Lebanon Arrests Former Syrian General Tied to Chemical Weapons",
+   "sum": "Lebanon has arrested Bassam al-Hassan, a former Syrian general linked to chemical weapons attacks. He was wanted in connection to the 2013 Ghouta chemical attacks and held a significant role in Syria's chemical weapons program.",
+   "more": "Different outlets provide varying contexts on the arrest; for instance, BBC highlights al-Hassan's past as a senior adviser to Bashar al-Assad. Al Jazeera notes that the arrest was made following a French judicial request and specifies the charges include war crimes. The consistent theme across reports is the connection to the chemical attack in 2013 and the international ramifications of the arrest.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+     "title_en": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks.",
+     "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Former Syrian general arrested for ties to 2013 chemical attack",
+     "title_en": "Former Syrian general arrested for ties to 2013 chemical attack.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-11-30",
+   "title": "Morning News Brief",
+   "sum": "Congress returns to address budget negotiations and an Nvidia hearing is on the agenda. In Spain, the conservative party has won the election, and holiday spending is anticipated to set new records.",
+   "more": "The news highlights the significant political developments in the U.S. with Congress resuming discussions on budget issues and the implications of the Nvidia hearing. In Spain, the victory of the conservative party could shift the political landscape, while nationwide holiday spending signals consumer confidence and economic trends. The framing is focused on the economic and political implications of these events, providing a snapshot of current affairs.",
+   "coverage": [
+    {
+     "outlet": "NPR",
+     "title": "Morning news brief",
+     "title_en": "Congress returns with budget negotiations and Nvidia hearing on its agenda",
+     "url": "https://www.npr.org/2026/11/30/nx-s1-6051584/morning-news-brief",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-11-30",
+   "title": "Kim Jong Un to Visit China for State Meeting",
+   "sum": "North Korean leader Kim Jong Un is set to visit China following an invitation from President Xi Jinping. The visit aims to enhance cooperation between the two countries.",
+   "more": "This will be Kim's second trip to China within a month, highlighting the strengthening ties between North Korea and China. Observers have noted that Kim's train is expected to arrive in Beijing on Tuesday. The significance of this trip lies in its focus on expanding bilateral relations during a time of heightened geopolitical tensions in the region.",
+   "coverage": [
+    {
+     "outlet": "NPR",
+     "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+     "title_en": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit.",
+     "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-11-30",
+   "title": "Identical Twins Make History With Congressional Replacement",
+   "sum": "Identical twins Trever and Troy Nehls are set to make history as Trever prepares to take over Troy's congressional seat. This unique situation highlights a rare occurrence in American politics.",
+   "more": "The article from NPR emphasizes the unusual nature of having identical twins serving in Congress, with Trever Nehls replacing his brother Troy Nehls in the upcoming congressional session. The framing focuses on the personal story and familial connection rather than political implications. Other outlets may highlight the political ramifications or public reactions, but the emphasis on their twin status provides a distinct narrative.",
+   "coverage": [
+    {
+     "outlet": "NPR",
+     "title": "These identical twins are making history, with one replacing the other in Congress",
+     "title_en": "These identical twins are making history, with one replacing the other in Congress.",
+     "url": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-11-30",
+   "title": "DOT Proposes Changes to Railroad Crossing Requirements for School Buses",
+   "sum": "The Department of Transportation (DOT) has proposed allowing school buses and certain vehicles to bypass stopping at many railroad crossings. This change marks a significant shift from a requirement that has been in place since the 1930s.",
+   "more": "The proposal aims to improve traffic flow and reduce delays for school buses and hazardous materials vehicles. Critics may express concerns regarding safety and the potential risks associated with not stopping at crossings. The change reflects a broader effort to modernize transportation regulations, although it may face scrutiny from safety advocates.",
+   "coverage": [
+    {
+     "outlet": "NPR",
+     "title": "School buses, hazmats, would no longer have to stop at many railroad crossings, under DOT proposal",
+     "title_en": "School buses, hazmats, would no longer have to stop at many railroad crossings, under DOT proposal",
+     "url": "https://www.npr.org/2026/11/24/nx-s1-6051020/school-bus-hazmat-railroad-crossing-dot",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-11-30",
+   "title": "Democrats Achieve Significant Wins in Texas Elections",
+   "sum": "Democrats in Texas secured victories in key races for Governor, Attorney General, and U.S. Senator. This shift may influence discussions around the state's strict abortion laws.",
+   "more": "Despite their electoral gains, Democrats do not control the state senate, which limits their ability to fully legalize abortion. However, they may be able to make some changes to the existing laws. The outcomes in these races reflect a potential shift in voter sentiment regarding reproductive rights in Texas, although significant legislative changes will still face challenges.",
+   "coverage": [
+    {
+     "outlet": "NPR",
+     "title": "Democrats won big in Texas. Could they loosen the state's strict bans on abortion?",
+     "title_en": "Democrats won big in Texas. Could they loosen the state's strict bans on abortion?",
+     "url": "https://www.npr.org/2026/11/30/nx-s1-6039272/democrats-texas-midterm-abortion-ban-gina-hinojosa-nathan-johnson",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-11-30",
+   "title": "Argentina Denounces Unauthorized Airspace Violation",
+   "sum": "Argentina's government has accused an aircraft of violating its airspace during a flight between Punta Arenas and the Falkland Islands. The Argentine executive has announced legal actions due to the lack of proper authorizations for the flight.",
+   "more": "The Argentine government, known as La Casa Rosada, stated that the aircraft did not have an accepted flight plan and failed to communicate with air traffic control. Following this incident, the Foreign Ministry has begun investigations. This follows a prior warning issued by Argentina last September regarding unauthorized flights in the region. Different outlets emphasize various aspects of the situation, with some focusing on the legal consequences while others highlight the implications for regional airspace security.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Gobierno de Milei denuncia violaci\u00f3n del espacio a\u00e9reo argentino por vuelo entre Punta Arenas y las Malvinas y anuncia acciones penales",
+     "title_en": "Milei's Government Denounces Violation of Argentine Airspace by Flight Between Punta Arenas and the Falklands and Announces Legal Actions",
+     "url": "https://www.latercera.com/mundo/noticia/gobierno-de-milei-denuncia-violacion-del-espacio-aereo-argentino-por-vuelo-entre-punta-arenas-y-las-malvinas-y-anuncia-acciones-penales/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "La Nacion",
+     "title": "El Gobierno denunci\u00f3 una operaci\u00f3n a\u00e9rea no autorizada entre Punta Arenas y las Islas Malvinas",
+     "title_en": "Government Denounces Unauthorized Air Operation Between Punta Arenas and the Falkland Islands",
+     "url": "https://www.lanacion.com.ar/politica/el-gobierno-denuncio-una-operacion-aerea-no-autorizada-entre-punta-arenas-y-las-islas-malvinas-nid30112026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-11-30",
+   "title": "Vox Comes Close to Power in Spain: Negotiations with PP and Objectives",
+   "sum": "The far-right party Vox made significant gains in the recent elections in Spain and is now well-positioned for negotiations with the People's Party (PP). Key demands and targeted ministries for the potential agreement have been outlined.",
+   "more": "The article highlights Vox's rise in electoral support, making it a crucial player in forming a government. It notes specific conditions that Vox may impose during negotiations with the PP. Additionally, there may be variations in how different media outlets emphasize Vox's electoral strategy and the implications of their growing influence on Spanish politics.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Vox qued\u00f3 a un paso del poder en Espa\u00f1a: la negociaci\u00f3n con el PP, sus condiciones y los ministerios en la mira",
+     "title_en": "Vox Comes Close to Power in Spain: Negotiations with PP, Conditions, and Targeted Ministries",
+     "url": "https://www.lanacion.com.ar/el-mundo/vox-quedo-a-un-paso-del-poder-en-espana-la-negociacion-con-el-pp-sus-condiciones-y-los-ministerios-nid30112026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-11-30",
+   "title": "Step by Step, the Process for Forming the Next Government of Spain",
+   "sum": "Spain begins a complex institutional sequence for government formation, involving key dates and processes. This includes the constitution of the Cortes and the king's consultation rounds.",
+   "more": "The process is closely monitored as it will determine the stability of the new government. Key dates will play a significant role in how quickly a new administration can be formed. This institutional sequence is essential for maintaining political order in the country as it transitions to a new leadership structure.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Paso a paso, c\u00f3mo es el proceso para formar el pr\u00f3ximo gobierno de Espa\u00f1a y cu\u00e1les son las fechas clave",
+     "title_en": "Step by step, how is the process to form the next government of Spain and what are the key dates?",
+     "url": "https://www.lanacion.com.ar/el-mundo/paso-a-paso-como-es-el-proceso-para-formar-el-proximo-gobierno-de-espana-y-cuales-son-las-fechas-nid30112026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-11-30",
+   "title": "Axel Wahnish Clarifies Navitas' Private Status Amid Falkland Oil Project Controversy",
+   "sum": "Axel Wahnish, a rabbi and ambassador to Israel, stated that Navitas is a private company with no ties to the government. This comment comes in the context of the government's efforts to halt the Israeli-led oil project in the Falklands.",
+   "more": "Wahnish's remarks highlight the independence of Navitas from state influence, emphasizing its private sector status. The government's attempt to intervene in the Falkland oil initiative has sparked debates about foreign investment and national interests. Different outlets may focus on varying aspects of the government's motives or the potential implications of Wahnish's words.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Axel Wahnish: \u201cNavitas es una empresa privada, sin relaci\u00f3n con el Estado\u201d",
+     "title_en": "Axel Wahnish: 'Navitas is a private company, with no relationship to the State.'",
+     "url": "https://www.lanacion.com.ar/politica/axel-wahnish-navitas-es-una-empresa-privada-sin-relacion-con-el-estado-nid30112026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-11-30",
+   "title": "Court President Calls for Completion of Buenos Aires Tribunal",
+   "sum": "The president of the Buenos Aires court has demanded that the tribunal be fully staffed, stating that they do not have the minimum required to hold sessions. Four of the seven positions in the province's highest judicial review court are currently vacant.",
+   "more": "According to sources from the government, Governor Kicillof does not plan to propose candidates for these vacancies for the remainder of the year. This situation raises concerns about the functioning of the judicial system in Buenos Aires, particularly in terms of its capacity to effectively address cases. The call for action highlights the need for immediate attention to the staffing of the court to ensure adequate judicial oversight.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "El presidente de la Corte bonaerense reclam\u00f3 que se complete el tribunal: \u201cNo tenemos el m\u00ednimo requerido para sesionar\u201d",
+     "title_en": "The president of the Buenos Aires court demands that the tribunal be completed: 'We do not have the minimum required to session.'",
+     "url": "https://www.lanacion.com.ar/politica/el-presidente-de-la-corte-bonaerense-reclamo-que-se-complete-el-tribunal-no-tenemos-el-minimo-nid30112026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-11-30",
+   "title": "Spain's Conservatives Celebrate Election Victory Amid Governance Challenges",
+   "sum": "Spain's conservative party, the PP, celebrates its electoral win while facing uncertainties in forming a national government with the far-right party Vox. The dynamics of governing on a national level differ significantly from their regional collaborations.",
+   "more": "The article highlights the differences in governance at regional and national levels, emphasizing the potential challenges the PP may face in negotiations with Vox. While they have successfully collaborated before, achieving a stable national government may prove more complex. The implications of far-right influence on policy and governance are noted, as well as the cautious optimism from conservative leaders regarding their victory.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Spain's conservatives celebrate win, but can they reach deal to govern with Vox?",
+     "title_en": "Spain's conservatives celebrate win, but can they reach deal to govern with Vox?",
+     "url": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-11-30",
+   "title": "Rodrigo Duterte's Trial at the ICC: Key Information",
+   "sum": "Former Philippine President Rodrigo Duterte is facing a historic trial at the International Criminal Court for alleged crimes against humanity. The case highlights serious human rights concerns during his administration.",
+   "more": "The BBC outlines the background of the trial, focusing on the allegations stemming from Duterte's controversial war on drugs, which resulted in thousands of deaths. Other outlets may emphasize the international implications of the trial or the reactions from Duterte's supporters. The framing can differ significantly, with some portraying it as a crucial accountability measure and others viewing it as politically motivated persecution. Overall, the trial serves as a significant test for international justice mechanisms.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "What you need to know about Rodrigo Duterte\u2019s historic ICC trial",
+     "title_en": "What you need to know about Rodrigo Duterte\u2019s historic ICC trial",
+     "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-11-30",
+   "title": "Spain's People's Party Wins Snap Elections",
+   "sum": "The People's Party (PP) led by Alberto N\u00fa\u00f1ez Feij\u00f3o has won snap elections in Spain. This victory potentially marks the first time in over fifty years that the far-right will share in government power.",
+   "more": "The success of the PP is significant as it could lead to a coalition with far-right parties, changing the political landscape in Spain. The People's Party has traditionally stood for conservative values, and this election outcome indicates a shift toward more right-leaning governance in the country. Various media outlets emphasize the implications of this development for Spain's political future, with some expressing concern over the rise of far-right influences.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Who are Spain's People's Party and what do they stand for?",
+     "title_en": "Who are Spain's People's Party and what do they stand for?",
+     "url": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-11-30",
+   "title": "Oxford Word of the Year 2026: 'Slopaganda'",
+   "sum": "'Slopaganda' has been named Oxford's word of the year for 2026, defining low-quality propaganda created by AI and shared online. This new term reflects ongoing concerns about the use of artificial intelligence in media.",
+   "more": "Each outlet emphasizes the relevance of this term in the current landscape of information dissemination. The BBC highlights the implications of AI in propaganda, while other sources may focus more on the cultural impact of such language. There might also be differing opinions on the significance of recognizing this term as the word of the year, with some speculating on future linguistic trends. Overall, the framing across various platforms underscores the intersection of technology and communication.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "'Slopaganda' named Oxford word of the year 2026",
+     "title_en": "'Slopaganda' named Oxford word of the year 2026",
+     "url": "https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-11-30",
+   "title": "Ukraine Restricts Reporting on Russian Strikes, Faces Criticism from Press Freedom Group",
+   "sum": "Ukraine's decision to limit news reports regarding the impact of Russian strikes on critical infrastructure has drawn criticism from a press freedom organization. Critics argue that such bans are unlikely to be effective.",
+   "more": "The press freedom group highlighted concerns that restricting coverage could hinder transparency and limit the public's understanding of the situation. Critics also claim that such measures are counterproductive and could lead to misinformation. There may be differing opinions among news outlets regarding the effectiveness of these restrictions and their potential implications for press freedom.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Ukraine curbing news reports on Russian strikes criticised by press freedom group",
+     "title_en": "Ukraine curbing news reports on Russian strikes criticised by press freedom group",
+     "url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-11-30",
+   "title": "Tinubu Approves Tax Reliefs to Alleviate Living Costs",
+   "sum": "Nigerian President Tinubu has approved new tax reliefs aimed at reducing living costs and supporting businesses. The reliefs will apply to transportation and essential goods.",
+   "more": "The tax relief measures are part of three new tax instruments introduced recently. Taiwo Oyedele, the finance minister, played a key role in signing these new instruments in Abuja. While details on the extent of the reliefs were not disclosed, their introduction indicates a governmental effort to address economic challenges faced by citizens and businesses alike.",
+   "coverage": [
+    {
+     "outlet": "Premium Times",
+     "title": "Tinubu approves tax reliefs to ease living costs, support businesses",
+     "title_en": "Tinubu approves tax reliefs to ease living costs, support businesses",
+     "url": "https://www.premiumtimesng.com/business/business-news/929106-tinubu-approves-tax-reliefs-to-ease-living-costs-support-businesses.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-11-30",
+   "title": "Court to Hear Six Separate Gambling Law Cases",
+   "sum": "Judge Aburili will preside over six distinct court cases related to gambling laws. The judge has chosen not to consolidate these cases into a single petition.",
+   "more": "This decision means that each case will be addressed individually, potentially leading to different outcomes based on the specifics of each situation. The ruling reflects the complexities of gambling legislation and its interpretation in the legal system. There may be varying opinions on the implications of keeping the cases separate, impacting how justice is administered in gambling law matters.",
+   "coverage": [
+    {
+     "outlet": "Nation.africa",
+     "title": "Gambling laws: Six court cases to be heard by one judge",
+     "title_en": "Gambling laws: Six court cases to be heard by one judge.",
+     "url": "https://nation.africa/kenya/news/gambling-laws-six-court-cases-to-be-heard-by-one-judge-5688372",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-11-30",
+   "title": "Fraudulent Land Sales Involve Secret Lovers",
+   "sum": "Court battles reveal a rising trend of men utilizing partners who are not legally married to circumvent consent in family land sales. This practice highlights issues of trust and legality in relationships.",
+   "more": "The phenomenon raises questions about the legal recognition of relationships and the ethical implications of such actions. Different sources emphasize the need for legal reform to protect family property rights and prevent exploitation. There is also a focus on the emotional and social ramifications for those involved in these complex arrangements.",
+   "coverage": [
+    {
+     "outlet": "Nation.africa",
+     "title": "Wives for hire: Secret lovers in fraudulent sale of family land",
+     "title_en": "Wives for hire: Secret lovers in fraudulent sale of family land",
+     "url": "https://nation.africa/kenya/news/wives-for-hire-secret-lovers-in-fraudulent-sale-of-family-land--5688672",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-11-30",
+   "title": "Modi Government Advances Bid to Expand Parliament and Set Quota for Women",
+   "sum": "The Indian government, led by Prime Minister Narendra Modi, is advancing a proposal to increase parliamentary seats and allocate reserved seats for women. This initiative aims to promote gender representation in the legislative body.",
+   "more": "The proposal suggests a significant 50 percent increase in the number of seats in parliament. The framing by Al Jazeera focuses on the government's push for gender equality through this quota system. Other outlets may highlight different aspects of the proposal, such as opposition reactions or implications for political representation.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Modi government advances bid to expand parliament, set quota for women",
+     "title_en": "Modi government advances bid to expand parliament, set quota for women",
+     "url": "https://www.aljazeera.com/news/2026/11/30/modi-government-advances-bid-to-expand-parliament-set-quota-for-women",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-11-30",
+   "title": "Poland's President Rejects Abortion Law Reforms",
+   "sum": "Poland's president has blocked proposed legislation aimed at easing abortion restrictions. The bills sought to permit abortions in cases of fetal abnormalities and to decriminalize assistance for obtaining an abortion.",
+   "more": "This decision has generated significant debate regarding reproductive rights in Poland, a country known for its stringent abortion laws. Advocates for reproductive rights argue that the reforms are crucial for protecting women's health and autonomy. Conversely, opponents of the legislation express concern over potential moral implications and the sanctity of life.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Poland\u2019s president blocks bid to ease restrictions on abortion",
+     "title_en": "Poland\u2019s president blocks bid to ease restrictions on abortion",
+     "url": "https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-11-30",
+   "title": "Spain's Far-Right Party Vox Nears National Power",
+   "sum": "The far-right party Vox is on the verge of entering the national government in Spain for the first time since the country's transition to democracy in 1975. This marks a significant shift in Spain's political landscape.",
+   "more": "Al Jazeera highlights the historical context of Vox's potential rise to power, emphasizing the implications for Spain's democracy since 1975. The framing suggests concern over the emergence of far-right politics in a previously stable democratic environment. Other outlets cover similar themes, though they may vary in their emphasis on potential voter reactions or the responses of traditional political parties.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Spain swings right as Vox comes within reach of power",
+     "title_en": "Spain swings right as Vox comes within reach of power.",
+     "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-11-30",
+   "title": "Understanding Santiago Abascal, Leader of Vox Party in Spain",
+   "sum": "Santiago Abascal is the leader of the Vox party, which plays a significant role in Spanish politics. He is known for promoting an exclusionary perspective of national identity.",
+   "more": "Different outlets highlight Abascal's polarizing views on ethnicity and identity in Spain. While Al Jazeera emphasizes his 'ethnic, exclusionary vision' which targets both internal and external adversaries, other media may focus on his political strategies and electoral impact. This framing difference reflects the media's approach to discussing nationalism and its implications for Spanish society.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Who is Santiago Abascal, Vox leader who holds the key to Spain\u2019s government",
+     "title_en": "Who is Santiago Abascal, Vox leader who holds the key to Spain\u2019s government",
+     "url": "https://www.aljazeera.com/news/2026/11/30/who-is-santiago-abascal-vox-leader-who-holds-the-key-to-spains-government",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-11-30",
+   "title": "Court Rules Against Sarkozy in Libya Campaign Financing Case",
+   "sum": "Former French president Nicolas Sarkozy has lost his appeal regarding campaign financing linked to Libya. An appeals court upheld his conviction for attempting to obtain funds from the Libyan government.",
+   "more": "Both the BBC News and ABC News coverage focused on Sarkozy's appeal loss and the conviction related to securing funds from Libya. The framing in both outlets remained factual, emphasizing the legal outcome rather than political implications. However, ABC News highlighted the connection to Gaddafi's government specifically, which is a detail that adds context to the situation.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+     "title_en": "Court rejects Sarkozy appeal in Libya campaign financing case",
+     "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "ABC News (AU)",
+     "title": "Former French president Sarkozy loses appeal over Libya campaign conspiracy",
+     "title_en": "Former French president Sarkozy loses appeal over Libya campaign conspiracy",
+     "url": "https://www.abc.net.au/news/2026-12-01/sarkozy-appeal-criminal-appeal-france/107444974",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-11-30",
+   "title": "Lebanon Detains Former Syrian General Linked to Chemical Weapons",
+   "sum": "Lebanon has arrested Bassam al-Hassan, a former Syrian general implicated in chemical weapons attacks. He was a senior adviser to ex-President Bashar al-Assad and is wanted by France for war crimes.",
+   "more": "Al-Hassan's arrest is significant as it connects directly to the notorious 2013 Ghouta chemical attacks, which resulted in numerous civilian casualties. The fact that he is specifically wanted by France underscores the international interest in bringing individuals responsible for such attacks to justice. In contrast to the BBC, Al Jazeera emphasizes the ties between the arrest and the broader context of accountability for war crimes in Syria.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+     "title_en": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+     "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Former Syrian general arrested for ties to 2013 chemical attack",
+     "title_en": "Former Syrian general arrested for ties to 2013 chemical attack",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-11-30",
+   "title": "iFixit Teardown Reveals Easy Battery Swaps for Nintendo Switch 2",
+   "sum": "iFixit has conducted a teardown of the revised Nintendo Switch 2, highlighting improvements in battery accessibility. This development is promising for users looking to extend the lifespan of their console through battery swaps.",
+   "more": "The teardown suggests that the design changes make it significantly easier to access and replace the battery compared to previous iterations. This could lead to increased user satisfaction, as players can now enjoy a more sustainable gaming experience. Different outlets may highlight various aspects such as the potential longevity of the console or the implications for environmental waste.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "iFixit\u2019s teardown of the revised Switch 2 reveals how easy battery swaps will be for some",
+     "title_en": "iFixit\u2019s teardown of the revised Switch 2 reveals how easy battery swaps will be for some",
+     "url": "https://www.theverge.com/tech/1046647/ifixit-nintendo-switch-2-joy-con-teardown-battery-swap",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-11-30",
+   "title": "Experiencing Christmas in Strasbourg, France",
+   "sum": "A visit to Strasbourg, known as the 'Capital of Christmas,' revealed a mix of enjoyable activities and some that fell short. The author suggests focusing on fewer markets and minimizing souvenir spending in future visits.",
+   "more": "The article highlights four activities that the author found delightful during their visit, while also mentioning two experiences they would forgo in the future. The emphasis is on the charm of Strasbourg during the holiday season, though a more cautious approach to shopping and market visits is recommended for a more enjoyable experience. Different outlets may frame the visit in varied ways, but the personal insights are notably consistent across reviews.",
+   "coverage": [
+    {
+     "outlet": "Business Insider",
+     "title": "I visited a French city known as the 'Capital of Christmas.' There were 4 activities I loved and 2 I'd skip next time.",
+     "title_en": "I visited a French city known as the 'Capital of Christmas.'",
+     "url": "https://www.businessinsider.com/visited-strasbourg-france-capital-of-christmas-what-to-do-skip-2026-11",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-11-30",
+   "title": "Yema Introduces Dive Watch with Unique Octopus Design",
+   "sum": "Yema has launched a new dive watch featuring an octopus as the seconds hand. The design draws inspiration from the octopus's intriguing biology and its appearance in popular culture.",
+   "more": "The watch connects with fans of Shelby Van Pelt's novel 'Remarkably Bright Creatures,' which explores themes surrounding these intelligent sea creatures. Additionally, the watch's design pays homage to the octopus's remarkable physical attributes, like its three hearts and blue blood. Some articles emphasize the watch's novelty and style, whereas others might focus on its connection to the story's emotional elements.",
+   "coverage": [
+    {
+     "outlet": "Yanko Design",
+     "title": "Yema\u2019s latest dive watch has an octopus for a seconds hand",
+     "title_en": "Yema\u2019s latest dive watch has an octopus for a seconds hand",
+     "url": "https://www.yankodesign.com/2026/11/30/yemas-latest-dive-watch-has-an-octopus-for-a-seconds-hand/",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-11-30",
+   "title": "Protests Erupt in Barcelona Following Right-Wing Election Victory",
+   "sum": "Thousands of people took to the streets of Barcelona to protest against the right-wing parties' victory in the recent elections. The rallies reflect public dissent against the election results that favor the Popular Party and Vox.",
+   "more": "The mobilization in central Barcelona saw attendance figures of up to 12,000 participants, highlighting the scale of discontent among certain voter groups. Smaller gatherings also occurred at locations like Plaza Sant Jaume, primarily composed of hundreds of protesters. The protests were sparked by the general election results which granted the Popular Party and Vox a decisive majority in the Congress of Deputies. Media coverage varies, with some outlets emphasizing the large turnout while others focus on the specific locations and numbers of protesters.",
+   "coverage": [
+    {
+     "outlet": "Actualidad-rt.com",
+     "title": "VIDEOS: Miles de personas plantan cara a la victoria de la derecha en las calles de Barcelona",
+     "title_en": "VIDEOS: Thousands confront the right's victory on the streets of Barcelona.",
+     "url": "https://actualidad-rt.com/actualidad/640532-videos-miles-personas-barcelona",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Elperiodico.com",
+     "title": "Cientos de personas se concentran en la plaza Sant Jaume tras la victoria de PP y Vox en las generales",
+     "title_en": "Hundreds gather at Sant Jaume square after the victory of PP and Vox in the general elections.",
+     "url": "https://www.elperiodico.com/es/barcelona/20261130/cientos-personas-concentran-plaza-sant-jaume-victoria-pp-vox-137034703",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-11-30",
+   "title": "Trump Acknowledges Possible Iranian Access to Starlink for Attacks",
+   "sum": "Former President Trump has stated that it is 'possible' Iran could have accessed Starlink for launching attacks against the United States. An Iranian Foreign Ministry spokesperson referred to Starlink as a 'war booty' obtained from seizing U.S. shipments.",
+   "more": "Different outlets emphasize different aspects of Trump's statement and its implications. Latercera.com highlights the terminology used by the Iranian spokesperson, focusing on the notion of 'war booty'. Meanwhile, Europapress.es underscores the operational importance of Starlink in military actions, reflecting on how Tehran views the satellite service as a potential advantage in warfare.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Trump reconoce que \u201ces posible\u201d que Ir\u00e1n tuviera acceso al servicio Starlink para lanzar ataques contra Estados Unidos",
+     "title_en": "Trump recognizes that it is 'possible' that Iran had access to Starlink to launch attacks against the US.",
+     "url": "https://www.latercera.com/mundo/noticia/trump-reconoce-que-es-posible-que-iran-tuviera-acceso-al-servicio-starlink-para-lanzar-ataques-contra-estados-unidos/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Europapress.es",
+     "title": "Trump reconoce que \"es posible\" que Ir\u00e1n tuviera acceso al servicio Starlink para lanzar ataques contra EEUU",
+     "title_en": "Trump acknowledges that 'it is possible' Iran could access Starlink for attacks against the US.",
+     "url": "https://www.europapress.es/internacional/noticia-trump-reconoce-posible-iran-tuviera-acceso-servicio-starlink-lanzar-ataques-contra-eeuu-20261130113556.html",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-11-30",
+   "title": "The Importance of Museums in Understanding History",
+   "sum": "A visit to see Emmett Till's casket highlights the significance of museums in educating children about historical events. Engaging with history at a young age can confront whitewashing and promote understanding.",
+   "more": "The article emphasizes the role of museums as vital educational tools that can help children grasp complex historical realities. By witnessing artifacts such as Emmett Till's casket, young visitors are confronted with the painful truths of history, which can foster empathy and awareness. This experience can counteract simplified narratives often presented in mainstream education.",
+   "coverage": [
+    {
+     "outlet": "The Atlantic",
+     "title": "I Took My 9-Year-Old to See Emmett Till\u2019s Casket",
+     "title_en": "I Took My 9-Year-Old to See Emmett Till\u2019s Casket",
+     "url": "https://www.theatlantic.com/culture/2026/11/history-museums-smithsonian-nmaahc/689591/?utm_source=feed",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-11-30",
+   "title": "Myanmar Nationalists Protest UN Court's Genocide Ruling",
+   "sum": "Hundreds of Myanmar nationalists, including Buddhist monks, have rallied against the International Court of Justice's ruling on the Rohingya genocide. They accuse the court's decision of being anti-Buddhist.",
+   "more": "The protests reflect deep-seated nationalistic sentiments and resistance to international scrutiny regarding Myanmar's treatment of the Rohingya people. Demonstrators expressed feelings of injustice against what they perceive as a biased ruling from the ICJ. The framing of the protests emphasizes a conflict between national identity and international human rights perspectives, with the protestors portraying the ruling as an attack on Buddhism.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Hundreds of Myanmar nationalists protest UN court\u2019s genocide ruling",
+     "title_en": "Hundreds of Myanmar nationalists protest UN court\u2019s genocide ruling",
+     "url": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-11-30",
+   "title": "Identical Twins Making History in Congress",
+   "sum": "Identical twins Trever Nehls and Troy Nehls are making history as Trever prepares to take over his brother's congressional seat. The transition will occur in January when Trever is sworn in.",
+   "more": "The situation highlights the unique dynamics of familial relationships in politics, particularly within the GOP in Texas. While both brothers share a strong political affiliation, this unprecedented transition may lead to discussions about identity and representation in Congress. Different outlets may emphasize various aspects, such as the political implications or the personal narrative behind their twinship.",
+   "coverage": [
+    {
+     "outlet": "NPR",
+     "title": "These identical twins are making history, with one replacing the other in Congress",
+     "title_en": "These identical twins are making history, with one replacing the other in Congress.",
+     "url": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-11-30",
+   "title": "2028 Presidential Contenders Start to Surface",
+   "sum": "The 2028 presidential race is gearing up as candidates begin to emerge following the conclusion of the 2026 midterm elections. Poll rankings are starting to take shape for potential contenders.",
+   "more": "There is debate about whether the early start to campaigning is excessive, as it has become a recurring theme in electoral cycles. Some outlets emphasize the urgency of preparing for the next election while others highlight the growing list of candidates. Various polls are already hinting at public preferences, showing some contenders may have an advantage over others. The narrative surrounding the formation of this field suggests a competitive atmosphere as the race unfolds.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Who's lining up to run for president in 2028 \u2014 and how do they rank in the polls?",
+     "title_en": "Who's lining up to run for president in 2028 \u2014 and how do they rank in the polls?",
+     "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_56506775-dd23-46c6-9893-014011ddef86",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-11-30",
+   "title": "J. D. Vance's Presidential Prospects",
+   "sum": "This article explores the potential for J. D. Vance to consider a presidential run. It delves into the motivations and profiles of his supporters.",
+   "more": "The piece examines who his superfans are and what drives them to support him. It highlights varying perspectives among different political analysts regarding Vance's chances and the unique appeal he holds within the Republican Party. Although the sentiment is largely positive among his supporters, critics express skepticism about his viability as a candidate.",
+   "coverage": [
+    {
+     "outlet": "The Atlantic",
+     "title": "Who Wants J. D. Vance to Run for President?",
+     "title_en": "Who Wants J. D. Vance to Run for President?",
+     "url": "https://www.theatlantic.com/politics/2026/11/jd-vance-2028-president/689506/?utm_source=feed",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-11-30",
+   "title": "Anthropic Postpones AI Model Launch for Safety Focus",
+   "sum": "Anthropic has decided to delay the release of its AI model to prioritize the development of safer technology. The company is also advocating for regulations that would enable the US government to stop the creation of excessively powerful AI models.",
+   "more": "Al Jazeera highlights Anthropic's emphasis on safety and regulation as a crucial component in their approach to AI development. This framing suggests a proactive stance towards potentially dangerous advancements in technology. There is no indication from other outlets in the provided text, so it remains focused on Anthropic's specific actions and motivations regarding AI models.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Anthropic delays AI model release to focus on safer technology",
+     "title_en": "Anthropic delays AI model release to focus on safer technology.",
+     "url": "https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-11-30",
+   "title": "Analysis of Republican Midterm Losses",
+   "sum": "A recent analysis suggests that the Republican Party's loss in the midterm elections was not due to a shift in voter sentiment, but rather a significant number of their own supporters failing to participate. This highlights issues with voter turnout among Republican constituents.",
+   "more": "The article emphasizes that the lack of mobilization among Republican voters is a critical factor in understanding the election outcome. It suggests that strategizing for increased voter engagement could be essential for future elections. In contrast, other outlets might frame the narrative around the effectiveness of Democratic strategies or changes in political climate, potentially downplaying the turnout issue.",
+   "coverage": [
+    {
+     "outlet": "Americanthinker.com",
+     "title": "Why Republicans Really Lost The Midterms",
+     "title_en": "Why Republicans Really Lost The Midterms",
+     "url": "https://www.americanthinker.com/articles/2026/11/why-republicans-really-lost-the-midterms/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  }
+ ]
+}
