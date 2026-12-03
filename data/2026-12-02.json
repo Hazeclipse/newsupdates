@@ -1,0 +1,261 @@
+{
+ "date": "2026-12-02",
+ "updated": "Dec 03, 13:02 UTC",
+ "stories": [
+  {
+   "cat": "tech",
+   "date": "2026-12-02",
+   "title": "Google Enhances User Experience in Search and AI Mode",
+   "sum": "Google is implementing updates to improve the visibility of preferred websites in Search and AI Mode. A new 'Favorites' feature will provide users with better access to their favorite content.",
+   "more": "According to The Verge, the updates not only aim to enhance user experience but also allow publishers to track their appearances in AI Search features. Android Central emphasizes the unification of publisher-following options, which grants users more control over their content feeds. Despite the similar core messages, The Verge focuses on the impact on both users and publishers, while Android Central highlights the control aspect for users alone.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+     "title_en": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode.",
+     "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Android Central",
+     "title": "Google makes it easier to follow favorite websites across Search and AI Mode",
+     "title_en": "Google makes it easier to follow favorite websites across Search and AI Mode.",
+     "url": "https://www.androidcentral.com/apps-software/ai/google-makes-it-easier-to-follow-favorite-websites-across-search-and-ai-mode",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-02",
+   "title": "Local AI: A Solution to Modern AI Challenges",
+   "sum": "The article discusses the problems associated with modern AI, including hacks and privacy issues. It suggests that running AI models locally may provide a solution, minimizing corporate influence and enhancing security.",
+   "more": "Wired highlights the benefits of local AI in addressing privacy breaches and security concerns. The article contrasts the risks of using centralized AI systems with the advantages of decentralized, local processing. By suggesting a shift to local models, it emphasizes user autonomy over data and decision-making. This framing presents a more secure and personally controlled alternative to conventional AI systems.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "AI Has So Many Problems. Local AI Might Solve Them All",
+     "title_en": "AI Has So Many Problems. Local AI Might Solve Them All.",
+     "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-02",
+   "title": "Congress's Focus on Jensen Huang Sparks Debate",
+   "sum": "The ongoing attention from Congress towards Jensen Huang, CEO of Nvidia, raises questions about the strategic rationale behind Silicon Valley's reliance on individual leadership. This pursuit may offer some entertainment but highlights deeper issues in tech industry valuation.",
+   "more": "Critics argue that framing a single individual as the key to a company's worth diminishes the importance of collaborative efforts within tech firms. Some outlets suggest that this approach could have negative implications for innovation in the sector. There appears to be a divide in interpretation, with some framing it as a necessary accountability measure, whereas others view it as a misguided distraction.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "Will Congress hunt Jensen Huang for sport?",
+     "title_en": "Will Congress hunt Jensen Huang for sport?",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-02",
+   "title": "Modi's Plan for a Bigger Parliament and Redrawn Districts in India",
+   "sum": "Prime Minister Modi's plan to expand the Parliament and redraw electoral districts could significantly alter political dynamics in India. There are concerns that this may lead to unequal representation, particularly favoring populous northern states.",
+   "more": "The proposal has sparked debates about the potential implications for political power distribution in the country. Critics worry that it could exacerbate regional inequalities, while supporters argue it may address population changes and representation. Media coverage varies, with some outlets emphasizing the risks of misrepresentation for less populous areas, while others focus on the necessity of adapting the political structure to demographic realities.",
+   "coverage": [
+    {
+     "outlet": "NPR",
+     "title": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
+     "title_en": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
+     "url": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-02",
+   "title": "Milei's Advantageous Solitude",
+   "sum": "Milei finds himself alone again, but in a favorable position. The current asymmetry in the political system resembles that of ten and a half months before the 2023 presidential elections.",
+   "more": "As the elections approach on October 24, there is uncertainty about the outcome. Observers note that the political landscape has shifted significantly, creating a complex scenario for the candidates. Different news outlets may emphasize the precariousness of Milei's position versus his advantageous solitude, reflecting varying interpretations of his political standing.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Otra vez Milei est\u00e1 solo, pero en sentido ventajoso",
+     "title_en": "Milei is alone again, but in an advantageous sense.",
+     "url": "https://www.lanacion.com.ar/opinion/otra-vez-milei-esta-solo-pero-en-sentido-ventajoso-nid01122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-02",
+   "title": "UK to Sanction Russia's Satellite System Response",
+   "sum": "The UK is set to impose sanctions on the Russian satellite system that is seen as a response to the Ukraine conflict. Ed Miliband emphasizes unwavering British support for Ukraine during a NATO meeting.",
+   "more": "The announcement indicates the UK's commitment to countering Russian advancements in satellite technology, which could impact military operations in Ukraine. Ed Miliband's remarks reflect a broader NATO consensus on supporting Ukraine. Different outlets may focus on varying aspects of the sanctions and their implications for international relations.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
+     "title_en": "UK to sanction 'Russia's answer' to Starlink satellite system",
+     "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "eastasia",
+   "date": "2026-12-02",
+   "title": "Kim's Visit to China Increases Pressure on Trump for Meeting",
+   "sum": "North Korean leader Kim Jong-un's state visit to China is seen as a move that reinforces his country's position as a nuclear power. This development is likely to complicate President Trump's efforts to secure a meeting with Kim.",
+   "more": "Experts suggest that Kim's meeting with Chinese President Xi Jinping solidifies North Korea's status in the international arena, particularly regarding its nuclear capabilities. This situation raises the stakes for Trump, as engaging Kim may now require greater concessions. Different outlets might emphasize varying implications of this visit, particularly regarding the geopolitical dynamics between North Korea, China, and the United States.",
+   "coverage": [
+    {
+     "outlet": "The Japan Times",
+     "title": "Kim\u2019s state visit to China ups price for Trump to have coveted meeting",
+     "title_en": "Kim's state visit to China ups price for Trump to have coveted meeting",
+     "url": "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/politics/north-korea-china-kim-xi-trump/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-02",
+   "title": "Baghdad and Erbil Reach Agreement on Key Issues",
+   "sum": "Baghdad and Erbil have reached an agreement on three of four longstanding issues. A joint committee will be established to oversee the implementation of the agreement and monitor unresolved issues.",
+   "more": "The agreement signifies a step towards resolving ongoing tensions between the central government in Baghdad and the Kurdish regional government in Erbil. While three major points are addressed, one issue remains unresolved, which indicates that further negotiations may be necessary. The formation of a joint committee highlights the commitment from both sides to work collaboratively. Different outlets may emphasize the significance of the partnership or the challenges ahead due to the unresolved issue.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Baghdad, Erbil reach agreement on three of four longstanding issues",
+     "title_en": "Baghdad, Erbil reach agreement on three of four longstanding issues",
+     "url": "https://www.aljazeera.com/news/2026/12/2/baghdad-erbil-reach-agreement-on-three-of-four-longstanding-issues",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-02",
+   "title": "Venezuela's Interim President Announces Pardons for Jailed Protesters",
+   "sum": "Venezuela's interim president, Delcy Rodriguez, has declared pardons for jailed protesters. This initiative is aimed at promoting 'democratic coexistence' in the country.",
+   "more": "The announcement comes amidst ongoing political tensions and calls for dialogue within Venezuela. The exact number of prisoners to be pardoned has not been disclosed. It remains to be seen how this move will impact the current political climate and relations between the government and opposition factions. Other news outlets may present varying perspectives on the significance of these pardons in the broader context of Venezuela's political situation.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Venezuela\u2019s interim president announces pardons for jailed protesters",
+     "title_en": "Venezuela's interim president announces pardons for jailed protesters",
+     "url": "https://www.aljazeera.com/news/2026/12/2/venezuelas-interim-president-announces-pardons-for-jailed-protesters",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-02",
+   "title": "India's Delimitation Bill and Its Implications for Political Representation",
+   "sum": "India's delimitation bill aims to reshape the country's electoral landscape following the removal of millions from electoral rolls. Critics argue that this legislation may establish long-term dominance for the ruling BJP party.",
+   "more": "The article highlights concerns that the delimitation process could disproportionately benefit the BJP, thereby skewing political representation in their favor. It suggests that the changes may entrench the party's power by altering constituency boundaries to minimize opposition influence. Additionally, the implications of purging the electoral rolls are emphasized as a strategy to consolidate control, raising questions about the integrity of the democratic process.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "India\u2019s delimitation bill is a blueprint for permanent BJP rule",
+     "title_en": "India\u2019s delimitation bill is a blueprint for permanent BJP rule",
+     "url": "https://www.aljazeera.com/opinions/2026/12/2/indias-delimitation-bill-is-a-blueprint-for-permanent-bjp-rule",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-02",
+   "title": "Israeli Opposition Leader Gadi Eisenkot Close to Forming New Government",
+   "sum": "Israeli opposition leader Gadi Eisenkot seems poised to establish a new government, potentially unseating Benjamin Netanyahu. Eisenkot has reportedly reached agreements with all necessary parties.",
+   "more": "Both Yahoo Entertainment and RTE report on Eisenkot's progress in forming a new government, highlighting his goal of unseating the long-serving Netanyahu. The articles are consistent in their coverage, focusing on the political maneuvering and agreements Eisenkot has made. However, Yahoo provides a bit more context about the implications of this change in leadership, while RTE sticks to the basic developments.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Israeli opposition leader on the verge of forming new government",
+     "title_en": "Israeli opposition leader on the verge of forming new government",
+     "url": "https://www.yahoo.com/news/politics/articles/israeli-opposition-leader-verge-forming-082420155.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "RTE",
+     "title": "Opposition leader on verge of forming new govt in Israel",
+     "title_en": "Opposition leader on verge of forming new govt in Israel",
+     "url": "https://www.rte.ie/news/world/2026/1202/1601429-israel-election/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-02",
+   "title": "Barcelona Court Acquits Four Police Officers Accused of Injuring Activist Roger Espa\u00f1ol",
+   "sum": "A Barcelona court has acquitted four police officers accused of injuring activist Roger Espa\u00f1ol during the 1-O referendum. Espa\u00f1ol lost an eye due to the impact of a rubber ball.",
+   "more": "Both El Mundo and Elperiodico.com report on the court's decision, highlighting the acquittal of the officers. El Mundo emphasizes Espa\u00f1ol's serious injury, noting the context of his loss of an eye. Meanwhile, Elperiodico.com mentions that the prosecution requested the officers' absolution, suggesting that they believed the officers acted correctly within their duties. The framing in El Mundo may appear more focused on the injury's severity, while Elperiodico.com highlights the prosecution's stance.",
+   "coverage": [
+    {
+     "outlet": "El Mundo",
+     "title": "La Audiencia de Barcelona absuelve a los cuatro polic\u00edas acusados de lesionar a Roger Espa\u00f1ol durante el 1-O",
+     "title_en": "Barcelona Court Acquits Four Police Officers Accused of Injuring Roger Espa\u00f1ol During 1-O",
+     "url": "https://www.elmundo.es/cataluna/2026/12/02/6b0f2da121efa0f06b8b4591.html",
+     "bias": "Lean Right",
+     "src": "ai"
+    },
+    {
+     "outlet": "Elperiodico.com",
+     "title": "Absueltos los cuatro polic\u00edas acusados de dejar tuerto con una pelota de goma al activista Roger Espa\u00f1ol el 1-O",
+     "title_en": "Four Police Officers Acquitted of Making Activist Roger Espa\u00f1ol Blind with Rubber Bullet on 1-O",
+     "url": "https://www.elperiodico.com/es/politica/20261202/absueltos-cuatro-policias-acusados-roger-espanol-137088672",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-02",
+   "title": "AI Surge Transforming the Advertising Market",
+   "sum": "The increasing prominence of AI is significantly altering the advertising industry. According to Dentsu's latest global ad spend forecast, AI is not only enhancing the current market but also fostering new business opportunities within the sector.",
+   "more": "The application of AI in advertising is being viewed as a dual force, driving growth and innovation. Different outlets may emphasize varying aspects, such as the competitive advantage AI brings to advertisers or the ethical considerations surrounding its use in marketing. Overall, there is a consensus that AI is a pivotal player in the future landscape of advertising.",
+   "coverage": [
+    {
+     "outlet": "Business Insider",
+     "title": "The AI boom is reshaping the ad market from both sides",
+     "title_en": "The AI boom is reshaping the ad market from both sides.",
+     "url": "https://www.businessinsider.com/dentsu-global-ad-spend-forecast-boost-ai-companies-2026-12",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  }
+ ]
+}

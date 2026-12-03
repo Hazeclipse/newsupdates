@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "updated": "Dec 02, 08:23 UTC",
+ "updated": "Dec 03, 13:02 UTC",
  "stories": [
   {
    "cat": "politics",
@@ -78,6 +78,703 @@
      "title_en": "Macron asks Trump not to 'interfere' in French presidential elections",
      "url": "https://www.lanacion.com.ar/el-mundo/macron-le-pide-a-trump-que-no-interfiera-en-las-presidenciales-de-francia-nid30112026/",
      "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-01",
+   "title": "Cause of FAA Outage Identified",
+   "sum": "A contractor has identified that a problem with two routers caused a significant air traffic control outage, grounding over 18,000 flights and affecting around 1.5 million passengers in the United States. The outage occurred in November.",
+   "more": "L3Harris, which was responsible for one of the routers, provided details about the incident. The FAA faced criticism for the disruption, which highlighted vulnerabilities in the air traffic control systems. Both Yahoo Entertainment and CNN reported on the issue, noting the widespread impact on travel, particularly around the busy holiday season. The framing across outlets emphasized the technical failure and its far-reaching consequences for passengers and airlines alike.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Cause of FAA outage that grounded flights nationwide identified, contractor says",
+     "title_en": "Cause of FAA outage that grounded flights nationwide identified, contractor says.",
+     "url": "https://www.yahoo.com/news/us/article/faa-contractor-identifies-cause-of-outage-that-disrupted-more-than-18000-flights-112403353.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Cause of FAA outage that grounded flights nationwide identified, contractor says",
+     "title_en": "Cause of FAA outage that grounded flights nationwide identified, contractor says.",
+     "url": "https://www.cnn.com/2026/11/30/us/cause-faa-systems-failure",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-01",
+   "title": "Amazon Introduces Open-Weight Ergo AI Model",
+   "sum": "Amazon claims its new Ergo AI model is the most capable to date. This model is designed to compete with both Chinese technologies and proprietary AI laboratories.",
+   "more": "The introduction of the Ergo AI model emphasizes Amazon's commitment to advancing AI technology domestically. By providing a homegrown alternative, the company aims to strengthen its position in the global AI landscape. This move also reflects growing concerns about dependency on foreign AI technologies, particularly from China. The framing of this announcement varies slightly among different outlets, with some focusing more on the competitive aspect while others emphasize the technological innovation behind Ergo.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "Amazon Says Its Open-Weight Ergo AI Model Is the \u2018Most Capable\u2019 to Date",
+     "title_en": "Amazon Says Its Open-Weight Ergo AI Model Is the \u2018Most Capable\u2019 to Date.",
+     "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-01",
+   "title": "The Inside Story of \u2018Blade Runner 2099\u2019 and Its Visual Style",
+   "sum": "The article explores how 'Blade Runner 2099' aims to recreate the iconic aesthetics of the original films. Showrunner Silka Luisa emphasizes a unique visual style intended to be free from AI influence.",
+   "more": "'Blade Runner 2099' seeks a distinct approach with a 'sunshine noir' aesthetic, diverging from the darker tones seen in previous installments by Ridley Scott and Denis Villeneuve. The showrunners aimed to capture a fresh visual perspective while respecting the franchise's legacy. This emphasis on non-AI-driven creation showcases a creative choice aimed at enriching the storytelling experience while staying true to the original films' essence.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "The Inside Story of How \u2018Blade Runner 2099\u2019 Re-Creates One of Sci-Fi\u2019s Most Iconic Worlds",
+     "title_en": "The Inside Story of How \u2018Blade Runner 2099\u2019 Re-Creates One of Sci-Fi\u2019s Most Iconic Worlds",
+     "url": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-01",
+   "title": "Mass Trial of Alleged Gang Members Begins in El Salvador",
+   "sum": "A mass trial for more than 560 individuals accused of gang membership has commenced in El Salvador. Many defendants have reportedly been detained for years without formal charges or evidence.",
+   "more": "Both BBC News and Al Jazeera report on the mass trial of alleged gang members in El Salvador, emphasizing the high number of defendants involved. However, BBC highlights issues regarding the prolonged detention of these individuals without charges, while Al Jazeera focuses on the context of gang violence in Central America. The framing in BBC emphasizes justice procedures, while Al Jazeera addresses broader issues of organized crime.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+     "title_en": "Mass trial of more than 560 alleged gang members begins in El Salvador.",
+     "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Mass trial of El Salvador \u2018gang members\u2019",
+     "title_en": "Mass trial of El Salvador \u2018gang members\u2019.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/mass-trial-of-el-salvador-gang",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-01",
+   "title": "December 2026: Trends and Challenges",
+   "sum": "The month witnessed a series of significant outages affecting various organizations. Key players like the FAA, NSA, Microsoft, and Apple faced notable disruptions.",
+   "more": "These outages captured the majority of attention throughout December 2026, overshadowing other noteworthy events. The report indicates that numerous institutions were impacted, suggesting a broader trend of vulnerability across different sectors. While the specific causes of these disruptions remain unclear, the extensive impact raises concerns about cybersecurity and infrastructure resilience in technology-dependent organizations.",
+   "coverage": [
+    {
+     "outlet": "Hacker News",
+     "title": "Ask HN: Who wants to be hired? (December 2026)",
+     "title_en": "Ask HN: Who wants to be hired?",
+     "url": "https://news.ycombinator.com/item?id=50716605",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Oreilly.com",
+     "title": "Radar Trends to Watch: December 2026",
+     "title_en": "Radar Trends to Watch: December 2026",
+     "url": "https://www.oreilly.com/radar/radar-trends-to-watch-december-2026/",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-01",
+   "title": "Exploring Men's Struggles in Jon Ronson's New Book",
+   "sum": "Jon Ronson's book 'The Castle: Adventures in a World of Unraveling Men' provides insight into the lives of men who feel lost and purposeless. It is not a typical manosphere book but rather a deep examination of their inner experiences.",
+   "more": "Different outlets may frame the discussion around the book as either an exploration of toxic masculinity or as an empathetic journey into the existential crises faced by some men. While some may focus on the negative aspects of masculinity, others might highlight the importance of understanding and addressing mental health issues among men. The framing can shape perceptions of whether the book offers a critique or a compassionate look at men's struggles.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "If You Only Read One Book About Shitty Men, Make It This",
+     "title_en": "If You Only Read One Book About Shitty Men, Make It This.",
+     "url": "https://www.wired.com/story/the-big-interview-podcast-jon-ronson/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-01",
+   "title": "Fujifilm Unveils X-T6 with Enhanced Autofocus Capabilities",
+   "sum": "Fujifilm has launched the X-T6, which features a new 40.2-megapixel sensor designed to improve autofocus performance. This marks the company's first major update since the X-T5 was introduced four years ago.",
+   "more": "The new sensor incorporates a color filter that includes white pixels, which are aimed at enhancing the camera's autofocus system. These advancements indicate Fujifilm's commitment to innovation in photography technology. While some outlets may focus on the technical specifications, others might highlight the potential impact on user experience and photography quality.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "Fujifilm\u2019s new X-T6 has an upgraded sensor with white pixels that improve autofocus",
+     "title_en": "Fujifilm's new X-T6 has an upgraded sensor with white pixels that improve autofocus.",
+     "url": "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-01",
+   "title": "Israeli Settlers Attack Churches in West Bank",
+   "sum": "Israeli settlers have attacked multiple churches and a monastery in the occupied West Bank. This incident is part of a growing trend of violence attributed to Israel's far-right government.",
+   "more": "NPR reports that the attacks involved two churches and a monastery, highlighting the increasing violence under the current Israeli government, which is expected to lose power soon. NBC News provides more details, noting that the attackers set fire to several churches, torched a priest\u2019s car, and targeted a fourth-century monastery. The framing in both outlets emphasizes the escalation of extremist violence in the region. However, NPR focuses more on the political context, while NBC News highlights specific violent actions taken against religious sites.",
+   "coverage": [
+    {
+     "outlet": "NPR",
+     "title": "Israeli settlers attack churches in West Bank",
+     "title_en": "Israeli settlers attack churches in West Bank.",
+     "url": "https://www.npr.org/2026/12/01/nx-s1-6060152/israeli-settlers-attack-churches-in-west-bank",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Settlers attack churches in the West Bank as Israeli extremist violence surges",
+     "title_en": "Settlers attack churches in the West Bank as Israeli extremist violence surges.",
+     "url": "https://www.nbcnews.com/world/israel/israel-settlers-attack-churches-west-bank-taybeh-monastery-aboud-rcna612145",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-01",
+   "title": "Kim Jong Un's First State Visit to China",
+   "sum": "North Korea's leader Kim Jong Un has arrived in China for his inaugural state visit. This marks his second trip to China in a month.",
+   "more": "NBC News highlights the timing of Kim's visit, noting it occurred two weeks later than anticipated by international leaders such as President Trump and Putin. NPR, on the other hand, emphasizes that the arrival of Kim's train was anticipated by observers, indicating a planned visit rather than a spontaneous one. The coverage from both outlets focuses on the significance of the visit, though NBC places more emphasis on schedule discrepancies.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "North Korea\u2019s Kim arrives in China on his first state visit",
+     "title_en": "North Korea's Kim arrives in China on his first state visit.",
+     "url": "https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "NPR",
+     "title": "North Korea's Kim Jong Un heads to China for first state visit",
+     "title_en": "North Korea's Kim Jong Un heads to China for first state visit.",
+     "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-01",
+   "title": "NPR's Journalism Creates Significant Impact in 2026",
+   "sum": "NPR's reporting has led to congressional investigations, revealed exploitative companies, and helped preserve important historical narratives. The impact of their journalism was particularly significant in the year 2026.",
+   "more": "The articles reflect on the various ways in which NPR's investigative journalism has influenced public policy and awareness. Some sources highlight specific cases where NPR's reporting led to legislative inquiries, while others focus on the broader social implications of uncovering predatory practices. The framing differs in the emphasis placed on the urgency of preserving history in the face of its erasure and the accountability stemming from their investigations.",
+   "coverage": [
+    {
+     "outlet": "NPR",
+     "title": "How NPR's journalism sparked real-world impact in 2026",
+     "title_en": "How NPR's journalism sparked real-world impact in 2026",
+     "url": "https://www.npr.org/2026/12/01/nx-s1-6054057/npr-journalism-impact-stories",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-01",
+   "title": "Sanders Adviser Questions Schumer's Agenda Amid Contest",
+   "sum": "Faiz Shakir, a senior adviser to Senator Bernie Sanders, discusses the competition between Chuck Schumer and Chris Van Hollen. The focus is on whether the Democratic Party can come together around a new governing agenda.",
+   "more": "The article highlights the contrasting viewpoints within the Democratic Party as they navigate their internal challenges. Shakir emphasizes the importance of unity in developing a cohesive strategy going forward. In this competitive atmosphere, the implications of their agenda are critical for the party's future. Different outlets may frame the urgency of this situation based on their editorial slant, but the central theme remains the same.",
+   "coverage": [
+    {
+     "outlet": "NPR",
+     "title": "Does Schumer 'see the writing on the wall'? Sanders adviser questions his agenda",
+     "title_en": "Does Schumer 'see the writing on the wall'?",
+     "url": "https://www.npr.org/2026/12/01/nx-s1-6058092/senate-democrats-leadership-schumer-van-hollen-faiz-shakir",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-01",
+   "title": "Kim Jong-un's State Visit to China",
+   "sum": "North Korean leader Kim Jong-un arrived in Beijing for his first state visit to China in 44 years. During the visit, he emphasized the importance of strengthening bilateral relations with China.",
+   "more": "Different outlets highlight various aspects of Kim Jong-un's visit. Latercera.com focuses on the historic nature of the visit as the first by a North Korean leader in over four decades. In contrast, La Nacion emphasizes Kim's strategic objective of strengthening ties with China, portraying this as a significant priority for his leadership.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Kim Jong-un se re\u00fane con Xi Jinping en Beijing durante su primera visita de Estado a China",
+     "title_en": "Kim Jong-un meets Xi Jinping in Beijing during his first state visit to China.",
+     "url": "https://www.latercera.com/mundo/noticia/kim-jong-un-se-reune-con-xi-jinping-en-beijing-durante-su-primera-visita-de-estado-a-china/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "La Nacion",
+     "title": "Kim Jong-un asegur\u00f3 que estrechar lazos con China es su \u201cprimera tarea estrat\u00e9gica\u201d",
+     "title_en": "Kim Jong-un stated that strengthening ties with China is his 'first strategic task.'",
+     "url": "https://www.lanacion.com.ar/el-mundo/kim-jong-un-aseguro-que-estrechar-lazos-con-china-es-su-primera-tarea-estrategica-nid02122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-01",
+   "title": "Israeli Settlers Accused of Attacking Churches and a Monastery in West Bank Ahead of Christmas",
+   "sum": "Israeli settlers are accused of attacking two churches and a monastery in the West Bank shortly before Christmas. The incidents have triggered widespread condemnation and prompted the U.S. ambassador in Israel to call for imprisonment of those responsible.",
+   "more": "The attacks have raised concerns among local communities and sparked international outcry. Various diplomatic representatives have expressed their dismay at the violence, highlighting the tension in the region. The statements from the U.S. ambassador reflect a growing frustration with such acts of aggression against places of worship, further complicating the political landscape.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Acusan a colonos israel\u00edes de atacar dos iglesias y un monasterio en Cisjordania a pocas semanas de Navidad",
+     "title_en": "Israeli settlers accused of attacking churches and monastery",
+     "url": "https://www.lanacion.com.ar/el-mundo/acusan-a-colonos-israelies-de-atacar-dos-iglesias-y-un-monasterio-en-cisjordania-a-pocas-semanas-de-nid01122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-01",
+   "title": "Analysis of PSOE Defeat and Leftist Prospects After Elections",
+   "sum": "Joan Subirats, former minister in Pedro S\u00e1nchez's government, discusses the implications of the PSOE's defeat in the recent elections. He reflects on the clarity of the election results and the future of the left.",
+   "more": "Subirats emphasizes that the results from November 29 were expected but still carry significant weight. His insights were shared during a visit to the School of Government at the University of Chile, where he addressed both the defeat of the PSOE and the broader political landscape for left-leaning parties. Different outlets may focus on varying aspects of his analysis, such as the immediate impact on Spanish politics or the historical context of the left's challenges in similar scenarios.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Joan Subirats, exministro en el gobierno de Pedro S\u00e1nchez: \u201cEl resultado del 29-N no por esperado es menos claro\u201d",
+     "title_en": "Joan Subirats, former minister in Pedro S\u00e1nchez's government: 'The result of November 29 is clear, even if expected.'",
+     "url": "https://www.latercera.com/mundo/noticia/joan-subirats-exministro-en-el-gobierno-de-pedro-sanchez-el-resultado-del-29-n-no-por-esperado-es-menos-claro/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-01",
+   "title": "Eisenkot and Bennett Reach Coalition Agreement to Displace Netanyahu",
+   "sum": "Former Chief of Staff Gadi Eisenkot has reached a coalition agreement with ex-Prime Minister Naftali Bennett's party, joining other pacts with right-wing and left-wing forces. The coalition brings together 48 of the 120 seats in Parliament.",
+   "more": "The agreement signifies a strategic move by opposition figures to challenge the current leadership under Netanyahu. It highlights a unification effort among different political factions, aiming to gather further support for governance. Different outlets might emphasize the implications for Netanyahu's government stability or the political dynamics within the coalition.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Opositores Eisenkot y Bennett alcanzan un acuerdo de coalici\u00f3n para desplazar a Netanyahu",
+     "title_en": "Eisenkot and Bennett Reach Coalition Agreement to Displace Netanyahu",
+     "url": "https://www.latercera.com/mundo/noticia/opositores-eisenkot-y-bennett-alcanzan-un-acuerdo-de-coalicion-para-desplazar-a-netanyahu/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-01",
+   "title": "UK PM Calls for Emergency Alerts in English First",
+   "sum": "The Prime Minister has stated that emergency alerts should initially be sent in English. In Wales, Andy Burnham plans to reconsider which language should take precedence during emergencies.",
+   "more": "The directive emphasizes the importance of English as a primary language for emergency communications across the UK. However, the discussion highlights regional considerations, especially in multilingual areas like Wales. Burnham's willingness to review language priorities suggests an ongoing debate about inclusivity in emergency preparedness, reflecting the diverse linguistic landscape of the region. Different outlets may focus on either the government's stance or Burnham's reconsideration as primary points of interest.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Emergency alerts to mobiles should be sent in English first, PM says",
+     "title_en": "Emergency alerts to mobiles should be sent in English first, PM says",
+     "url": "https://www.bbc.co.uk/news/articles/c6jeqkq7jxx7o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-01",
+   "title": "Nvidia CEO Jensen Huang Responds to Allegations of Sensitive Information Leaks",
+   "sum": "Jensen Huang, the CEO of Nvidia, is set to testify before congressional committees. He has denied any claims of providing sensitive information to an alleged China spy.",
+   "more": "The upcoming testimony aims to address concerns surrounding national security and the interactions between tech leaders and foreign entities. Huang's denial comes as scrutiny increases on the connection between technology firms and foreign influence. Different outlets may focus on the implications of Huang\u2019s testimony for US-China relations, particularly in the tech sector.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Jensen Huang denies giving sensitive information to alleged China spy before testimony",
+     "title_en": "Jensen Huang denies giving sensitive information to alleged China spy before testimony",
+     "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-01",
+   "title": "Kim Jong Un's State Visit to China: The Influence of Putin and Trump",
+   "sum": "Kim Jong Un's first state visit to China signifies a crucial moment for North Korea's diplomatic stance. The visit is seen against the backdrop of the influence of global leaders like Putin and Trump.",
+   "more": "The article highlights the strategic importance of this visit for North Korea, especially in light of changing international relationships. Putin and Trump's roles are emphasized, illustrating how their policies and interactions with North Korea could affect the outcomes of Kim's visit. Different outlets may frame the visit by focusing on either the potential for strengthened ties with China or the implications for North Korea's positioning in the global arena.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "How Putin and Trump loom over Kim Jong Un's state visit to China",
+     "title_en": "How Putin and Trump loom over Kim Jong Un's state visit to China",
+     "url": "https://www.bbc.co.uk/news/videos/cqzjr0d7944po",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-01",
+   "title": "Nandy Questions Channel 4 on Documentary Featuring Huw Edwards",
+   "sum": "Nandy is set to demand an explanation from Channel 4 regarding their documentary that features Huw Edwards, who previously pleaded guilty to making indecent images of children. Concerns are raised over whether Edwards was adequately challenged in the film.",
+   "more": "The focus of Nandy's demand highlights ongoing concerns about media responsibility in handling sensitive subjects, especially when it involves individuals with serious legal implications. This situation emphasizes the broader discussions about ethical standards in documentary filmmaking. Different outlets may stress various aspects, such as the accountability of broadcasters or the impact of the documentary on public perception of Edwards.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Nandy will demand explanation from Channel 4 if Huw Edwards unchallenged in documentary",
+     "title_en": "Nandy will demand explanation from Channel 4 if Huw Edwards unchallenged in documentary",
+     "url": "https://www.bbc.co.uk/news/articles/cmd617633dp5o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-01",
+   "title": "Greta Thunberg Addresses Rising Fascism at Swedish Far Right Rally",
+   "sum": "Greta Thunberg expressed concerns about the rising fascism globally during an interview in Stockholm. This statement comes as far-right and counter-protesters gather in the city.",
+   "more": "Thunberg's remarks highlight her view that fascism is becoming more prevalent across various regions. The atmosphere in Stockholm during the protests was charged, with a notable presence of both opposing sides. Different media outlets might focus on either Thunberg's activism or the implications of the far-right gathering itself.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Greta Thunberg warns fascism rising \u2018everywhere\u2019 as Swedish far right rally",
+     "title_en": "Greta Thunberg warns fascism rising \u2018everywhere\u2019 as Swedish far right rally",
+     "url": "https://www.aljazeera.com/news/2026/12/1/greta-thunberg-warns-fascism-rising",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-01",
+   "title": "Macron Advises Trump Against Interference in French Elections",
+   "sum": "French President Emmanuel Macron has requested that Donald Trump refrain from interfering in France's presidential elections. This comes as Marine Le Pen is gaining popularity in the race.",
+   "more": "Macron's comments highlight the tensions surrounding external influence in national elections. While both articles cover Macron's advice to Trump, Breitbart emphasizes Macron's directive tone, suggesting Trump should 'do as he is told'. In contrast, the RT article adopts a more straightforward reporting style without additional framing. The differences in tone illustrate varying perspectives on the role of foreign leaders in domestic politics.",
+   "coverage": [
+    {
+     "outlet": "Rt-english.com",
+     "title": "Macron urges Trump not to \u2018interfere\u2019 in French elections",
+     "title_en": "Macron urges Trump not to \u2018interfere\u2019 in French elections",
+     "url": "https://rt-english.com/news/649567-macron-trump-election-meddling/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Breitbart News",
+     "title": "Macron Says Non! -- Tells Trump Not to 'Interfere' in French Presidential Election",
+     "title_en": "Macron Says Non! -- Tells Trump Not to 'Interfere' in French Presidential Election",
+     "url": "https://www.breitbart.com/europe/2026/12/01/macron-says-non-tells-trump-not-to-interfere-in-french-presidential-election/",
+     "bias": "Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-01",
+   "title": "Electric Car Sales Surpass Hybrid Sales for the First Time in France",
+   "sum": "For the first time in France, sales of electric cars have overtaken hybrid vehicles. The electric car market is experiencing significant growth.",
+   "more": "Both articles report on the milestone of electric vehicle sales surpassing hybrid sales in France. They highlight the impressive increase in the electric car sector, mentioning a substantial 479% rise in Tesla sales. While 'Presse-citron' emphasizes the overall market growth, '20 Minutes' focuses on the dominance shift in the sales rankings. Overall, both sources celebrate this significant change in consumer preferences.",
+   "coverage": [
+    {
+     "outlet": "Presse-citron",
+     "title": "Pour la premi\u00e8re en France, les ventes de voitures \u00e9lectriques d\u00e9passent celles des hybrides, Tesla bondit de 479\u00a0%",
+     "title_en": "For the first time in France, electric car sales exceed hybrid sales, Tesla jumps 479%. The automotive market shows strong growth in France.",
+     "url": "https://www.presse-citron.net/pour-la-premiere-en-france-les-ventes-de-voitures-electriques-depassent-celles-des-hybrides-tesla-bondit-de-479/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "20 Minutes",
+     "title": "Automobile\u00a0: Les ventes de voitures \u00e9lectriques d\u00e9passent toutes les autres pour la premi\u00e8re fois en France",
+     "title_en": "Automotive: Electric car sales surpass all others for the first time in France. Previously dominated by hybrid vehicles, the French automotive market has now seen electric cars take the lead in sales.",
+     "url": "https://www.20minutes.fr/auto/4267051-20261201-automobile-ventes-voitures-electriques-depassent-toutes-autres-premiere-fois-france",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-01",
+   "title": "Prime Video Updates: Must-See Movies and Series in December 2026",
+   "sum": "Amazon's streaming service Prime Video enhances its catalog for December 2026 with an exciting selection of films, series, and documentaries. The list of new additions includes popular titles.",
+   "more": "Both outlets focus on the upcoming films and series available in December 2026. Les Num\u00e9riques provides a comprehensive overview of the new additions to Prime Video, while Frandroid highlights key titles across streaming platforms, emphasizing specific popular series and films. Frandroid's coverage appears to be broader, mentioning various platforms, which contrasts with the specific focus on Prime Video from Les Num\u00e9riques.",
+   "coverage": [
+    {
+     "outlet": "Les Num\u00e9riques",
+     "title": "Nouveaut\u00e9s Prime Video : les films et s\u00e9ries \u00e0 ne pas rater en d\u00e9cembre 2026",
+     "title_en": "Prime Video: Movies and Series Not to Miss in December 2026",
+     "url": "https://www.lesnumeriques.com/cine-svod/nouveautes-prime-video-les-films-et-series-a-ne-pas-rater-en-decembre-2026-n269056.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Frandroid",
+     "title": "Quels sont les films et s\u00e9ries \u00e0 voir en d\u00e9cembre 2026 sur les plateformes de streaming ?",
+     "title_en": "What Movies and Series to Watch in December 2026 on Streaming Platforms?",
+     "url": "https://www.frandroid.com/services/svod/3348367_quels-sont-les-films-et-series-a-voir-en-decembre-2026-sur-les-plateformes-de-streaming",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-01",
+   "title": "England Moves Closer to Women's World Cup Qualification",
+   "sum": "England has taken a significant step towards qualifying for the 2027 Women's World Cup after defeating Ukraine 4-0 in the first leg of their play-off final. The team is now in a strong position to secure a spot in the finals.",
+   "more": "The victory places England in a favorable position for the return leg of the play-off. Commentary on the match highlights England's dominance and tactical prowess throughout the game. Different media outlets may focus on various aspects, such as individual performances or strategic decisions made by the coach during the match.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Have England made most of lengthy World Cup qualification?",
+     "title_en": "Have England made most of lengthy World Cup qualification?",
+     "url": "https://www.bbc.co.uk/sport/football/articles/ckyvdgp70qllo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-01",
+   "title": "First Human Trial Begins for Drug to Prevent Opioid Relapse",
+   "sum": "A new clinical trial has been initiated for methocinnamox (MCAM), a drug that may help individuals with opioid use disorder avoid relapse. This development could provide additional resources in the ongoing battle against the opioid epidemic in the U.S.",
+   "more": "The trial aims to evaluate the effectiveness of MCAM in preventing opioid use relapse, which is a significant issue for many recovering from addiction. Success in this trial could mark a substantial advancement in treatment options for those affected by the opioid crisis. While several outlets discuss the implications of the trial, some emphasize the potential of MCAM as a groundbreaking treatment, whereas others highlight the ongoing challenges of addiction recovery.",
+   "coverage": [
+    {
+     "outlet": "Abcnews.com",
+     "title": "First in-human trial launches for drug that could prevent opioid use relapse",
+     "title_en": "First in-human trial launches for drug that could prevent opioid use relapse",
+     "url": "https://abcnews.com/Health/1st-human-trial-launches-drug-prevent-opioid-relapse/story?id=138560966",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-01",
+   "title": "The Best Movies of 2026",
+   "sum": "The articles highlight the top films of 2026, showcasing a variety of genres and styles. From ancient Greek themes to contemporary documentaries, these selections reflect a diverse cinematic landscape.",
+   "more": "Rolling Stone emphasizes the unpredictability of the year in films, showcasing movies that have sparked significant conversations and interest. Dazed focuses on their ranking of the top films, particularly highlighting more experimental and thought-provoking pieces like 'Backrooms' and 'You Can See Everything.' Both outlets express excitement over this year's offerings, but Rolling Stone leans towards an epic narrative, whereas Dazed showcases a more eclectic mix of titles.",
+   "coverage": [
+    {
+     "outlet": "Rolling Stone",
+     "title": "The 20 Best Movies of 2026",
+     "title_en": "The 20 Best Movies of 2026",
+     "url": "https://www.rollingstone.com/tv-movies/tv-movie-lists/best-movies-of-2026-1235618807/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Dazed",
+     "title": "The 20 best films of 2026, ranked",
+     "title_en": "The 20 best films of 2026, ranked",
+     "url": "https://www.dazeddigital.com/film-tv/article/71452/1/20-best-films-2026-ranked-you-can-see-everything-possible-love-backrooms-drama",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-01",
+   "title": "Cyclists Fined for Violating Railway Crossing Rules at Tour of Flanders",
+   "sum": "British cyclist Oliver Peace and Belgian cyclist Florian Vermeersch received significant fines for running a red light at a railway crossing during the Tour of Flanders. The fines were imposed by local authorities due to safety violations.",
+   "more": "Oliver Peace reported that he was fined over \u00a31,000 after sneaking through a level crossing. He mentioned that he got 'more than I bargained for' with this incident. Both cyclists and several others reportedly faced fines in the four-figure range. The framing of the incident varies across outlets, with some focusing on the severity of the fines and others emphasizing the need for cyclist adherence to safety regulations.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Briton Peace fined for riding through Tour of Flanders level crossing",
+     "title_en": "Briton Peace fined for riding through Tour of Flanders level crossing",
+     "url": "https://www.bbc.co.uk/sport/cycling/articles/c6j9my2y2j1no",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "CNA",
+     "title": "Riders fined for running red light at Tour of Flanders",
+     "title_en": "Riders fined for running red light at Tour of Flanders",
+     "url": "https://www.channelnewsasia.com/sport/riders-fined-running-red-light-tour-flanders-6598311",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-01",
+   "title": "Four Acquitted for Interrupting Vuelta a Espa\u00f1a",
+   "sum": "The four individuals known as 'the four from Valladolid' were acquitted for attempting to interrupt the time trial of the Vuelta a Espa\u00f1a. Their actions aimed to raise awareness about the boycott of Israel.",
+   "more": "The court's ruling emphasized that the media attention generated by the protesters highlighted ongoing discussions about the involvement of sponsors linked to Israel. Different outlets framed the event primarily around the legal outcome, with some focusing more on the political motivations behind the protest. This reflects a broader social dialogue regarding sports and activism in the context of geopolitical issues. Notably, the coverage varies in its analysis of the implications of the ruling for future protests at sporting events.",
+   "coverage": [
+    {
+     "outlet": "Xataka.com",
+     "title": "Absueltos \"los cuatro de Valladolid\" que saltaron al recorrido de la Vuelta para visibilizar el boicot a Israel",
+     "title_en": "Acquitted 'the four from Valladolid' who interrupted the route of the Vuelta to highlight the boycott of Israel.",
+     "url": "https://www.xataka.com/magnet/absueltos-cuatro-valladolid-que-saltaron-al-recorrido-vuelta-para-visibilizar-boicot-a-israel",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Www.abc.es",
+     "title": "Absueltos los '4 de Pucela' que interrumpieron la contrarreloj de la Vuelta Ciclista a Espa\u00f1a",
+     "title_en": "Acquitted the '4 from Pucela' who interrupted the time trial of the Vuelta Ciclista a Espa\u00f1a.",
+     "url": "https://www.abc.es/espana/castilla-leon/absueltos-pucela-interrumpieron-contrarreloj-vuelta-ciclista-espana-20261201195409-nt.html",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-01",
+   "title": "Schumer Re-elected as Senate Democratic Leader",
+   "sum": "Senator Chuck Schumer has been re-elected to lead the Senate Democratic caucus, overcoming a challenge from Senator Chris Van Hollen. This decision comes as the Democrats prepare to take control of the Senate in January.",
+   "more": "Schumer's re-election reflects party unity after a significant victory in the midterm elections, where Democrats secured their largest incoming Senate majority in almost two decades. The voting process involved a secret ballot held behind closed doors, indicating a serious yet private deliberation among party members. The framing in different articles emphasizes a mix of celebration over the midterm victories and the challenges that Schumer faced during the leadership election.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Schumer beats back challenge to keep Senate Democratic leadership role",
+     "title_en": "Schumer beats back challenge to keep Senate Democratic leadership role.",
+     "url": "https://www.yahoo.com/news/us/article/schumer-elected-by-democrats-to-become-next-senate-majority-leader-155257585.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "ABC News (AU)",
+     "title": "Chuck Schumer sees off Van Hollen challenge to retain US Senate leadership",
+     "title_en": "Chuck Schumer sees off Van Hollen challenge to retain US Senate leadership.",
+     "url": "https://www.abc.net.au/news/2026-12-02/senator-chuck-schumer-wins-us-democratic-leadership-contest/107449752",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Abcnews.com",
+     "title": "Schumer and Van Hollen are facing off in a vote to become Senate Democratic leader",
+     "title_en": "Schumer and Van Hollen are facing off in a vote to become Senate Democratic leader.",
+     "url": "https://abcnews.com/Politics/wireStory/schumer-van-hollen-facing-off-vote-become-senate-138554967",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-01",
+   "title": "Democrats Select Schumer as Senate Majority Leader",
+   "sum": "Senate Democrats have re-elected Chuck Schumer as their majority leader, maintaining his decade-long leadership. This decision reflects a setback for the party's progressive faction.",
+   "more": "Al Jazeera emphasizes Schumer's continued leadership amidst opposition from the progressive wing of the party. In contrast, NPR focuses on the challenge presented by Senator Chris Van Hollen from Maryland, highlighting the competitive nature of the leadership race. Both outlets acknowledge Schumer's position but frame the intra-party dynamics differently, with NPR placing more emphasis on the contest itself.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Democrats pick \u2018old guard\u2019 Schumer in Senate majority leader race",
+     "title_en": "Democrats pick \u2018old guard\u2019 Schumer in Senate majority leader race.",
+     "url": "https://www.aljazeera.com/news/2026/12/1/democrats-pick-old-guard-schumer-in-senate-majority-leader-race",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "NPR",
+     "title": "Senate Democrats to pick between Schumer and Van Hollen for their majority leader",
+     "title_en": "Senate Democrats to pick between Schumer and Van Hollen for their majority leader.",
+     "url": "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-01",
+   "title": "Chuck Schumer Elected Senate Majority Leader",
+   "sum": "Senator Chuck Schumer has been elected as the Senate majority leader for the upcoming Congress after defeating Senator Chris Van Hollen. His victory represents a challenge from the left wing of the Democratic Party.",
+   "more": "Different media outlets frame the election of Chuck Schumer in varying lights. CBS News emphasizes the challenge from Van Hollen and the left within the Democratic Party, while The Daily Caller highlights the opposition from anti-establishment Democrats. Both articles acknowledge Schumer's election but focus on distinct aspects of the political dynamics involved.",
+   "coverage": [
+    {
+     "outlet": "CBS News",
+     "title": "Schumer elected Senate majority leader, beating Van Hollen",
+     "title_en": "Schumer elected Senate majority leader, beating Van Hollen.",
+     "url": "https://www.cbsnews.com/news/chuck-schumer-senate-majority-leader-democrats-chris-van-hollen/",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "The Daily Caller",
+     "title": "Chuck Schumer Elected Majority Leader After Facing Opposition From Anti-Establishment Democrats",
+     "title_en": "Chuck Schumer Elected Majority Leader After Facing Opposition From Anti-Establishment Democrats.",
+     "url": "https://dailycaller.com/2026/12/01/chuck-schumer-elected-majority-leader/",
+     "bias": "Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-01",
+   "title": "How the Law Broke America",
+   "sum": "Legal processes in the U.S. government have created significant obstacles to effectively accomplishing tasks. This has led to widespread dysfunction across various institutions.",
+   "more": "The article explores the challenges posed by legal frameworks that hinder governmental efficiency. It highlights how these issues span across different branches of government, contributing to a systemic breakdown. The framing emphasizes the complexities and frustrations of navigating the legal landscape, suggesting that the inability to streamline processes has far-reaching consequences.",
+   "coverage": [
+    {
+     "outlet": "The Atlantic",
+     "title": "How the Law Broke America",
+     "title_en": "How the Law Broke America",
+     "url": "https://www.theatlantic.com/ideas/2026/12/legal-process-bureaucracy-government/689590/?utm_source=feed",
+     "bias": "Lean Left",
      "src": "ai"
     }
    ]
