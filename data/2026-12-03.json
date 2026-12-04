@@ -1,0 +1,403 @@
+{
+ "date": "2026-12-03",
+ "updated": "Dec 04, 19:32 UTC",
+ "stories": [
+  {
+   "cat": "tech",
+   "date": "2026-12-03",
+   "title": "Nvidia CEO Jensen Huang Addresses Senate on Geopolitical Concerns and AI Chips",
+   "sum": "Jensen Huang, CEO of Nvidia, is set to testify before the U.S. Senate regarding the company's AI chips and their potential reach to China. The senators are particularly interested in how Nvidia mitigates the risk of smuggling its technology.",
+   "more": "During his testimony, Huang will acknowledge his previous misjudgments regarding China's geopolitical risks. The focus will be on his relationship with Alice Huang, who has been linked to Chinese intelligence by U.S. officials. While CNET emphasizes Huang's denial of Alice Huang being a spy, NPR highlights the broader implications of AI technology distribution to China.",
+   "coverage": [
+    {
+     "outlet": "CNET",
+     "title": "Jensen Huang to US Senate: \u2018I Did Not Believe She Was a Chinese Spy\u2019",
+     "title_en": "Jensen Huang to US Senate: \u2018I Did Not Believe She Was a Chinese Spy\u2019",
+     "url": "https://www.cnet.com/tech/services-and-software/nvidia-jensen-huang-senate-hearing-export-controls-2026-news/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "NPR",
+     "title": "Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks",
+     "title_en": "Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks",
+     "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-03",
+   "title": "Top 8 TV Shows to Stream This December",
+   "sum": "The article lists the eight best TV shows currently available for streaming. Highlights include 'Ludwig,' 'The Murder of JonBen\u00e9t Ramsey,' and 'Cunk on Cinema.'",
+   "more": "Different outlets may emphasize various shows based on genre preferences or audience appeal. The selections reflect a mix of new releases and popular titles. Some shows may be highlighted for their critical acclaim, while others might be noted for their entertainment value.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "The 8 Best TV Shows to Stream Right Now (December 2026)",
+     "title_en": "The 8 Best TV Shows to Stream Right Now",
+     "url": "https://www.wired.com/story/the-8-best-shows-to-stream-right-now/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-03",
+   "title": "Trump Administration's Controversial Hiring at USAID",
+   "sum": "Mike Benz, known for promoting conspiracy theories, was hired by the Trump administration. His actions have led to the release of sensitive files that potentially endanger individuals globally.",
+   "more": "The article emphasizes the implications of Benz's hiring, highlighting how his far-right views influenced USAID's actions. It critiques the administration's decisions and their impact on international safety. Additionally, the narrative raises concerns about the broader consequences of such appointments in government roles.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "How the Trump Administration Turned USAID Over to a Far-Right Crank",
+     "title_en": "How the Trump Administration Turned USAID Over to a Far-Right Crank",
+     "url": "https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-03",
+   "title": "Trump Administration Introduces New School Lunch Rules and Definition of Ultraprocessed Food",
+   "sum": "The Trump administration has proposed new regulations for school lunches aimed at reducing sugar and increasing protein. Additionally, it has established a definition for ultraprocessed food.",
+   "more": "Both NPR and NBC News cover the proposal from the Trump administration regarding school lunches and the definition of ultraprocessed food. NPR emphasizes the specific changes in sugar and protein levels for student meals, while NBC News highlights the historical significance of this being the first definition of ultraprocessed food, noting that it was delayed due to resistance from the food industry. The framing differs in their focus; NPR zeroes in on the impact on school meals, whereas NBC emphasizes the broader implications of defining ultraprocessed food for regulatory purposes.",
+   "coverage": [
+    {
+     "outlet": "NPR",
+     "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+     "title_en": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food.",
+     "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Trump administration proposes definition of ultraprocessed food and changes to school meals",
+     "title_en": "Trump administration proposes definition of ultraprocessed food and changes to school meals.",
+     "url": "https://www.nbcnews.com/health/health-news/ultraprocessed-food-definition-school-meal-changes-trump-admin-rcna612360",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-03",
+   "title": "Scrutiny Surrounds India's Parliament Expansion Amid Concerns of Gerrymandering and Political Advantage",
+   "sum": "The recent expansion of India's parliament is attracting criticism, particularly regarding potential gerrymandering impacts. Critics express concerns that the changes may favor Prime Minister Modi's political strongholds.",
+   "more": "The expansion is linked to the delimitation process, which could significantly influence representation between northern and southern states. Despite the government's assurances of fairness in the process, skepticism remains among critics who worry about the political ramifications. Various outlets highlight that the move could strengthen Modi's position, suggesting a potential imbalance in political representation.",
+   "coverage": [
+    {
+     "outlet": "NPR",
+     "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
+     "title_en": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
+     "url": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-03",
+   "title": "Immigration Advocates Use Obscure Law to Challenge Trump Administration",
+   "sum": "Advocates for immigration reform are seeking legal recourse through a little-known law from the 1940s. This comes as individuals affected by the Trump administration's immigration policies look for ways to hold the federal government accountable.",
+   "more": "This strategy reflects growing frustration among those impacted by stringent immigration policies and aims to leverage historical legislation to create legal avenues for redress. The phenomenon points to a creative approach by advocates who are finding new interpretations of old laws. There may be differing opinions on the effectiveness of this strategy among various legal experts, with some expressing skepticism about its viability in today's legal landscape.",
+   "coverage": [
+    {
+     "outlet": "NPR",
+     "title": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
+     "title_en": "Immigration advocates turn to an obscure law to sue the Trump administration",
+     "url": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-03",
+   "title": "Supreme Court Skeptical About Gun Ban Regulations",
+   "sum": "The conservative majority of the Supreme Court seems predisposed to prevent states and local governments from enacting bans on semi-automatic weapons. Additionally, NPR features an interview with the parents of Nolan Wells, who are advocating for answers.",
+   "more": "The discussion surrounding the Supreme Court case highlights a significant division in how gun ownership and regulation are approached at different governmental levels. While some states may seek to impose stricter regulations, the court's leanings suggest a retreat from local control. The parents of Nolan Wells express their frustration and the urgent need for clarity in the aftermath of their personal tragedy. Their narrative underscores the human element in debates on gun legislation.",
+   "coverage": [
+    {
+     "outlet": "NPR",
+     "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
+     "title_en": "SCOTUS skeptical in gun case.",
+     "url": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-03",
+   "title": "Progress on Key Agricultural Corridor Construction",
+   "sum": "Construction is advancing on a critical 20-kilometer segment of Ruta 5, essential for the agricultural sector. Work is being conducted at two active fronts, including earthworks and initial asphalt placement.",
+   "more": "Near Mercedes, earthworks and leveling tasks are ongoing, while in another area, the first layer of asphalt has already been laid on both lanes for a distance of four kilometers. This expansion is expected to facilitate agricultural transport and improve access for local farmers. The report highlights the importance of infrastructure development for the sector's growth.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Ruta 5: avanzan obras en un tramo de un corredor clave para el agro",
+     "title_en": "Ruta 5: Progress on Works in a Key Segment for Agriculture",
+     "url": "https://www.lanacion.com.ar/economia/campo/ruta-5-avanzan-obras-en-un-tramo-de-un-corredor-clave-para-el-agro-nid03122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-03",
+   "title": "Katie Kenyon's Murder: The Need for Judicial Reforms",
+   "sum": "Andrew Burfield, who murdered Katie Kenyon in 2022, exploited the legal system to exert control. There are calls for reforms to prevent such manipulation in the future.",
+   "more": "The article emphasizes the critical need for changes in the legal system to safeguard victims from similar situations. It highlights how Burfield's actions allowed him to dominate the proceedings. Various perspectives on the current judicial protections for victims are discussed, stressing the urgency of reform. Different outlets may focus on the implications of this case for future legal frameworks.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Katie's killer manipulated the courts to control her. Now we need to stop it happening again",
+     "title_en": "Katie's killer manipulated the courts to control her.",
+     "url": "https://www.bbc.co.uk/news/articles/ckj05eerl7nro",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-03",
+   "title": "Fort Hood Attacker to Appeal Execution by Firing Squad",
+   "sum": "The attacker from Fort Hood is set to appeal his execution by firing squad to the US Supreme Court. The timing of the court's involvement remains uncertain.",
+   "more": "The appeal comes just days before the execution is scheduled to take place, highlighting the contentious nature of capital punishment cases. Different outlets may focus on the potential implications of the Supreme Court's decision, with some emphasizing the legal precedents involved, while others may address public sentiment regarding the execution method. As the execution date approaches, reactions from various stakeholders, including legal experts and advocacy groups, may shape the framing of this issue.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Fort Hood attacker to appeal firing squad execution to US Supreme Court",
+     "title_en": "Fort Hood attacker to appeal firing squad execution to US Supreme Court",
+     "url": "https://www.bbc.co.uk/news/articles/cm3rg7gpewl7o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "eastasia",
+   "date": "2026-12-03",
+   "title": "World Athletics to Manage Own Media and Commercial Rights After Dentsu Deal Ends",
+   "sum": "World Athletics announced it will take control of its media and commercial rights following the expiration of its agreement with Dentsu in 2029. This move involves the establishment of a wholly owned commercial arm.",
+   "more": "The governing body for athletics expressed the intent to better manage and exploit its assets moving forward. The decision comes as part of a broader strategy to enhance its commercial operations. There is no indication from the source about the implications this change may have on sponsorships or broadcasting arrangements.",
+   "coverage": [
+    {
+     "outlet": "The Japan Times",
+     "title": "World Athletics to control own media and commercial rights after deal with Dentsu expires",
+     "title_en": "World Athletics to control own media and commercial rights after deal with Dentsu expires.",
+     "url": "https://www.japantimes.co.jp/sports/2026/12/03/more-sports/world-athletics-media-rights/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "southasia",
+   "date": "2026-12-03",
+   "title": "Growing Rice and Solar Power Together",
+   "sum": "A pilot study has revealed that newly developed shade-tolerant rice varieties can grow effectively under solar panels. This innovation suggests the potential for simultaneous food and electricity production on the same land.",
+   "more": "The study highlights the possibility of dual land use, which could benefit both agricultural and energy sectors. Early results show that the rice varieties perform well even with reduced sunlight exposure. Different outlets may emphasize the environmental benefits or the innovation aspect of this approach.",
+   "coverage": [
+    {
+     "outlet": "The Daily Star",
+     "title": "Producing rice and solar power on the same land",
+     "title_en": "Producing rice and solar power on the same land",
+     "url": "https://www.thedailystar.net/business/economy/news/producing-rice-and-solar-power-the-same-land-4338881",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-03",
+   "title": "India's Electoral Overhaul: Impact on Muslims and Marginalised Groups",
+   "sum": "The Indian government is working on an electoral overhaul that includes expanding parliamentary seats and redrawing electoral maps. This move raises concerns about the potential implications for Muslims and other marginalised groups.",
+   "more": "The article discusses whether the changes will disadvantage these communities, highlighting the political dynamics at play. Al Jazeera raises questions about representation and equity in the electoral process amidst the reforms. The framing focuses on the voices of those who may be affected, contrasting with more optimistic views from government supporters regarding the potential for increased political participation.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "India\u2019s electoral overhaul: Will Muslims, marginalised groups lose out?",
+     "title_en": "India\u2019s electoral overhaul: Will Muslims, marginalised groups lose out?",
+     "url": "https://www.aljazeera.com/features/2026/12/3/indias-electoral-overhaul-will-muslims-marginalised-groups-lose-out",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-03",
+   "title": "Ethiopia's Prime Minister Abiy Ahmed to Assume Presidency with Constitutional Changes",
+   "sum": "Ethiopia is set to transition from a parliamentary republic to a presidential system by 2027. Prime Minister Abiy Ahmed will assume the presidency during this constitutional overhaul.",
+   "more": "This shift in governance is seen as a significant change in the political landscape of Ethiopia. It has raised discussions about the implications for governance and democracy in the country. While the move has been framed positively in some outlets as a step towards a more streamlined government, others express concerns about its potential impact on political pluralism and power dynamics.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Ethiopia\u2019s PM Abiy Ahmed to become president amid constitutional overhaul",
+     "title_en": "Ethiopia's PM Abiy Ahmed to become president amid constitutional overhaul.",
+     "url": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-03",
+   "title": "Bennett's Demands Backfire in Israel, Uncertainties Loom for Netanyahu's Future",
+   "sum": "Israeli Prime Minister Netanyahu is facing challenges as Bennett's demands lead to unexpected consequences. The opposition, while gaining traction, continues to encounter significant obstacles.",
+   "more": "The article discusses the precarious political situation in Israel, highlighting the increasing pressure on Netanyahu amidst shifting demands. Despite potential openings for the opposition, it emphasizes that these groups still struggle to unify and capitalize on the government's vulnerabilities. Additionally, the analysis suggests that while Netanyahu may be losing support, the overall political landscape remains complex and fragmented.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Bennett\u2019s demands backfire in Israel, leaving Netanyahu\u2019s future in doubt",
+     "title_en": "Bennett's demands backfire in Israel, leaving Netanyahu's future in doubt",
+     "url": "https://www.aljazeera.com/news/2026/12/3/bennetts-demands-backfire-in-israel-leaving-netanyahus-future-in-doubt",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-03",
+   "title": "BRED Banque Populaire Hit by Cyberattack",
+   "sum": "BRED Banque Populaire has confirmed it was the victim of a cyberattack on December 1st, leading to compromised data. The bank has taken measures such as shutting down its online banking services and mobile application.",
+   "more": "The attack was acknowledged by the bank on December 2, 2026, which indicates a timely response to the breach. However, details regarding the specific data that was stolen and the number of affected customers have not been disclosed. Different outlets emphasize the bank's quick actions to mitigate the damage but remain concerned about the lack of transparency regarding the data breach's impact.",
+   "coverage": [
+    {
+     "outlet": "Journal du geek",
+     "title": "La BRED Banque Populaire \u00e0 son tour victime d\u2019une cyberattaque, \u00eates-vous concern\u00e9s\u00a0?",
+     "title_en": "BRED Banque Populaire, another victim of a cyberattack, are you affected?",
+     "url": "https://www.journaldugeek.com/2026/12/03/la-bred-banque-populaire-a-son-tour-victime-dune-cyberattaque-etes-vous-concernes/",
+     "bias": null,
+     "src": "none"
+    },
+    {
+     "outlet": "Frandroid",
+     "title": "BRED Banque Populaire coupe son appli et sa banque en ligne apr\u00e8s une cyberattaque",
+     "title_en": "BRED Banque Populaire shuts down its app and online banking after a cyberattack.",
+     "url": "https://www.frandroid.com/culture-tech/securite-applications/3350797_bred-banque-populaire-coupe-son-appli-et-sa-banque-en-ligne-apres-une-cyberattaque",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-03",
+   "title": "Record Heat Expected in France for 2026",
+   "sum": "M\u00e9t\u00e9o-France predicts that the year 2026 will be the hottest ever recorded in France, with an average temperature of 15 \u00b0C, significantly exceeding pre-industrial levels by 3.3 \u00b0C. This record highlights the escalation of climate chaos in the country.",
+   "more": "Both Mediapart and 20 Minutes report on the alarming temperature projections, emphasizing the severe consequences like heatwaves and wildfires. While Mediapart focuses more on the broader context of climate chaos, 20 Minutes highlights statements from the Minister of Ecology regarding the record heat. The framing in both outlets underscores urgent climate concerns but varies slightly in the emphasis on governmental response.",
+   "coverage": [
+    {
+     "outlet": "Mediapart",
+     "title": "Climat: l\u2019ann\u00e9e 2026 sera la plus chaude jamais enregistr\u00e9e en France",
+     "title_en": "Climate: The year 2026 will be the hottest ever recorded in France.",
+     "url": "https://www.mediapart.fr/journal/ecologie/031226/climat-l-annee-2026-sera-la-plus-chaude-jamais-enregistree-en-france",
+     "bias": "Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "20 Minutes",
+     "title": "Climat\u00a0: L\u2019ann\u00e9e\u00a02026 sera la plus chaude jamais enregistr\u00e9e en France",
+     "title_en": "Climate: The year 2026 will be the hottest ever recorded in France.",
+     "url": "https://www.20minutes.fr/planete/rechauffement-climatique/4267523-20261203-climat-annee-2026-plus-chaude-jamais-enregistree-france",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-03",
+   "title": "Best Songs and Films of 2026",
+   "sum": "A selection of the top songs and films from 2026 showcases diverse genres and innovative storytelling. Highlights include hip-hop, soul, indie music as well as notable films that left a lasting impression.",
+   "more": "Rolling Stone lists its 100 best songs of 2026, emphasizing a range of styles from hip-hop to disco. Dazed, on the other hand, ranks the top 20 films of the same year, focusing on a mix of unique narratives and visual styles. Both articles reflect a vibrant and creative year in entertainment, but they cater to different aspects of popular culture. While Rolling Stone highlights musical diversity, Dazed concentrates on cinematic achievements.",
+   "coverage": [
+    {
+     "outlet": "Rolling Stone",
+     "title": "The 100 Best Songs of 2026",
+     "title_en": "The 100 Best Songs of 2026. Hip-hop anthems, soul divas, indie upstarts, reggaeton beats, disco kicks and more",
+     "url": "https://www.rollingstone.com/music/music-lists/best-songs-of-2026-1235657548/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Dazed",
+     "title": "The 20 best films of 2026, ranked",
+     "title_en": "The 20 best films of 2026, ranked. From Backrooms to You Can See Everything, these are the films we couldn\u2019t stop thinking about",
+     "url": "https://www.dazeddigital.com/film-tv/article/71452/1/20-best-films-2026-ranked-you-can-see-everything-possible-love-backrooms-drama",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-03",
+   "title": "Ohio's Missing Ballots Could Shift Election Results",
+   "sum": "Democrat Fournier is currently leading by 312 votes in a recount of the US election, which may allow Democrats to flip another Ohio House seat. The outcome may hinge on previously missing ballots.",
+   "more": "The situation highlights the potential impact of missing ballots on electoral outcomes, especially in tightly contested races. Al Jazeera focuses on how these ballots could influence the overall balance of power in the Ohio House. The article underscores the importance of each vote in close elections, indicating that marginal leads can significantly affect partisan control.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "How Ohio\u2019s missing ballots could flip a seat for the Democrats",
+     "title_en": "How Ohio\u2019s missing ballots could flip a seat for the Democrats",
+     "url": "https://www.aljazeera.com/news/2026/12/3/how-ohios-missing-ballots-could-flip-a-seat-for-the-democrats",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-03",
+   "title": "Trump's Economic Populism Faces Backlash in Iowa",
+   "sum": "Voters in Iowa have shown dissatisfaction with Republican responses to tariffs introduced under Donald Trump's administration. Despite promises of economic benefits like a new steel plant, this economic populism has not resonated positively with constituents.",
+   "more": "The backlash in Iowa highlights the disconnect between Trump's trade policies and voter expectations. While some may have hoped for economic revitalization through such initiatives, many voters seem to have punished Republican candidates for the economic outcomes associated with these tariffs. This divergence of opinion showcases the complexities in public perception of Trump's economic strategies. Various media outlets may emphasize different aspects of this dissatisfaction, focusing either on the impact of tariffs on local industries or the failure to deliver on promised job creation.",
+   "coverage": [
+    {
+     "outlet": "Reason",
+     "title": "Trump Promised Iowa a New Steel Plant. Voters Still Punished Republicans for His Tariffs.",
+     "title_en": "Trump Promised Iowa a New Steel Plant. Voters Still Punished Republicans for His Tariffs.",
+     "url": "https://reason.com/2026/12/03/economic-populism-very-unpopular/",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "updated": "Dec 03, 13:02 UTC",
+ "updated": "Dec 04, 19:32 UTC",
  "stories": [
   {
    "cat": "tech",
@@ -253,6 +253,363 @@
      "title_en": "The AI boom is reshaping the ad market from both sides.",
      "url": "https://www.businessinsider.com/dentsu-global-ad-spend-forecast-boost-ai-companies-2026-12",
      "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-02",
+   "title": "Instagram Implements Ban on Unlabeled Realistic AI Content in Recommendations",
+   "sum": "Instagram has announced new rules aimed at preventing unlabeled realistic AI content from appearing in recommendations. This move is part of Meta's broader efforts to enhance user experience and maintain content integrity.",
+   "more": "According to announcements from both The Verge and MacRumors, Meta is expanding its AI labeling requirements to include photorealistic images. Creators who fail to label their AI-generated posts will be notified that their content's reach has been limited. This measure reflects Instagram's ongoing commitment to address concerns surrounding AI-generated content. While both outlets report the same core information, the framing around user engagement and content integrity varies slightly.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "Instagram bans \u2018unlabeled realistic AI content\u2019 from recommendations",
+     "title_en": "Instagram bans \u2018unlabeled realistic AI content\u2019 from recommendations.",
+     "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "MacRumors",
+     "title": "Instagram Cracking Down on Unlabeled Realistic AI Content",
+     "title_en": "Instagram Cracking Down on Unlabeled Realistic AI Content.",
+     "url": "https://www.macrumors.com/2026/12/02/instagram-cracking-down-ai-content-labeling/",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-02",
+   "title": "Energy Department Seeks Innovative Clean Energy Solutions",
+   "sum": "The Energy Department's ARPA-E is launching a program to fund unconventional clean energy ideas. The initiative aims to support groundbreaking projects with financial backing.",
+   "more": "The program is designed to foster creativity in the energy sector by providing small grants for ambitious projects that may not have traditional funding sources. This approach reflects a shift towards encouraging high-risk, high-reward innovations in clean energy technologies. By targeting 'out there' concepts, ARPA-E hopes to stimulate advancements that could significantly impact energy production and usage in the future.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "The Energy Department Wants to Fund the Most Out There New Ideas for Power It Can Find",
+     "title_en": "The Energy Department Wants to Fund the Most Out There New Ideas for Power It Can Find",
+     "url": "https://www.wired.com/story/the-energy-department-wants-to-fund-the-most-out-there-new-ideas-for-power-it-can-find/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-02",
+   "title": "US Senate Passes Epstein Transparency Bill",
+   "sum": "The US Senate has passed a new Epstein transparency bill aimed at allowing survivors to sue the Department of Justice. The legislation is now heading to President Trump's desk for consideration.",
+   "more": "The bill received unanimous support in Congress, signifying strong bipartisan backing. Critics have pointed out issues with previous file releases related to Epstein, laying the groundwork for the need for this new legislation. While NPR highlights the bill's potential impact on survivors, Al Jazeera focuses on the pathways it creates for accessing Epstein-related files.",
+   "coverage": [
+    {
+     "outlet": "NPR",
+     "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
+     "title_en": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote.",
+     "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "US Senate passes new Epstein transparency bill, sending it to Trump\u2019s desk",
+     "title_en": "US Senate passes new Epstein transparency bill, sending it to Trump\u2019s desk.",
+     "url": "https://www.aljazeera.com/news/2026/12/2/us-senate-passes-new-epstein-transparency-bill-sending-it-to-trumps-desk",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-02",
+   "title": "US Appeals Court Approves Execution of Fort Hood Shooter",
+   "sum": "A federal appeals court has permitted the military to execute Nidal Hasan, the former Army major convicted of the 2009 Fort Hood shooting. This decision reverses an earlier stay of execution granted by a lower court.",
+   "more": "The appeals court determined that the lower court made an error by granting Hasan a stay of execution while his habeas corpus petition was pending. Both Yahoo Entertainment and Al Jazeera convey the same core information regarding the court's decision, but Al Jazeera emphasizes the legal aspect of the error made by the lower court. Overall, coverage centers on the implications for Hasan and the military's pursuit of the execution.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Appeals court clears the way for military to execute Fort Hood shooter",
+     "title_en": "Appeals court clears the way for military to execute Fort Hood shooter",
+     "url": "https://www.yahoo.com/news/articles/us-appeals-court-allows-execution-222918888.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "US appeals court clears the way for Nidal Hasan\u2019s execution",
+     "title_en": "US appeals court clears the way for Nidal Hasan\u2019s execution",
+     "url": "https://www.aljazeera.com/news/2026/12/3/us-appeals-court-clears-the-way-for-nidal-hasans-execution",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-02",
+   "title": "Former First Lady of Paraguay Arrested in Bank Collapse Investigation",
+   "sum": "Leticia Ocampos, the former first lady of Paraguay, has been arrested amid an investigation related to a bank collapse. She is suspected of money laundering, a charge she denies.",
+   "more": "Both BBC News and Al Jazeera English report on the arrest of Leticia Ocampos, highlighting the suspicion of money laundering and illicit enrichment. While the BBC emphasizes her relationship to the jailed former President Santiago Pe\u00f1a, Al Jazeera focuses more on the legal implications of her arrest. This shows slight differences in framing, with BBC providing context regarding her familial ties to political figures.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Paraguay's ex-first lady arrested in wake of bank collapse",
+     "title_en": "Paraguay's ex-first lady arrested in wake of bank collapse",
+     "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Paraguay arrests former first lady in Ueno bank collapse inquiry",
+     "title_en": "Paraguay arrests former first lady in Ueno bank collapse inquiry",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/paraguay-arrests-former-first-lady-in-ueno-bank-collapse-inquiry",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-02",
+   "title": "Government Restructures Presidential Medical Unit",
+   "sum": "The government has reorganized the Presidential Medical Unit, categorizing its members and defining their functions. Cristian Martelleti leads the unit with the rank of undersecretary of state.",
+   "more": "The restructuring aims to improve the efficiency and clarity of roles within the medical unit. Funding for this organization will be handled by the secretary, Karina Milei. Different outlets may focus on the implications of the restructure on government health policies, highlighting varying perspectives on its necessity and effectiveness.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "El Gobierno reorden\u00f3 la Unidad M\u00e9dica Presidencial: categoriz\u00f3 a algunos integrantes y delimit\u00f3 las funciones de cada uno",
+     "title_en": "The Government Restructured the Presidential Medical Unit",
+     "url": "https://www.lanacion.com.ar/politica/el-gobierno-reordeno-la-unidad-medica-presidencial-categorizo-a-algunos-integrantes-y-delimito-las-nid02122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-02",
+   "title": "Menem Re-elected as Head of Deputies, Acknowledges Economic Challenges",
+   "sum": "Menem has been re-elected to lead the Chamber of Deputies and highlighted the importance of continuing efforts amidst economic difficulties. He emphasized that Argentina must never go backward.",
+   "more": "During his fourth term, Menem praised Karina Milei and reflected on the ongoing challenges facing the country. He asserted the commitment of his father to the Malvinas cause while navigating tension with Santiago Caputo. The framing around his leadership emphasizes continuity and resilience in difficult times.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Menem fue reelegido al frente de Diputados, ponder\u00f3 a Karina Milei y reconoci\u00f3 las dificultades econ\u00f3micas: \u201cQueda mucho por hacer\u201d",
+     "title_en": "Menem re-elected as Head of Deputies, praised Karina Milei and acknowledged economic difficulties: 'There is still much to do'",
+     "url": "https://www.lanacion.com.ar/politica/menem-fue-reelegido-al-frente-de-diputados-pondero-a-karina-milei-y-reconocio-las-dificultades-nid02122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-02",
+   "title": "Argentina's Foreign Policy: A Critical Examination",
+   "sum": "The article addresses the importance of a country's foreign policy in relation to national security. It argues that national security should not be compromised for the sake of commercial contracts.",
+   "more": "The author emphasizes the risks involved when a nation's main strategic assets and economic future are at stake in foreign agreements. This perspective suggests a more cautious approach to international partnerships. The framing contrasts with more opportunistic views that prioritize immediate economic benefits over long-term security considerations.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Argentina, \u00bfcu\u00e1l es tu pol\u00edtica exterior?",
+     "title_en": "Argentina, what is your foreign policy?",
+     "url": "https://www.lanacion.com.ar/politica/argentina-cual-es-tu-politica-exterior-nid02122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-02",
+   "title": "Concerns About Asbestos Exposure in Ukraine Following Russian Strikes",
+   "sum": "There are growing fears of an impending health crisis in Ukraine due to asbestos in the air following Russian attacks. The UN has reported that approximately 70% of the roofs in the country contain this hazardous material.",
+   "more": "The situation raises alarms about the long-term health impacts on the civilian population exposed to asbestos fibers after the strikes. Different outlets may highlight varying aspects of the health risks or the urgency of addressing the issue. Some reports could emphasize the need for immediate action and public awareness regarding asbestos-related dangers in bombed areas.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+     "title_en": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+     "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-02",
+   "title": "Review of BBC's Coverage of Israeli-Palestinian Conflict Announced",
+   "sum": "A former top civil servant will lead a review of the BBC's coverage of the Israeli-Palestinian conflict. This review is part of ongoing efforts to ensure editorial standards at the BBC.",
+   "more": "The review highlights the BBC's commitment to maintaining high editorial standards, particularly in sensitive areas such as international conflicts. Different outlets may emphasize either the necessity for accountability in media reporting or the potential challenges faced by news organizations in navigating complex geopolitical issues. Overall, the review demonstrates an ongoing dialogue about media responsibility in covering contentious topics.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Ex-top civil servant to chair review of BBC coverage of Israeli-Palestinian conflict",
+     "title_en": "Ex-top civil servant to chair review of BBC coverage of Israeli-Palestinian conflict",
+     "url": "https://www.bbc.co.uk/news/articles/cj20qg3n0y72o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-02",
+   "title": "Slayyyter Announces the Wor$t Man in the World Tour for 2027",
+   "sum": "Slayyyter is set to embark on her biggest tour yet, taking her new album around North America, South America, and Europe in 2027. This tour is anticipated to feature arena shows.",
+   "more": "The announcement comes as Slayyyter prepares to connect with her fans through extensive performances in multiple regions. While Pitchfork highlights the tour's global reach, Consequence.net emphasizes the scale by referring to it as her biggest outing yet. Both outlets focus on the excitement surrounding her upcoming album and touring plans.",
+   "coverage": [
+    {
+     "outlet": "Pitchfork",
+     "title": "Slayyyter Announces the Wor$t Man in the World Tour",
+     "title_en": "Slayyyter Announces the Wor$t Man in the World Tour",
+     "url": "https://pitchfork.com/story/slayyyter-announces-the-wordollart-man-in-the-world-tour/",
+     "bias": "Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Consequence.net",
+     "title": "Slayyyter Announces 2027 \u201cwor$t man in the world tour\u201d",
+     "title_en": "Slayyyter Announces 2027 'wor$t man in the world tour'",
+     "url": "https://consequence.net/2026/12/slayyyter-2027-worst-man-in-the-world-arena-tour/",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-02",
+   "title": "France's Last Orcas Await Rescue Amid Relocation Controversy",
+   "sum": "Wikie and Keijo, the last orcas in France, remain in limbo as efforts to relocate them face challenges. The conditions of their aquarium are worsening while drones monitor the situation.",
+   "more": "The situation surrounding Wikie and Keijo highlights the ongoing debate over their future and the logistics of their potential relocation. While some advocate for their rescue, others are concerned about the implications of moving them to a new environment. The involvement of covert drone operators suggests heightened scrutiny and interest in their welfare. Different outlets may emphasize the urgency of the orcas' conditions or the complexities involved in finding a suitable relocation site.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "France\u2019s Last Orcas Are Still Waiting to Be Rescued",
+     "title_en": "France\u2019s Last Orcas Are Still Waiting to Be Rescued",
+     "url": "https://www.wired.com/story/frances-last-orcas-are-still-waiting-to-be-rescued/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-02",
+   "title": "Verstappen to Debut at Daytona 24-Hour Race",
+   "sum": "Max Verstappen, a four-time Formula 1 world champion, is set to compete in the Daytona 24-hour race. This event is one of the major highlights of American motorsport.",
+   "more": "The Daytona 24-hour race takes place during the Formula 1 off-season, providing Verstappen an opportunity to showcase his skills in a different racing format. This debut is significant for him as it marks his first participation in this prestigious endurance race. The coverage of this event highlights the crossover appeal between Formula 1 and other forms of motorsport, demonstrating Verstappen's versatility as a driver.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Verstappen to make debut at Daytona 24-hour race",
+     "title_en": "Verstappen to Debut at Daytona 24-Hour Race",
+     "url": "https://www.bbc.co.uk/sport/formula1/articles/cv4gn9yjxwdro",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-02",
+   "title": "Israel Protests Against Threats to Diplomats in Mexico",
+   "sum": "Israel has summoned the Mexican ambassador due to alleged threats and violent acts against its diplomats. This dispute occurs against the backdrop of heightened tensions stemming from the ongoing war in Gaza.",
+   "more": "The situation highlights growing diplomatic friction between Israel and Mexico amid broader protests in Latin America related to the Israel-Gaza conflict. Israel has insisted on the need for measures to ensure the safety of its diplomatic personnel. Different outlets emphasize the context of the Gaza conflict as a significant factor fueling these tensions, while others focus more on the specifics of the threats and the governmental response.",
+   "coverage": [
+    {
+     "outlet": "Aristeguinoticias.com",
+     "title": "Israel denuncia falta de acci\u00f3n ante amenazas a sus diplom\u00e1ticos en M\u00e9xico",
+     "title_en": "Israel denounces lack of action against threats to its diplomats in Mexico.",
+     "url": "https://aristeguinoticias.com/0212/mundo/israel-denuncia-falta-de-accion-ante-amenazas-a-sus-diplomaticos-en-mexico/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Tribuna.com.mx",
+     "title": "Israel convoca al embajador mexicano por amenazas a diplom\u00e1ticos",
+     "title_en": "Israel summons the Mexican ambassador over threats to diplomats.",
+     "url": "https://tribuna.com.mx/mexico/2026/12/02/israel-convoca-al-embajador-de-mexico-y-exige-medidas-ante-amenazas-contra-sus-diplomaticos_730862/",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-02",
+   "title": "Supreme Court Considers Assault Weapons Bans",
+   "sum": "The Supreme Court is set to hear arguments regarding the legality of state and local bans on assault weapons, specifically AR-15s. This case has significant implications for the interpretation of the Second Amendment.",
+   "more": "The hearing will take place on Wednesday at 10 a.m. ET, drawing attention to the ongoing national debate surrounding gun control and individual rights. The outcome could redefine the extent of state authority to regulate firearms. Various outlets frame the debate differently, highlighting either public safety concerns or Second Amendment rights.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Supreme Court arguments begin: AR-15 bans in spotlight with nationwide implications",
+     "title_en": "Supreme Court arguments begin: AR-15 bans in spotlight with nationwide implications",
+     "url": "https://www.yahoo.com/news/politics/articles/latest-supreme-court-hear-assault-123129213.html",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-02",
+   "title": "Bernie Sanders Declares AI a National Emergency",
+   "sum": "US Senator Bernie Sanders has labeled artificial intelligence as a national emergency, emphasizing the need for regulations. He has raised concerns about potential risks to humanity and critical infrastructure.",
+   "more": "Both Al Jazeera and Fox News report Senator Sanders' declaration of AI as a national emergency, though their focuses slightly differ. Al Jazeera highlights the need for protective measures in relation to employment and infrastructure. In contrast, Fox News underscores the potential for AI to escape human control, also urging Congress and Trump to take action.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Bernie Sanders calls AI a national emergency, urges bold action",
+     "title_en": "Bernie Sanders calls AI a national emergency, urges bold action",
+     "url": "https://www.aljazeera.com/economy/2026/12/2/bernie-sanders-calls-ai-a-national-emergency-urges-bold-action",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Fox News",
+     "title": "Bernie Sanders calls AI a 'national emergency,' warns of grim outcomes",
+     "title_en": "Bernie Sanders calls AI a 'national emergency,' warns of grim outcomes",
+     "url": "https://www.foxnews.com/politics/bernie-sanders-calls-ai-national-emergency-warns-grim-outcomes",
+     "bias": "Lean Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-02",
+   "title": "Potential Romney Challenge to Mike Lee in Utah 2028 Election",
+   "sum": "The possibility of a Romney challenging Mike Lee in the 2028 Utah election has garnered attention. There is curiosity about whether this idea is a legitimate consideration or just a trial balloon.",
+   "more": "Utah Democrats' contemplation of a Romney candidacy indicates a strategic move to challenge the current Republican senator. The assessment of Romney's chances suggests he could be a strong contender against Mike Lee, who is characterized negatively. However, there remains uncertainty about whether Romney is interested in running for the seat. The discussion reveals differing opinions on both candidates' prospects and the potential dynamics of the upcoming election.",
+   "coverage": [
+    {
+     "outlet": "Crooksandliars.com",
+     "title": "Will A Romney Take On Mike Lee In Utah In 2028?",
+     "title_en": "Will A Romney Take On Mike Lee In Utah In 2028?",
+     "url": "https://crooksandliars.com/2026/12/will-romney-take-mike-lee-utah-2028",
+     "bias": "Left",
      "src": "ai"
     }
    ]
