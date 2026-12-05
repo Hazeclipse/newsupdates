@@ -1,0 +1,534 @@
+{
+ "date": "2026-12-04",
+ "updated": "Dec 05, 19:01 UTC",
+ "stories": [
+  {
+   "cat": "tech",
+   "date": "2026-12-04",
+   "title": "Uncrustables Compared to Nvidia During Congressional Testimony",
+   "sum": "The iconic Smucker's Uncrustables received unexpected recognition during Jensen Huang's testimony before Congress. This comparison draws intriguing parallels between the snack and Nvidia's technology.",
+   "more": "The mention highlights the growing cultural significance of Uncrustables, suggesting that they may occupy a similar place in culinary discussions as Nvidia does in tech conversations. Some may view this comparison as humorous, while others could interpret it as symbolic of the changing nature of food and technology. The framing suggests a merging of casual snack culture with the serious world of congressional hearings, illustrating how popular items can influence broader conversations.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "Uncrustables Is the Nvidia of Snacks",
+     "title_en": "Uncrustables Is the Nvidia of Snacks",
+     "url": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-04",
+   "title": "Former Trump Adviser John Bolton Sentenced to Six Months in Prison",
+   "sum": "John Bolton, the former national security adviser to President Trump, has been sentenced to six months in prison for mishandling classified material. He was indicted for using personal email accounts to send classified information.",
+   "more": "Bolton's conviction stems from allegations of unlawful retention of classified information. Different outlets reported similar sentencing details but varied in focus; BBC emphasized the fact of his imprisonment, while Yahoo highlighted the specifics of his indictment. ABC News mentioned that the sentencing was a significant legal consequence of his actions regarding classified information. Overall, the articles aligned in their core facts while offering slight variations in framing and focus.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+     "title_en": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+     "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "John Bolton sentenced to 6 months in prison for mishandling classified material",
+     "title_en": "John Bolton sentenced to 6 months in prison for mishandling classified material",
+     "url": "https://www.yahoo.com/news/politics/article/john-bolton-trumps-former-national-security-adviser-sentenced-to-6-months-in-prison-for-mishandling-classified-material-182942016.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Abcnews.com",
+     "title": "Former Trump adviser John Bolton to be sentenced over handling of classified info",
+     "title_en": "Former Trump adviser John Bolton to be sentenced over handling of classified info",
+     "url": "https://abcnews.com/US/former-trump-adviser-john-bolton-sentenced-handling-classified/story?id=138644253",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-04",
+   "title": "Conviction in Murder Case of Hong Kong Influencer Abby Choi",
+   "sum": "The ex-husband and in-laws of Hong Kong influencer Abby Choi have been found guilty of her murder. The case has drawn significant public attention due to Choi's status and the horrific circumstances surrounding her death.",
+   "more": "Both the BBC and Al Jazeera report on the conviction of the individuals involved in Choi's murder, highlighting the sensational nature of the case in Hong Kong. Prosecutors emphasized that the motive behind the murder was tied to a financial dispute. The gruesome details of her dismemberment further shocked the public and contributed to the case's notoriety. Each outlet frames the incident by focusing on the legal outcomes and its impact on the community.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Ex-husband and in-laws of HK influencer Abby Choi found guilty of murder",
+     "title_en": "Ex-husband and in-laws of HK influencer Abby Choi found guilty of murder.",
+     "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Hong Kong court convicts ex-husband, in-laws of Abby Choi\u2019s gruesome murder",
+     "title_en": "Hong Kong court convicts ex-husband, in-laws of Abby Choi\u2019s gruesome murder.",
+     "url": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-04",
+   "title": "Director Brad Bird Creates Slick Sci-Fi Capper for Netflix",
+   "sum": "Brad Bird, known for his influential works in animation, has directed a new sci-fi film for Netflix. His previous films have significantly impacted the animation industry.",
+   "more": "The article emphasizes Bird's long-standing influence in animation through his notable early works. It suggests that his latest project aims to continue his legacy while adapting to the changing landscape of content consumption on platforms like Netflix. Other outlets may focus more on the film's themes or its reception among audiences, creating varied perspectives on its significance in Bird's career.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
+     "title_en": "The director of The Incredibles made a slick sci-fi caper for Netflix",
+     "url": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-04",
+   "title": "John Bolton Sentenced to Six Months in Prison for Classified Information Mishandling",
+   "sum": "Former national security adviser John Bolton has received a six-month prison sentence and a substantial fine for mishandling classified information. His case involved retaining classified records while authoring a book.",
+   "more": "Both NBC News and Fox News reported on Bolton's sentencing, though there is a slight difference in the reported fine amounts. NBC specified a fine of over $2 million, while Fox noted a fine of $2.25 million. Both sources emphasize Bolton's guilty plea and the context of his actions while writing a book, highlighting the serious implications of mishandling classified materials.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Ex-Trump national security adviser John Bolton sentenced to 6 months in prison in classified information case",
+     "title_en": "Ex-Trump national security adviser John Bolton sentenced to 6 months in prison in classified information case.",
+     "url": "https://www.nbcnews.com/politics/justice-department/former-white-house-national-security-adviser-john-bolton-sentenced-rcna612723",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Fox News",
+     "title": "John Bolton sentenced to six months in prison for mishandling classified information",
+     "title_en": "John Bolton sentenced to six months in prison for mishandling classified information.",
+     "url": "https://www.foxnews.com/politics/john-bolton-sentenced-six-months-classified-documents-iran-hacking",
+     "bias": "Lean Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-04",
+   "title": "Argentina Imposes Sanctions on Additional Companies Linked to Oil Project in the Falklands",
+   "sum": "The Argentine government, led by Javier Milei, has announced sanctions against four more foreign companies involved in the Sea Lion oil project. This decision follows the International Tribunal for the Law of the Sea's refusal to impose precautionary measures to halt the project.",
+   "more": "The sanctions specifically target companies associated with the Sea Lion operation and are part of a broader strategy by the Milei administration to safeguard national interests in the disputed Falkland Islands. While Latercera emphasizes the judicial context of the sanctions, La Nacion focuses on the implications for foreign investments in the region. Both outlets highlight the government's firm stance on the exploitation of hydrocarbons in these contested waters.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Argentina: Procedimientos sancionadores contra otras cuatro firmas vinculadas al proyecto petrolero en las Malvinas",
+     "title_en": "Argentina: Sanction Procedures Against Four More Firms Linked to Oil Project in the Falklands",
+     "url": "https://www.latercera.com/mundo/noticia/argentina-procedimientos-sancionadores-contra-otras-cuatro-firmas-vinculadas-al-proyecto-petrolero-en-las-malvinas/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "La Nacion",
+     "title": "El Gobierno anunci\u00f3 que sancionar\u00e1 a otras cuatro empresas extranjeras por explotar hidrocarburos en las Malvinas",
+     "title_en": "Government Announced It Will Sanction Four More Foreign Companies for Exploiting Hydrocarbons in the Falklands",
+     "url": "https://www.lanacion.com.ar/politica/el-gobierno-anuncio-que-sancionara-a-otras-cuatro-empresas-extranjeras-por-explotar-hidrocarburos-en-nid03122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-04",
+   "title": "Earthquake Survivors in Venezuela See Signs of Change",
+   "sum": "Survivors of the earthquake in Venezuela are witnessing signs that could signal the end of the Chavismo regime. Residents of Vargas State are working to rebuild what nature has taken from them.",
+   "more": "The article emphasizes the hopes and expectations among the population regarding potential political changes following the disaster. While some may interpret these signs as a call for change, others may see it as a moment of crisis without immediate political implications. There is a focus on community resilience and the challenges of rebuilding amidst ongoing political and economic struggles.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Los sobrevivientes del terremoto en Venezuela ven se\u00f1ales del fin del chavismo y un nombre despierta expectativas",
+     "title_en": "Earthquake Survivors in Venezuela See Signs of Change",
+     "url": "https://www.lanacion.com.ar/el-mundo/los-sobrevivientes-del-terremoto-en-venezuela-ven-senales-del-fin-del-chavismo-y-un-nombre-despierta-nid04122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-04",
+   "title": "Cultural and Culinary Events in Buenos Aires for the Long Weekend",
+   "sum": "Buenos Aires will offer a wide range of cultural, culinary, and recreational activities from December 4 to 8. Key highlights include outdoor cinema, an Italian cuisine festival, and live music.",
+   "more": "These events aim to enhance the cultural landscape of the city while providing entertainment options for both locals and visitors. The diverse activities cater to various interests, from film enthusiasts to food lovers. Additionally, the focus on Italian cuisine reflects the city's rich multicultural heritage. Overall, this long weekend promises an engaging experience for all attendees.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Cine bajo las estrellas, festival de cocina italiana y m\u00fasica en vivo: los mejores planes para disfrutar el fin de semana XL en Buenos Aires",
+     "title_en": "Cinema under the Stars, Italian Cuisine Festival, and Live Music: The Best Plans to Enjoy the XL Weekend in Buenos Aires",
+     "url": "https://www.lanacion.com.ar/que-sale/cine-bajo-las-estrellas-festival-de-cocina-italiana-y-musica-en-vivo-los-mejores-planes-para-nid04122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-04",
+   "title": "Exiled Opposition Leader Edmundo Gonz\u00e1lez Returns to Venezuela",
+   "sum": "Edmundo Gonz\u00e1lez, an exiled opposition leader, has returned to Venezuela. He is widely regarded as the legitimate victor of the contentious 2024 elections, which are claimed by Nicol\u00e1s Maduro.",
+   "more": "Gonz\u00e1lez's return is seen as a significant political move, especially in the context of the disputed election results. Different media outlets highlight how his presence in Venezuela could shift the power dynamics and influence the opposition's strategies. There is also mention of the public's mixed reactions, with some supporting his return while others remain loyal to the current regime.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Exiled opposition leader Edmundo Gonz\u00e1lez returns to Venezuela",
+     "title_en": "Exiled opposition leader Edmundo Gonz\u00e1lez returns to Venezuela.",
+     "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-04",
+   "title": "US Raises Concerns Over Potential Charges for Streaming Service Users in the UK",
+   "sum": "The US has expressed concerns regarding reports that the UK plans to charge streaming service users to support the BBC. The UK government has yet to confirm these speculations.",
+   "more": "The discussion centers around the funding model for the BBC and whether it might impose additional fees on streaming customers who do not engage with live TV or iPlayer. Critics argue that this move could impose financial burdens on consumers. Meanwhile, the UK government remains silent, which has led to varying interpretations of the situation in different media outlets.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "US concerned by reported plans to charge streaming service users to fund BBC",
+     "title_en": "US concerned by reported plans to charge streaming service users to fund BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-04",
+   "title": "Man Denies Killing Former Politician Ann Widdecombe",
+   "sum": "Joshua Kerry, 28, has denied murdering the former Conservative minister Ann Widdecombe. He also faces charges related to planning terrorist acts against other politicians.",
+   "more": "The case has garnered attention given the high profile of the victim, a former member of parliament. Kerry's denials come amidst serious allegations that raise concerns about political safety. Various outlets focus on the implications of these charges for political figures in general, but the exact framing of the risks varies, with some highlighting the broader issues of political targeting while others focus solely on Kerry's individual case.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Man, 28, denies killing politician Ann Widdecombe",
+     "title_en": "Man, 28, denies killing politician Ann Widdecombe",
+     "url": "https://www.bbc.co.uk/news/articles/cmpw4n9wyz2eo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-04",
+   "title": "Equalities Chief Cautions Conversion Practices Bill May Criminalize Parents",
+   "sum": "Mary-Ann Stephenson, head of the Equality and Human Rights Commission, expresses support for banning abusive conversion practices. However, she warns that the proposed bill could inadvertently criminalize parents.",
+   "more": "Stephenson's comments highlight concerns regarding the bill's implications for parental guidance and support. She emphasizes the need for a balance between protecting individuals from harm and preserving family dynamics. The framing of the issue may vary among different media sources, with some focusing on the potential penalties for parents and others on the safeguarding of vulnerable individuals.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Equalities head warns conversion practices bill risks criminalising parents",
+     "title_en": "Equalities head warns conversion practices bill risks criminalising parents",
+     "url": "https://www.bbc.co.uk/news/articles/cry49qevk0xqo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "eastasia",
+   "date": "2026-12-04",
+   "title": "Japan Plans Quick Dissolution of Loss-Making Cool Japan Fund",
+   "sum": "Japan intends to rapidly dissolve the financially struggling Cool Japan Fund. This decision follows a recommendation from an expert panel to stop new investments and evaluate the sale of current assets.",
+   "more": "The expert panel highlighted the fund's performance issues, which have led to calls for its restructuring. Different media outlets may vary in their emphasis on the fund's past investments or potential impacts on the cultural promotion initiatives it was intended to support. Some sources might focus more on potential political implications, while others emphasize economic factors and past performance.",
+   "coverage": [
+    {
+     "outlet": "The Japan Times",
+     "title": "Japan aims for \u2018swift dissolution\u2019 of loss-making Cool Japan Fund",
+     "title_en": "Japan aims for \u2018swift dissolution\u2019 of loss-making Cool Japan Fund",
+     "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/politics/cool-japan-scrap/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "eastasia",
+   "date": "2026-12-04",
+   "title": "Japan's FSA Panel Recommends Easing Lending Rules for Foreign Banks",
+   "sum": "A panel from Japan's Financial Services Agency (FSA) has endorsed a draft proposal aimed at easing lending regulations for foreign banks and funds. This comes in response to an increasing demand for corporate financing.",
+   "more": "The proposal reflects concerns that traditional lenders in Japan may not be able to adequately meet the financing needs of borrowers independently. By allowing foreign banks and funds greater flexibility, the FSA aims to enhance competition and improve access to capital. Different media outlets may highlight varying aspects of this shift, especially regarding its impact on the domestic banking sector and potential risks involved.",
+   "coverage": [
+    {
+     "outlet": "The Japan Times",
+     "title": "FSA panel endorses draft on easing lending rules for foreign banks and funds",
+     "title_en": "FSA panel endorses draft on easing lending rules for foreign banks and funds",
+     "url": "https://www.japantimes.co.jp/business/2026/12/04/companies/foreign-banks-ease-lending-rules/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-04",
+   "title": "Gambia's Barrow Pursues Re-Election Despite Broken Promises",
+   "sum": "The Gambian president, Adama Barrow, is looking to secure a third term in office. This move comes despite his repeated commitments to change the constitution.",
+   "more": "The article highlights a significant contradiction in Barrow's actions, as he has promised to change the constitution yet is now seeking to extend his presidency. This situation raises questions about his integrity and governance. It also reflects broader themes in political leadership regarding accountability and reform. Various media outlets may report on public reactions to Barrow's campaign, but the core focus remains on the broken promise aspect.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "The Gambia\u2019s Barrow seeks re-election on a broken promise",
+     "title_en": "The Gambia\u2019s Barrow seeks re-election on a broken promise.",
+     "url": "https://www.aljazeera.com/opinions/2026/12/4/the-gambias-barrow-seeks-re-election-on-a-broken-promise",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-04",
+   "title": "Indian Minister Faces Criticism for Islamophobic Slur in Parliament",
+   "sum": "India's Home Minister Amit Shah has sparked controversy by using an Islamophobic slur during a parliamentary speech. This remark has led to significant backlash and criticism.",
+   "more": "Different news outlets emphasize the implications of Shah's comment, highlighting the ongoing tensions surrounding religious sentiments in India. Some reports focus on the political ramifications of the incident, while others discuss the broader societal issues related to Islamophobia. The use of such language in a formal setting raises concerns about the increasing normalization of derogatory rhetoric in politics.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Indian minister, an aide to Modi, uses Islamophobic slur in Parliament",
+     "title_en": "Indian minister, an aide to Modi, uses Islamophobic slur in Parliament",
+     "url": "https://www.aljazeera.com/news/2026/12/4/indian-minister-an-aide-to-modi-uses-islamophobic-slur-in-parliament",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-04",
+   "title": "Bitpanda Offers Up to \u20ac1,000 Cashback for Transferring Cryptocurrencies",
+   "sum": "Bitpanda is providing a cashback incentive of 3% for transferring cryptocurrencies to its platform, capped at \u20ac1,000. This offer is valid until December 31 and is only available to new users who follow specific instructions.",
+   "more": "The offer, which targets new users, aims to attract those looking to move their cryptocurrencies before the year's end. While Journal du geek emphasizes the cashback percentage and capping details, Presse-citron focuses on the context of platform migration for users. Both articles highlight the uniqueness of rewarding transfers rather than purchases.",
+   "coverage": [
+    {
+     "outlet": "Journal du geek",
+     "title": "Bitpanda offre jusqu\u2019\u00e0 1\u00a0000 euros de cashback pour transf\u00e9rer ses cryptos, comment \u00e7a marche\u00a0?",
+     "title_en": "Bitpanda offers up to \u20ac1,000 cashback for transferring cryptocurrencies, how does it work?",
+     "url": "https://www.journaldugeek.com/2026/12/04/bitpanda-offre-jusqua-1-000-euros-de-cashback-pour-transferer-ses-cryptos-comment-ca-marche/",
+     "bias": null,
+     "src": "none"
+    },
+    {
+     "outlet": "Presse-citron",
+     "title": "Vos cryptos doivent d\u00e9m\u00e9nager\u00a0? Bitpanda paie jusqu\u2019\u00e0 1\u00a0000 euros de cashback pour les accueillir",
+     "title_en": "Do you need to move your cryptos? Bitpanda pays up to \u20ac1,000 cashback to welcome them.",
+     "url": "https://www.presse-citron.net/vos-cryptos-doivent-demenager-bitpanda-paie-jusqua-1-000-euros-de-cashback-pour-les-accueillir/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-04",
+   "title": "Arsenal Manager Confirms No Loan Plans for Teenager Dowman",
+   "sum": "Arsenal manager Mikel Arteta has stated that the club has no intentions of loaning out teenage midfielder Max Dowman in the upcoming January transfer window. This clarifies the future plans for the young player.",
+   "more": "Arteta's comments indicate a commitment to developing Dowman within the club rather than seeking experience elsewhere through a loan. This decision suggests confidence in Dowman's potential contributions to the team. Various news outlets are likely to report on player development strategies, but the central message remains consistent across coverage.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "'No plans' to loan out teenager Dowman - Arteta",
+     "title_en": "No plans to loan out teenager Dowman - Arteta",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-04",
+   "title": "An American's Disappointment with Eurostar Experience",
+   "sum": "An American traveler shared their less-than-glamorous experience on the Eurostar from Amsterdam to Paris. The reality of the train ride fell short of their expectations.",
+   "more": "The author anticipated an enchanting journey that would surpass the experience of Amtrak. However, their experience revealed several disappointments that detracted from the excitement they had envisioned. The article highlights the contrast between the expected luxury of Eurostar and the actual experience, shedding light on the gap between perception and reality.",
+   "coverage": [
+    {
+     "outlet": "Business Insider",
+     "title": "I'm an American who took the Eurostar for the first time. The reality was far less glamorous than I'd imagined.",
+     "title_en": "I'm an American who took the Eurostar for the first time.",
+     "url": "https://www.businessinsider.com/eurostar-journey-amsterdam-paris-american-disappointed-2026-12",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-04",
+   "title": "Weekly Highlights: Festive Displays and Seasonal Events",
+   "sum": "This week's photos feature various holiday-related scenes from around the world. Notable highlights include a home in Germany decorated with 650 Christmas trees and a postponed Thanksgiving Day Parade in New York City.",
+   "more": "The article showcases images that capture the spirit of the holiday season in different cultures. In Germany, the extravagant display of Christmas trees is a unique representation of local traditions. Meanwhile, the postponed parade in New York City reflects the challenges faced by large public events. Additionally, ice structures being built in China offer a glimpse into festive activities that vary widely across regions.",
+   "coverage": [
+    {
+     "outlet": "The Atlantic",
+     "title": "Photos of the Week: Meat Bags, Tom Turkey, Gingerbread Village",
+     "title_en": "Photos of the Week: Meat Bags, Tom Turkey, Gingerbread Village",
+     "url": "https://www.theatlantic.com/photography/2026/12/photos-of-the-week-meat-bags-tom-turkey-gingerbread-village/689659/?utm_source=feed",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-04",
+   "title": "Edmundo Gonz\u00e1lez Urrutia Returns to Venezuela After Exile",
+   "sum": "Former presidential candidate Edmundo Gonz\u00e1lez Urrutia has returned to Venezuela after two years in exile in Spain. His departure followed allegations of electoral fraud involving Nicol\u00e1s Maduro.",
+   "more": "Gonz\u00e1lez's return comes 11 months after Nicol\u00e1s Maduro was captured, a significant political event. While El Pa\u00eds focuses on Gonz\u00e1lez's previous claims of electoral fraud as a basis for his exile, Nacion.com emphasizes the timing of his return in relation to Maduro's capture. Both outlets highlight the implications of his return for Venezuela's political landscape.",
+   "coverage": [
+    {
+     "outlet": "EL PA\u00cdS",
+     "title": "Edmundo Gonz\u00e1lez Urrutia vuelve a Venezuela desde su exilio en Espa\u00f1a",
+     "title_en": "Edmundo Gonz\u00e1lez Urrutia returns to Venezuela from his exile in Spain. The former presidential candidate had been outside the country for two years after denouncing an electoral fraud that declared Nicol\u00e1s Maduro the winner.",
+     "url": "https://elpais.com/america/2026-12-04/edmundo-gonzalez-urrutia-vuelve-a-venezuela-desde-su-exilio-en-espana.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Nacion.com",
+     "title": "Edmundo Gonz\u00e1lez regresa a Venezuela tras dos a\u00f1os en el exilio y a 11 meses de la captura de Nicol\u00e1s Maduro",
+     "title_en": "Edmundo Gonz\u00e1lez returns to Venezuela after two years in exile and 11 months after Nicol\u00e1s Maduro's capture. The opposition candidate Edmundo Gonz\u00e1lez Urrutia returns to Caracas after two years of exile in Madrid. Learn more.",
+     "url": "https://www.nacion.com/el-mundo/edmundo-gonzalez-regresa-a-venezuela-tras-dos-anos/SEMSTRBYQJET3N4V375EKMC2ZU/story/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-04",
+   "title": "Edmundo Gonz\u00e1lez Returns to Venezuela After Two Years in Exile",
+   "sum": "Edmundo Gonz\u00e1lez has returned to Venezuela after two years of exile to support opposition leader Mar\u00eda Corina Machado in the call for elections. Machado believes that the elections may take place in July 2027.",
+   "more": "Gonz\u00e1lez was greeted by Machado at the airport, where he was seen holding a national flag. He did not make any statements upon his arrival after spending over two years outside the country due to contested elections. Different outlets emphasize his return in the context of upcoming elections and the political climate, with some highlighting the need for international support.",
+   "coverage": [
+    {
+     "outlet": "Elespanol.com",
+     "title": "Edmundo Gonz\u00e1lez regresa a Venezuela tras dos a\u00f1os exiliado para impulsar junto a Machado la convocatoria de elecciones",
+     "title_en": "Edmundo Gonz\u00e1lez returns to Venezuela after two years in exile to promote the call for elections with Machado.",
+     "url": "https://www.elespanol.com/mundo/america/20261204/edmundo-gonzalez-regresa-venezuela-anos-exiliado-impulsar-junto-machado-convocatoria-elecciones/1003744482939_0.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Diario EL PAIS Uruguay",
+     "title": "Edmundo Gonz\u00e1lez volvi\u00f3 a Venezuela tras dos a\u00f1os de exilio y lo recibi\u00f3 en el aeropuerto Mar\u00eda Corina Machado",
+     "title_en": "Edmundo Gonz\u00e1lez returned to Venezuela after two years in exile and was welcomed at the airport by Mar\u00eda Corina Machado.",
+     "url": "https://www.elpais.com.uy/mundo/edmundo-gonzalez-volvio-a-venezuela-tras-dos-anos-de-exilio-y-lo-recibio-en-el-aeropuerto-maria-corina-machado",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-04",
+   "title": "Uncrustables Receives Unexpected Recognition from Nvidia CEO",
+   "sum": "The Smucker\u2019s Uncrustables pocket sandwich was mentioned during Nvidia CEO Jensen Huang's congressional testimony. This acknowledgment highlights the increasingly prominent role of snack foods in discussions about technology and business.",
+   "more": "The reference to Uncrustables during the testimony may seem unusual, but it reflects broader trends where popular food items intersect with major technology discussions. While Wired emphasizes the unexpected nature of the shoutout, there may be differing perspectives on its significance in the context of the tech industry. Some outlets might focus on the symbolism of food in technological narratives, while others could critique the relevance of such mentions in serious discussions.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "Uncrustables Is the Nvidia of Snacks",
+     "title_en": "Uncrustables Is the Nvidia of Snacks",
+     "url": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-04",
+   "title": "Judge Approves Renovation Closure for Kennedy Center",
+   "sum": "A federal judge has granted permission for the John F. Kennedy Center for the Performing Arts to close its main building for two years for renovations. This $250 million overhaul was ordered by President Trump.",
+   "more": "The decision to allow the closure partially overturns a previous ruling that had restricted the center's ability to proceed with its renovation plans. Different outlets may emphasize the political implications of the renovation, particularly in relation to President Trump's involvement. Some may frame it as a necessary investment in the arts, while others might view it in light of federal funding controversies.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Judge clears way for Kennedy Center to close main building for renovations",
+     "title_en": "Judge clears way for Kennedy Center to close main building for renovations",
+     "url": "https://www.yahoo.com/news/us/article/judge-allows-kennedy-center-to-close-for-renovations-after-trump-previously-said-it-could-be-ripped-down-172141988.html",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-04",
+   "title": "Rick Scott Signals Possibility of 2028 Presidential Run",
+   "sum": "Senator Rick Scott hints at his interest in the 2028 presidential race after previously considering a 2024 campaign. He is seen as a potential candidate for the Republican nomination.",
+   "more": "The article suggests that Scott, a former governor of Florida, may be positioning himself for a future run, indicating ongoing political ambitions. While he did not pursue the presidency in 2024, his recent statements indicate an eagerness to compete for the nomination in 2028. There may be differing opinions among political analysts on the strength of his candidacy, depending on Trump's status and influence within the Republican party at that time.",
+   "coverage": [
+    {
+     "outlet": "New York Post",
+     "title": "Republican Sen. Rick Scott predicts when 2028 presidential race will kick off \u2014 as he mulls White House bid",
+     "title_en": "Republican Sen. Rick Scott predicts when 2028 presidential race will kick off \u2014 as he mulls White House bid",
+     "url": "https://nypost.com/2026/12/04/us-news/republican-sen-rick-scott-predicts-when-2028-presidential-race-will-kick-off/",
+     "bias": "Lean Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-04",
+   "title": "Senator Durbin Criticizes Trump's 300th Federal Judge Appointment",
+   "sum": "Senator Dick Durbin has voiced concerns over President Trump's appointment of his 300th federal judge, who has questioned the legal foundation of marriage equality. This appointment is seen as part of a broader trend affecting LGBTQ+ rights.",
+   "more": "The confirmation of this judge has raised alarms among LGBTQ+ advocates and some lawmakers, particularly regarding the implications for marriage equality and other rights. Durbin's criticism emphasizes the judge's record in the Justice Department, which he argues undermines essential legal protections. Various news outlets may focus on different aspects of Durbin's remarks, with some highlighting the potential impact on LGBTQ+ rights, while others may concentrate on the significance of the number 300 in the context of judicial appointments.",
+   "coverage": [
+    {
+     "outlet": "Advocate.com",
+     "title": "Senator Dick Durbin calls out Trump\u2019s 300th federal judge over his record attacking LGBTQ+ rights",
+     "title_en": "Senator Durbin Calls Out Trump's 300th Federal Judge Over His Record Attacking LGBTQ+ Rights",
+     "url": "https://www.advocate.com/politics/national/jesus-osete-trump-federal-judge",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  }
+ ]
+}

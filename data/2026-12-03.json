@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "updated": "Dec 04, 19:32 UTC",
+ "updated": "Dec 05, 19:01 UTC",
  "stories": [
   {
    "cat": "tech",
@@ -395,6 +395,92 @@
      "title_en": "Trump Promised Iowa a New Steel Plant. Voters Still Punished Republicans for His Tariffs.",
      "url": "https://reason.com/2026/12/03/economic-populism-very-unpopular/",
      "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-03",
+   "title": "Human Rights Complaint Filed Against OpenAI's Climate Impact",
+   "sum": "A human rights complaint has been filed with the United Nations concerning OpenAI's environmental emissions. The complaint suggests that OpenAI could contribute emissions comparable to a medium-size country by 2030.",
+   "more": "The complaint claims that OpenAI is not adequately addressing the 'human rights harms' associated with the emissions produced by its energy-intensive AI data centers. The allegations emphasize potential violations related to climate change. Different sources frame the issue by highlighting OpenAI's responsibility for its environmental impact and the urgency of addressing these human rights concerns.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "New Human Rights Complaint Targets OpenAI\u2019s Emissions",
+     "title_en": "New Human Rights Complaint Targets OpenAI\u2019s Emissions",
+     "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "The Verge",
+     "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+     "title_en": "OpenAI slapped with a human rights complaint over its climate pollution",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-03",
+   "title": "Nvidia Lawyer Provides More Answers Than CEO in Congressional Hearing",
+   "sum": "Nvidia's general counsel Tim Teter was praised for offering more candid responses than CEO Jensen Huang during a Congressional interview. However, his responses raised further questions about Nvidia's influence on U.S. policies.",
+   "more": "During the hearing, lawmakers expressed satisfaction with Teter's willingness to address questions that had previously stumped Huang. Despite this, their concerns about Nvidia's role and influence remain unresolved. The framing in the articles suggests a clear differentiation between Teter's transparency and Huang's frustrating performance. This contrast highlights ongoing scrutiny of Nvidia's practices and their implications for regulation.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "Nvidia\u2019s head lawyer just made Jensen Huang look even worse",
+     "title_en": "Nvidia\u2019s head lawyer just made Jensen Huang look even worse",
+     "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Lawmakers say Nvidia lawyer answered questions CEO Jensen Huang did not",
+     "title_en": "Lawmakers say Nvidia lawyer answered questions CEO Jensen Huang did not",
+     "url": "https://www.yahoo.com/news/politics/articles/lawmakers-set-grill-nvidia-general-110321159.html",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-03",
+   "title": "IRS to Offer Tax Credit for Couples Filing Taxes from January 2027",
+   "sum": "The IRS may provide a tax credit of up to $3,400 for couples starting their tax declarations on January 1, 2027. This federal credit allows a deduction of up to $1,700 per taxpayer for contributions to school scholarships in the U.S.",
+   "more": "The potential tax credit could significantly benefit couples filing jointly, providing them with a greater financial incentive to support educational initiatives. Scenarios involving individual contributions may vary, as the total credit will depend on the amounts contributed for scholarships. While the article focuses on the advantages for couples, details about implementation and eligibility criteria are not elaborated upon.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "El IRS podr\u00eda otorgar un cr\u00e9dito fiscal de hasta US$3400 a parejas que declaren sus taxes a partir del 1\u00b0 de enero del 2027",
+     "title_en": "IRS Could Grant a Tax Credit of Up to $3,400 to Couples Filing Taxes from January 1, 2027",
+     "url": "https://www.lanacion.com.ar/estados-unidos/washington/el-irs-podria-otorgar-un-credito-fiscal-de-hasta-us3400-a-parejas-que-declaren-sus-taxes-a-partir-nid03122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-03",
+   "title": "Water as a Critical Resource in the Rise of AI",
+   "sum": "Veolia CEO Estelle Brachlianoff has highlighted the increasing importance of water resources in the context of growing AI infrastructure. This trend is intensifying global competition for access to water.",
+   "more": "Brachlianoff's comments underscore the emerging view that water, much like oil in previous industrial revolutions, will play a crucial role in determining the success of AI initiatives. Different outlets may emphasize various aspects of this warning, such as the environmental implications or the economic stakes involved. Overall, there is a notable concern regarding sustainability and resource management as AI technologies proliferate.",
+   "coverage": [
+    {
+     "outlet": "Rt-english.com",
+     "title": "Water is the new oil in the AI race \u2013 utilities chief",
+     "title_en": "Water is the new oil in the AI race \u2013 utilities chief",
+     "url": "https://rt-english.com/news/649616-ai-data-centers-water-consumption/",
+     "bias": "Lean Left",
      "src": "ai"
     }
    ]
