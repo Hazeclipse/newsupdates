@@ -1,0 +1,403 @@
+{
+ "date": "2026-12-05",
+ "updated": "Dec 06, 18:59 UTC",
+ "stories": [
+  {
+   "cat": "tech",
+   "date": "2026-12-05",
+   "title": "Interview with Odyssey CEO on Training Robots",
+   "sum": "An engaging episode of Decoder features a discussion with Oliver Cameron, CEO of Odyssey, focusing on the training of robots using world models. The conversation took place during the AWS re:Invent conference.",
+   "more": "The episode highlights how Odyssey employs AI technology to enhance the capabilities of robots and mechanical devices in real-world applications. Oliver Cameron discusses the significance of world models in training robots, shedding light on the innovative approaches his company is taking. This framing emphasizes advancements in AI while showcasing practical implementations at the conference.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+     "title_en": "How to train your robot, with Odyssey CEO Oliver Cameron",
+     "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-05",
+   "title": "Luigi Mangione Seeks Reduced Sentence for CEO Killing",
+   "sum": "Luigi Mangione has requested a prison sentence of no more than 25 years for the killing of UnitedHealthcare CEO Brian Thompson. His defense includes statements from his family.",
+   "more": "Mangione admitted to stalking and fatally shooting Thompson in 2024, and his request to the judge reflects a plea for leniency. The defense's arguments are bolstered by emotional comments from family members, marking the first time their perspectives have been included in the legal filings. Different media outlets may emphasize the emotional aspect of the family's statements or the implications of the long prison sentence for Mangione.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Luigi Mangione asks for no more than 25 years in prison for CEO killing",
+     "title_en": "Luigi Mangione asks for no more than 25 years in prison for CEO killing",
+     "url": "https://www.yahoo.com/news/us/articles/luigi-mangione-suggests-25-sentence-103319774.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Abcnews.com",
+     "title": "Luigi Mangione's defense argues for sentence no more than 25 years",
+     "title_en": "Luigi Mangione's defense argues for sentence no more than 25 years",
+     "url": "https://abcnews.com/US/luigi-mangiones-defense-argues-sentence-25-years/story?id=138688760",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-05",
+   "title": "Man in Critical Condition After Being Shot by ICE Officer in Texas",
+   "sum": "A man was shot in the torso by an ICE officer during a pursuit in San Antonio and is currently in critical condition. The shooting is part of a broader pattern of incidents involving ICE agents.",
+   "more": "According to reports, San Antonio Police Chief Jesse Salame confirmed the man's condition and the details of the incident. Al Jazeera noted that this shooting is the latest in a series of shootings involving ICE agents related to the enforcement of immigration policies. This framing highlights the connection to Trump's mass deportation efforts, suggesting a context of intensified law enforcement actions across the country.",
+   "coverage": [
+    {
+     "outlet": "Abcnews.com",
+     "title": "Man in critical condition after being shot by ICE officer during pursuit, police say",
+     "title_en": "Man in critical condition after being shot by ICE officer during pursuit, police say",
+     "url": "https://abcnews.com/US/san-antonio-ice-shooting-man-critical-condition-after/story?id=138679554",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Man in hospital after being shot by ICE officer in Texas",
+     "title_en": "Man in hospital after being shot by ICE officer in Texas",
+     "url": "https://www.aljazeera.com/news/2026/12/5/man-in-hospital-after-being-shot-by-ice-officer-in-texas",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-05",
+   "title": "Trump appoints Mike Waltz as White House press secretary",
+   "sum": "President Donald Trump announced that U.S. Ambassador to the United Nations Mike Waltz will be the next White House press secretary. Waltz's previous mistake in adding a journalist to a private chat was noted in the coverage.",
+   "more": "NBC News emphasized Waltz's previous error involving a journalist, highlighting potential concerns around communication. Fox News focused more on the announcement itself, framing it as a significant appointment. Both outlets agree on the appointment but differ in the emphasis placed on Waltz's past mistake.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Trump says U.N. ambassador Michael Waltz to be press secretary",
+     "title_en": "Trump says U.N. ambassador Michael Waltz to be press secretary",
+     "url": "https://www.nbcnews.com/politics/politics-news/un-ambassador-michael-waltz-press-secretary-rcna612944",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Fox News",
+     "title": "Trump Names New Press Secretary",
+     "title_en": "Trump Names New Press Secretary",
+     "url": "https://radio.foxnews.com/2026/12/05/trump-names-new-press-secretary/",
+     "bias": "Lean Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-05",
+   "title": "Trump Takes Action Following John Wayne Airport Name Change",
+   "sum": "President Trump signed an executive order to rename San Bernardino National Forest after John Wayne after the airport's name was changed. He stated that the FAA would continue to recognize the airport as John Wayne Airport.",
+   "more": "This action comes in response to the removal of John Wayne's name from the airport, reflecting Trump's stance on preserving the actor's legacy. The president's decision to rename a national forest underscores his commitment to honoring historical figures he believes have been unfairly criticized. The framing in different outlets may vary, with some emphasizing the controversy surrounding John Wayne's legacy and others focusing on Trump's executive actions and their implications.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Trump fires back with executive actions after John Wayne\u2019s name removed from airport",
+     "title_en": "Trump fires back with executive actions after John Wayne\u2019s name removed from airport.",
+     "url": "https://www.nbcnews.com/politics/trump-administration/president-san-bernardino-national-forest-john-wayne-airport-santiago-p-rcna612928",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-05",
+   "title": "Drone Blast Hits Christmas Tree Gathering in Zaporizhzhia, Ukraine",
+   "sum": "Dramatic video footage from Zaporizhzhia shows a drone explosion impacting a crowd assembled around a large Christmas tree. The incident occurred on Saturday in the southeastern Ukrainian city.",
+   "more": "The video evidence highlights the ongoing dangers faced by civilians in conflict zones. While NBC News focused on the dramatic nature of the footage, it also underscores the broader implications of such violence around holiday gatherings. Coverage may vary in tone, with some outlets emphasizing the need for safety and others highlighting the risks of drone warfare in urban settings.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Video captures drone blast hitting Christmas tree gathering in Ukraine\u2019s Zaporizhzhia",
+     "title_en": "Video captures drone blast hitting Christmas tree gathering in Ukraine\u2019s Zaporizhzhia",
+     "url": "https://www.nbcnews.com/world/ukraine/video-captures-drone-blast-hitting-christmas-tree-gathering-ukraines-z-rcna612966",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-05",
+   "title": "Potential Conflict in Lebanon Between Hezbollah and Government",
+   "sum": "Protests are ongoing in Lebanon as the government seeks to disarm Hezbollah, an Iran-backed group. This situation raises the possibility of a clash between the two parties.",
+   "more": "The protests suggest significant public discontent, which may complicate the government's efforts to address the issue of Hezbollah's arms. The government's stance could escalate tensions not only internally but also in its relations with Iran. Al Jazeera emphasizes the precarious nature of the situation, pointing to potential implications for regional stability and security.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "What\u2019s next for Lebanon; could Hezbollah clash with the government?",
+     "title_en": "What\u2019s next for Lebanon; could Hezbollah clash with the government?",
+     "url": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-05",
+   "title": "First Military Firing Squad Execution in Decades Set for Fort Hood Attacker",
+   "sum": "The upcoming execution of the Fort Hood attacker by firing squad marks the first such military execution since 1945. This event has left many witnesses expressing an inability to prepare for the experience.",
+   "more": "Witnesses of past firing squad executions have shared their thoughts on the emotional and psychological challenges associated with witnessing such events. While some outlets focus on the historical significance of the execution, others emphasize the human element and the profound impact on those who must witness it. This difference in framing highlights the complex nature of capital punishment and the varied perspectives surrounding it.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+     "title_en": "There's no way to prepare: The Americans who have witnessed firing squad executions",
+     "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-05",
+   "title": "Turkish Girl, 11, Dies While Crossing the Channel",
+   "sum": "An 11-year-old girl from Turkey has died while attempting to cross the Channel. She was reportedly traveling with her mother and sibling.",
+   "more": "The tragic incident highlights the dangers faced by migrants attempting to cross dangerous waters in search of safety. News outlets emphasize the girl's young age, evoking sympathy and drawing attention to the broader migration crisis. There may be differing focuses on the circumstances of the crossing and the motivations behind the family's journey in various reports.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Girl who died crossing Channel was 11 and Turkish",
+     "title_en": "Girl who died crossing Channel was 11 and Turkish",
+     "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-05",
+   "title": "Opposition Leader Maria Corina Machado's Caravan Attacked by Chavista Groups",
+   "sum": "The vehicle caravan accompanying Venezuelan opposition leader Maria Corina Machado was attacked by Chavista groups during a pilgrimage event. The incident occurred as she was heading to the 'Pilgrimage of Hope' in Guanare, central Venezuela.",
+   "more": "Different news outlets reported on the aggression faced by Machado's caravan, highlighting that group members wore red shirts and carried anti-Machado signs. Notably, despite the aggression, no injuries were reported. Some vehicles sustained damage, underscoring the tense atmosphere surrounding the event, particularly during a pre-election campaign period. Additionally, it was mentioned that Machado's ally, Edmundo Gonz\u00e1lez, had recently returned to Venezuela after two years in exile to support her in calling for elections.",
+   "coverage": [
+    {
+     "outlet": "El Mundo",
+     "title": "La caravana de Mar\u00eda Corina Machado, atacada por grupos chavistas cuando se dirig\u00eda a la peregrinaci\u00f3n convocada por la Iglesia",
+     "title_en": "Maria Corina Machado's caravan attacked by chavista groups on the way to the pilgrimage called by the Church.",
+     "url": "https://www.elmundo.es/internacional/2026/12/05/6b14215efc6c83a9158b4573.html",
+     "bias": "Lean Right",
+     "src": "ai"
+    },
+    {
+     "outlet": "Expansion.com",
+     "title": "La caravana de Machado es agredida por grupos chavistas en la v\u00eda a la peregrinaci\u00f3n",
+     "title_en": "Machado's caravan is assaulted by chavista groups on the way to the pilgrimage.",
+     "url": "https://www.expansion.com/latinoamerica/2026/12/05/caravana-machado-agredida-grupos-chavistas-via-peregrinacion.html",
+     "bias": null,
+     "src": "none"
+    },
+    {
+     "outlet": "Elespanol.com",
+     "title": "La caravana de Mar\u00eda Corina Machado es agredida por grupos de chavistas durante una peregrinaci\u00f3n cat\u00f3lica",
+     "title_en": "Maria Corina Machado's caravan is attacked by chavistas during a Catholic pilgrimage.",
+     "url": "https://www.elespanol.com/mundo/america/20261205/caravana-maria-corina-machado-agredida-grupos-chavistas-peregrinacion-catolica/1003744485437_0.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Elconfidencial.com",
+     "title": "La caravana de Mar\u00eda Corina Machado es agredida por grupos chavistas cuando iba camino a una peregrinaci\u00f3n",
+     "title_en": "Maria Corina Machado's caravan is assaulted by chavista groups while heading to a pilgrimage.",
+     "url": "https://www.elconfidencial.com/mundo/2026-12-05/la-caravana-de-maria-corina-machado-es-agredida-por-grupos-chavistas_4479478/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-05",
+   "title": "Manchester United Fans Block Team's Departure in Protest",
+   "sum": "On December 5, Manchester United fans blocked the team's bus from leaving their training center in Carrington to protest against the club's owners. This demonstration included attempts to disrupt an upcoming match.",
+   "more": "The protest involved around 80 fans who aimed to prevent the team's travel to their match against Coventry City. Negotiations took place between the fans and coach Mauricio Pochettino to lift the blockade. Several outlets highlight the intensity of fan involvement and their demands for change in club ownership, showing a strong sentiment of frustration among supporters. The coverage varies slightly on the details of the negotiations and the immediate implications for the match scheduled later that day.",
+   "coverage": [
+    {
+     "outlet": "Actualidad-rt.com",
+     "title": "La paciencia se agota: hinchas del Manchester United impiden la salida de su equipo (VIDEOS)",
+     "title_en": "Patience Runs Thin: Manchester United Fans Block Team's Bus (VIDEOS)",
+     "url": "https://actualidad-rt.com/actualidad/641329-paciencia-agota-hinchas-manchester-united-impiden-salida",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Sopitas.com",
+     "title": "As\u00ed fue la negociaci\u00f3n de Pohcettino con fans del Manchester United para levantar el bloqueo",
+     "title_en": "This is How Pochettino Negotiated with Manchester United Fans to Lift the Blockade",
+     "url": "https://www.sopitas.com/deportes/pochettino-negociacion-aficionados-manchester-united-bloqueo/",
+     "bias": "Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Montevideo.com.uy",
+     "title": "Hinchas de Manchester United bloquearon salida del equipo al estadio a modo de protesta",
+     "title_en": "Manchester United Fans Block Team's Departure to the Stadium as a Form of Protest",
+     "url": "https://www.montevideo.com.uy/Deportes/Hinchas-de-Manchester-United-bloquearon-salida-del-equipo-al-estadio-a-modo-de-protesta-uc984590",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Elperiodico.com",
+     "title": "Aficionados del Manchester United impiden la salida del autocar del Manchester United hacia Old Trafford",
+     "title_en": "Manchester United Supporters Prevent Team Bus from Departing to Old Trafford",
+     "url": "https://www.elperiodico.com/es/deportes/20261205/aficionados-manchester-united-impiden-salida-137217123",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-05",
+   "title": "Manchester United Protesters Attempt to Block Team Bus Ahead of Coventry Game",
+   "sum": "Manchester United fans have intensified their protests against the club's ownership by attempting to block the team bus. This action comes as the team struggles in the Premier League, currently sitting near the bottom of the table.",
+   "more": "Protesters gathered outside the Carrington training ground, reflecting ongoing dissatisfaction with the management and ownership of Manchester United. Around 80 fans were reported to have participated in the protest, which aimed to disrupt the team's departure for the upcoming match against Coventry. The Sky Sports report highlights the fans' effort to have the game called off due to their grievances, while Al Jazeera focuses on the direct action taken by the protesters. Each outlet captures the growing unrest surrounding the club as they continue to underperform this season.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Masked Manchester United protesters stop team bus, doubt over Coventry game",
+     "title_en": "Masked Manchester United protesters stop team bus, doubt over Coventry game",
+     "url": "https://www.aljazeera.com/sports/2026/12/5/manchester-united-protestors-stop-team-bus-doubts-over-coventry-epl-game",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Sky Sports",
+     "title": "Protesters block Man Utd team bus departing for Coventry game",
+     "title_en": "Protesters block Man Utd team bus departing for Coventry game",
+     "url": "https://www.skysports.com/football/news/13620240/man-utd-protesters-stop-team-bus-leaving-carrington-in-effort-to-see-coventry-game-called-off",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "CNA",
+     "title": "Manchester United supporters protest at Carrington ahead of Coventry game",
+     "title_en": "Manchester United supporters protest at Carrington ahead of Coventry game",
+     "url": "https://www.channelnewsasia.com/sport/manchester-united-supporters-protest-carrington-ahead-coventry-game-6606831",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-05",
+   "title": "Manchester United Fans Protest, Delaying Game Against Coventry City",
+   "sum": "Manchester United supporters have protested against the club's management, leading to a delay in their match against Coventry City. This protest highlights the ongoing crisis facing one of the wealthiest clubs in the world.",
+   "more": "The situation has escalated as fans blocked the team's bus at Carrington, expressing their frustrations amid an eleven-match winless streak in the Premier League. Coverage emphasizes the institutional and social crisis gripping the club, reflecting heightened tensions between the management and supporters. While some outlets focus on the chaotic atmosphere, others underline the failure in management that has led to discontent among fans.",
+   "coverage": [
+    {
+     "outlet": "Sopitas.com",
+     "title": "Aficionados del Manchester United protestan y retrasan el partido frente al Coventry City",
+     "title_en": "Manchester United fans protest and delay match against Coventry City.",
+     "url": "https://www.sopitas.com/deportes/manchester-united-boicot-aficionados-protestas-carrington/",
+     "bias": "Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Libertaddigital.com",
+     "title": "Caos en M\u00e1nchester: la afici\u00f3n del United bloquea al equipo en Carrington y obliga a retrasar el partido ante Coventry",
+     "title_en": "Chaos in Manchester: United fans block team at Carrington, forcing delay against Coventry.",
+     "url": "https://www.libertaddigital.com/deportes/futbol/2026-12-05/caos-en-manchester-la-aficion-del-united-bloquea-al-equipo-en-carrington-y-obliga-a-retrasar-el-partido-ante-coventry-7502490/",
+     "bias": "Right",
+     "src": "ai"
+    },
+    {
+     "outlet": "Lavozdegalicia.es",
+     "title": "Aficionados del United bloquean el autob\u00fas del equipo y obligan a retrasar su partido ante el Coventry",
+     "title_en": "United fans block team bus and force delay of match against Coventry.",
+     "url": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/05/aficionados-united-bloquean-autobus-equipo-obligan-retrasar-partido-ante-coventry/00031796490051979837637.htm",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-05",
+   "title": "Manchester United Fans Protest by Blockading Team Bus",
+   "sum": "A group of Manchester United fans staged a protest at the club's Carrington training ground, blocking the team's bus from departing for a scheduled match. This action reflects ongoing fan discontent regarding the club's ownership.",
+   "more": "Approximately 80 protesters were involved in the blockade, which led to the delay of the Premier League match between Manchester United and Coventry City. The club cited 'unforeseen circumstances' for the delay. Reports emphasize the anger fans feel towards the club's ownership, underscoring a broader sentiment that has been building among supporters. While BBC News focused on the attempt to prevent the team from leaving, CNA highlighted the impact of the blockade on the match schedule.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Man Utd fans group tries to block team from leaving training ground",
+     "title_en": "Man Utd fans group tries to block team from leaving training ground.",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "CNA",
+     "title": "Manchester United supporters stop team bus leaving training ground",
+     "title_en": "Manchester United supporters stop team bus leaving training ground.",
+     "url": "https://www.channelnewsasia.com/sport/manchester-united-supporters-stop-team-bus-leaving-training-ground-6606831",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-05",
+   "title": "Europe's Challenge with the Rise of the Far Right",
+   "sum": "The article discusses the challenges Europe faces in dealing with the increasing influence of far-right political movements. It highlights how the recent elections in Spain reveal the risks associated with mainstream parties accommodating these extremist views.",
+   "more": "The piece emphasizes that the rise of the far right is not isolated to Spain but is a broader trend seen across Europe. It warns that when mainstream parties adopt far-right positions, it not only legitimizes these views but can also alienate moderate voters. Additionally, the analysis suggests that the failure to address underlying social issues may lead to a continued uptick in support for extremist parties. Different perspectives may emerge from various media outlets, focusing on the implications for democracy and social cohesion within European nations.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Why Europe is struggling to contain the rise of the far right",
+     "title_en": "Why Europe is struggling to contain the rise of the far right",
+     "url": "https://www.aljazeera.com/opinions/2026/12/5/why-europe-is-struggling-to-contain-the-rise-of-the-far-right",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-05",
+   "title": "The GOP Contest to Succeed Trump Begins Chaotically",
+   "sum": "The Republican contest to succeed Trump is starting off on a disorganized note. Candidates like Vance are attempting to distance themselves from Trump while others seek opportunities to emerge.",
+   "more": "Ed Kilgore highlights the struggles within the GOP as various candidates navigate their political ambitions in the shadow of Trump. Vance and Rubio find themselves entangled in Trump's influence, complicating their paths forward. Meanwhile, other contenders are actively searching for chances to gain traction in the race, indicating a competitive and tumultuous environment within the party.",
+   "coverage": [
+    {
+     "outlet": "New York Magazine",
+     "title": "The GOP Fight to Succeed Trump Is Off to a Messy Start",
+     "title_en": "The GOP Fight to Succeed Trump Is Off to a Messy Start",
+     "url": "https://nymag.com/intelligencer/article/the-gop-fight-to-succeed-trump-is-off-to-a-messy-start.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  }
+ ]
+}

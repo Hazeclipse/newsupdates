@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "updated": "Dec 05, 19:01 UTC",
+ "updated": "Dec 06, 18:59 UTC",
  "stories": [
   {
    "cat": "tech",
@@ -526,6 +526,253 @@
      "title_en": "Senator Durbin Calls Out Trump's 300th Federal Judge Over His Record Attacking LGBTQ+ Rights",
      "url": "https://www.advocate.com/politics/national/jesus-osete-trump-federal-judge",
      "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-04",
+   "title": "TSMC Starts Construction on Fifth Chipmaking Facility in Arizona",
+   "sum": "Taiwan Semiconductor Manufacturing Company (TSMC) has begun construction on its fifth chipmaking facility in Arizona. The company announced a significant additional investment of $100 billion during the groundbreaking ceremony.",
+   "more": "The event attracted high-profile attendees including President Donald Trump and several technology leaders, indicating the importance of the semiconductor industry in the current economic landscape. While The Verge emphasizes the groundbreaking aspect, Slashdot.org highlights the substantial financial commitment TSMC is making to the project. Both sources agree on the project's scale but differ in their focus on the celebration of the event versus the financial implications.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+     "title_en": "TSMC breaks ground on fifth Arizona chipmaking plant",
+     "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Slashdot.org",
+     "title": "TSMC Adds $100 Billion To Arizona Chipmaking Buildout",
+     "title_en": "TSMC Adds $100 Billion To Arizona Chipmaking Buildout",
+     "url": "https://news.slashdot.org/story/26/12/05/008207/tsmc-adds-100-billion-to-arizona-chipmaking-buildout",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-04",
+   "title": "Jensen Huang's Congressional Testimony Draws Criticism",
+   "sum": "Nvidia CEO Jensen Huang's testimony in congressional hearings this week was perceived as lacking remorse and displaying a confrontational demeanor. Critics argue that it may be time for him to step down.",
+   "more": "The tone of Huang's appearance was described as defensive and reminiscent of naivety, raising concerns among lawmakers regarding his leadership. Various outlets criticized his failure to take accountability for the company's actions, suggesting that such behavior could be detrimental to Nvidia's reputation. The calls for his resignation represent a growing frustration among stakeholders who expect corporate leaders to demonstrate responsibility and transparency.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "Jensen Huang\u2019s Testimony Was an Embarrassment",
+     "title_en": "Jensen Huang\u2019s Testimony Was an Embarrassment",
+     "url": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-04",
+   "title": "DoorDash Reports Data Breach Following Cyberattack",
+   "sum": "DoorDash has reported a data breach that compromised user addresses and contact information due to a cyberattack conducted with automated AI tools. The incident occurred in November and was disclosed in a notice from the company.",
+   "more": "The data breach highlights the increasing sophistication of cyberattacks utilizing advanced automated tools. DoorDash's acknowledgment of the incident raises concerns about user data security in the food delivery industry. Different outlets may emphasize either the technological aspect of the AI tools used or the implications for user privacy and security.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "DoorDash systems were hacked using \u2018automated AI tools\u2019",
+     "title_en": "DoorDash systems were hacked using \u2018automated AI tools\u2019",
+     "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-04",
+   "title": "Republicans Distance Themselves from Trump Regarding Jensen Huang",
+   "sum": "Republicans are trying to create some separation from Trump in the context of Jensen Huang. This comes amid ongoing political developments.",
+   "more": "The focus on Jensen Huang presents a unique scenario for Republicans as they navigate their relationship with Trump. Some see this as an opportunity to distance themselves, reflecting a shift in strategy. Others believe this approach could backfire, as Trump's influence remains strong within the party.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Republicans seek rare distance from Trump on Jensen Huang: From the Politics Desk",
+     "title_en": "Republicans seek rare distance from Trump on Jensen Huang",
+     "url": "https://www.nbcnews.com/politics/politics-news/republicans-seek-rare-distance-trump-jensen-huang-politics-desk-rcna612894",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-04",
+   "title": "La Libertad Avanza to Compete Alone in Neuqu\u00e9n Elections",
+   "sum": "The La Libertad Avanza party will participate in the Neuqu\u00e9n elections without forming alliances. There is ongoing speculation regarding a potential agreement with the provincial government.",
+   "more": "The party, led by Milei, remains tight-lipped about its candidates ahead of the February 14 elections. Governor Figueroa is considering running for re-election, while the Justicialist Party (PJ) has decided not to field candidates this time. Various outlets focus on the uncertainty surrounding La Libertad Avanza's strategy, with some emphasizing the implicit power dynamics at play between Milei's party and the provincial government.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "La Libertad Avanza competir\u00e1 sin alianzas en Neuqu\u00e9n, pero a\u00fan no anuncia sus candidatos",
+     "title_en": "La Libertad Avanza to Compete Alone in Neuqu\u00e9n, Yet to Announce Candidates",
+     "url": "https://www.lanacion.com.ar/politica/la-libertad-avanza-competira-sin-alianzas-en-neuquen-pero-aun-no-anuncia-sus-candidatos-nid04122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-04",
+   "title": "Credit in Pesos Bounces Back but Remains Stagnant in Dollars",
+   "sum": "Credit in pesos has seen a rebound, yet it continues to be stagnant when measured in dollars. The increase in local currency has been driven by advances on current accounts established with companies.",
+   "more": "Consumer financing remains lackluster, indicating ongoing challenges in the market. The focus on local currency advances suggests a temporary relief rather than a sustainable growth in credit overall. The situation highlights the ongoing disparity between peso and dollar financing, with the former gaining traction while the latter remains weak.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "El cr\u00e9dito en pesos rebot\u00f3, pero sigue estancado en d\u00f3lares",
+     "title_en": "Credit in pesos rebounds but stagnates in dollars.",
+     "url": "https://www.lanacion.com.ar/economia/el-credito-en-pesos-reboto-pero-sigue-estancado-en-dolares-nid04122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-04",
+   "title": "UK Confirms More Hydrocarbon Exploitation in Falklands After Maritime Court Ruling",
+   "sum": "Following a ruling by the Maritime Tribunal, the UK has confirmed further hydrocarbon exploration in the Falkland Islands. A consortium of oil companies with Israeli, British, and Canadian investments announced advancements in hydrocarbon exploration in the northern and southern basins of the islands.",
+   "more": "These new operations will add to the ongoing activities in the Sea Lion area. The announcement comes amidst ongoing tensions regarding sovereignty over the islands, claimed by Argentina. Different outlets may emphasize varying aspects of legal implications or geopolitical tensions surrounding the exploration activities.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Tras el fallo del Tribunal del Mar, el Reino Unido confirma m\u00e1s explotaciones de hidrocarburos en Malvinas",
+     "title_en": "After the ruling of the Maritime Tribunal, the United Kingdom confirms more hydrocarbon explorations in the Falklands.",
+     "url": "https://www.lanacion.com.ar/politica/tras-el-fallo-del-tribunal-del-mar-el-reino-unido-confirma-mas-explotaciones-de-hidrocarburos-en-nid04122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-04",
+   "title": "Bitcoin Figures Aim to Enhance Security Against Quantum Computing Threats",
+   "sum": "Bitcoin advocates are working to bolster the security of cryptocurrency in light of potential risks posed by quantum computing. They intend to develop proposals for secure transactions before the end of 2027.",
+   "more": "The focus on quantum computing highlights the growing concerns within the cryptocurrency community regarding future security vulnerabilities. Different stakeholders may approach these solutions from varied technical perspectives, reflecting the diversity of the industry. While there is a sense of urgency to enhance security measures, the exact nature of the proposed solutions remains to be detailed in upcoming discussions.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Referentes de bitcoin buscan reforzar su seguridad ante la amenaza de la computaci\u00f3n cu\u00e1ntica",
+     "title_en": "Bitcoin Figures Aim to Enhance Security Against Quantum Computing Threats",
+     "url": "https://www.lanacion.com.ar/economia/IA/referentes-de-bitcoin-buscan-reforzar-su-seguridad-ante-la-amenaza-de-la-computacion-cuantica-nid04122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-04",
+   "title": "Trump's Support for Nvidia's CEO Faces Political Risks",
+   "sum": "President Trump's endorsement of Jensen Huang, CEO of Nvidia, presents significant political challenges. This support may contradict the views of many within his own party.",
+   "more": "Anthony Zurcher notes that this backing for Huang could have lasting implications for Trump's political legacy. The article highlights how this support diverges from prevailing sentiments among Republican members. The framing emphasizes the potential consequences for Trump as he navigates party dynamics while aligning with the tech industry.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Anthony Zurcher: Trump's total backing for Nvidia's boss comes with stark political risk",
+     "title_en": "Trump's total backing for Nvidia's boss comes with stark political risk",
+     "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-04",
+   "title": "Gadi Eisenkot's Potential Leadership Challenge to Netanyahu",
+   "sum": "Intense negotiations are ongoing to establish a coalition government in Israel. The question arises whether Gadi Eisenkot can replace Netanyahu as the country's leader.",
+   "more": "Various news outlets are focusing on the political dynamics surrounding the coalition talks, with particular emphasis on Eisenkot\u2019s role and potential leadership. While some reports highlight the challenges he faces in unseating Netanyahu, others explore the broader implications for Israeli politics. The framing differs among sources regarding the likelihood of a leadership change and the stability of the current government.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Can Gadi Eisenkot replace Netanyahu as Israel\u2019s leader?",
+     "title_en": "Can Gadi Eisenkot replace Netanyahu as Israel\u2019s leader?",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-04",
+   "title": "Netanyahu Faces Potential Exit from Power Amid Ongoing Gaza Conflict",
+   "sum": "Israeli Prime Minister Benjamin Netanyahu may be on the verge of relinquishing power as he confronts the fallout from the Gaza war and deepening domestic divisions. His lengthy tenure may come to an end as pressures mount from various fronts.",
+   "more": "The article discusses how Netanyahu's leadership has been shaped by the traumatic events of October 7 and the subsequent war in Gaza. It highlights the challenges he faces in uniting a fragmented nation and the increasing calls for accountability. Other outlets may frame his situation differently, focusing on specific political maneuvers or public opinion trends in Israel that reflect discontent with his administration.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Benjamin Netanyahu, the man who finally may be leaving power in Israel",
+     "title_en": "Benjamin Netanyahu, the man who finally may be leaving power in Israel",
+     "url": "https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-04",
+   "title": "False Transcript of Macron and Burnham Conversation Causes Tensions with Moscow",
+   "sum": "A fabricated transcript allegedly documenting a conversation between Emmanuel Macron and Andy Burnham has incited anger from Moscow. European leaders have condemned the document as a gross forgery.",
+   "more": "The fabricated transcript reportedly suggests that Macron expressed a desire for the war in Ukraine to continue until 2029, exacerbating diplomatic tensions. The Kremlin is using this document to criticize both Paris and London. The framing differs slightly between outlets, with some focusing on the diplomatic implications, while others emphasize the absurdity of the claims being made.",
+   "coverage": [
+    {
+     "outlet": "20 Minutes",
+     "title": "Guerre en Ukraine\u00a0: Ce que l\u2019on sait sur la \u00ab\u00a0fausse\u00a0\u00bb conversation entre Macron et Burnham qui rend Moscou furax",
+     "title_en": "War in Ukraine: What We Know About the 'Fake' Conversation Between Macron and Burnham That Infuriates Moscow.",
+     "url": "https://www.20minutes.fr/monde/ukraine/4267785-20261204-guerre-ukraine-sait-fausse-conversation-entre-macron-burnham-rend-moscou-furax",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Le HuffPost",
+     "title": "On vous r\u00e9sume l\u2019affaire du faux compte rendu entre Macron et Burnham qui crispe les relations avec Moscou",
+     "title_en": "A Summary of the Fake Transcript Between Macron and Burnham That Strains Relations with Moscow.",
+     "url": "https://www.huffingtonpost.fr/international/article/on-vous-resume-l-affaire-du-faux-compte-rendu-entre-macron-et-burnham-qui-crispe-les-relations-avec-moscou_369141.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-04",
+   "title": "Ava DuVernay's New Film Examines the 14th Amendment",
+   "sum": "Filmmaker Ava DuVernay investigates the Fourteenth Amendment in her latest project. This follows her critically acclaimed documentary that focused on slavery and mass incarceration.",
+   "more": "DuVernay's film, titled '14th,' explores the historical significance and implications of the amendment that addresses birthright citizenship. It aims to deepen understanding of the constitutional protections that have evolved over time. Different outlets may frame her work as a continuation of her exploration into civil rights and social justice, emphasizing the relevance of the amendment in today's societal context.",
+   "coverage": [
+    {
+     "outlet": "PBS",
+     "title": "Ava DuVernay explores the history and meaning of the 14th Amendment in new film",
+     "title_en": "Ava DuVernay explores the history and meaning of the 14th Amendment in new film",
+     "url": "https://www.pbs.org/newshour/show/ava-duvernay-explores-the-history-and-meaning-of-the-14th-amendment-in-new-film",
+     "bias": "Lean Left",
      "src": "ai"
     }
    ]
