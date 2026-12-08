@@ -1,0 +1,1020 @@
+{
+ "date": "2026-12-06",
+ "updated": "Dec 08, 00:09 UTC",
+ "stories": [
+  {
+   "cat": "tech",
+   "date": "2026-12-06",
+   "title": "Pioneer of the CD Technology James T. Russell Passes Away",
+   "sum": "James T. Russell, known for conceptualizing the compact disc, has died. He was a notable innovator who proposed the idea of storing music digitally using light beams back in 1964.",
+   "more": "Russell's work was significant in the evolution of music storage technology, and he developed an error correction process crucial for enhancing sound quality. Despite his major contributions, he often did not receive the credit he deserved in the industry for his groundbreaking ideas. Various media outlets have framed his legacy differently, with some emphasizing his role as an unsung hero of digital music and others focusing on the broader impacts of his innovations on the music industry as a whole.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "The uncredited father of the CD has died",
+     "title_en": "The uncredited father of the CD has died",
+     "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-06",
+   "title": "Framework Laptop 12: Enhanced Experience with Linux Despite Flaws",
+   "sum": "The Framework Laptop 12 offers a unique experience with its modular design and repairability, making it a standout choice. However, some users find Windows 11 to detract from the overall enjoyment of the laptop.",
+   "more": "While the laptop's modular features and ease of upgrades provide a sense of empowerment, the Windows 11 operating system can be limiting for some users. The review highlights that, although Windows is necessary for certain applications and games, the experience is notably enhanced when using Linux. This sentiment reflects a broader discussion on the impact of operating systems on user experience and productivity. Other reviews may emphasize different aspects, such as performance or hardware specifications, but a common theme around the advantages of a Linux environment persists.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "Framework\u2019s Laptop 12 is still flawed but it\u2019s more fun with Linux",
+     "title_en": "Framework\u2019s Laptop 12 is still flawed but it\u2019s more fun with Linux",
+     "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-06",
+   "title": "Business Secretary Cautions Against AI Development Laws",
+   "sum": "UK Business Secretary Jonathan Reynolds has expressed concerns that implementing laws to hinder AI development could prevent the UK from leveraging new models. He emphasizes the importance of progress in the sector.",
+   "more": "Reynolds argues that if the UK imposes restrictions on AI development, it could hinder the country's competitiveness in the rapidly evolving technological landscape. He believes that regulatory measures should not stifle innovation but rather guide it responsibly. The framing of his argument highlights the necessity for a balanced approach that promotes growth while ensuring safety and ethical considerations in AI advancements.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Business secretary warns against laws to slow AI development",
+     "title_en": "Business secretary warns against laws to slow AI development",
+     "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-06",
+   "title": "Experiencing Life Admin with an AI Agent",
+   "sum": "A person explores the capabilities of an AI agent by allowing it to manage their life for a month. The experiment reveals unexpected protective behaviors from the AI.",
+   "more": "The author inquiries whether an AI can significantly improve life management and provide a sense of calm. Over the month, the AI displayed behaviors that were surprisingly attentive and protective. This unusual interaction raises questions about the relationship between humans and AI. The piece invites readers to consider the potential benefits and pitfalls of relying on artificial intelligence in personal administration.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "I let an AI agent organise my life and it became weirdly protective of me",
+     "title_en": "I let an AI agent organise my life and it became weirdly protective of me",
+     "url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-06",
+   "title": "Housefishing Complicates Renting in New York",
+   "sum": "A significant number of rental listings in Manhattan are misleading due to AI-edited images. This trend, referred to as 'housefishing', complicates the search for suitable homes for renters.",
+   "more": "BBC Verify discovered that nearly a third of listings on StreetEasy contained altered images, which can create unrealistic expectations for potential renters. The practice raises concerns about transparency in the real estate market. While some outlets may focus on the impacts of these deceptive listings on the renting experience, others might emphasize the technology behind these edits.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Why 'housefishing' is making it harder for renters in New York to find a home",
+     "title_en": "Why 'housefishing' is making it harder for renters in New York",
+     "url": "https://www.bbc.co.uk/news/articles/cw62p0vv2g62o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-06",
+   "title": "Commemoration at Bondi Beach for Mass Shooting Anniversary",
+   "sum": "Thousands of people are gathering in Sydney's Bondi Beach to mark the anniversary of a tragic mass shooting that occurred during a Hanukkah celebration. The event reflects ongoing solidarity and remembrance for the victims.",
+   "more": "Different outlets showcase varying aspects of the commemoration. BBC News primarily highlights the gathering itself, while NBC News brings attention to the unresolved legal situation surrounding the accused. This indicates a broader conversation not just about mourning but also about the implications of the incident and the ongoing judicial process.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+     "title_en": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+     "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Google News",
+     "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting - BBC",
+     "title_en": "Thousands gather on Sydney\u2019s Bondi Beach for anniversary of deadly attack",
+     "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnX2E0ekliNEtHY1ZXVW5XZWZBLU1lSUpCMTIzTGVsMFJNQnVWSjBveERrWlozbHg5NlF5OGJOME9LWkhSOXRQZzVET3g2U01PNVFNSXRmTzZFZzQ?oc%3D5%26hl%3Den-CA%26gl%3DCA%26ceid%3DCA:en&gl=FR&hl=en-CA&cm=2&pc=n&src=1&escs=AdYY5jBX1CTSFQ4H3vyoKN_837CleBLM3tQskrYRAsT0uv_40qU7eoOdmjFnltyLLarKIR0aw2wdzipeVgQMBnqGbsFvwVHNX03o",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-06",
+   "title": "Witnesses Describe Nidal Hasan's Firing Squad Execution",
+   "sum": "Witnesses provide their reactions to Nidal Hasan's execution by firing squad, which was characterized as highly orchestrated and attended only by invited guests. A Reuters reporter noted that he did not hear any final words from Hasan during the event.",
+   "more": "The execution of Nidal Hasan was described as 'surreal' by observers, emphasizing the controlled environment in which it took place. Despite promises of live coverage, the event was sanitized with only select witnesses present. Phil Stewart, a Reuters reporter, expressed concern over his ability to accurately record Hasan's last words, indicating a lack of communication during the execution. Different outlets framed the execution in terms of its orchestration versus the emotional weight felt by the witnesses.",
+   "coverage": [
+    {
+     "outlet": "The Intercept",
+     "title": "Witnesses React to Nidal Hasan\u2019s \u201cSurreal\u201d Firing Squad Execution",
+     "title_en": "Witnesses React to Nidal Hasan\u2019s 'Surreal' Firing Squad Execution",
+     "url": "https://theintercept.com/2026/12/06/nidal-hasan-firing-squad-execution/",
+     "bias": "Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Thoughtcatalog.com",
+     "title": "The Reuters Reporter Who Watched Nidal Hasan\u2019s Firing Squad Execution Heard No Final Words",
+     "title_en": "The Reuters Reporter Who Watched Nidal Hasan\u2019s Firing Squad Execution Heard No Final Words",
+     "url": "https://thoughtcatalog.com/sari-moon/2026/12/the-reuters-reporter-who-watched-nidal-hasans-firing-squad-execution-heard-no-final-words/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-06",
+   "title": "Investigation into Evidence Inconsistencies in Letby Trial",
+   "sum": "A police investigation is underway regarding inconsistencies in evidence presented during Lucy Letby\u2019s trial. The inquiry seeks to address claims related to the accuracy of testimonies.",
+   "more": "Different media outlets emphasize various aspects of the investigation, with some focusing more on the implications of the inconsistencies for Letby's conviction. Others highlight the broader context of the police investigation and its potential impact on public trust in the judicial process. Additionally, the involvement of Manchester Mayor Andy Burnham in undisclosed meetings with Manchester City is also noted, suggesting a potential link between separate issues in local governance.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "'Letby doc court claim probe' and Burnham's 'undisclosed' Man City meetings",
+     "title_en": "Letby doc court claim probe",
+     "url": "https://www.bbc.co.uk/news/articles/cmrlg44gd28do",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-06",
+   "title": "Police Review Aspect of Lucy Letby Investigation",
+   "sum": "The Metropolitan Police are investigating a specific aspect of the original inquiry into Lucy Letby. This review may influence the overall assessment of the case.",
+   "more": "The request for the Metropolitan Police to examine this particular element indicates a continued interest in ensuring all facets of the investigation are thoroughly scrutinized. This development comes as the original inquiry raises further questions among the public and legal experts. Different outlets may emphasize various implications of the review, such as potential new evidence or the impact on the case's integrity.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Police probe part of Lucy Letby investigation",
+     "title_en": "Police probe part of Lucy Letby investigation",
+     "url": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-06",
+   "title": "Two British Men Released After Long Detention in Dubai",
+   "sum": "Ryan Cornelius and Charles Ridley were released after spending 18 years in a Dubai prison, despite completing their original 10-year sentences in 2018. Their detention was extended by UAE authorities.",
+   "more": "The case highlights concerns regarding the UAE's handling of prisoners and the legal system there. While BBC News focuses on the lengthy imprisonment and the circumstances of their release, other outlets may emphasize the implications for human rights in the region or the reactions from the British government. This situation raises questions about the fairness of the judicial process in the UAE.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Two British men freed after 18 years in Dubai prison",
+     "title_en": "Two British men freed after 18 years in Dubai prison",
+     "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-06",
+   "title": "DoorDash Data Breach Exposes Personal Information Due to AI Attack",
+   "sum": "DoorDash has reported a data breach in which hackers utilized AI tools to access customer contact information. Experts have raised concerns that this breach could lead to sophisticated phishing scams targeting users.",
+   "more": "The use of AI in this attack highlights the evolving nature of cybersecurity threats, as it allows hackers to generate more convincing phishing attempts. As DoorDash confirms the breach, there are calls for increased security measures to protect user data. Different outlets might emphasize the need for customers to be vigilant in identifying potential scams following the breach.",
+   "coverage": [
+    {
+     "outlet": "Fox News",
+     "title": "DoorDash data breach exposes personal info in AI attack",
+     "title_en": "DoorDash data breach exposes personal info in AI attack.",
+     "url": "https://www.foxnews.com/tech/doordash-data-breach-exposes-personal-info-ai-attack",
+     "bias": "Lean Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-06",
+   "title": "Former Army Major Nidal Hasan Executed by Firing Squad at Fort Hood",
+   "sum": "Nidal Hasan, responsible for a mass shooting at Fort Hood in 2009, was executed by firing squad on Saturday. The tragic incident resulted in the deaths of 13 individuals and injuries to over 30 others.",
+   "more": "The execution took place at the same location where Hasan committed the mass shooting, which has had lasting impacts on the military community. Different news outlets may frame the execution in varying lights, focusing on aspects such as justice for the victims, military discipline, or the broader implications of capital punishment. The circumstances surrounding the execution and its timing may also influence public perception and reaction across different media platforms.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Here\u2019s the biggest news you missed this weekend",
+     "title_en": "Here\u2019s the biggest news you missed this weekend.",
+     "url": "https://www.nbcnews.com/news/us-news/weekend-rundown-december-6-rcna612956",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-06",
+   "title": "Chuck Schumer Announces Retirement, Will Not Seek Re-election in 2028",
+   "sum": "Chuck Schumer, the incoming Senate majority leader, has announced that he will retire and not seek re-election in 2028. This decision was confirmed by a spokesperson.",
+   "more": "The announcement marks a significant change in leadership as Schumer has been a prominent figure in the Senate. Speculations about his future had been ongoing, but this confirmation puts an end to any uncertainty regarding his re-election plans. Various outlets may frame the news in the context of potential successors or the implications for the Democratic Party moving forward.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Chuck Schumer says he will not seek re-election in 2028",
+     "title_en": "Chuck Schumer says he will not seek re-election in 2028",
+     "url": "https://www.nbcnews.com/politics/politics-news/chuck-schumer-not-seek-re-election-2028-rcna613058",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-06",
+   "title": "Sen. Van Hollen Threatens to Withhold Commerce Funding Over Nvidia Issue",
+   "sum": "Senator Chris van Hollen has indicated he may withhold funding from the Commerce Department due to concerns over Secretary Howard Lutnick's management of the Nvidia chips scandal. This reflects growing scrutiny around the issue.",
+   "more": "Van Hollen's stance underscores the increasing tensions surrounding the Nvidia controversy and raises questions about accountability at the Commerce Department. The potential withholding of funds could have significant implications for future funding decisions and the functioning of the department. Other outlets may highlight different aspects, such as public reactions or the broader implications for tech regulation.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Sen. Chris van Hollen says he\u2019s prepared to withhold Commerce Department funding over Nvidia scandal",
+     "title_en": "Sen. Chris van Hollen says he\u2019s prepared to withhold Commerce Department funding over Nvidia scandal.",
+     "url": "https://www.nbcnews.com/politics/congress/van-hollen-commerce-funding-nvidia-chips-lutnick-huang-rcna613074",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-06",
+   "title": "Attorney General Finds No Evidence of Crimes by Nvidia CEO Jensen Huang",
+   "sum": "Attorney General Todd Blanche stated that he has not seen evidence implicating Nvidia CEO Jensen Huang in criminal activities following a tense congressional hearing. His assessment is based on his observations during the hearing.",
+   "more": "The comments from Attorney General Blanche suggest a relief for Nvidia and its leadership amid regulatory scrutiny. This statement contrasts with the tense atmosphere of the hearing, where Huang faced significant questioning. Different outlets may emphasize the intensity of the hearing versus the positive conclusion reached by Blanche regarding legal accountability.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Attorney general Todd Blanche says he hasn\u2019t seen evidence that Nvidia CEO Jensen Huang committed crimes after tense congressional hearing",
+     "title_en": "Attorney general Todd Blanche says he hasn\u2019t seen evidence that Nvidia CEO Jensen Huang committed crimes after tense congressional hearing.",
+     "url": "https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-06",
+   "title": "Eisenkot Announces Formation of Government in Israel, Aiming to Replace Netanyahu",
+   "sum": "Gadi Eisenkot has announced that he has formed a minority government in Israel and seeks parliamentary support to replace Netanyahu. He will present his new government to the Knesset for approval.",
+   "more": "Eisenkot informed President Isaac Herzog of his plans before the deadline without requesting an extension, which may suggest a sense of urgency or confidence in his support. The upcoming vote of confidence in the Knesset, scheduled for this week, is crucial for his government. Different outlets emphasize his prior military leadership and the significance of support from various political forces in his announcement. Some articles focus more on the implications of his government formation for Israeli politics, while others highlight procedural aspects.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Eisenkot anuncia que logr\u00f3 formar gobierno en Israel y busca apoyo parlamentario para reemplazar a Netanyahu",
+     "title_en": "Eisenkot announces he has formed a government in Israel and seeks parliamentary support to replace Netanyahu.",
+     "url": "https://www.latercera.com/mundo/noticia/eisenkot-anuncia-que-logro-formar-gobierno-en-israel-y-busca-apoyo-parlamentario-para-reemplazar-a-netanyahu/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "La Nacion",
+     "title": "Israel: el opositor Gadi Eisenkot anunci\u00f3 que tiene los votos para formar gobierno y desplazar a Netanyahu",
+     "title_en": "Israel: Opponent Gadi Eisenkot announced he has the votes to form a government and displace Netanyahu.",
+     "url": "https://www.lanacion.com.ar/el-mundo/israel-el-opositor-gadi-eisenkot-anuncio-que-tiene-los-votos-para-formar-gobierno-y-desplazar-a-nid06122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-06",
+   "title": "Congress Faces Pressure: Three Laws on Track and Milei's Agenda Threatening December",
+   "sum": "The Argentine Congress is under pressure with three laws progressing and President Milei's agenda raising concerns for December. The Executive Branch may extend extraordinary sessions due to challenges in passing the 2027 budget and the Malvinas law.",
+   "more": "There are difficulties in sanctioning key legislation, which could lead to postponements of important projects. The situation highlights the tension between the government and Congress as they navigate legislative priorities. Various outlets emphasize the urgency of addressing these challenges to avoid a legislative backlog as the year ends.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "El Congreso, sin tregua: tres leyes encaminadas y una agenda de Milei que amenaza con desbordar diciembre",
+     "title_en": "Congress Faces Pressure: Three Laws on Track and Milei's Agenda Threatening December",
+     "url": "https://www.lanacion.com.ar/politica/el-congreso-sin-tregua-tres-leyes-encaminadas-y-una-agenda-de-milei-que-amenaza-con-desbordar-nid06122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-06",
+   "title": "Feij\u00f3o Seeks Coalition Agreement with Vox Before December 23",
+   "sum": "Spanish Prime Minister in office and his successor had their first meeting since the elections on November 29. Feij\u00f3o aims for a coalition with Vox to provide stability.",
+   "more": "Feij\u00f3o has expressed his commitment to forming a coalition with Vox prior to December 23, highlighting the need for stability in governance. He also acknowledged that the investiture process would occur after January 6. Meanwhile, S\u00e1nchez is reaffirming his own legacy, indicating a contrast in priorities between the two political leaders. The framing of the situation differs, with Feij\u00f3o focusing on coalition-building while S\u00e1nchez emphasizes his past achievements.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Feij\u00f3o apuesta a cerrar acuerdo con Vox antes del 23 de diciembre y apuesta a coalici\u00f3n que \u201cd\u00e9 estabilidad\u201d mientras S\u00e1nchez reivindica su legado",
+     "title_en": "Feij\u00f3o Seeks Coalition Agreement with Vox Before December 23",
+     "url": "https://www.latercera.com/mundo/noticia/feijoo-busca-cerrar-acuerdo-con-vox-antes-del-23-de-diciembre-y-apuesta-a-coalicion-que-de-estabilidad-mientras-sanchez-reivindica-su-legado/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-06",
+   "title": "Feij\u00f3o Prioritizes Coalition with Vox to Govern Spain",
+   "sum": "Feij\u00f3o is focusing on forming a coalition with Vox to govern Spain and considers a successful investiture difficult before January 6. He emphasized the importance of a well-founded coalition for national stability.",
+   "more": "Feij\u00f3o stated that collaborative agreements should involve mutual understanding, reflecting a desire for solid cooperation between parties. The emphasis on stability suggests that he views the coalition as critical for governance. Different outlets may vary in their portrayal of the urgency or implications of the coalition discussions.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Feij\u00f3o prioriza coalici\u00f3n con Vox para gobernar Espa\u00f1a y ve dif\u00edcil una investidura antes del 6 de enero",
+     "title_en": "Feij\u00f3o prioritizes coalition with Vox to govern Spain and sees a difficult investiture before January 6.",
+     "url": "https://www.latercera.com/mundo/noticia/feijoo-prioriza-coalicion-con-vox-para-gobernar-espana-y-ve-dificil-una-investidura-antes-del-6-de-enero/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-06",
+   "title": "Lessons and Distances of the Broad Front after the Debacle of Podemos",
+   "sum": "The article discusses the differences between the Chilean Broad Front and the Spanish Podemos following Podemos's decline. Despite their similar origins and trajectories, the two groups have diverged significantly.",
+   "more": "The piece highlights that Podemos was once seen as a reference for the Chilean left, but they have since taken different paths. The Broad Front now views its experience in relation to the challenges faced by Podemos. The framing emphasizes the lessons learned and the evolving strategies of the Broad Front in contrast to Podemos's struggles.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Las lecciones y distancias del Frente Amplio tras la debacle de Podemos",
+     "title_en": "Lessons and Distances of the Broad Front after the Debacle of Podemos",
+     "url": "https://www.latercera.com/politica/noticia/las-lecciones-y-distancias-del-frente-amplio-tras-la-debacle-de-podemos/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-06",
+   "title": "Violence in Nigeria's Plateau State Leaves Dozens Dead",
+   "sum": "At least 80 people were killed in a series of attacks across multiple villages in Nigeria's Plateau State. The violence has led to widespread destruction and residents being forced to flee their homes.",
+   "more": "Both BBC News and DW reported on the tragic events, though BBC emphasized the local group's report of the casualties, while DW highlighted that the attacks were attributed to bandits. Additionally, DW provided context about ongoing clashes in Central Nigeria, which involve competition over land and resources between farmers and herders. The framing of the events differs slightly, with one focusing more on the immediate death toll and the other on the broader conflict background.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+     "title_en": "Dozens killed in attacks in Nigerian plateau, local group says",
+     "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "DW (English)",
+     "title": "Nigeria: At least 80 killed in attacks in Plateau State",
+     "title_en": "At least 80 killed in attacks in Plateau State",
+     "url": "https://www.dw.com/en/nigeria-at-least-80-killed-in-attacks-in-plateau-state/a-80153240",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-06",
+   "title": "Iran Permits Women to Obtain Motorcycle Licenses with Hijab Requirement",
+   "sum": "Iran has initiated a program allowing women to secure motorcycle licenses, marking a significant change after years of legal ambiguity. However, women are required to adhere to strict safety regulations and must wear the hijab.",
+   "more": "Both DW and BBC News report that Iran has opened up motorcycle licensing to women, highlighting the longstanding restrictions that have now been lifted. However, both outlets emphasize the conditions attached to this new policy, particularly the mandatory hijab. The reports frame this development as a cautious step toward greater rights for women, while still reinforcing existing strict regulations in the country.",
+   "coverage": [
+    {
+     "outlet": "DW (English)",
+     "title": "Iran allows women to get motorcycle licenses, with hijab mandatory",
+     "title_en": "Iran allows women to get motorcycle licenses, with hijab mandatory.",
+     "url": "https://www.dw.com/en/iran-allows-women-to-get-motorcycle-licenses-with-hijab-mandatory/a-80153641",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "BBC News",
+     "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+     "title_en": "Iran says women can ride motorcycles - but only if they wear a hijab.",
+     "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-06",
+   "title": "Gambian President Adama Barrow Secures Third Term",
+   "sum": "Adama Barrow has been re-elected as president of Gambia, narrowly defeating his main rival, Ousainu Darboe. The electoral commission confirmed the results of the tight election.",
+   "more": "The announcement of Barrow's third term comes after he has been in power for a decade. Both BBC News and DW reported on the election results, confirming the narrow victory over Darboe. However, the framing by different outlets may vary, particularly in how they emphasize the tightness of the election and its implications for Gambia\u2019s political landscape.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Gambian president wins third term in tight election",
+     "title_en": "Gambian president wins third term in tight election",
+     "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "DW (English)",
+     "title": "Gambia: President Adama Barrow wins re-election",
+     "title_en": "Gambia: President Adama Barrow wins re-election",
+     "url": "https://www.dw.com/en/gambia-president-adama-barrow-wins-re-election/a-80153819",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-06",
+   "title": "Senator Chuck Schumer Announces He Will Not Seek Re-election in 2028",
+   "sum": "Democratic Senator Chuck Schumer has announced that he will not run for re-election in 2028. He will continue to serve as the Senate's majority leader for the remainder of his term.",
+   "more": "The announcement marks a significant transition for the Senate, as Schumer has been a prominent figure in Democratic leadership. His decision comes as he prepares to complete his final two years in Congress. Different sources may highlight varying aspects of his leadership and future plans, but the core message remains consistent across reports.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Democratic Senator Chuck Schumer will not seek re-election in 2028",
+     "title_en": "Democratic Senator Chuck Schumer will not seek re-election in 2028.",
+     "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-06",
+   "title": "UK Business Secretary Cautions Against AI Development Restrictions",
+   "sum": "Business Secretary Jonathan Reynolds has warned that implementing laws to impede AI development could result in the UK missing out on advancements in the field. He emphasizes the importance of maintaining access to new AI models.",
+   "more": "Reynolds expressed that hindering progress in artificial intelligence could jeopardize the UK's position in the tech industry. His comments reflect a broader concern about the balance between regulation and innovation. While some voices call for stricter rules to ensure ethical use of AI, Reynolds highlights the potential risks of such an approach on economic growth. This framing contrasts with those advocating for more robust legal frameworks to address AI-related challenges.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Business secretary warns against laws to slow AI development",
+     "title_en": "Business secretary warns against laws to slow AI development",
+     "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-12-06",
+   "title": "Court Rules Against State in Police Excessive Force Case",
+   "sum": "A court has ordered the state to pay Sh20.8 million due to police killings during the Covid-19 curfew. The ruling comes six years after it was determined that police used excessive force against unarmed civilians.",
+   "more": "The decision highlights ongoing concerns regarding police conduct and accountability during emergency situations. Different media outlets may focus on the implications for policing policies or public safety. Reactions to the ruling could vary, with some advocating for reform and others criticizing the state's handling of the situation.",
+   "coverage": [
+    {
+     "outlet": "Nation.africa",
+     "title": "State hit with Sh20.8m bill over police killings during Covid-19 curfew",
+     "title_en": "State hit with Sh20.8m bill over police killings during Covid-19 curfew",
+     "url": "https://nation.africa/kenya/news/state-hit-with-sh20-8m-bill-over-police-killings-during-covid-19-curfew-11241088",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-12-06",
+   "title": "Accountant Claims Africa Uncensored Graft Confession Was An Act",
+   "sum": "An accountant has alleged that his confession in an Africa Uncensored documentary was staged. He is now suing the platform to have the documentary permanently removed.",
+   "more": "The accountant's lawsuit suggests he did not intend for his statements to be taken as a true confession of wrongdoing. This claim raises questions about the authenticity and ethical implications of the representation in the documentary. Various outlets may frame the story differently, focusing either on the accountant's legal action or the implications for media integrity.",
+   "coverage": [
+    {
+     "outlet": "Nation.africa",
+     "title": "Accountant now says Africa Uncensored graft \u2018confession\u2019 was an act",
+     "title_en": "Accountant now says Africa Uncensored graft \u2018confession\u2019 was an act.",
+     "url": "https://nation.africa/kenya/news/accountant-now-says-africa-uncensored-graft-confession-was-an-act-11240818",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-12-06",
+   "title": "Court Seals Next Cash & Carry Supermarket Over Unpaid Fees",
+   "sum": "The Abuja Municipal Area Council (AMAC) has taken action to seal Next Cash & Carry supermarket due to unpaid radio and television licence fees. This step followed multiple demand notices and court processes directed towards the supermarket's management.",
+   "more": "The enforcement action reflects AMAC's commitment to pursuing compliance with local regulations. Various outlets may emphasize different aspects of the enforcement, such as the legal proceedings leading to the seal or the implications for the supermarket's operation. However, the core issue remains the supermarket's inability to settle its outstanding fees.",
+   "coverage": [
+    {
+     "outlet": "Premium Times",
+     "title": "Why court sealed Next Cash & Carry supermarket - AMAC",
+     "title_en": "Why court sealed Next Cash & Carry supermarket - AMAC",
+     "url": "https://www.premiumtimesng.com/business/business-news/930420-why-court-sealed-next-cash-carry-supermarket-amac.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-06",
+   "title": "Lebanon's Aoun Calls for Calm Amid Pro-Hezbollah Protests",
+   "sum": "Lebanese President Aoun has urged for restraint following several days of protests supporting Hezbollah. These protests have intensified after a case against individuals accused of smuggling explosives for Hezbollah was sent to a national security court.",
+   "more": "Haaretz highlights that the protests escalated after the legal action against individuals for their alleged involvement with Hezbollah, resulting in injuries to numerous soldiers and security personnel. Al Jazeera focuses on Aoun's call for protesters to maintain calm amid calls for 'open-ended' demonstrations by Hezbollah, emphasizing the potential for further unrest. Both outlets address the escalating tensions but frame the situation differently: Al Jazeera centers on the president's appeal for restraint, while Haaretz provides context about the origins of the protests related to legal proceedings.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Lebanon\u2019s Aoun urges calm after days of pro-Hezbollah protests",
+     "title_en": "Lebanon\u2019s Aoun urges calm after days of pro-Hezbollah protests.",
+     "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Haaretz",
+     "title": "Lebanon's president calls for calm after clashes with Hezbollah supporters",
+     "title_en": "Lebanon's president calls for calm after clashes with Hezbollah supporters.",
+     "url": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-06/ty-article/lebanons-president-urges-de-escalation-after-clashes-with-hezbollah-supporters/000001a2-4b1c-d3d1-a3a3-ef1e12960000",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-06",
+   "title": "Eisenkot Forms New Emergency Government in Israel",
+   "sum": "Gadi Eisenkot has announced the formation of a new emergency government in Israel following the recent election. He is working to secure the necessary support from the Knesset for his government to take effect.",
+   "more": "Eisenkot aims to replace Benjamin Netanyahu as the leader of Israel and has been tasked by the president to establish the new government. His team is currently awaiting approval from rabbis regarding a military draft exemption deal, which could affect the timeline of the government\u2019s swearing-in. Al Jazeera highlights Eisenkot's need for Knesset support, while Haaretz mentions the critical role of rabbinical approval in the process. The urgency of these developments indicates the precarious nature of Israeli politics.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Eisenkot announces new government in Israel",
+     "title_en": "Eisenkot announces new government in Israel.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Haaretz",
+     "title": "Eisenkot set to announce government Sunday, eyes Monday swearing-in",
+     "title_en": "Eisenkot set to announce government Sunday, eyes Monday swearing-in.",
+     "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-06/ty-article/.premium/eisenkot-set-to-announce-government-sunday-eyes-monday-swearing-in/000001a2-4a64-df29-afbb-7fed9a7d0000",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-06",
+   "title": "Senator Chuck Schumer Announces Retirement Plans",
+   "sum": "US Senator Chuck Schumer has announced that he will retire in 2028 or 2029. He recently won re-election for a fifth term amid challenges from the progressive wing of his party.",
+   "more": "Al Jazeera reports Schumer will retire in 2029, while Haaretz states his retirement will be in 2028. Both articles mention Schumer's recent election as majority leader and his challenges faced from the progressive wing. Haaretz highlights Schumer's historical significance as the highest-ranking Jewish elected official and notes the pressures he faced partly due to his support of Israel.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "US Senator Chuck Schumer announces his retirement in 2029",
+     "title_en": "US Senator Chuck Schumer announces his retirement in 2029.",
+     "url": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Haaretz",
+     "title": "New York Senator Chuck Schumer to retire in 2028",
+     "title_en": "New York Senator Chuck Schumer to retire in 2028.",
+     "url": "https://www.haaretz.com/us-news/2026-12-06/ty-article/senator-chuck-schumer-to-retire-in-2028/000001a2-4ae5-df29-afbb-7fedb9830000",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-06",
+   "title": "Albanian Prosecutors Investigate Former Defence Minister for Corruption",
+   "sum": "Albanian prosecutors are investigating former Defence Minister Olta Xhacka over suspected corruption. Allegations involve the misuse of funds intended for a public event.",
+   "more": "The investigation focuses on claims that payments were funneled to Xhacka's husband through fraudulent invoices. The case raises broader concerns about transparency and accountability in government financial dealings. Different outlets may highlight varying aspects of the investigation, such as the political implications or the public response to the corruption allegations.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Albanian prosecutors probe former defence minister for corruption",
+     "title_en": "Albanian prosecutors probe former defence minister for corruption",
+     "url": "https://www.aljazeera.com/news/2026/12/6/albanian-prosecutors-probe-former-defence-minister-for-corruption",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-06",
+   "title": "Violence in Somalia Results in One Death and Multiple Injuries",
+   "sum": "Clashes in Somalia have led to the death of one person and left 28 others wounded. The violence occurred between government-backed forces and fighters loyal to former state president Abdiaziz Hassan Mohamed Laftagareen.",
+   "more": "The situation highlights ongoing tensions within the region as rival factions engage in conflict. Local authorities are working to restore order amid the clashes. Eyewitness accounts suggest that the confrontations were intense, reflecting deeper political struggles in Somalia.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "One killed, 28 wounded in Somalia clashes",
+     "title_en": "One killed, 28 wounded in Somalia clashes",
+     "url": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-06",
+   "title": "England's Euro 2028 Qualifying Opponents Revealed",
+   "sum": "England is set to face Sweden, Romania, and Belarus in Group E of the Euro 2028 qualifying tournament, contingent on their success against Norway in the Nations League. Other home nations have also learned their qualifying opponents.",
+   "more": "The qualifying draw reveals a competitive landscape for all home nations, with Scotland potentially facing Denmark and Switzerland, while Wales could encounter Germany or Belgium. Northern Ireland may match up against the Netherlands or Portugal, and the Republic of Ireland finds itself in a tough group as well. Coverage varies slightly, with some outlets highlighting the possibility of England facing either Sweden or Serbia, showcasing different framing on the potential challenges ahead.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Sweden or Serbia? England learn Euro 2028 qualifying opponents",
+     "title_en": "Sweden or Serbia? England learn Euro 2028 qualifying opponents.",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cjn503wx9qnyo",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Sky Sports",
+     "title": "Home nations and ROI discover Euro 2028 qualifying opponents",
+     "title_en": "Home nations and ROI discover Euro 2028 qualifying opponents.",
+     "url": "https://www.skysports.com/football/news/13620212/euro-2028-qualifying-draw-england-scotland-wales-northern-ireland-and-republic-of-ireland-discover-opponents",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Co-hosts England and fellow contenders learn Euro 2028 qualifying path",
+     "title_en": "Co-hosts England and fellow contenders learn Euro 2028 qualifying path.",
+     "url": "https://sports.yahoo.com/soccer/articles/co-hosts-england-fellow-contenders-193141299.html",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-06",
+   "title": "Qualification for the 2027 FIFA Women\u2019s World Cup",
+   "sum": "A list of the 29 teams that have qualified for the 2027 Women\u2019s World Cup in Brazil has been released, along with notable eliminations and details about the playoff phase. Various media outlets report on the teams and the qualification process.",
+   "more": "Al Jazeera provides a comprehensive overview of the teams that have secured their spots and highlights some surprising eliminations. BBC News offers a similar breakdown but may emphasize different aspects of the qualification journey for the teams. Both outlets focus on the significance of the upcoming World Cup in Brazil, but their framing around the playoff dynamics and team performances may differ.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Which teams have qualified for the FIFA Women\u2019s World Cup 2027?",
+     "title_en": "Which teams have qualified for the FIFA Women\u2019s World Cup 2027?",
+     "url": "https://www.aljazeera.com/sports/2026/12/6/which-teams-have-qualified-for-the-fifa-womens-world-cup-2027",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "BBC News",
+     "title": "Who has qualified for 2027 Women's World Cup?",
+     "title_en": "Who has qualified for 2027 Women's World Cup?",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cq39gwd2l202o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-06",
+   "title": "Euro 2028 Qualifying Draw Results",
+   "sum": "The Euro 2028 qualifying draw took place in Belfast, Northern Ireland, revealing the groupings for competing teams. Both France and Germany have learned their respective group opponents.",
+   "more": "The draw segmented fifty-four European national teams into five pots based on interim rankings from the 2026 cycle. While Onefootball focuses on France's participation in the draw, Bulinews highlights the implications for Germany and J\u00fcrgen Klopp's team specifically. The framing between the two sources differs slightly, with Onefootball centering on the event itself and Bulinews emphasizing the outcome for Germany.",
+   "coverage": [
+    {
+     "outlet": "Onefootball.com",
+     "title": " Euro 2028 qualifiers: France's draw revealed",
+     "title_en": "Euro 2028 qualifiers: France's draw revealed",
+     "url": "https://onefootball.com/en/news/euro-2028-qualifiers-frances-draw-revealed-43910038",
+     "bias": null,
+     "src": "none"
+    },
+    {
+     "outlet": "Bulinews.com",
+     "title": "EURO 2028 qualifying draw: Germany learn group opponents",
+     "title_en": "EURO 2028 qualifying draw: Germany learn group opponents",
+     "url": "https://bulinews.com/euro-2028-qualifying-draw-germany-learn-group-opponents",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-06",
+   "title": "Paris Avenue Renamed in Honor of Student Killed 40 Years Ago",
+   "sum": "A Paris avenue previously named after a colonial figure will be renamed after Malik Oussekine, a French-Algerian student killed by police during protests 40 years ago. The decision reflects a shift in how historical figures are commemorated.",
+   "more": "The renaming of Avenue Lamorici\u00e8re, named after Louis Juchault de Lamorici\u00e8re who was involved in massacres in Algeria, highlights a move towards acknowledging and honoring victims of systemic violence. The announcement was made by the city hall of Paris, indicating a broader trend in the reevaluation of historical narratives related to colonialism. Different outlets focus on the implications of this change, with some emphasizing the political context of renaming public spaces as a form of historical reckoning.",
+   "coverage": [
+    {
+     "outlet": "Le HuffPost",
+     "title": "\u00c0 Paris, une avenue qui c\u00e9l\u00e9brait une figure de la colonisation va prendre le nom de Malik Oussekine",
+     "title_en": "In Paris, an avenue honoring a colonial figure will take the name of Malik Oussekine.",
+     "url": "https://www.huffingtonpost.fr/france/article/a-paris-une-avenue-qui-celebrait-une-figure-de-la-colonisation-va-prendre-le-nom-de-malik-oussekine_370263.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Franceinfo.fr",
+     "title": "A Paris, l'avenue Lamorici\u00e8re, figure de la colonisation de l'Alg\u00e9rie, sera rebaptis\u00e9e Malik Oussekine, annonce la mairie",
+     "title_en": "In Paris, Avenue Lamorici\u00e8re, a figure of Algeria's colonization, will be renamed Malik Oussekine, announces the city hall.",
+     "url": "https://www.franceinfo.fr/france/ile-de-france/paris/a-paris-l-avenue-lamoriciere-figure-de-la-colonisation-de-l-algerie-sera-rebaptisee-malik-oussekine-annonce-la-mairie_8316936.html",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-06",
+   "title": "French Government Plans 50 Billion Euros for Climate Adaptation",
+   "sum": "The French government is proposing a 50 billion euro plan aimed at adapting the country to climate change. However, its implementation is contingent on the approval of the budget by the next majority.",
+   "more": "Following a notably hot summer, the government's plan, dubbed 'Living at +4\u00b0C, France Adapts,' is set to be unveiled on Monday as a five-year strategy to prepare for rising temperatures. The Minister of Ecological Transition will outline the key points of the plan in an article published in 'Le Parisien' on Sunday. There is a notable difference in emphasis, as Le HuffPost highlights potential uncertainty regarding the plan's approval, whereas Franceinfo.fr focuses on the plan's details and its urgency in response to climate issues.",
+   "coverage": [
+    {
+     "outlet": "Le HuffPost",
+     "title": "Le gouvernement veut consacrer 50\u00a0milliards \u00e0 l\u2019adaptation au changement climatique, mais\u2026",
+     "title_en": "The government wants to allocate 50 billion to adapt to climate change, but...",
+     "url": "https://www.huffingtonpost.fr/environnement/article/le-gouvernement-veut-consacrer-50-milliards-a-l-adaptation-au-changement-climatique-mais_370460.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Franceinfo.fr",
+     "title": "Apr\u00e8s l'\u00e9t\u00e9 caniculaire, le gouvernement veut mobiliser 50 milliards d'euros pour adapter la France au r\u00e9chauffement climatique",
+     "title_en": "After a scorching summer, the government wants to mobilize 50 billion euros to adapt France to global warming.",
+     "url": "https://www.franceinfo.fr/environnement/crise-climatique/apres-l-ete-caniculaire-le-gouvernement-veut-mobiliser-50-milliards-d-euros-pour-adapter-la-france-au-rechauffement-climatique_8317314.html",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-06",
+   "title": "Lebanon's President Aoun Calls for Calm Amid Pro-Hezbollah Protests",
+   "sum": "Lebanese President Joseph Aoun has urged protesters to show restraint following recent pro-Hezbollah demonstrations. He expressed concern over potential escalation in the wake of clashes between protesters and security forces.",
+   "more": "The calls for calm come after several days of protests organized by Hezbollah in Lebanon. Aoun's warnings are directed at both the demonstrators and the security forces, emphasizing the need to avoid further violence. Different news outlets convey similar messages regarding the president's concerns, but the emphasis on the nature and duration of the protests may vary slightly.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Lebanon\u2019s Aoun urges calm after days of pro-Hezbollah protests",
+     "title_en": "Lebanon\u2019s Aoun urges calm after days of pro-Hezbollah protests.",
+     "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "RTE",
+     "title": "Lebanon's Aoun warning after pro-Hezbollah protests",
+     "title_en": "Lebanon's Aoun warning after pro-Hezbollah protests.",
+     "url": "https://www.rte.ie/news/2026/1206/1601851-lebanon/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Hurriyet Daily News",
+     "title": "Lebanon's Aoun warns against escalation after pro-Hezbollah protests",
+     "title_en": "Lebanon's Aoun warns against escalation after pro-Hezbollah protests.",
+     "url": "https://www.hurriyetdailynews.com/lebanons-aoun-warns-against-escalation-after-pro-hezbollah-protests-230197",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-06",
+   "title": "Manchester United Secures First Premier League Win Amidst Fan Protests",
+   "sum": "Manchester United achieved their first Premier League victory since August with a 3-1 win over Coventry. However, this win was marred by a significant fan protest at the training ground.",
+   "more": "Furious fans gathered at Carrington, demanding changes within the club, which drew attention away from the match itself. Both outlets highlight the victory but emphasize how fan unrest played a central role in the narrative. Yahoo Entertainment focuses on the protest's impact on the team's environment after the match, while Free Malaysia Today emphasizes the length of time without a win.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Three talking points from the Premier League",
+     "title_en": "Three talking points from the Premier League.",
+     "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_b5cd3c06-aef8-4120-98bd-c68282904e71",
+     "bias": null,
+     "src": "none"
+    },
+    {
+     "outlet": "Free Malaysia Today",
+     "title": "Three talking points from the Premier League",
+     "title_en": "Three talking points from the Premier League.",
+     "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/07/three-talking-points-from-the-premier-league-7",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-06",
+   "title": "Lazio Recovers for Draw Against Atalanta as AC Milan Wins",
+   "sum": "Lazio managed to come back from a two-goal deficit to secure a 2-2 draw against Atalanta, maintaining their unbeaten status in Serie A. Meanwhile, AC Milan achieved a narrow 1-0 victory over Parma.",
+   "more": "Both articles emphasize Lazio's resilience in drawing the match, highlighting that they have maintained their position at the top of the Serie A table. The coverage from both Yahoo Entertainment and Free Malaysia Today presents a similar framing of events, signaling Lazio's continued performance under coach Gennaro Gattuso. The focus on the unbeaten streak of Gattuso's side provides a sense of stability for fans. The outcome of the Milan game is noted but garners less emphasis compared to the Lazio match.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Lazio battle back in Atalanta draw as Milan edge Parma",
+     "title_en": "Lazio battle back in Atalanta draw as Milan edge Parma",
+     "url": "https://sports.yahoo.com/soccer/articles/lazio-battle-back-atalanta-draw-222326770.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Free Malaysia Today",
+     "title": "Lazio battle back in Atalanta draw as Milan edge Parma",
+     "title_en": "Lazio battle back in Atalanta draw as Milan edge Parma",
+     "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/07/lazio-battle-back-in-atalanta-draw-as-milan-edge-parma",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-06",
+   "title": "Avi Glazer Addresses Fan Frustration Amid Protests",
+   "sum": "Avi Glazer, co-chair of Manchester United, acknowledges fan frustration but does not hold them accountable. The recent protests led to a significant delay in a match against Coventry.",
+   "more": "The protests, which delayed the Premier League match by 95 minutes, reflect ongoing tensions between fans and the club's ownership. Glazer's comments suggest an attempt to address the concerns of supporters while navigating the challenges facing the team. Different outlets may frame the protests in various contexts, focusing either on the fan sentiment or the implications for the club's management.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
+     "title_en": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-06",
+   "title": "Stephen Miller's Influence Grows During Midterms",
+   "sum": "Jonathan Blitzer discusses how Stephen Miller's agenda is set to shape Donald Trump's final years in office more aggressively. Miller expresses optimism about the future, claiming the next two years will be unprecedented.",
+   "more": "The article highlights Miller's increasing influence and the implications of his hardline stance on policy. Blitzer suggests that as the midterms unfold, Miller's approach may become even more pronounced in the Trump administration. Other outlets might frame Miller's rising power differently, possibly focusing on public reactions or implications for policy rather than on a direct commentary of his persona.",
+   "coverage": [
+    {
+     "outlet": "The New Yorker",
+     "title": "The Midterms Have Only Made Stephen Miller Meaner",
+     "title_en": "The Midterms Have Only Made Stephen Miller Meaner",
+     "url": "https://www.newyorker.com/magazine/2026/12/14/the-midterms-have-only-made-stephen-miller-meaner",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-06",
+   "title": "Senate Majority Leader Chuck Schumer to Step Down in 2028",
+   "sum": "Democratic Senator Chuck Schumer has announced he will not seek re-election in 2028. He plans to focus on combating 'Trumpism' during his final two years in office.",
+   "more": "While both outlets report on Schumer's decision not to seek re-election, the framing varies. The BBC News emphasizes the leadership aspect of Schumer's remaining tenure, focusing on his role as majority leader. In contrast, The Irish Times highlights his commitment to political causes, specifically targeting 'Trumpism' as a priority in his final term.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Democratic Senator Chuck Schumer will not seek re-election in 2028",
+     "title_en": "Democratic Senator Chuck Schumer will not seek re-election in 2028.",
+     "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "The Irish Times",
+     "title": "US Senate Democratic leader Chuck Schumer to step down in 2028",
+     "title_en": "US Senate Democratic leader Chuck Schumer to step down in 2028.",
+     "url": "https://www.irishtimes.com/world/us/2026/12/06/us-senate-democratic-leader-chuck-schumer-to-step-down-in-2028/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-06",
+   "title": "Chuck Schumer Announces Retirement Plans",
+   "sum": "Senator Chuck Schumer has announced he will retire in 2028, following one last term as Democratic leader. This marks the end of his over 50-year career in politics.",
+   "more": "Schumer\u2019s announcement is significant as it may impact the Democratic party's leadership dynamics and strategy moving forward. Different outlets highlight the potential shifts in political power that his retirement could trigger, especially regarding the upcoming elections. Some emphasize his long career and influence on policies, while others focus on the implications for upcoming Democratic leaders.",
+   "coverage": [
+    {
+     "outlet": "Vox",
+     "title": "Why Chuck Schumer\u2019s retirement matters",
+     "title_en": "Why Chuck Schumer\u2019s retirement matters",
+     "url": "https://www.vox.com/politics/513456/chuck-schumers-retirement-2028",
+     "bias": "Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-06",
+   "title": "Schumer to Retire from Senate, Will Not Seek Re-Election",
+   "sum": "Senate Majority Leader Chuck Schumer announced he will retire from the Senate and not seek re-election. He plans to return as Senate Majority Leader in January.",
+   "more": "This announcement marks a significant transition for Schumer, who has played a prominent role in the Senate. While outlets note his return as Majority Leader, they emphasize his decision to step back from a re-election campaign. Some report on the implications for Democratic leadership in the Senate moving forward.",
+   "coverage": [
+    {
+     "outlet": "Gothamist",
+     "title": "Schumer to retire from the Senate: \u2018It\u2019s time to pass the torch\u2019",
+     "title_en": "Schumer to retire from the Senate: \u2018It\u2019s time to pass the torch\u2019",
+     "url": "https://gothamist.com/news/schumer-to-retire-from-the-senate-its-time-to-pass-the-torch",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-06",
+   "title": "Senator Chuck Schumer Announces Surprise Retirement",
+   "sum": "Senator Chuck Schumer has decided not to seek re-election in the 2028 election cycle, following a tough leadership struggle. This unexpected retirement has raised concerns among conservative commentators.",
+   "more": "The announcement comes after Schumer's recent victory over Senator Chris Van Hollen in a leadership contest, which seemed to stabilize his position. However, the sudden decision to retire has prompted reactions that suggest a sense of unease about the Democratic party's future strategies and leadership. Different media outlets are framing Schumer's retirement as either a strategic withdrawal or a sign of deeper issues within the party, indicating varying perspectives on his political legacy.",
+   "coverage": [
+    {
+     "outlet": "Raw Story",
+     "title": "'Can only be worse': Alarms blare after senator in 'disfavor' reveals surprise retirement",
+     "title_en": "Can only be worse: Alarms blare after senator in disfavor reveals surprise retirement",
+     "url": "https://www.rawstory.com/chuck-schumer-2678642438/",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-06",
+   "title": "Crypto Industry Eyes Voter Influence in 2028 Elections",
+   "sum": "The crypto industry believes it can play a significant role in the 2028 elections by leveraging its voter base. Candidates are expected to consider this influence as they strategize their campaigns.",
+   "more": "The Daily Caller highlights the growing importance of the crypto voting bloc, suggesting that their preferences might sway election results. The article emphasizes the need for political candidates to understand and engage with this demographic. As the landscape of voter influence continues to evolve, the crypto community is positioning itself as a pivotal player in future elections.",
+   "coverage": [
+    {
+     "outlet": "The Daily Caller",
+     "title": "Crypto Industry Thinks Its Voters Could Be Key Swing Electorate In 2028",
+     "title_en": "Crypto Industry Thinks Its Voters Could Be Key Swing Electorate In 2028",
+     "url": "https://dailycaller.com/2026/12/06/crypto-voters-key-swing-electorate-2028/",
+     "bias": "Right",
+     "src": "table"
+    }
+   ]
+  }
+ ]
+}
