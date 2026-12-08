@@ -1,0 +1,715 @@
+{
+ "date": "2026-12-07",
+ "updated": "Dec 08, 22:11 UTC",
+ "stories": [
+  {
+   "cat": "tech",
+   "date": "2026-12-07",
+   "title": "Exploration of Vibecoding and Lean Programming",
+   "sum": "The articles discuss the concept of vibecoding in the field and present Lean, a computer program designed to assess truth. Both pieces delve into innovative approaches in technology and programming.",
+   "more": "The first article introduces vibecoding as a method used in various fields, suggesting a new trend in how people work collaboratively. In contrast, the second article focuses on Lean, a program that provides a unique solution to verifying truths, highlighting its significance in addressing age-old questions. While both articles emphasize the importance of innovation, the framing of vibecoding appears more casual and community-oriented, whereas the Lean piece is more technical and analytical.",
+   "coverage": [
+    {
+     "outlet": "Fig.blue",
+     "title": "They are vibecoding in the field",
+     "title_en": "They are vibecoding in the field.",
+     "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+     "bias": null,
+     "src": "none"
+    },
+    {
+     "outlet": "Quantabooks.org",
+     "title": "The Proof in the Code",
+     "title_en": "The Proof in the Code.",
+     "url": "https://www.quantabooks.org/books/the-proof-in-the-code/",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-07",
+   "title": "The Rise of Techlash at City Councils",
+   "sum": "In 2023, public outcry against technology companies became pronounced during city council meetings across the United States. Various creative demonstrations highlighted citizens' frustrations.",
+   "more": "In places like Huntington, West Virginia, the intensity of the protests was palpable, causing disruptions even to livestreaming equipment. Meanwhile, in San Diego, a notable appearance by Darth Vader served to underscore the comedic yet serious nature of the protests. Different cities displayed varying levels of frustration, with the creative expressions of dissent reflecting local sentiments towards technology and its impact on communities.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "The year the techlash came to city council",
+     "title_en": "The year the techlash came to city council.",
+     "url": "https://www.theverge.com/policy/1051418/techlash-2026-data-centers-flock-city-council",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-07",
+   "title": "Fitbit Edge Introduces Auto Bedtime Mode",
+   "sum": "The Fitbit Edge will automatically turn off its screen when it detects that the user is asleep. This new feature disables calls, notifications, and the tilt-to-wake function for a more restful sleep.",
+   "more": "The 'Auto bedtime mode' feature debuted with the Pixel Watch 3 and aims to enhance user comfort during sleep. Users can now doze off without the distractions that typically arise from calls and notifications. The introduction of this feature reflects a growing trend in wearable technology focused on improving sleep quality and user experience.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "The Fitbit Edge will now automatically turn off its screen when you\u2019re asleep",
+     "title_en": "The Fitbit Edge will now automatically turn off its screen when you\u2019re asleep.",
+     "url": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-07",
+   "title": "The New York Times Acquires Letterboxd for $330 Million",
+   "sum": "The New York Times is set to acquire Letterboxd for $330 million. The acquisition will allow Letterboxd to continue operating as a free platform with subscription options.",
+   "more": "The deal highlights the Times' strategy to expand its digital offerings by incorporating a popular platform for film enthusiasts. Letterboxd's community-driven approach aligns with the Times' emphasis on engaging with diverse forms of media. While the focus is on maintaining Letterboxd's free access, some outlets may emphasize the potential changes to user experience following the acquisition.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "The New York Times is buying Letterboxd for $330 million",
+     "title_en": "The New York Times is buying Letterboxd for $330 million",
+     "url": "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-07",
+   "title": "Convicted Murderer Escapes Belgian Prison by Switching Places with Daughter",
+   "sum": "A convicted murderer has successfully escaped from a Belgian prison by swapping places with her daughter. The authorities are currently searching for the individual who is implicated in her husband's murder.",
+   "more": "The media coverage highlights the dramatic nature of the escape, with some outlets focusing on the details of the switch, while others emphasize the ongoing manhunt for the escaped individual. CTV News details the exchange and its implications, whereas CBC's framing stresses the search for the escaped killer. The BBC primarily covers the background of the convicted murderer and the crime for which she was imprisoned.",
+   "coverage": [
+    {
+     "outlet": "Google News",
+     "title": "Convicted murderer swaps places with daughter to escape Belgian prison - CTV News",
+     "title_en": "Convicted murderer swaps places with daughter to escape Belgian prison",
+     "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMirAFBVV95cUxQdG5WS2VYMUwzT3Jvb1h5ZjBXdmVlalBTRU1zUXdWYjFGNUgwSXZXYUp1bUtlRE1FbG40MW5EUWkxb3dyLVRZVUVpTFNlWGIzTjQ0STZVajgxS2doV0dDc2duY0JXeXUwTHRCUl90WHB6c1I4R2puRUowaWNBdGVwSm1JRkViNllWTlYyMkhCYm5ZMFJ6VEtDcGVuSnNNQy1iZWlqbnRHQUlFQ1I1?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jB-gHWmzUyYNwPq8tBqdPLxMuN0V43JxBJfJNqkDVepThseOdVDe9xpV5WKjIUgR7uZEUqSKqv_Fpsp5sgkSeCLwBLtMHqe",
+     "bias": null,
+     "src": "none"
+    },
+    {
+     "outlet": "BBC News",
+     "title": "Belgian murderer swaps clothes with daughter to escape prison",
+     "title_en": "Search underway for killer who switched places with teenage daughter to escape Belgian prison",
+     "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-07",
+   "title": "Visas Granted for Family of Subway Attack Victim; Justice Demands Grow",
+   "sum": "President Trump has approved visas for the family of a chef killed in a subway attack in New York City. Vigils and marches have taken place to demand justice for the victim.",
+   "more": "New York Mayor Zohran Mamdani announced that Trump granted the visa request following a call with him. The chef, Liang Jie Cai, was 42 years old and died after being assaulted. Following his death, thousands participated in vigils and marches across major cities to call for justice. Framing varies between reports, with some outlets focusing on the government's response and others highlighting the community's actions in the wake of the tragedy.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Mamdani says Trump granted visa request for family of chef killed in subway attack",
+     "title_en": "Mamdani says Trump granted visa request for family of chef killed in subway attack.",
+     "url": "https://www.yahoo.com/news/us/article/mamdani-says-trump-agrees-to-give-visas-to-family-of-chef-who-died-after-nyc-subway-attack-094038092.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Abcnews.com",
+     "title": "Thousands march demanding justice for chef killed in New York City subway attack",
+     "title_en": "Thousands march demanding justice for chef killed in New York City subway attack.",
+     "url": "https://abcnews.com/US/thousands-march-demanding-justice-chef-killed-new-york/story?id=138718878",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-07",
+   "title": "Eli Lilly's New Obesity Drug Shows Greater Weight Loss than Zepbound",
+   "sum": "Eli Lilly's new obesity drug, retatrutide, has demonstrated more weight loss results compared to Zepbound. The company intends to seek FDA approval for the drug in early 2027.",
+   "more": "The announcement highlights Eli Lilly's ongoing commitment to tackling obesity through innovative medication. Retatrutide could potentially become a key player in the market if approved. While Wired emphasizes the drug's effectiveness, other outlets may focus more on the implications of FDA approval timelines and market competition.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "Eli Lilly\u2019s New Obesity Drug Led to More Weight Loss Than Zepbound",
+     "title_en": "Eli Lilly\u2019s New Obesity Drug Led to More Weight Loss Than Zepbound",
+     "url": "https://www.wired.com/story/eli-lillys-new-obesity-drug-led-to-more-weight-loss-than-zepbound/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-07",
+   "title": "Trial of Soldier Accused of Profiting from Maduro Raid Begins",
+   "sum": "A US special forces soldier is facing trial for allegedly using insider information to profit from prediction markets, accumulating over $400,000 during the operation to capture Venezuelan President Nicol\u00e1s Maduro. This marks a unique legal case concerning military operations and financial gain.",
+   "more": "The trial highlights the intersection of military conduct and financial ethics, raising significant legal questions about the soldier's actions. Different news outlets may vary in their interpretation of the legality and morality of profiting from such operations, with some emphasizing the breach of trust involved. Others might focus on the implications for military personnel and the precedent this case could set for future actions.",
+   "coverage": [
+    {
+     "outlet": "CNN",
+     "title": "Soldier allegedly made $400,000 on the Maduro raid. His first-of-a-kind trial begins.",
+     "title_en": "Soldier allegedly made $400,000 on the Maduro raid. His first-of-a-kind trial begins.",
+     "url": "https://www.cnn.com/2026/12/07/politics/trial-for-us-soldier-who-bet-on-maduro-raid-on-polymarket",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-07",
+   "title": "US Commander Defines Victory in Ongoing Iran War",
+   "sum": "Nine months into the Iran war, a senior U.S. commander is outlining what victory would look like. The USS Theodore Roosevelt and USS George HW Bush are currently deployed in the Middle East.",
+   "more": "Statements from the U.S. military leadership emphasize a strategic reevaluation of objectives in the conflict. As the war continues, discussions surrounding the concept of victory are becoming increasingly prominent among military officials. Different news outlets may interpret the implications of defining victory variably, with some focusing on military strategy and others on diplomatic consequences.",
+   "coverage": [
+    {
+     "outlet": "CNN",
+     "title": "9 months into the Iran war, a top U.S. commander is trying to define victory",
+     "title_en": "9 months into the Iran war, a top U.S. commander is trying to define victory",
+     "url": "https://www.cnn.com/2026/12/07/politics/concerns-about-us-iran-strategy",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-07",
+   "title": "Fatal Assault on Chinese Chef in New York Shocks the U.S.",
+   "sum": "A brutal attack on a Chinese chef, Liang Jie Cai, in New York's subway by three minors has deeply affected the Asian American community. Mayor Zohran Mamdani highlighted the incident as a significant concern for Asian Americans and service workers across the city.",
+   "more": "The attack has sparked demands for it to be investigated as a hate crime, as well as protests. There have been appeals from Beijing regarding the incident, and former President Trump has expressed his willingness to intervene. Different outlets emphasize the reaction from the Asian American community and the implications of the attack as a potential hate crime.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Golpiza mortal de tres menores a un chef chino en el metro de Nueva York causa conmoci\u00f3n en EE.UU.",
+     "title_en": "Fatal beating of three minors on a Chinese chef in New York subway shocks the U.S.",
+     "url": "https://www.latercera.com/mundo/noticia/golpiza-mortal-de-tres-menores-a-un-chef-chino-en-el-metro-de-nueva-york-causa-conmocion-en-eeuu/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "La Nacion",
+     "title": "Conmoci\u00f3n en EE.UU. por el ataque mortal de tres menores a un chef chino en el subte de Nueva York",
+     "title_en": "Shock in the U.S. over the fatal attack by three minors on a Chinese chef in New York's subway.",
+     "url": "https://www.lanacion.com.ar/estados-unidos/nueva-york/conmocion-en-eeuu-por-el-ataque-mortal-de-tres-menores-a-un-chef-chino-en-el-subte-de-nueva-york-nid07122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-07",
+   "title": "Salvadoran Man Arrested by ICE After Winning Lottery Seeks to Avoid Deportation",
+   "sum": "Ariel Antonio Vel\u00e1squez Morales won a million-dollar lottery prize but was arrested by ICE shortly after claiming his winnings. A judge has temporarily halted his deportation with a government response due by December 14.",
+   "more": "Vel\u00e1squez Morales claimed his prize on November 18 and was apprehended six days later. The case highlights ongoing tensions surrounding immigration enforcement in the context of significant financial windfalls. Different outlets may frame the story by focusing on either the legal implications of his immigration status or the unexpected intersection of lottery winnings with deportation issues.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Salvadore\u00f1o detenido por el ICE tras ganar un mill\u00f3n de d\u00f3lares busca no ser deportado y disfrutar su premio de loter\u00eda",
+     "title_en": "Salvadoran Man Arrested by ICE After Winning Lottery Seeks to Avoid Deportation",
+     "url": "https://www.lanacion.com.ar/estados-unidos/migraciones/salvadoreno-detenido-por-el-ice-tras-ganar-un-millon-de-dolares-busca-no-ser-deportado-y-disfrutar-nid07122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-07",
+   "title": "Texas Governor Critiques ICE Tactics",
+   "sum": "Gina Hinojosa criticized the tactics of ICE after an incident involving a Honduran immigrant being shot by an agent. She warned about the risks these tactics pose to public safety.",
+   "more": "The incident has sparked significant concern regarding law enforcement's approach to immigration enforcement. Hinojosa's comments underline her belief that such aggressive tactics could compromise community safety. Different outlets may highlight various aspects of her statement, including the implications for immigrant communities versus the focus on law enforcement procedures.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Gina Hinojosa, gobernadora de Texas: \u201cLas t\u00e1cticas de ICE de disparar primero y preguntar despu\u00e9s ponen en peligro la seguridad\u201d",
+     "title_en": "Gina Hinojosa, Texas Governor: 'ICE's shoot first and ask questions later tactics endanger safety.'",
+     "url": "https://www.lanacion.com.ar/estados-unidos/texas/gina-hinojosa-gobernadora-de-texas-las-tacticas-de-ice-de-disparar-primero-y-preguntar-despues-ponen-nid07122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-07",
+   "title": "Federal Justice Investigates Baby Sales in Rosario",
+   "sum": "Federal authorities are investigating over 110 cases related to the midwife Dolly Viale de Garrido, who is accused of identity suppression. The prosecution has called on women separated from their children at birth between 1968 and 1980 to come forward.",
+   "more": "The investigation has seen a significant increase in complaints, rising from seven to 113 in just three months. This case highlights the serious allegations surrounding the practices of midwife Dolly Viale de Garrido, who is now 88 years old. Different media outlets may vary in their emphasis on the historical context of the events and the emotional testimonies of the affected women.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Venta de beb\u00e9s en Rosario: la Justicia federal busca a las madres y ya analiza m\u00e1s de 110 casos vinculados con la partera Dolly",
+     "title_en": "Baby Sales in Rosario: Federal Justice Seeks Mothers and Analyzes Over 110 Cases Linked to Midwife Dolly",
+     "url": "https://www.lanacion.com.ar/sociedad/venta-de-bebes-en-rosario-la-justicia-federal-busca-a-las-madres-y-ya-analiza-mas-de-110-casos-nid07122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-07",
+   "title": "Zelensky Issues Stark Warning on Russia During Visit to UK",
+   "sum": "Ukrainian President Volodymyr Zelensky visited the UK, delivering a crucial warning regarding Russia. His visit coincided with the announcement of a new package of long-range missiles for Ukraine by Andy Burnham.",
+   "more": "The emphasis on Zelensky's warning may highlight the increasing urgency surrounding the situation in Ukraine. Meanwhile, the announcement of military support signifies continued Western backing of Ukraine in its conflict with Russia. Different outlets may frame Zelensky's message as either a call to action or a reflection of desperation, depending on their editorial stance.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Zelensky comes to UK with 'stark warning' on Russia",
+     "title_en": "Zelensky comes to UK with 'stark warning' on Russia",
+     "url": "https://www.bbc.co.uk/news/videos/ckvg201xz731o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-07",
+   "title": "Assessing the Impact of Australia's Social Media Ban on Teenagers One Year Later",
+   "sum": "The BBC reports on Australian teenagers' opinions about the social media ban for under-16s one year after its implementation. Interviews were conducted in Sydney and Brisbane to gauge the effectiveness of the ban.",
+   "more": "Teenagers expressed varying views on whether the ban has had a positive or negative impact on their social media use. Some believe it has led to a decrease in online bullying and improved mental health, while others feel it has restricted their freedom. Responses indicated a mix of appreciation for safety and frustration over restrictions. The BBC's coverage focuses on personal anecdotes and experiences from teenagers in different Australian cities.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "What do Australian teenagers think of the social media ban one year on?",
+     "title_en": "What do Australian teenagers think of the social media ban one year on?",
+     "url": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-07",
+   "title": "RAF Intercepts Drone Approaching UK's Largest Warship",
+   "sum": "The RAF successfully shot down an unidentified drone that was heading towards the HMS Prince of Wales. The incident highlights concerns over airspace security near military assets.",
+   "more": "The BBC News article emphasizes the proactive measures taken by the RAF to secure airspace around significant military assets. There are no differing narratives from multiple outlets provided in this source. The focus remains on the interception of the drone and the implications for national security.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "RAF shot down drone heading towards UK's biggest warship",
+     "title_en": "RAF shot down drone heading towards UK's biggest warship",
+     "url": "https://www.bbc.co.uk/news/articles/cv5y1wdj7l3jo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "southasia",
+   "date": "2026-12-07",
+   "title": "Venice Jury-Prize-Winning Gaza Documentary 'NAZA' Now Available for Free Streaming",
+   "sum": "'NAZA' is an 80-minute documentary that won a jury prize at the Venice Film Festival. Directed by Oscar winners Yuval Abraham and Rachel Szor, it features accounts from 24 Israeli whistleblowers.",
+   "more": "The film is now streaming for free on The Guardian's website, allowing broader access to its content. This initiative reflects a growing trend of media organizations providing free access to important documentaries. Different media outlets may vary in their focus on the film's subject matter and its implications in contemporary discussions about Gaza.",
+   "coverage": [
+    {
+     "outlet": "The Daily Star",
+     "title": "Venice jury-prize-winning Gaza documentary \u2018NAZA\u2019 streams free online today",
+     "title_en": "Venice jury-prize-winning Gaza documentary 'NAZA' streams free online today",
+     "url": "https://www.thedailystar.net/culture/entertainment/news/venice-jury-prize-winning-gaza-documentary-naza-streams-free-online-today-4354776",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-12-07",
+   "title": "Kenya Faces Potential Legal Action Over Recruitment Trafficking",
+   "sum": "Human rights investigators have raised concerns over the Kenyan government's involvement in trafficking recruits to Russia. Issues highlighted include weak oversight and deficiencies in victim protection measures.",
+   "more": "The report emphasizes the responsibility of government officials in these trafficking activities, suggesting complicity or negligence. It points to systemic failures that have left victims vulnerable to exploitation. Investigators are calling for reforms to address these gaps in oversight and strengthen protection for those affected. If left unaddressed, Kenya may face international legal repercussions as a result of these practices.",
+   "coverage": [
+    {
+     "outlet": "Nation.africa",
+     "title": "Kenya risks global legal action over trafficking of recruits to Russia",
+     "title_en": "Kenya risks global legal action over trafficking of recruits to Russia.",
+     "url": "https://nation.africa/kenya/news/kenya-risks-global-legal-action-over-trafficking-of-recruits-to-russia-11241884",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-12-07",
+   "title": "Court Rejects Petition to Close Marie Stopes Clinics' Abortion Services",
+   "sum": "A court has dismissed a petition aiming to shut down the abortion services provided by Marie Stopes clinics. The petitioners also sought the revocation of the organization's operating license.",
+   "more": "The decision by the court reinforces the legality of the services offered by Marie Stopes clinics. Petitioners' attempt to close the clinics was based on their stance against abortion, reflecting ongoing debates surrounding reproductive rights in the region. Different outlets may emphasize the implications of the court's decision differently, focusing either on legal precedent or the societal impact.",
+   "coverage": [
+    {
+     "outlet": "Nation.africa",
+     "title": "Court dismisses bid to shut down Maries Stopes clinics abortion services",
+     "title_en": "Court rejects bid to shut down Marie Stopes clinics' abortion services",
+     "url": "https://nation.africa/kenya/news/court-dismisses-bid-to-shut-down-maries-stopes-clinics-abortion-services-11242036",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-12-07",
+   "title": "Allegations Surrounding US Student Aid Funds and Assets Acquisition",
+   "sum": "A report discusses the potential misappropriation of Sh54.8 million in US student aid funds, detailing the assets allegedly acquired with the money. Various vehicles are mentioned in the court documents connected to this case.",
+   "more": "The report highlights a legal case where substantial student aid funds are alleged to have been diverted for personal use, specifically for acquiring luxury vehicles. The vehicles identified include notable brands such as Honda, Toyota, Subaru, Mercedes-Benz, and Volvo. The framing of the situation focuses on the serious implications of mismanaging educational funds, weighing the legal ramifications against the misuse of public resources. Some perspectives stress the need for accountability in educational financing.",
+   "coverage": [
+    {
+     "outlet": "Nation.africa",
+     "title": "Crypto, cars and Ruiru land: Where Sh54.8m US student aid cash allegedly ended up",
+     "title_en": "Crypto, cars and Ruiru land: Where Sh54.8m US student aid cash allegedly ended up",
+     "url": "https://nation.africa/kenya/news/crypto-cars-and-ruiru-land-where-sh54-8m-us-student-aid-cash-allegedly-ended-up-11242672",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-07",
+   "title": "Thai PM Anutin Charnvirakul Faces No-Confidence Debate",
+   "sum": "The Thai parliament has commenced a no-confidence debate targeting Prime Minister Anutin Charnvirakul's government. This debate reflects ongoing political challenges in Thailand.",
+   "more": "While Al Jazeera English presented a straightforward report on the parliament's no-confidence debate, other outlets may emphasize the implications of this political maneuver or the potential outcomes for Charnvirakul's administration. Coverage could vary in tone, with some describing the debate as a significant test for the prime minister, whereas others may focus on the background of dissent leading to this parliamentary action. The overall sentiment reflects a tense political atmosphere in Thailand.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Thailand PM Anutin Charnvirakul faces no-confidence debate in parliament",
+     "title_en": "Thailand PM Anutin Charnvirakul faces no-confidence debate in parliament",
+     "url": "https://www.aljazeera.com/news/2026/12/7/thailand-pm-anutin-charnvirakul-faces-no-confidence-debate-in-parliament",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-07",
+   "title": "Eisenkot Forms Government in Israel to Challenge Netanyahu",
+   "sum": "Israeli opposition leader Gadi Eisenkot has formed a government, with the Knesset set to vote on it. This development could potentially signify the end of Benjamin Netanyahu's political career.",
+   "more": "Eisenkot leads the centrist Yashar party and has reached an agreement to form a new government, allowing him to seek parliamentary approval to unseat Netanyahu. The situation is unfolding as the Knesset convenes for this critical vote. Various outlets may emphasize different aspects of Eisenkot's coalition and the implications for Netanyahu's political future, highlighting the stakes involved in the upcoming Knesset vote.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Israeli opposition leader Eisenkot forms a government. What\u2019s next?",
+     "title_en": "Israeli opposition leader Eisenkot forms a government. What\u2019s next?",
+     "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-07",
+   "title": "Eisenkot's Party Open to US Attack on Iran",
+   "sum": "Eisenkot's party has expressed openness to potential new Israeli-US military actions against Iran. The Yashar party has refuted claims that their leader is against continuing the conflict with Iran.",
+   "more": "The emphasis on the party's willingness for further military engagements contrasts with accusations aimed at Eisenkot. While some outlets focus on the potential for escalating tensions, others like Al Jazeera highlight the party's denial of opposition to the war. This framing underscores the complexities within Israeli politics regarding military strategy against Iran.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Eisenkot\u2019s party says he is open to new Israeli-US attack on Iran",
+     "title_en": "Eisenkot's Party Open to New Israeli-US Attack on Iran",
+     "url": "https://www.aljazeera.com/news/2026/12/7/eisenkots-party-says-he-is-open-to-new-israeli-us-attack-on-iran",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-07",
+   "title": "Eisenkot's Government Formation Remains Unclear",
+   "sum": "Gadi Eisenkot's minority coalition in Israel is not fully disclosed as he aims to garner broader support ahead of a Knesset vote. The secrecy surrounding his government composition raises questions.",
+   "more": "Different outlets may highlight varying aspects of Eisenkot's coalition strategy, such as its implications for political stability or public perception. There is also interest in how the formation aligns with current political dynamics in Israel. The lack of transparency could affect Eisenkot's ability to secure necessary backing during the vote.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Why has Israel\u2019s Eisenkot not named members of his government?",
+     "title_en": "Why has Israel\u2019s Eisenkot not named members of his government?",
+     "url": "https://www.aljazeera.com/news/2026/12/7/why-has-israels-eisenkot-not-named-members-of-his-government",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-07",
+   "title": "England's Potential Hosting of Nations League Finals",
+   "sum": "England is set to host the UEFA Nations League finals next summer, contingent upon a victory over Norway in the upcoming quarter-finals. The matches will be held at the home grounds of Manchester United and Everton, should England qualify.",
+   "more": "Both Al Jazeera and Fox Sports highlight the necessity for England to beat Norway in order to secure hosting rights for the Nations League finals. BBC News also emphasizes the qualification aspect but focuses on the timeline, stating the finals will take place next summer. All outlets agree on the significance of the match against Norway as a determining factor for the finals, while framing the future events within the context of England's performance.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "England to host Nations League finals if they beat Norway",
+     "title_en": "England to host Nations League finals if they beat Norway.",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c6y801rvn7l1o",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "England chosen to host UEFA Nations League finals",
+     "title_en": "England chosen to host UEFA Nations League finals.",
+     "url": "https://www.aljazeera.com/sports/2026/12/7/england-chosen-to-host-uefa-nations-league-finals",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Fox Sports",
+     "title": "England Will Host Nations League Final Four \u2014 But They Must Beat Norway First.",
+     "title_en": "England Will Host Nations League Final Four \u2014 But They Must Beat Norway First.",
+     "url": "https://www.foxsports.com/stories/soccer/england-to-host-nations-league-final-four-tournament-if-it-beats-norway-in-quarterfinals",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-07",
+   "title": "2027 Golden Globe Nominations Announced",
+   "sum": "The nominations for the 2027 Golden Globes have been revealed. This year's pool reflects a significant year for films and television.",
+   "more": "With nominations being a major highlight, different outlets emphasize various aspects of the entertainment year leading up to this event. For example, Gofugyourself.com expresses excitement about the nominations, framing it as the start of competitive recognition in the industry. Nofilmschool.com focuses on the financial success of the industry and the vast array of streaming options available. Vanity Fair takes a straightforward approach by providing a full list of nominees.",
+   "coverage": [
+    {
+     "outlet": "Gofugyourself.com",
+     "title": "The Golden Globe Nominations Have Arrived!!!!",
+     "title_en": "The Golden Globe Nominations Have Arrived!!!!",
+     "url": "https://www.gofugyourself.com/the-golden-globe-nominations-have-arrived/",
+     "bias": null,
+     "src": "none"
+    },
+    {
+     "outlet": "Nofilmschool.com",
+     "title": "The 2027 Golden Globe Nominations",
+     "title_en": "The 2027 Golden Globe Nominations",
+     "url": "https://nofilmschool.com/the-2027-golden-globe-nominations",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Vanity Fair",
+     "title": "Golden Globe Nominations 2027: See the Full List Here",
+     "title_en": "Golden Globe Nominations 2027: See the Full List Here",
+     "url": "https://www.vanityfair.com/story/golden-globe-nominations-2027-full-list",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-07",
+   "title": "Euro 2028 Qualifying Fixtures Announced for Home Nations",
+   "sum": "The qualifying dates and opponents for Euro 2028 have been confirmed for Northern Ireland, the Republic of Ireland, and other home nations. England, Scotland, and Wales will also learn their group fixtures.",
+   "more": "England is set to face Sweden, Romania, and Belarus in their qualifying group if they succeed against Norway in the Nations League quarter-finals. Scotland has drawn Denmark and Switzerland among their opponents, while Wales may meet Germany or Belgium. Northern Ireland's potential matches include the Netherlands or Portugal, and the Republic of Ireland has yet to have their group confirmed. Different outlets emphasize the potential matchups for England and Scotland, while others focus more on the challenges faced by Northern Ireland and Wales.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "NI and Republic of Ireland learn Euro 2028 qualifying dates",
+     "title_en": "NI and Republic of Ireland learn Euro 2028 qualifying dates.",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnje4w7v8o",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Sky Sports",
+     "title": "Home nations and ROI discover Euro 2028 qualifying opponents",
+     "title_en": "Home nations and ROI discover Euro 2028 qualifying opponents.",
+     "url": "https://www.skysports.com/football/news/13620212/euro-2028-qualifying-draw-england-scotland-wales-northern-ireland-and-republic-of-ireland-discover-opponents",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-07",
+   "title": "Final Season of The White Lotus Might Include All-Star Cast",
+   "sum": "The White Lotus may conclude with a special All-Star Season 6, as suggested by HBO's Casey Bloys. This development follows an upcoming fourth season set to premiere in early 2027.",
+   "more": "HBO's Casey Bloys has indicated that the series creator Mike White is considering ending the show with a noteworthy final season featuring returning characters. This announcement comes amid industry changes, including a major media merger and a recent title change for the streaming service. While the focus on a special cast highlights the show's popularity, different outlets may emphasize either the potential nostalgia of an All-Star cast or the anticipation surrounding the upcoming fourth season. The varying emphasis can shape audience expectations regarding the show's legacy and conclusion.",
+   "coverage": [
+    {
+     "outlet": "Consequence.net",
+     "title": "The White Lotus\u2019s Final Season Might Feature an \u201cAll-Stars\u201d Cast",
+     "title_en": "The White Lotus\u2019s Final Season Might Feature an \u201cAll-Stars\u201d Cast",
+     "url": "https://consequence.net/2026/12/the-white-lotus-final-season-all-stars/",
+     "bias": "Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Bleeding Cool News",
+     "title": "The White Lotus May Wrap Up Series Run with All-Star Season 6: Bloys",
+     "title_en": "The White Lotus May Wrap Up Series Run with All-Star Season 6: Bloys",
+     "url": "https://bleedingcool.com/tv/the-white-lotus-may-wrap-up-series-run-with-all-star-season-6-bloys/",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-07",
+   "title": "Calls for Justice in Subway Chef's Death; Visa Granted for Family",
+   "sum": "New York Mayor Zohran Mamdani announced that President Trump has approved visas for the family of Liang Jie Cai, a chef who was killed in a subway attack. Vigils and marches took place across major cities to demand justice for Cai.",
+   "more": "The statement from Mayor Mamdani highlights the federal support for the chef's family following a tragic incident in the New York City subway. In contrast, coverage by other outlets focuses on the collective public response\u2014vigils and marches\u2014demanding accountability and justice for Liang Jie Cai. This emotional public outcry underscores the community\u2019s desire for change in the wake of such violence. Different outlets may frame the issue either as a political response or a community reaction to a tragic loss.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Mamdani says Trump granted visa request for family of chef killed in subway attack",
+     "title_en": "Mamdani says Trump granted visa request for family of chef killed in subway attack",
+     "url": "https://www.yahoo.com/news/us/article/mamdani-says-trump-agrees-to-give-visas-to-family-of-chef-jacky-jie-cai-liang-who-died-after-nyc-subway-attack-150835131.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Abcnews.com",
+     "title": "Thousands march demanding justice for chef killed in New York City subway attack",
+     "title_en": "Thousands march demanding justice for chef killed in New York City subway attack",
+     "url": "https://abcnews.com/US/thousands-march-demanding-justice-chef-killed-new-york/story?id=138718878",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-07",
+   "title": "Public Outrage in the U.S. Over Deadly Assault on Chinese Chef in New York",
+   "sum": "Liang Jie Cai, a 42-year-old Chinese chef, was brutally killed by three teenagers in a subway attack. Thousands of protesters demand that the case be investigated as a hate crime, and China has called for severe punishment.",
+   "more": "The incident has sparked nationwide protests in the U.S., with many advocating for a hate crime classification for the attack. Chinese officials have stated their desire for justice, urging swift action in the case. Additionally, former President Trump indicated he is prepared to offer visas to the victim's family, highlighting the international attention the case has drawn. Overall, the media coverage emphasizes the brutality of the attack and the calls for justice from both local and international communities.",
+   "coverage": [
+    {
+     "outlet": "Diario EL PAIS Uruguay",
+     "title": "Conmoci\u00f3n en EE.UU. por golpiza mortal a un chef chino en Nueva York: Trump dar\u00e1 visas a los familiares",
+     "title_en": "Shock in the U.S. over deadly assault on a Chinese chef in New York: Trump will grant visas to family members.",
+     "url": "https://www.elpais.com.uy/mundo/estados-unidos/conmocion-en-ee-uu-por-golpiza-mortal-a-un-chef-chino-en-nueva-york-trump-dara-visas-a-los-familiares",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "La Nacion",
+     "title": "Conmoci\u00f3n en EE.UU. por el ataque mortal de tres menores a un chef chino en el subte de Nueva York",
+     "title_en": "Shock in the U.S. over the deadly attack by three minors on a Chinese chef in the New York subway.",
+     "url": "https://www.lanacion.com.ar/estados-unidos/nueva-york/conmocion-en-eeuu-por-el-ataque-mortal-de-tres-menores-a-un-chef-chino-en-el-subte-de-nueva-york-nid07122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-07",
+   "title": "France Announces New Educational Measures to Address Student Protests",
+   "sum": "French Prime Minister S\u00e9bastien Lecornu has announced new educational measures in response to ongoing student protests that have spread since late September. The measures include the creation of 60,000 jobs in the education sector.",
+   "more": "The protests began over dissatisfaction with conditions in a small institute in Saint-Denis, near Paris, but quickly escalated into a wider student revolt. This unrest has not only affected France but has also reached Spanish schools, indicating a broader regional impact. Different outlets frame the situation with varying emphasis; for instance, Latercera highlights the government's direct job creation efforts, while El Periodico focuses on the scale of investment in education as the largest seen in the last two decades.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Francia: Lecornu anuncia nuevas medidas educativas para frenar las protestas estudiantiles",
+     "title_en": "France: Lecornu announces new educational measures to curb student protests.",
+     "url": "https://www.latercera.com/mundo/noticia/francia-lecornu-anuncia-nuevas-medidas-educativas-para-frenar-las-protestas-estudiantiles/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Elperiodico.com",
+     "title": "Francia anuncia la mayor inversi\u00f3n en educaci\u00f3n \"de los \u00faltimos 20 a\u00f1os\" para aplacar el malestar de los estudiantes",
+     "title_en": "France announces the largest investment in education 'in the last 20 years' to quell student unrest.",
+     "url": "https://www.elperiodico.com/es/internacional/20261207/francia-anuncia-mayor-inversion-educacion-protestas-estudiantiles-137269558",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-07",
+   "title": "Techlash Reaches City Councils Across the U.S.",
+   "sum": "In 2023, citizens expressed their frustrations with technology at town meetings nationwide. Creative protests emerged, highlighting community concerns over tech influence.",
+   "more": "In Huntington, West Virginia, residents demonstrated their dissatisfaction forcefully, causing disturbances that affected the livestreaming equipment. San Diego's gatherings featured humorous elements, such as a Darth Vader impersonator, to emphasize the protest against tech companies. Different cities showed diverse approaches to the techlash, from serious complaints to humorous performances, revealing a wide range of local sentiments regarding technology's role in everyday life.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "The year the techlash came to city council",
+     "title_en": "The year the techlash came to city council",
+     "url": "https://www.theverge.com/policy/1051418/techlash-2026-data-centers-flock-city-council",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-07",
+   "title": "Mississippi Governor Calls for Redrawing Legislative Maps Ahead of 2027 Elections",
+   "sum": "Mississippi Governor Tate Reeves has initiated a special session for lawmakers to redraw the state's legislative maps. This action comes in preparation for the upcoming 2027 elections, which will see all seats in the state House and Senate contested.",
+   "more": "The governor's call for a special session highlights the importance of legislative boundaries in the electoral process. This move is critical given that the redistricting could impact party representation. Different outlets may emphasize various aspects of the redistricting process, such as political strategy or public response.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Mississippi governor asks lawmakers to draw new state legislative maps ahead of 2027 elections",
+     "title_en": "Mississippi governor asks lawmakers to draw new state legislative maps ahead of 2027 elections",
+     "url": "https://www.nbcnews.com/politics/elections/mississippi-governor-new-state-legislative-maps-2027-election-rcna613392",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-07",
+   "title": "Trump's Recent Tirade Draws Criticism",
+   "sum": "President Donald Trump's latest social media outburst has sparked widespread derision. In his post, he targeted Democratic strategist James Carville with personal insults.",
+   "more": "Critics quickly took to social media to mock Trump's comments, labeling them as indicative of his temperament and political strategy. The response highlights a continued divide in viewpoints about Trump's behavior and rhetoric. Analysis from various commentators suggests that his approach may alienate even some of his supporters, raising questions about its effectiveness in the political arena.",
+   "coverage": [
+    {
+     "outlet": "Raw Story",
+     "title": "'Lunatic': Trump's latest 'ranting uncle routine' draws instant mockery from critics",
+     "title_en": "Obama: Trump's latest 'ranting uncle routine' draws instant mockery from critics",
+     "url": "https://www.rawstory.com/trump-2678643691/",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  }
+ ]
+}
