@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-09",
+ "updated": "Dec 10, 01:12 UTC",
+ "stories": [
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-09",
+   "title": "Pentagon Considers Halting Aid to Ukraine Amid Government Shutdown Threat",
+   "sum": "The Pentagon is preparing to halt assistance to Ukraine and withdraw troops from Europe if the government shuts down. This strategy aims to pressure both Democrats and Republicans to reach a funding agreement before the upcoming deadline.",
+   "more": "The framing of the situation varies between outlets. Latercera.com emphasizes the Pentagon's strategic motives in compelling Congress to negotiate, while La Nacion highlights President Trump's personal threat regarding aid to Ukraine as Congress debates the budget. Additionally, there is a mention of Zelensky urging unity in response to these developments, indicating a direct international implication of the U.S. budget politics.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Pent\u00e1gono se prepara para detener la ayuda a Ucrania y retirar las tropas de Europa en caso de cierre del gobierno",
+     "title_en": "Pentagon Prepares to Stop Aid to Ukraine and Withdraw Troops from Europe in Case of Government Shutdown",
+     "url": "https://www.latercera.com/mundo/noticia/pentagono-se-prepara-para-detener-la-ayuda-a-ucrania-y-retirar-las-tropas-de-europa-en-caso-de-cierre-del-gobierno/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "La Nacion",
+     "title": "Trump amenaza con cortar la ayuda a Ucrania y retirar las tropas en Europa si el Congreso no acuerda el presupuesto",
+     "title_en": "Trump Threatens to Cut Aid to Ukraine and Withdraw Troops in Europe If Congress Fails to Agree on Budget",
+     "url": "https://www.lanacion.com.ar/estados-unidos/trump-amenaza-con-cortar-la-ayuda-a-ucrania-y-retirar-las-tropas-en-europa-si-el-congreso-no-acuerda-nid08122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  }
+ ]
+}

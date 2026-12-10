@@ -1,0 +1,1040 @@
+{
+ "date": "2026-12-08",
+ "updated": "Dec 10, 01:12 UTC",
+ "stories": [
+  {
+   "cat": "tech",
+   "date": "2026-12-08",
+   "title": "Microsoft President Calls for AI Safety Regulation as Concerns Rise",
+   "sum": "Microsoft President Brad Smith expressed concerns that AI technology is becoming uncontrolled and emphasized the need for regulatory measures. He urged Congress to pass legislation by mid-2027 to give the federal government power to restrict the release of potentially dangerous AI models.",
+   "more": "Smith's warnings are echoed by other tech leaders, such as those from Anthropic, who are also advocating for regulatory powers to manage advanced AI. The framing of the issue suggests a broader concern among tech giants regarding self-regulation in the AI industry. Additionally, some reports emphasize the urgency of congressional action, while others focus on the implications for AI development and innovation.",
+   "coverage": [
+    {
+     "outlet": "Slashdot.org",
+     "title": "Microsoft President Says AI Is 'Slipping Beyond Our Control,' Calls For Safety Regulation",
+     "title_en": "Microsoft President Says AI Is 'Slipping Beyond Our Control,' Calls For Safety Regulation",
+     "url": "https://slashdot.org/story/26/12/08/1745235/microsoft-president-says-ai-is-slipping-beyond-our-control-calls-for-safety-regulation",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Microsoft president warns AI is 'slipping beyond our control'",
+     "title_en": "Microsoft president warns AI is 'slipping beyond our control'",
+     "url": "https://finance.yahoo.com/technology/article/microsoft-government-should-be-able-to-block-dangerous-ai-models-132417973.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Abcnews.com",
+     "title": "Microsoft president warns AI is 'slipping beyond our control'",
+     "title_en": "Microsoft president warns AI is 'slipping beyond our control'",
+     "url": "https://abcnews.com/GMA/News/microsoft-president-warns-ai-slipping-control/story?id=138743253",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-08",
+   "title": "New York Times Sues SpaceX Over Copyright Infringement",
+   "sum": "The New York Times is taking legal action against Elon Musk's SpaceX for alleged copyright infringement regarding its news articles. The lawsuit claims that SpaceX used these articles to train its AI chatbot, Grok, without permission.",
+   "more": "The lawsuit has been filed in a federal court in San Francisco, highlighting the ongoing tension between media organizations and tech companies over intellectual property rights. This legal action comes as part of the New York Times' efforts to safeguard its content against unauthorized use by AI technologies. Both The Verge and Yahoo Entertainment convey the suit's focus on the unauthorized training of AI using copyrighted materials, but there may be variations in how the potential implications of the case are framed.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "New York Times sues Elon Musk\u2019s SpaceX over Grok copyright infringement",
+     "title_en": "New York Times sues Elon Musk\u2019s SpaceX over Grok copyright infringement.",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "New York Times sues SpaceX's AI division, alleging copyright infringement",
+     "title_en": "New York Times sues SpaceX's AI division, alleging copyright infringement.",
+     "url": "https://tech.yahoo.com/ai/breaking-news/article/the-new-york-times-is-suing-spacexs-ai-division-alleging-copyright-infringement-204141540.html",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-08",
+   "title": "Apple's Robotic HomeView Expected in 2027",
+   "sum": "Apple is reportedly developing a robotic version of its HomeView smart display, set to launch in 2027. The new robot will incorporate design elements from the existing HomeView.",
+   "more": "According to Bloomberg, Apple aims to unveil the robotic HomeView by the end of next year, potentially previewing it at the WWDC in June. Different outlets speculate on the timeline, but the consensus is that the robotic variant will bear similarities to the current model. The emphasis on design elements suggests a continuity in Apple's product aesthetics.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "Apple\u2019s robot HomeView may launch next year",
+     "title_en": "Apple\u2019s robot HomeView may launch next year.",
+     "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "9to5Mac",
+     "title": "Report: Apple makes progress on robotic HomeView, eyes 2027 launch",
+     "title_en": "Report: Apple makes progress on robotic HomeView, eyes 2027 launch.",
+     "url": "https://9to5mac.com/2026/12/08/report-apple-makes-progress-on-robotic-homeview-eyes-2027-launch/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-08",
+   "title": "LibreOffice Sees Surge in Downloads and Donations",
+   "sum": "LibreOffice has experienced a significant increase in downloads and donations as users seek alternatives to US-based technology. This uptick coincides with the announcement of LibreOffice version 26.8.",
+   "more": "The Document Foundation noted that the growth in activity around LibreOffice was both surprising and expected, indicating it aligns with broader trends in the tech community. Gadgeteer credits a 'dam breaking' phenomenon, suggesting that recent events have driven a noticeable shift toward open-source solutions. Both outlets emphasize the project's decade-long existence and its importance in providing alternatives to proprietary systems, though they offer different perspectives on the sudden surge\u2014Gadgeteer presents it as a mass movement, whereas Document Foundation highlights it as a natural evolution.",
+   "coverage": [
+    {
+     "outlet": "Gadgeteer.co.za",
+     "title": "LibreOffice Breaks Download and Donation Records as Users Flee US-Based Tech",
+     "title_en": "LibreOffice Breaks Download and Donation Records as Users Flee US-Based Tech",
+     "url": "https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/",
+     "bias": null,
+     "src": "none"
+    },
+    {
+     "outlet": "Documentfoundation.org",
+     "title": "LibreOffice breaks download and donation records",
+     "title_en": "LibreOffice breaks download and donation records",
+     "url": "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-08",
+   "title": "Discrepancies in Testimonies from Jensen Huang and Nvidia\u2019s Legal Counsel",
+   "sum": "In recent congressional testimony, Nvidia's Tim Teter provided a more cautious perspective compared to CEO Jensen Huang regarding the company's adherence to US export controls. This divergence raises questions about Nvidia's compliance practices.",
+   "more": "The tension between Huang's optimistic claims and Teter's cautious approach highlights a significant disparity in how Nvidia is addressing regulatory scrutiny. While Huang emphasized the company's commitment to following export controls, Teter's statements suggest a more nuanced view of the complexities involved. This inconsistency may affect how stakeholders perceive Nvidia's regulatory practices and could lead to increased scrutiny from lawmakers.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "Jensen Huang and Nvidia\u2019s Top Lawyer Can\u2019t Get Their Stories Straight",
+     "title_en": "Jensen Huang and Nvidia\u2019s Top Lawyer Can\u2019t Get Their Stories Straight",
+     "url": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-08",
+   "title": "US Accuses Chinese CEO of Diverting Nvidia Technology to China",
+   "sum": "Federal prosecutors have charged a Chinese CEO with conspiring to divert Nvidia technology to China. This involves efforts to bypass US export controls.",
+   "more": "The accusations come from the US Department of Justice, which claims several businessmen were involved in the scheme. The mastermind is linked to a company called Megaspeed. The case highlights ongoing tensions concerning technology transfer between the US and China. Distinct sources emphasize different aspects, with some outlets focusing more on the financial implications while others stress the security concerns related to technology export.",
+   "coverage": [
+    {
+     "outlet": "Business Insider",
+     "title": "US accuses Chinese CEO of funneling Nvidia tech to China 'on behalf of' Megaspeed",
+     "title_en": "US accuses Chinese CEO of funneling Nvidia tech to China 'on behalf of' Megaspeed.",
+     "url": "https://www.businessinsider.com/chinese-ceo-accused-funneling-nvidia-tech-china-for-megaspeed-2026-12",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Google News",
+     "title": "US government accuses executive of diverting Nvidia AI chips to China - Al Jazeera",
+     "title_en": "US government accuses executive of diverting Nvidia AI chips to China.",
+     "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMirwFBVV95cUxPcWlDaGlXSUI3cGkwWnJPUTFXUVNVLWhwYVBaNnlFM0JlTkdoT2Q3U1owY0N5dnR3NmNoTXd0RnJiV1BEX3FJbElBQWNGa3BYV3V1THV6bzVJY0g1aEpmWWg2X3NfQ1cxeWxGY0dGZnJzbjdNZXRaaTBCRjhmaUVCOEZHd0NnbFhkQ0pfMUNUY3I2cGkzUUpISmRuZWV4Y1pPbXloaDhjanhxcmMxdXdN0gG0AUFVX3lxTE1ocTBBWGhmR0ZLbnNCWTlLd3dyYTVRN3Q5eTZIVDBfdDdHYmV1Q0pjc20tQ29lTjlZdHdaTnZkN2Znci1lWFM3bzJlaGU3N2RQVDBWOE9yd0xZN0ZKSW5ma3o3V1NwYjVhNmZzZ1lDQ1BxQUF5NDQ0STZYazBVRmR4QllQOTdIYzk3emt0THpPdG5CU0MwdEhzVExCeVU2Y1lPOXI1cjVjQ05WZnd0eWg3UnduOQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBDD33Sdw3r_de_bU7saXlwB8Oto2W-ReSj7ROIgJEaWJ60nCCIIU70y6lv65oS3umKNMr1w3fU2zm-A2U8bl1Jipx4IQRT",
+     "bias": null,
+     "src": "none"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "US government accuses executive of diverting Nvidia AI chips to China",
+     "title_en": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China.",
+     "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-08",
+   "title": "Australian Accountant Arrested for Alleged Spying for China",
+   "sum": "An Australian man has been arrested on suspicion of espionage for China. He is accused of gathering information on a Hong Kong activist.",
+   "more": "The individual, a 40-year-old accountant from Sydney, allegedly hired a private investigator to obtain details related to a pro-Hong Kong democracy activist for the benefit of China's Ministry of State Security. Al Jazeera emphasizes the connection between the accused and the Chinese government's state security apparatus. In contrast, the BBC highlights the involvement of a private investigator in the case, which suggests a more organized approach to the alleged espionage.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Australia police arrest accountant accused of spying for China",
+     "title_en": "Australia police arrest accountant accused of spying for China.",
+     "url": "https://www.bbc.co.uk/news/articles/c6qx5ln2prvno",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Australian man arrested on suspicion of spying for China",
+     "title_en": "Australian man arrested on suspicion of spying for China.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/australian-man-arrested-on-suspicion-of-spying-for-china",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-08",
+   "title": "Chinese CEO Indicted for Allegedly Diverting Nvidia AI Chips to China",
+   "sum": "A Chinese electronics executive has been charged with conspiring to send Nvidia's AI chips to China. The indictment claims he worked with other businessmen to facilitate this operation.",
+   "more": "The Department of Justice's indictment details that Shuwei 'Sam' Shao collaborated with Yih-Shyan 'Wally' Liaw and Ruei-Tsang 'Steve' Feng in the chip smuggling investigation. Megaspeed, the company involved, was previously headed by Alice Huang, who is also mentioned in connection with the indictment. Different outlets emphasize various aspects, such as the roles of the individuals involved and the implications for trade and technology relations between the U.S. and China.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Chinese CEO charged with helping Megaspeed send Nvidia AI chips to China",
+     "title_en": "Chinese CEO charged with helping Megaspeed send Nvidia AI chips to China",
+     "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8da7e6b8-0ac2-485f-a1c8-79cdf7e5f1a1",
+     "bias": null,
+     "src": "none"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Who\u2019s the CEO allegedly working to divert Nvidia AI chips to China?",
+     "title_en": "Who\u2019s the CEO allegedly working to divert Nvidia AI chips to China?",
+     "url": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-08",
+   "title": "Trump Calls for Retribution After Fatal NYC Subway Attack",
+   "sum": "In response to the death of 'Jacky' Liang Jie Cai, a 42-year-old chef, many are demanding justice. President Trump has called for 'retribution' regarding the attack that occurred on Thanksgiving eve.",
+   "more": "Trump described a 13-year-old suspect involved in the incident as an 'animal,' underscoring his harsh stance on the crime. The framing around Trump's comments highlights a broader national outcry for justice in the wake of the attack. While Trump emphasizes punitive measures, other discussions might focus on youth violence prevention or community safety. The responses from various sectors reflect varying approaches to the tragedy.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Trump calls for 'retribution' following fatal NYC subway attack on 'Jacky' Liang Jie Cai",
+     "title_en": "Trump calls for 'retribution' following fatal NYC subway attack on 'Jacky' Liang Jie Cai.",
+     "url": "https://www.yahoo.com/news/us/article/trump-calls-for-retribution-following-beating-death-of-jacky-liang-jie-cai-194224524.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Trump demands \u2018retribution\u2019 over fatal subway attack",
+     "title_en": "Trump demands \u2018retribution\u2019 over fatal subway attack.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-08",
+   "title": "Trial of Soldier Accused of Insider Trading Linked to Military Actions",
+   "sum": "Gannon Ken Van Dyke, a special forces soldier, is facing a trial to determine if he violated insider trading laws by betting on military operations. The outcome of the trial is being viewed as significant.",
+   "more": "This trial marks a unique intersection of military actions and financial speculation, raising questions about the ethics and legality of such trades. Media coverage highlights the unprecedented nature of a soldier facing legal consequences for bets made on military events. Some outlets emphasize the implications for military personnel and the potential for new regulations in the realm of insider trading related to defense activities.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "A Soldier Made $400,000 Betting on the Maduro Raid. Now He\u2019s Going on Trial",
+     "title_en": "A Soldier Made $400,000 Betting on the Maduro Raid. Now He\u2019s Going on Trial.",
+     "url": "https://www.wired.com/story/the-first-prediction-market-insider-trading-trial-starts-today/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-08",
+   "title": "Supreme Court Considers Proof of Citizenship Requirements for Voting in Arizona",
+   "sum": "The Supreme Court is reviewing voting regulations in Arizona related to proof of citizenship for voter registration. These legal challenges come after this year's elections but may impact future voting processes.",
+   "more": "NBC News highlights the continuation of legal struggles over voting rules, focusing on two Republican-imposed restrictions in Arizona. Conversely, Fox News emphasizes the Republican National Committee's efforts to reaffirm proof of citizenship as a means to 'protect the vote for 2028.' The framing differs as NBC presents a broader view of ongoing legal battles, while Fox specifically focuses on the RNC's advocacy and motivations behind the challenge.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Supreme Court weighs proof of citizenship to register to vote in Arizona",
+     "title_en": "Supreme Court weighs proof of citizenship to register to vote in Arizona",
+     "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-weighs-proof-citizenship-register-vote-arizona-rcna610229",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Fox News",
+     "title": "RNC presses Supreme Court to uphold proof of citizenship in push to 'protect the vote for 2028'",
+     "title_en": "RNC presses Supreme Court to uphold proof of citizenship in push to 'protect the vote for 2028'",
+     "url": "https://www.foxnews.com/politics/rnc-presses-supreme-court-uphold-proof-citizenship-push-protect-vote-2028",
+     "bias": "Lean Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-08",
+   "title": "Microsoft President Advocates for Regulating Advanced AI",
+   "sum": "The president of Microsoft has expressed concerns about the risks associated with evolving AI technology. He is advocating for governmental measures to ensure its safe development.",
+   "more": "This call for regulation likens advanced AI to the challenges posed by nuclear technology, highlighting the potential dangers if left unchecked. The emphasis on government intervention indicates a growing recognition within the tech industry of the need for oversight. This framing suggests a critical stance toward the rapid development of AI without adequate safety measures.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Microsoft president calls for regulating advanced AI like nuclear technology",
+     "title_en": "Microsoft president calls for regulating advanced AI like nuclear technology.",
+     "url": "https://www.nbcnews.com/tech/security/microsoft-president-calls-regulating-ai-nuclear-technology-rcna613498",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-08",
+   "title": "Trump's Threats Regarding Troop Withdrawal and Ukraine Aid Amid Government Shutdown",
+   "sum": "President Trump has issued a warning to Congress regarding a potential government shutdown, indicating he may withdraw American troops and halt aid to Ukraine. His threats extend to NATO member countries as well.",
+   "more": "The article emphasizes Trump's strong stance on military and financial support, signaling possible repercussions if Congress does not act to prevent the shutdown. While NBC focuses on Trump's ultimatum, other outlets may frame the issue in terms of the implications for NATO allies and the impact on U.S. foreign policy. The framing could differ depending on the publication's focus on domestic politics or international relations. In this context, Trump's threats are presented as leverage within the broader political landscape.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Trump threatens to pull troops, Ukraine aid if Congress doesn\u2019t avoid government shutdown",
+     "title_en": "Trump threatens to pull troops, Ukraine aid if Congress doesn\u2019t avoid government shutdown",
+     "url": "https://www.nbcnews.com/world/ukraine/trump-threatens-pull-ukraine-aid-government-shutdown-rcna613445",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-08",
+   "title": "House Introduces Short-Term Bill to Prevent Holiday Shutdown",
+   "sum": "House Republicans have introduced a bill aimed at funding the federal government until March 19. This move is intended to avert a potential shutdown as funds are set to expire this weekend.",
+   "more": "The proposed legislation demonstrates House Republicans' willingness to negotiate to avoid a government shutdown during the holiday season. The urgency is heightened as the deadline approaches for government funding, prompting discussions about potential compromises. Various news outlets emphasize the critical nature of this measure to maintain government operations and services during a key time of year.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "House releases short-term bill to avert a holiday shutdown",
+     "title_en": "House releases short-term bill to avert a holiday shutdown",
+     "url": "https://www.nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-08",
+   "title": "Dana White Apologizes to Barack Obama After UFC Incident",
+   "sum": "UFC CEO Dana White reached out to Barack Obama to express regret after a fighter made an insulting remark about Michelle Obama. This incident occurred during the Freedom 250 fight at the White House in June.",
+   "more": "The apology highlights the controversial nature of comments made by athletes during public events, and White's proactive approach to addressing the situation reflects an effort to uphold decorum. Different news outlets may emphasize varying aspects of the incident, focusing either on the fighter's actions or White\u2019s response. Some may depict it as a broader issue in sports culture regarding respect and accountability.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Dana White says he called Barack Obama to apologize after UFC fighter insulted former first lady",
+     "title_en": "Dana White says he called Barack Obama to apologize after UFC fighter insulted former first lady.",
+     "url": "https://www.nbcnews.com/politics/white-house/dana-white-says-called-obama-apologize-fighter-insulted-michelle-obama-rcna613591",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-08",
+   "title": "Far-Right Party Takes Power in German Region for First Time Since WWII",
+   "sum": "The far-right party Alternative for Germany (AfD) has achieved a historic milestone by winning control of a region in Germany for the first time since the Nazi era. Ulrich Siegmund was elected as the minister president of Saxony-Anhalt.",
+   "more": "The election of Siegmund marks a significant victory for the ultranationalist party and poses a challenge for Chancellor Friedrich, indicating a shift in the political landscape. Both articles emphasize the historical significance of this event, but the framing varies slightly; La Nacion highlights the implications of the victory for the ultranationalist influence, while Latercera.com focuses on the vote count and parliamentary dynamics. The widespread implications of this shift in governance could be felt beyond regional politics.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "La ultraderecha lleg\u00f3 al gobierno de una regi\u00f3n de Alemania por primera vez desde el nazismo: gan\u00f3 AfD en Sajonia-Anhalt",
+     "title_en": "The Far-Right Has Come to Power in a Region of Germany for the First Time Since Nazism: AfD Wins in Saxony-Anhalt.",
+     "url": "https://www.lanacion.com.ar/el-mundo/la-ultraderecha-llego-al-gobierno-de-una-region-de-alemania-por-primera-vez-desde-el-nazismo-gano-nid08122026/",
+     "bias": "Right",
+     "src": "ai"
+    },
+    {
+     "outlet": "Latercera.com",
+     "title": "Partido de extrema derecha en Alemania gobernar\u00e1 una regi\u00f3n por primera vez desde 1945",
+     "title_en": "Far-Right Party in Germany to Govern a Region for the First Time Since 1945.",
+     "url": "https://www.latercera.com/mundo/noticia/partido-de-extrema-derecha-en-alemania-gobernara-una-region-por-primera-vez-desde-1945/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-08",
+   "title": "Netanyahu Calls for Protest Against Eisenkot's Government Formation",
+   "sum": "Israeli Prime Minister Netanyahu has called on his supporters to demonstrate outside the Parliament to prevent Eisenkot from assuming power. Eisenkot, backed by 47 legislators, is seeking additional support ahead of the upcoming confidence vote.",
+   "more": "Both articles emphasize Netanyahu's appeal to his followers to protest against the establishment of Eisenkot's government. However, Latercera.com focuses more on the timing of the protest, indicating it will occur days before the confidence vote, while La Nacion highlights Netanyahu's strong language describing Eisenkot's potential government as a 'deception' and 'national disaster.' This framing by La Nacion suggests a more severe concern over Eisenkot's leadership compared to Latercera.com.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Netanyahu llama a manifestarse frente al Parlamento israel\u00ed para frenar la llegada de Eisenkot al gobierno",
+     "title_en": "Netanyahu Calls for Protest in Front of Israeli Parliament to Stop Eisenkot's Arrival in Government",
+     "url": "https://www.latercera.com/mundo/noticia/netanyahu-llama-a-manifestarse-frente-al-parlamento-israeli-para-frenar-la-llegada-de-eisenkot-al-gobierno/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "La Nacion",
+     "title": "Netanyahu convoca a una protesta frente al Parlamento para detener la formaci\u00f3n del gobierno de Eisenkot",
+     "title_en": "Netanyahu Calls for Protest in Front of Parliament to Stop Eisenkot's Government Formation",
+     "url": "https://www.lanacion.com.ar/el-mundo/netanyahu-convoca-a-una-protesta-frente-al-parlamento-para-detener-la-formacion-del-gobierno-de-nid08122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-08",
+   "title": "Central Bank Strikes Balance Amid Seasonal Peso Demand",
+   "sum": "The Central Bank is working to balance liquidity as seasonal demand for pesos rises. The institution is withdrawing and injecting liquidity while managing the dollar and attempting to maintain its reserve purchases.",
+   "more": "The article outlines how the Central Bank is navigating the complexities of liquidity management during peak seasonal demand for the peso. It emphasizes the dual strategy of both injecting and withdrawing liquidity, which showcases their efforts to stabilize the currency and avoid impacting interest rates. Different outlets may frame this response in terms of broader economic stability or short-term market fluctuations.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "El Banco Central hace equilibrio para tratar de evitar presiones sobre las tasas en medio del repunte estacional de la demanda de pesos",
+     "title_en": "Central Bank balances liquidity to avoid rate pressure amid seasonal peso demand",
+     "url": "https://www.lanacion.com.ar/economia/el-banco-central-hace-equilibrio-para-tratar-de-evitar-presiones-sobre-las-tasas-en-medio-del-nid08122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-08",
+   "title": "Ocasio-Cortez to Run for Senate, Rules Out 2028 Presidential Bid",
+   "sum": "Congresswoman Alexandria Ocasio-Cortez has announced her intention to run for the Senate, opting not to compete for the presidency in 2028. This decision is significant for the internal race within the Democratic Party for the presidential nomination.",
+   "more": "Ocasio-Cortez's choice to focus on a Senate run rather than a presidential bid will likely shape the dynamics among potential candidates within the Democratic Party. Different outlets may emphasize the implications of her decision on party unity or the strategies of other Democratic contenders. Overall, her announcement has sparked discussions on the future leadership of the party and the direction it will take in upcoming elections.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Ocasio-Cortez se postular\u00e1 al Senado y descarta competir por la Casa Blanca en 2028",
+     "title_en": "Ocasio-Cortez to Run for Senate, Rules Out Competing for the White House in 2028",
+     "url": "https://www.lanacion.com.ar/estados-unidos/ocasio-cortez-se-postulara-al-senado-y-descarta-competir-por-la-casa-blanca-en-2028-nid08122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-08",
+   "title": "Australian Accountant Arrested for Alleged Spying for China",
+   "sum": "An accountant in Australia has been arrested for allegedly acting as a spy for China. The individual is accused of employing a private investigator to gather information on a Hong Kong activist.",
+   "more": "The BBC highlights the specific charge related to obtaining information about a Hong Kong activist, whereas DW emphasizes the broader context of improving Australia-China relations. Both sources identify the individual as being from Sydney and note the involvement of a Chinese intelligence agency. The framing in DW suggests a potentially significant shift in international relations, while BBC focuses more on the specific allegations against the individual.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Australia police arrest accountant accused of spying for China",
+     "title_en": "Australia police arrest accountant accused of spying for China",
+     "url": "https://www.bbc.co.uk/news/articles/c6qx5ln2prvno",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "DW (English)",
+     "title": "Australian police charge accountant with spying for China",
+     "title_en": "Australian police charge accountant with spying for China",
+     "url": "https://www.dw.com/en/australian-police-charge-accountant-with-spying-for-china/a-80164690",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-08",
+   "title": "Girl Receives George Cross for Heroism",
+   "sum": "A girl has been awarded the George Cross for her bravery during an attack in Southport. She is the second child to receive this prestigious UK honor for peacetime heroism.",
+   "more": "The award recognizes extraordinary acts of courage, and this particular case highlights the girl's remarkable response during a violent incident. Different media outlets may vary in their emphasis, with some focusing on the emotional impact of her actions while others detail the context of the attack. Overall, the recognition underscores the significance of bravery in difficult situations.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Girl awarded George Cross for heroism during Southport attack",
+     "title_en": "Girl awarded George Cross for heroism during Southport attack.",
+     "url": "https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-08",
+   "title": "Realism Sets In Two Years After Assad's Exit in Syria",
+   "sum": "Two years after the departure of Assad, there is a shift from optimism to realism among the Syrian population. While the situation may be more stable and secure, many people report that life has become more difficult compared to the time under Assad.",
+   "more": "The feelings of the Syrian populace highlight a dichotomy between perceived stability and actual living conditions. Some reports emphasize a sense of security in the absence of Assad, yet this security comes with economic and social challenges. The framing between different media outlets may vary, with some focusing on the optimism for a better future and others more on the hardships faced by citizens in their daily lives.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Two years after Assad, optimism gives way to realism in Syria",
+     "title_en": "Two years after Assad, optimism gives way to realism in Syria",
+     "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-08",
+   "title": "Estonia Questions NATO's Readiness Against Russian Threat by 2030",
+   "sum": "Estonia's defence minister has expressed doubts about NATO's preparedness to counter a potential Russian attack by the year 2030. This statement raises concerns regarding the alliance's military capabilities and strategic planning.",
+   "more": "Different media outlets may frame this statement as a serious concern highlighting the need for enhanced defense measures, while others might interpret it as political posturing from Estonia in light of ongoing tensions with Russia. The emphasis on NATO's readiness suggests a growing anxiety among member states about external threats. Additionally, this comment could impact discussions on defense budgets and military investments within the alliance.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+     "title_en": "Estonia questions whether NATO ready to fend off Russian threat by 2030",
+     "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-08",
+   "title": "Far-Right Party Takes Power in German State",
+   "sum": "A far-right party has successfully obtained power in a German state for the first time since World War II. The new premier, previously an air-freshener salesman, marks a significant shift in political history.",
+   "more": "This development highlights the growing influence of far-right politics in Germany, a nation with a complex history regarding extreme ideologies. The reaction to this political change varies among commentators, with some expressing concern over the implications for democracy and social cohesion, while others celebrate this as a victory for their political beliefs. The rise of the far right has sparked discussions about the factors contributing to their support, including economic discontent and immigration issues.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "How the far right took power in a German state",
+     "title_en": "How the far right took power in a German state",
+     "url": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "southasia",
+   "date": "2026-12-08",
+   "title": "Police Uncover Scam with Fake Health Camps in UP and Rajasthan",
+   "sum": "Authorities have arrested a gang that organized 13 fraudulent health camps in Uttar Pradesh and Rajasthan. The camps were used to collect personal identity data for various scams while providing medicines to villagers.",
+   "more": "The suspects offered genuine medicines at these health camps either for free or at a low cost, attracting many villagers to enroll. This raised concerns about the exploitation of vulnerable populations for illicit purposes. Police investigations reveal a broader scheme involving the misuse of collected identity data. The situation highlights the importance of scrutinizing health initiatives in rural areas.",
+   "coverage": [
+    {
+     "outlet": "Hindustan Times",
+     "title": "Gang held 13 fake health camps in UP, Rajasthan to collect identity data for scams: Police",
+     "title_en": "Gang held 13 fake health camps in UP, Rajasthan to collect identity data for scams: Police",
+     "url": "https://www.hindustantimes.com/india-news/gang-held-13-fake-health-camps-in-up-rajasthan-to-collect-identity-data-for-scams-police-101796705592537.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-12-08",
+   "title": "Laxton Challenges IEBC Election Technology Tender",
+   "sum": "Laxton contests the Sh14.3 billion tender issued by the IEBC for election technology. The company claims the IEBC violated constitutional and procurement laws.",
+   "more": "Laxton alleges that the IEBC did not adhere to Article 227(1) of the Constitution, which concerns public procurement processes. This challenge highlights concerns over transparency and legality in the allocation of public contracts. The case may have implications for how election technology contracts are awarded in the future.",
+   "coverage": [
+    {
+     "outlet": "Nation.africa",
+     "title": "Laxton challenges Sh14.3bn IEBC election technology tender",
+     "title_en": "Laxton challenges Sh14.3bn IEBC election technology tender.",
+     "url": "https://nation.africa/kenya/news/laxton-challenges-sh14-3bn-iebc-election-technology-tender-11243196",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-08",
+   "title": "Netanyahu Calls for Protests Against Eisenkot Government",
+   "sum": "Israeli Prime Minister Netanyahu is organizing protests against the government formation led by Eisenkot. He has made clear his intention to oppose this new administration vigorously.",
+   "more": "Netanyahu's comments highlight his determination to push back against Eisenkot's expected coalition, particularly urging Haredi Israelis to be skeptical of the new government. While both Al Jazeera and Haaretz cover the protests, Haaretz emphasizes Netanyahu's refusal to leave politics and his solid opposition stance. In contrast, Al Jazeera frames the protests as a direct response to what Netanyahu labels a 'government of disaster.'",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Netanyahu vows to lead protest against Eisenkot \u2018government of disaster\u2019",
+     "title_en": "Netanyahu vows to lead protest against Eisenkot \u2018government of disaster\u2019.",
+     "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Haaretz",
+     "title": "Netanyahu vows to lead 'vigorous opposition' to Eisenkot's government",
+     "title_en": "Netanyahu vows to lead 'vigorous opposition' to Eisenkot's government.",
+     "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-08/ty-article/.premium/netanyahu-vows-to-lead-vigorous-opposition-to-eisenkots-government/000001a2-56be-d619-adb3-7fbe9c650000",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-08",
+   "title": "AfD Loses Initial Vote for Power in German State",
+   "sum": "The far-right party AfD, represented by candidate Ulrich Siegmund, narrowly missed an absolute majority in a vote for control of a German state. This marks a significant moment as it represents the party's closest attempt to lead a state government since World War II.",
+   "more": "Both Al Jazeera English and Haaretz report on the AfD's unsuccessful attempt to gain control of a German state, highlighting Ulrich Siegmund's narrow loss of one vote. Al Jazeera focuses on the number of votes received and the implications for the party's future. Conversely, Haaretz emphasizes the historical significance, mentioning the period since the Nazi era, indicating a greater contextual framing of the party's advancement in German politics.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "AfD loses first vote to put far-right party in control of German state",
+     "title_en": "AfD loses first vote to put far-right party in control of German state.",
+     "url": "https://www.aljazeera.com/news/2026/12/8/afd-loses-first-vote-to-put-far-right-party-in-control-of-german-state",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Haaretz",
+     "title": "AfD loses initial vote for far-right party to govern a German state for first time since Nazi era",
+     "title_en": "AfD loses initial vote for far-right party to govern a German state for first time since Nazi era.",
+     "url": "https://www.haaretz.com/world-news/europe/2026-12-08/ty-article/germanys-far-right-afd-falls-one-vote-short-of-historic-state-power/000001a2-5528-d3eb-a3af-557db4760000",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-08",
+   "title": "French Government Faces No-Confidence Vote Over Budget Provision",
+   "sum": "The French government is facing a no-confidence vote due to a budget provision. This action signifies the beginning of a series of votes anticipated by Prime Minister Lecornu to push through budgets before the year concludes.",
+   "more": "The no-confidence vote marks a critical point in the government's efforts to manage fiscal policies amid challenges. Prime Minister Lecornu's strategy may reflect deeper issues within the government regarding budget approval processes. Different outlets may highlight varying aspects of the government's approach, particularly focusing on the implications for political stability in France.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "French government faces no-confidence vote over budget provision",
+     "title_en": "French government faces no-confidence vote over budget provision",
+     "url": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-08",
+   "title": "Brazil's Government Proposes Tax on Big Tech",
+   "sum": "The Brazilian government, led by President Lula da Silva, has introduced a proposal for a tax on major technology companies. This initiative is part of their strategy to tackle fiscal challenges through revenue generation and budget cuts.",
+   "more": "The proposal reflects the government's focus on strengthening public finances amid economic pressures. Different media outlets may highlight the implications of this tax on innovation and the tech industry, emphasizing potential concerns from tech companies about increased regulation. Also, while some sources may praise the move as a necessary step for financial stability, others might warn of the dangers of discouraging investment in Brazil's digital economy.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Brazil proposes tax on Big Tech companies",
+     "title_en": "Brazil proposes tax on Big Tech companies",
+     "url": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-08",
+   "title": "German Parties Unite Against Far-Right AfD in State Vote",
+   "sum": "Germany's mainstream political parties have supported a single candidate in a state vote to prevent the far-right AfD party from gaining power. This reflects their ongoing efforts to maintain a political barrier against far-right influence.",
+   "more": "The cooperation among mainstream parties highlights their commitment to safeguarding democratic values in the face of rising extremism. Different outlets may present varying perspectives on the effectiveness of this strategy, with some suggesting that it may alienate certain voter bases. Others may emphasize the necessity of unity among traditional parties to combat the AfD's growing popularity.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "German parties back unified candidate in state vote to block far-right AfD",
+     "title_en": "German parties back unified candidate in state vote to block far-right AfD",
+     "url": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-08",
+   "title": "Trade Republic Finally Launches Joint Account with Competitive Interest Rate",
+   "sum": "Trade Republic has launched a joint account in France and Belgium, featuring a common IBAN and a competitive interest rate of 2.5%. This addition addresses a highly requested service from its customers.",
+   "more": "The new joint account offers each account holder a card and the ability to invest collaboratively. This service was one of the few remaining features absent from Trade Republic's banking offerings, especially compared to competitors like Revolut and N26. Both articles highlight the account\u2019s features but differ slightly in their emphasis on competitive positioning among banking services.",
+   "coverage": [
+    {
+     "outlet": "Presse-citron",
+     "title": "Trade Republic lance (enfin) son compte joint, r\u00e9mun\u00e9r\u00e9 \u00e0 2,5\u00a0% : voici comment \u00e7a marche",
+     "title_en": "Trade Republic Finally Launches Its Joint Account, Paying 2.5%: Here's How It Works.",
+     "url": "https://www.presse-citron.net/trade-republic-lance-enfin-son-compte-joint-remunere-a-25-voici-comment-ca-marche/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Numerama",
+     "title": "Trade Republic lance enfin un compte joint en France",
+     "title_en": "Trade Republic Finally Launches Joint Account in France.",
+     "url": "https://www.numerama.com/tech/2395389-trade-republic-lance-enfin-un-compte-joint-en-france.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-08",
+   "title": "Free's Freebox Models Transition to 5G for Homes Without Fiber",
+   "sum": "Free has introduced a 5G Kit that allows its Freebox models to operate over the mobile network, making them accessible to homes without fiber optics. The Freebox Ultra, Ultra Essentiel, and Pop models are now available at the same rates as fiber options.",
+   "more": "Both articles highlight that the introduction of the 5G Kit does not come with additional costs for customers. The MacGeneration article emphasizes that homes without fiber will benefit from this new technology, while Mac4ever notes that this offer includes various Freebox models available without a contract. The framing in MacGeneration focuses on the technological upgrade, whereas Mac4ever highlights the financial accessibility of the offering.",
+   "coverage": [
+    {
+     "outlet": "MacGeneration",
+     "title": "Free fait passer ses Freebox Pop et Ultra \u00e0 la 5G pour les foyers sans fibre",
+     "title_en": "Free makes its Freebox Pop and Ultra 5G ready for homes without fiber.",
+     "url": "https://www.macg.co/services/2026/12/free-fait-passer-ses-freebox-pop-et-ultra-la-5g-pour-les-foyers-sans-fibre-312943",
+     "bias": null,
+     "src": "none"
+    },
+    {
+     "outlet": "Mac4ever",
+     "title": "Les Freebox passent \u00e0 la 5G pour les foyers priv\u00e9s de fibre sans payer plus cher",
+     "title_en": "Free's Freeboxes move to 5G for homes without fiber without additional costs.",
+     "url": "https://www.mac4ever.com/web/199562-les-freebox-passent-a-la-5g-pour-les-foyers-prives-de-fibre-sans-payer-plus-cher",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-08",
+   "title": "Reid Hoffman Warns of Upcoming 'Cyber Hurricane'",
+   "sum": "Reid Hoffman, LinkedIn co-founder, predicts an impending 'cyber hurricane' within the next year. He emphasizes the involvement of AI labs in addressing the challenges posed by this threat.",
+   "more": "Hoffman's warning suggests that the current landscape is already witnessing the initial effects of this cyber threat. He believes that AI technologies could be pivotal in developing strategies to mitigate potential damages. The framing across different outlets may vary, with some focusing on the urgency of preparedness while others might highlight the role of technological innovation in tackling the crisis.",
+   "coverage": [
+    {
+     "outlet": "Business Insider",
+     "title": "Reid Hoffman says a \u2018cyber hurricane\u2019 is coming next year",
+     "title_en": "Reid Hoffman says a \u2018cyber hurricane\u2019 is coming next year.",
+     "url": "https://www.businessinsider.com/linkedin-cofounder-reid-hoffman-cyber-hurricane-encryption-ai-security-2026-12",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-08",
+   "title": "Chinese CEO Charged in Nvidia AI Chip Smuggling Case",
+   "sum": "Shuwei 'Sam' Shao has been charged for allegedly aiding Megaspeed in smuggling Nvidia AI chips to China. The indictment was revealed by the Department of Justice as part of a larger investigation into chip smuggling activities.",
+   "more": "The Department of Justice's announcement indicates a significant crackdown on the illicit transfer of technology to China, particularly concerning high-performance computing components. The indictment details the involvement of several individuals and emphasizes the seriousness of the charges. Different media outlets may focus on the implications for U.S.-China tech relations, while others might highlight the ongoing scrutiny of China's access to advanced technology.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Chinese CEO charged with helping Megaspeed send Nvidia AI chips to China",
+     "title_en": "Chinese CEO charged with helping Megaspeed send Nvidia AI chips to China.",
+     "url": "https://finance.yahoo.com/technology/article/justice-department-indicts-chinese-executive-in-nvidia-chip-smuggling-case-174533464.html",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-08",
+   "title": "The Best Movies of 2026",
+   "sum": "Hollywood successfully attracted audiences with a variety of successful films this year. The article lists the top 10 movies that made a significant impact.",
+   "more": "The selection showcases a diverse range of genres and storytelling styles, highlighting the creativity within the industry. Various outlets may emphasize different films based on box office success or critical acclaim, leading to varying interpretations of what constitutes the 'best.' This reflects differing tastes and audience preferences across the industry. Overall, the focus remains on cinema's ability to engage viewers.",
+   "coverage": [
+    {
+     "outlet": "The Atlantic",
+     "title": "The 10 Best Movies of 2026",
+     "title_en": "The 10 Best Movies of 2026",
+     "url": "https://www.theatlantic.com/culture/2026/12/best-movies-2026-the-odyssey-all-of-a-sudden/689460/?utm_source=feed",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-08",
+   "title": "Far-right Party Takes Power in German State for the First Time Since WWII",
+   "sum": "The far-right Alternative for Germany (AfD) has formed its first regional government in Saxony-Anhalt since World War II. This marks a significant moment for the nationalist party amidst challenges to the current chancellor.",
+   "more": "The victory of Ulrich Siegmund as Minister President in a close parliamentary vote highlights a pivotal shift in German politics, as the AfD now holds power to influence key areas such as police and education policy. Various outlets emphasize the historic nature of this achievement, noting it as a setback for Chancellor Friedrich Merz and exposing growing tensions within the European political landscape. The framing differs as some emphasize the implications for Germany\u2019s political future, while others focus on the potential impact on EU stability.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "La extrema derecha llega al poder en un estado alem\u00e1n por primera vez desde la derrota de los nazis en la Segunda Guerra Mundial",
+     "title_en": "The far right comes to power in a German state for the first time since the defeat of the Nazis in World War II.",
+     "url": "https://www.bbc.com/mundo/articles/cm4gn07gwwpzo",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "La Nacion",
+     "title": "La ultraderecha lleg\u00f3 al gobierno de una regi\u00f3n de Alemania por primera vez desde el nazismo: gan\u00f3 AfD en Sajonia-Anhalt",
+     "title_en": "The far right reaches government in a region of Germany for the first time since Nazism: AfD wins in Saxony-Anhalt.",
+     "url": "https://www.lanacion.com.ar/el-mundo/la-ultraderecha-llego-al-gobierno-de-una-region-de-alemania-por-primera-vez-desde-el-nazismo-gano-nid08122026/",
+     "bias": "Right",
+     "src": "ai"
+    },
+    {
+     "outlet": "El Financiero",
+     "title": "Ultraderecha gobernar\u00e1 un estado de Alemania por primera vez desde la Segunda Guerra Mundial",
+     "title_en": "Far-right to govern a German state for the first time since World War II.",
+     "url": "https://www.elfinanciero.com.mx/mundo/2026/12/08/ultraderecha-gobernara-un-estado-de-alemania-por-primera-vez-desde-la-segunda-guerra-mundial/",
+     "bias": "Lean Right",
+     "src": "ai"
+    },
+    {
+     "outlet": "Eldiario.es",
+     "title": "La ultraderecha alemana consigue un gobierno regional por primera vez desde la Segunda Guerra Mundial",
+     "title_en": "The German far-right achieves regional government for the first time since World War II.",
+     "url": "https://www.eldiario.es/internacional/ultraderecha-alemana-gobierno-regional-primera-vez-segunda-guerra-mundial_1_13722195.html",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-08",
+   "title": "German Far-Right Faces Setback in Saxony-Anhalt Parliament Vote",
+   "sum": "The far-right Alternative for Germany (AfD) candidate Ulrich Siegmund lost the first vote in the Saxony-Anhalt Parliament for the presidency. Siegmund was close to achieving the absolute majority needed to form a government in the federal state.",
+   "more": "Different outlets emphasize various aspects of Ulrich Siegmund's candidacy and the voting outcome. While El Pa\u00eds notes that he fell short of an absolute majority, Elperiodico.com focuses on the specific vote count he received. Diario EL PAIS Uruguay highlights the broader implications of this election, mentioning protests outside Parliament and the response from Chancellor Merz, indicating a significant turning point in German politics.",
+   "coverage": [
+    {
+     "outlet": "EL PA\u00cdS",
+     "title": "La extrema derecha alemana pierde la primera votaci\u00f3n en el Parlamento para elegir al presidente de Sajonia-Anhalt",
+     "title_en": "German far-right loses first parliamentary vote to elect Saxony-Anhalt's president.",
+     "url": "https://elpais.com/internacional/2026-12-08/la-extrema-derecha-alemana-pierde-la-primera-votacion-en-el-parlamento-para-elegir-al-presidente-de-sajonia-anhalt.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Elperiodico.com",
+     "title": "El candidato de la AfD pierde la primera votaci\u00f3n para ser primer ministro de Sajonia-Anhalt",
+     "title_en": "AfD candidate loses first vote for prime minister of Saxony-Anhalt.",
+     "url": "https://www.elperiodico.com/es/internacional/20261208/candidato-afd-pierde-primera-votacion-137280107",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Diario EL PAIS Uruguay",
+     "title": "Quiebre en Alemania con el primer gobierno de la AfD: Ulrich Siegmund asume al frente de Sajonia-Anhalt",
+     "title_en": "Break in Germany with the first AfD government: Ulrich Siegmund leads in Saxony-Anhalt.",
+     "url": "https://www.elpais.com.uy/mundo/quiebre-en-alemania-con-el-primer-gobierno-de-la-afd-ulrich-siegmund-asume-al-frente-de-sajonia-anhalt",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-08",
+   "title": "Netanyahu Calls for Protest Against Eisenkot Government",
+   "sum": "Netanyahu has announced plans to lead a protest against the new government formed by Eisenkot, labeling it a 'government of disaster.' He is urging his supporters to gather outside the Knesset.",
+   "more": "Different news outlets have reported on Netanyahu's call for protest with slight variations in framing. For instance, Al Jazeera refers to it as a 'government of disaster,' while The Times of Israel describes it as a 'government of destruction.' Additionally, there is mention of a scheduled confidence vote in the Knesset regarding the new Eisenkot government, highlighting the political tensions surrounding its formation.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Netanyahu vows to lead protest against Eisenkot \u2018government of disaster\u2019",
+     "title_en": "Netanyahu pledges to lead protest against Eisenkot \u2018government of disaster\u2019 - Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Google News",
+     "title": "Netanyahu pledges to lead protest against Eisenkot \u2018government of disaster\u2019 - Al Jazeera",
+     "title_en": "Netanyahu urges supporters to protest new coalition outside Knesset tomorrow - The Hill",
+     "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMisAFBVV95cUxOZDdpR0VFT2JXTEhKY1dMd2FUWHFFSVB2aTJ2NHljRUZTTWZBeXA0V1AxNDlLRFhsVDZMamktcm9mbWM1N3F6NzlKcjJoaGJkbF8wbzVkQl90QkRndUdvc1FfRXVscUhzVDN2Zk4wRDdVMEpZdUgxTDdhTE1DTjBLWU5WMEMyallEWVdKVy04bXUxVTc5dDJ4WTFyQkNVNWRfZ0ZZelQ3WkVOZ1UzN28tZ9IBtgFBVV95cUxOZ0MyaHJRZVNOeUVMQ3lzNU56MlBITTd0YUtpV2g4Q0ZLUGkzY0hpdFdMaHZSaTFmdWFmQ0ZheUFmRnlCcmhzNTg4TmdwUDRSaEdaRmFiNWNYamFhcGhTNHFXaDRxVTF2NXR4Y0stNzZkS0FVYl9KT2hQTnNvWlczMnNtU1BWdTFCbTV5b2RXMElaOHphZVVjQkF1ejFNcElncmJ3LWNPLTd2TlJaSzc1MG1nM1JsUQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCRVWQPW737Me5IBAFW9VWyrvigqntV8Zt5rx4ttfWcnk-K7ZN7hPu_5-nAmTxR0sjXyOO2GgTRACJLWfhaiupoGSseJo2z",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-08",
+   "title": "RCMP Watchdog Critiques B.C. Unit's Operations",
+   "sum": "An RCMP unit established to oversee protests against resource extraction in British Columbia has been criticized for operating without adequate policies and accountability. The unit reportedly made arbitrary unlawful arrests and conducted inappropriate surveillance on activists.",
+   "more": "The watchdog's report emphasizes the lack of proper oversight, leading to these unlawful actions during the protests. This has raised concerns over the RCMP's treatment of activists and their adherence to legal standards. While different outlets discuss the extent of the RCMP's actions, the overall framing suggests significant deficiencies in policy and practice within the police unit.",
+   "coverage": [
+    {
+     "outlet": "CBC News",
+     "title": "RCMP watchdog condemns 'likely unlawful' operations by B.C. unit",
+     "title_en": "RCMP watchdog condemns 'likely unlawful' operations by B.C. unit",
+     "url": "https://www.cbc.ca/news/indigenous/crcc-cirg-systemic-investigation-9.7443224",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Google News",
+     "title": "RCMP watchdog condemns 'likely unlawful' operations by B.C. unit - CBC",
+     "title_en": "RCMP\u2019s crackdowns on B.C. protests were arbitrary and at times went too far, watchdog says",
+     "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMigwFBVV95cUxQd3MtR1F6b1UwLXp3UEdQS21uVHBmV3FRUzBNZUF3aEZEMzEwQ3hMSFFjZ3Z6Y2hzWnhxWmtwb3c3Z1NJQjVrVVdreGVuUi1mbnY0S3EzQnB5RTdLNGpmbnpWMUhDTnlQRnF1Ni10dl9wSVI5bEdiR3NjQUpBYmY3dFA2WQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBcIea6usxHRYlPDkZ78OMLfAvetdopQO2kp2P_s4bYVU7-PxJr1aqkdKIXirIDUymQwhbt3-VGoyO0gvkxht-b4yt36mCM",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-08",
+   "title": "United Conservative Party President Resigns in Protest",
+   "sum": "Rob Smith, the president of the United Conservative Party (UCP), has resigned following Danielle Smith's declaration of 'unity' at a party convention. His resignation comes after he openly criticized the 'Team Unity' slate that won board elections.",
+   "more": "Rob Smith's resignation highlights tension within the UCP regarding the direction of the party. His departure was prompted by concerns over the board election results, which he found problematic. While CBC News focuses on the protest aspect of his resignation, the Edmonton Journal provides a more straightforward account of the event. Both outlets note Smith's criticism and the context surrounding his decision to resign.",
+   "coverage": [
+    {
+     "outlet": "CBC News",
+     "title": "United Conservative Party president quits in protest after Danielle Smith declares 'unity' at convention",
+     "title_en": "United Conservative Party president resigns",
+     "url": "https://www.cbc.ca/news/canada/calgary/rob-smith-ucp-president-resigns-9.7453247",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Google News",
+     "title": "United Conservative Party president Rob Smith resigns - Edmonton Journal",
+     "title_en": "UCP president quits in protest after Danielle Smith declares 'unity' at party convention",
+     "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMipwFBVV95cUxNUXN0bW1iZkxVaEFld1ZlN2JpMUJyYlgwTjQwdFByZkZNb2NhZXVISzNNTmxpUm9hTWtQcG13NE81bXR1OVJBdEdFZHBELWtyYXBuMW90RlVqU3VLb3dmREFieDJtcmsyWlFBX0N0YjZEYmhTNWVnRVl2RU5XYmlKaVF6V3VqNHVfQ1pGRlQxdFNuVUo0WTExRTFnTGJRMFR2a2wteHFGVQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jC6D6jSQ7LZWrfMcDLv_svpltXlHHq3HfIF59vG07J8Ev3aFBkJzt-Ih7ZzkDcYit1H7D5927X-NmJg0xREt_hOi0krNTjf",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-08",
+   "title": "AOC Launches 2028 Senate Campaign Following Schumer's Retirement Announcement",
+   "sum": "Alexandria Ocasio-Cortez has officially announced her candidacy for the U.S. Senate in 2028, as Chuck Schumer departs from his position. This decision marks a shift in her political ambitions, steering away from a presidential run.",
+   "more": "Both Al Jazeera and Economic Times emphasize Ocasio-Cortez's campaign as a significant development following Schumer's retirement news. Al Jazeera highlights her entry into the race for the vacated seat, while Economic Times focuses on her choice to prioritize the Senate campaign over a potential presidential run. The framing differs slightly, as Economic Times discusses the broader implications for the political landscape, suggesting her candidacy could influence future elections.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "AOC announces 2028 Senate bid following Schumer retirement news",
+     "title_en": "AOC announces 2028 Senate bid following Schumer retirement news.",
+     "url": "https://www.aljazeera.com/news/2026/12/8/aoc-announces-2028-senate-bid-following-schumer-retirement-news",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Economictimes.com",
+     "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run",
+     "title_en": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run.",
+     "url": "https://m.economictimes.com/news/international/world-news/ocasio-cortez-launches-2028-senate-campaign-bypasses-presidential-bid/articleshow/136570013.cms",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-08",
+   "title": "GOP and Democrats Compete for Louisiana House Seats in Midterm Elections",
+   "sum": "Republicans are actively campaigning in the last elections of the 2026 midterms, while Democrats express optimism about potential victories. The races are particularly significant in deep-red Louisiana.",
+   "more": "The competition for these seats highlights the differing strategies of the two parties as they finalize their campaigns. Critics suggest that the Democratic gains in recent elections could lead to challenges for the GOP in traditionally safe districts. Coverage of the races varies, with some outlets emphasizing the Republican dominance and others focusing on Democratic momentum in the lead-up to the elections.",
+   "coverage": [
+    {
+     "outlet": "Abcnews.com",
+     "title": "GOP, Dems battle for deep-red Louisiana House seats in final races of midterms",
+     "title_en": "GOP, Dems battle for deep-red Louisiana House seats in final races of midterms",
+     "url": "https://abcnews.com/Politics/republicans-democrats-battle-deep-red-louisiana-house-seats/story?id=138756765",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-08",
+   "title": "Border-Security Democrats and Their Vague Stance",
+   "sum": "Many Democratic lawmakers are increasingly advocating for \u2018strong borders\u2019, yet the party has not clearly defined what this entails. This vagueness leaves room for interpretation and uncertainty.",
+   "more": "The article from The Atlantic discusses the shift among some Democrats towards supporting stricter border security measures. However, it highlights a notable lack of specificity in their proposals, leaving the public and their constituents questioning the details of what 'strong borders' would actually involve. The framing is focused on the ambiguity within the party, suggesting that while there is a movement towards a more security-oriented stance, clarity is essential for effective policy-making.",
+   "coverage": [
+    {
+     "outlet": "The Atlantic",
+     "title": "Border-Security Democrats Are Here, and They Are Vague",
+     "title_en": "Border-Security Democrats Are Here, and They Are Vague",
+     "url": "https://www.theatlantic.com/politics/2026/12/border-security-democrats-congress/689672/?utm_source=feed",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-08",
+   "title": "AOC for President Campaign Buzz",
+   "sum": "The article discusses the rising speculation around potential presidential candidates, specifically mentioning Alexandria Ocasio-Cortez (AOC). It highlights the enthusiasm from some supporters already creating merchandise related to her candidacy.",
+   "more": "The piece explores the idea of AOC's potential run for president, suggesting that not only her supporters but also political analysts are considering her a considerable candidate. Different media outlets frame this speculation in varying degrees of seriousness, with some taking a lighthearted approach to the merchandise being sold. The article implies that while AOC's candidacy is not yet a certainty, public interest is growing. This interest points to broader discussions about the future of political leadership within the Democratic Party.",
+   "coverage": [
+    {
+     "outlet": "Vox",
+     "title": "If not AOC, then who?",
+     "title_en": "If not AOC, then who?",
+     "url": "https://www.vox.com/today-explained-newsletter/513522/aoc-new-york-senate",
+     "bias": "Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-08",
+   "title": "Nancy Pelosi to Deliver Farewell Address from House Floor",
+   "sum": "House Speaker emerita Nancy Pelosi is set to give her final speech in Congress. This address marks the end of her nearly 40-year career in the House.",
+   "more": "Pelosi's farewell address will take place on the House floor, highlighting her long tenure in Congress. As she prepares to leave, the speech is expected to reflect on her experiences and contributions. Various media outlets may frame her departure in different ways, emphasizing either her accomplishments or the challenges she faced during her career.",
+   "coverage": [
+    {
+     "outlet": "CBS News",
+     "title": "Nancy Pelosi to give farewell address tonight from House floor",
+     "title_en": "Nancy Pelosi to give farewell address tonight from House floor",
+     "url": "https://www.cbsnews.com/news/nancy-pelosi-farewell-address-house-of-representatives/",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  }
+ ]
+}
