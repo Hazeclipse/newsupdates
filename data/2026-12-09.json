@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "updated": "Dec 10, 01:12 UTC",
+ "updated": "Dec 11, 04:00 UTC",
  "stories": [
   {
    "cat": "politics",
@@ -24,6 +24,964 @@
      "title_en": "Trump Threatens to Cut Aid to Ukraine and Withdraw Troops in Europe If Congress Fails to Agree on Budget",
      "url": "https://www.lanacion.com.ar/estados-unidos/trump-amenaza-con-cortar-la-ayuda-a-ucrania-y-retirar-las-tropas-en-europa-si-el-congreso-no-acuerda-nid08122026/",
      "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-09",
+   "title": "Rivian Introduces D2 Robotaxi Designed for Uber",
+   "sum": "Rivian has launched the D2, a specially designed robotaxi intended for integration into Uber's network starting in 2028. This new model is based on Rivian's mid-sized R2 SUV.",
+   "more": "The unveiling took place at an AI and Autonomy event in Palo Alto, where Rivian emphasized the differentiation of the D2 from consumer vehicles. The name D2 not only references a Star Wars droid but also marks a significant step in Rivian's autonomous fleet development. Business Insider highlighted the exclusivity of the D2's operation on Uber's network, while The Verge focused on its design attributes.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "Rivian unveils the D2, a purpose-built robotaxi bound for Uber\u2019s network",
+     "title_en": "Rivian unveils the D2, a purpose-built robotaxi bound for Uber\u2019s network.",
+     "url": "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Business Insider",
+     "title": "Rivian just unveiled a new robotaxi exclusively made for Uber",
+     "title_en": "Rivian just unveiled a new robotaxi exclusively made for Uber.",
+     "url": "https://www.businessinsider.com/rivian-uber-partnership-robotaxi-new-car-d2-unveiling-2026-12",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-09",
+   "title": "Nvidia Reveals Financial Risks Linked to CEO Jensen Huang's Scandal",
+   "sum": "Nvidia has alerted its investors regarding potential financial impacts stemming from a scandal involving CEO Jensen Huang. The company provided new information about ongoing government investigations and the White House's involvement in Huang's reinstatement.",
+   "more": "The delayed earnings filing indicates that Nvidia is bracing for repercussions that could affect its financial standing. Different outlets may emphasize varying aspects of the government's role in reinstating Huang, portraying it either as a supportive action or as a controversial decision amidst investigations. The overall sentiment regarding investor confidence may also vary based on how each outlet interprets the potential fallout from the CEO's situation.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+     "title_en": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+     "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-09",
+   "title": "Howard Lutnick Faces Congressional Investigation",
+   "sum": "Congressional investigators are probing whether the Commerce Department provided Nvidia with sensitive information. Howard Lutnick is expected to be questioned during this investigation.",
+   "more": "The article highlights the seriousness of the investigation, indicating potential implications for both Nvidia and the Commerce Department. It suggests that the inquiry could reveal significant insights into the relationships between tech companies and government agencies. Various outlets may emphasize the gravity of the allegations differently, with some focusing more on Lutnick's role and others on the implications for Nvidia.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "Howard Lutnick Is About to Sit in the Hot Seat",
+     "title_en": "Howard Lutnick Is About to Sit in the Hot Seat",
+     "url": "https://www.wired.com/story/howard-lutnick-is-about-to-sit-in-the-hot-seat/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-09",
+   "title": "Review of \u2018Dune: Part Three\u2019 Highlights Visuals Over Depth",
+   "sum": "Denis Villeneuve's final installment of the 'Dune' series is visually impressive but lacks character and narrative depth. The film is described as offering vibe over substance.",
+   "more": "Wired's review emphasizes the film's stunning visuals while critiquing its narrative shortcomings. The lack of character development is a key point in the discussion. The overall sentiment suggests that while the film creates a beautiful cinematic experience, it does not achieve the epic qualities that were expected.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "\u2018Dune: Part Three\u2019 Review: This Movie Offers Plenty of Vibes\u2014and Not Much Else",
+     "title_en": "'Dune: Part Three' Review: This Movie Offers Plenty of Vibes\u2014and Not Much Else",
+     "url": "https://www.wired.com/story/dune-part-three-offers-plenty-of-vibes-and-not-much-else/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-09",
+   "title": "Rivian Integrates AI Features from OpenAI and Anthropic into EVs",
+   "sum": "Rivian is incorporating advanced AI models from OpenAI and Anthropic into its electric vehicles. This integration aims to enhance user experience with voice technology and other smart features.",
+   "more": "The announcement highlights a growing trend among automakers to implement AI capabilities to improve functionality and convenience in vehicles. Rivian's collaboration with notable AI labs, such as OpenAI and Anthropic, positions it among industry leaders in innovation. Different outlets may vary in their emphasis on the implications of this technology for EV users or the competitive landscape in the automotive industry.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its EVs",
+     "title_en": "Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its EVs.",
+     "url": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-09",
+   "title": "Megaspeed Rejects Connection to Accused Chinese Businessman in Nvidia Scheme",
+   "sum": "Megaspeed has denied any ties to a Chinese CEO accused of illegally diverting Nvidia chips to China. The company emphasized that the individual was not authorized to act on its behalf.",
+   "more": "The company's CEO reaffirmed the rejection of any connections to the accused businessman, stating that he had never been given permission to represent Megaspeed. While BBC News focuses on the lack of authorization, Al Jazeera English highlights Megaspeed's potential legal actions against the individual involved. Business Insider also conveys Megaspeed's denial of ties, underscoring the company's stance amid the allegations.",
+   "coverage": [
+    {
+     "outlet": "Business Insider",
+     "title": "Megaspeed denies connection to Chinese CEO charged in alleged Nvidia chip scheme",
+     "title_en": "Megaspeed denies connection to Chinese CEO charged in alleged Nvidia chip scheme.",
+     "url": "https://www.businessinsider.com/megaspeed-denies-connection-chinese-ceo-sam-shao-nvidia-chip-scheme-2026-12",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "BBC News",
+     "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+     "title_en": "Megaspeed denies links to man accused of diverting Nvidia chips to China.",
+     "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Megaspeed denies ties to Chinese businessman accused in Nvidia scandal",
+     "title_en": "Megaspeed denies ties to Chinese businessman accused in Nvidia scandal.",
+     "url": "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-09",
+   "title": "Four Arrested Near RAF Base Do Not Face Further Action",
+   "sum": "Four individuals arrested near a Royal Air Force base will not face further action. Among them, two men have been charged under the National Security Act 2023.",
+   "more": "While some outlets focus on the fact that charges have been made under national security laws, others emphasize the release and lack of further action against the four individuals. This incident highlights ongoing concerns surrounding national security and law enforcement measures. The differing framings suggest varying degrees of emphasis on the seriousness of the situation and the implications of the arrests.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Four arrested near RAF base face no further action",
+     "title_en": "Four arrested near RAF base face no further action",
+     "url": "https://www.bbc.co.uk/news/articles/c6702vg5qp59o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-09",
+   "title": "Welsh \u00a310-a-Week Child Payment Trial Approved",
+   "sum": "The trial for a \u00a310-a-week child payment in Wales has received approval. The Welsh government requested that these payments should not lead to any reductions in benefits for parents.",
+   "more": "The initiative aims to support families financially while ensuring that existing benefits are not negatively impacted. This move has been part of a broader strategy to alleviate financial pressures on households in Wales. The framing of the approval focuses on the government's commitment to child welfare and economic support for families.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Welsh \u00a310-a-week child payment trial gets go-ahead",
+     "title_en": "Welsh \u00a310-a-week child payment trial gets go-ahead",
+     "url": "https://www.bbc.co.uk/news/articles/c6n90pp09jx0o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-09",
+   "title": "Robert Pattinson Reflects on Transition from Batman to Bond",
+   "sum": "Actor Robert Pattinson expressed his surprise at transitioning from the role of Batman to that of James Bond. He mentioned that the experience feels surreal to him.",
+   "more": "In an interview with BBC News, Pattinson stated that it feels 'beyond my imagination' to take on such iconic characters in succession. This transition highlights his growing versatility as an actor within the superhero and spy genres. While some outlets may focus on the excitement of taking on both roles, others might delve into the challenges this presents in shaping his career.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Robert Pattinson on Bond: 'I've been shooting Batman, so it doesn't feel real yet'",
+     "title_en": "Robert Pattinson on Bond: 'I've been shooting Batman, so it doesn't feel real yet'.",
+     "url": "https://www.bbc.co.uk/news/videos/c98r78z3dx3po",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-09",
+   "title": "Identifying Victims of a Russian Attack in Ukraine",
+   "sum": "The BBC has documented the lives lost in a recent Russian attack in Komyshuvakha, Ukraine. This report focuses on the friends and relatives of the deceased.",
+   "more": "The article highlights the personal stories of various individuals, including nurses, rescuers, and a librarian, who were among those killed in the strikes. It emphasizes the human impact of the conflict by tracing the connections and community ties of the victims. Different media outlets may vary in their framing, with some focusing on the military aspects of the attacks while others highlight the humanitarian consequences.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+     "title_en": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+     "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-09",
+   "title": "Supreme Court Considers Trump Administration's Third-Country Deportation Policy",
+   "sum": "The Supreme Court is examining the legality of a policy from the Trump administration that has deported nearly 30,000 immigrants to countries with which they have minimal ties. Justices engaged in discussions regarding the application of this policy and its enforcement procedures.",
+   "more": "Different media outlets emphasize various aspects of the Supreme Court's deliberations. NBC News highlights the sheer number of immigrants affected by the policy, while Fox News focuses on the justices' inquiries into procedural details related to the Department of Homeland Security. The framing indicates a comprehensive legal scrutiny on the policy rather than a one-sided criticism or support.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Supreme Court scrutinizes Trump\u2019s policy of deporting people to \u2018third countries\u2019",
+     "title_en": "Supreme Court scrutinizes Trump\u2019s policy of deporting people to \u2018third countries\u2019",
+     "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Fox News",
+     "title": "Supreme Court appears divided over deportations of noncitizens to third countries",
+     "title_en": "Supreme Court appears divided over deportations of noncitizens to third countries",
+     "url": "https://www.foxnews.com/politics/supreme-court-appears-divided-over-deportations-noncitizens-third-countries",
+     "bias": "Lean Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-09",
+   "title": "DOJ Rescinds Subpoenas for FBI Employees in Mar-a-Lago Investigation",
+   "sum": "The Justice Department has dropped grand jury subpoenas for FBI employees involved in the Mar-a-Lago search for classified documents. The investigation into a potential conspiracy against Trump remains active.",
+   "more": "Both NBC News and Fox News report on the DOJ's decision to rescind grand jury subpoenas for FBI employees related to the Mar-a-Lago search. NBC emphasizes the subpoenas were part of a broader investigation into alleged conspiracy against Trump, framing it as a significant development in the case. In contrast, Fox highlights that despite the withdrawal of the subpoenas, the investigation is still considered active, suggesting ongoing legal scrutiny. This reflects differing focuses on the implications of the DOJ's actions in both reports.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "DOJ drops grand jury subpoenas for FBI employees involved in Mar-a-Lago search",
+     "title_en": "DOJ drops grand jury subpoenas for FBI employees involved in Mar-a-Lago search",
+     "url": "https://www.nbcnews.com/politics/justice-department/doj-drops-grand-jury-subpoenas-fbi-employees-trump-mar-lago-search-rcna613626",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Fox News",
+     "title": "DOJ rescinds grand jury subpoenas to FBI employees related to Mar-a-Lago search",
+     "title_en": "DOJ rescinds grand jury subpoenas to FBI employees related to Mar-a-Lago search",
+     "url": "https://www.foxnews.com/politics/doj-rescinds-grand-jury-subpoenas-fbi-employees-related-mar-a-lago-search",
+     "bias": "Lean Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-09",
+   "title": "AOC's Decision on Future Political Plans",
+   "sum": "Rep. Alexandria Ocasio-Cortez has decided to focus on a potential Senate run instead of launching a presidential campaign for 2028. This comes as Democrats shift their strategies in anticipation of the upcoming election.",
+   "more": "Different media outlets are covering Ocasio-Cortez's strategic pivot, emphasizing the implications for the Democratic Party\u2019s future. Some publications highlight her potential as a unifying figure within the party, while others question the viability of her Senate aspirations. The framing around her decision reflects a mix of optimism about her influence and skepticism regarding her future success.",
+   "coverage": [
+    {
+     "outlet": "CNN",
+     "title": "Why AOC chose the Senate instead of a 2028 presidential campaign",
+     "title_en": "Why AOC chose the Senate instead of a 2028 presidential campaign",
+     "url": "https://www.cnn.com/2026/12/08/politics/ocasio-cortez-senate-run-2028-presidential",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-09",
+   "title": "AI Toys Face Christmas Restrictions Following Safety Issues",
+   "sum": "Amazon and eBay are limiting the sale of AI toys for children due to safety failures revealed by Common Sense Media. Concerns have also been raised about the potential for these toys to encourage secrecy among parents.",
+   "more": "The crackdown on AI toys follows the disappointing results of safety checks conducted by Common Sense Media, where every toy tested was found to be lacking. Both Amazon and eBay are implementing restrictions to protect children and prevent unsafe products from being sold. The framing of this issue highlights not only the safety risks associated with AI toys but also the ethical concerns regarding privacy and parental oversight. This situation marks a significant intervention in the toy market, particularly during the holiday season.",
+   "coverage": [
+    {
+     "outlet": "Fox News",
+     "title": "AI toys face Christmas crackdown after safety failures",
+     "title_en": "AI toys face Christmas crackdown after safety failures",
+     "url": "https://www.foxnews.com/tech/ai-toys-face-christmas-crackdown-safety-failures",
+     "bias": "Lean Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-09",
+   "title": "Security Minister Dismisses Official Over Racist Comment",
+   "sum": "The Security Minister dismissed an official due to a racist remark about Kirchnerist voters. The official, Walter Klix, was previously associated with Bullrich and was a former candidate for mayor of Escobar.",
+   "more": "Walter Klix's comments sparked controversy, leading to calls for his resignation from Monteoliva. The incident highlights ongoing issues related to political discourse and racism in Argentina. The framing of the dismissal may differ among outlets, with some focusing on the implications for the current political climate.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "La ministra de Seguridad ech\u00f3 a un funcionario por un comentario racista sobre los votantes kirchneristas",
+     "title_en": "Security Minister Dismisses Official Over Racist Comment",
+     "url": "https://www.lanacion.com.ar/politica/la-ministra-de-seguridad-echo-a-un-funcionario-por-un-comentario-racista-sobre-los-votantes-nid09122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-09",
+   "title": "Former NBA Player Malik Beasley Pleads Guilty to Game Tampering for Betting",
+   "sum": "Malik Beasley has admitted to altering his performance in games in exchange for financial benefits from betting. He acknowledged that he was aware his actions were wrong.",
+   "more": "The article from La Nacion highlights the implications of Beasley's actions on the integrity of the game and his recognition of wrongdoing. While it focuses on his guilty plea, the framing does not delve into the potential consequences he may face beyond legal repercussions. Other outlets may provide additional context on implications for the NBA or sports betting regulations, but this article remains focused on Beasley's admission.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "El ex NBA Malik Beasley se declar\u00f3 culpable de alterar su juego por apuestas",
+     "title_en": "Former NBA Player Malik Beasley Pleads Guilty to Game Tampering for Betting",
+     "url": "https://www.lanacion.com.ar/deportes/basquetbol/el-ex-nba-malik-beasley-se-declaro-culpable-de-alterar-su-juego-por-apuestas-nid09122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-09",
+   "title": "Corruption Investigations in AFA Face Stagnation",
+   "sum": "A year after the initial corruption allegations in AFA, many cases remain stalled in a complex legal maze. The situation raises concerns about the integrity of the judicial process.",
+   "more": "The article discusses how the ongoing investigations into corruption within the Argentine Football Association (AFA) have not progressed significantly over the past year. It highlights the term 'planchadas', indicating that many cases are essentially inactive or in limbo. The framing suggests a systemic issue within the justice system that allows corruption cases to linger without resolution.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "\u201cComodoro Tapia\u201d: la pelota se mancha y la Justicia tambi\u00e9n",
+     "title_en": "Comodoro Tapia: the ball gets dirty and justice does too",
+     "url": "https://www.lanacion.com.ar/opinion/comodoro-tapia-la-pelota-se-mancha-y-la-justicia-tambien-nid09122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-09",
+   "title": "Israeli Parliament Repeals Key Part of Netanyahu's Judicial Reform",
+   "sum": "The Israeli Knesset voted to annul a law modifying the judicial selection committee's composition. This significant move comes just a day before Netanyahu's anticipated departure from power.",
+   "more": "The vote saw 65 members in favor and 44 against, indicating a substantial shift in the government's stance on judicial reform. This repeal marks the first major step taken by the opposition bloc led by Gadi Eizenkot. Different outlets may emphasize the political implications of this decision, particularly regarding Netanyahu's legacy and the opposition's growing influence.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Parlamento de Israel deroga una parte clave de la reforma judicial de Netanyahu una d\u00eda antes de su eventual salida del poder",
+     "title_en": "Israeli Parliament Repeals Key Part of Netanyahu's Judicial Reform",
+     "url": "https://www.latercera.com/mundo/noticia/parlamento-de-israel-deroga-una-parte-clave-de-la-reforma-judicial-de-netanyahu-una-dia-antes-de-su-eventual-salida-del-poder/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-09",
+   "title": "AfD Targets Western Germany as it Gains Ground in Saxony-Anhalt",
+   "sum": "The far-right party AfD is preparing an offensive to surpass traditional parties in upcoming elections in four western German states. Although the party is currently behind, it is focusing its efforts on gaining support.",
+   "more": "The article highlights the strategic shift of AfD as it aims to bolster its presence in the western regions of Germany, where traditional parties have been dominant. It mentions the upcoming elections scheduled between April and May, indicating a critical time for political maneuvering. Despite its current lag, the party remains determined to increase its influence. Different outlets may focus on various aspects of AfD's strategies and the potential implications for traditional political structures in Germany.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Qu\u00e9 cambia con la llegada de AfD a Sajonia-Anhalt y c\u00f3mo el partido de extrema derecha \u201cpone la mira\u201d en Alemania Occidental",
+     "title_en": "What Changes with the Arrival of AfD in Saxony-Anhalt and How the Far-Right Party Aims at Western Germany",
+     "url": "https://www.latercera.com/mundo/noticia/que-cambia-con-la-llegada-de-afd-a-sajonia-anhalt-y-como-el-partido-de-extrema-derecha-pone-la-mira-en-alemania-occidental/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-09",
+   "title": "Rubio Responds to Zelensky's Claims: Calls Remarks 'Ungrateful'",
+   "sum": "Marco Rubio criticized Ukraine's President Zelensky for his comments regarding US support. Zelensky suggested that the Trump administration did not want Ukraine to succeed in its conflict with Russia.",
+   "more": "Rubio, a prominent American politician, expressed that Zelensky's statements were 'ungrateful' given the support Ukraine has received. Additionally, Washington's top diplomat emphasized the need for Ukraine to show more gratitude for the aid provided by the US. Rubio also conveyed that a resolution to the ongoing conflict with Russia may not be imminent, despite some US negotiators hinting at progress in discussions. The framing across different outlets highlights the tension between Ukrainian expectations and US support.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+     "title_en": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support.",
+     "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "DW (English)",
+     "title": "Ukraine: Rubio calls Zelenskyy's remarks 'ungrateful' to US",
+     "title_en": "Ukraine: Rubio calls Zelenskyy's remarks 'ungrateful' to US.",
+     "url": "https://www.dw.com/en/ukraine-rubio-calls-zelenskyys-remarks-ungrateful-to-us/a-80186003",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-09",
+   "title": "Welsh \u00a310-a-Week Child Payment Trial Approved",
+   "sum": "The Welsh government has received approval for a trial of a \u00a310-a-week child payment. Officials emphasized that this initiative should not lead to reductions in benefits for parents.",
+   "more": "This approval marks a significant step for the Welsh government in addressing child poverty. The trial aims to support families financially without penalizing them through reduced benefits. The response to this trial from various stakeholders may vary, particularly regarding its potential impact on the welfare system.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Welsh \u00a310-a-week child payment trial gets go-ahead",
+     "title_en": "Welsh \u00a310-a-week child payment trial gets go-ahead.",
+     "url": "https://www.bbc.co.uk/news/articles/c6n90pp09jx0o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-09",
+   "title": "Local Government Shake-up Costing Millions and Delaying Decisions",
+   "sum": "Councils have reported that the ongoing local government reform has resulted in significant financial costs and postponed important decisions. Plans to replace the existing structure of councils with unitary authorities have been put on hold.",
+   "more": "The pause in transforming the local government structure has raised concerns among councils regarding the fiscal implications and operational delays. Different councils may express varying degrees of frustration regarding the halted plans, with some highlighting the impact on local services and governance. While some stakeholders argue for the efficiency of the proposed changes, others caution against the risks associated with abrupt reforms.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Councils say local government shake-up has cost millions and delayed decisions",
+     "title_en": "Councils say local government shake-up has cost millions and delayed decisions.",
+     "url": "https://www.bbc.co.uk/news/articles/cxvg2r6r9jgvo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-09",
+   "title": "JCB CEO Summoned by MPs Over Allegations of Diggers Sold to Russia",
+   "sum": "The CEO of JCB is set to appear before MPs due to claims that the company's diggers are being sold to Russia. JCB asserts that it opposes the war in Ukraine and has complied with legal standards.",
+   "more": "The situation highlights concerns regarding international trade and compliance with sanctions related to the conflict in Ukraine. JCB's stance emphasizes both legal adherence and moral opposition to the war. Different outlets may focus on the implications for UK-Russia trade relations or the accountability of corporations in wartime.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
+     "title_en": "JCB boss called before MPs over claims its diggers are being sold to Russia.",
+     "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-09",
+   "title": "Increasing Risk of University Closures, According to Report",
+   "sum": "A report by the National Audit Office indicates that a significant number of universities are at risk of failing. Approximately 44,000 students are enrolled in institutions that may collapse within the next year.",
+   "more": "The report highlights financial instability among several universities, signaling potential challenges for students and staff. Different news outlets may emphasize various aspects of the report, such as the implications for student enrollment, faculty job security, or the broader impact on the education sector. However, the essential message remains focused on the impending risks faced by these institutions.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "More universities at risk of going bust, report says",
+     "title_en": "More universities at risk of going bust, report says",
+     "url": "https://www.bbc.co.uk/news/articles/c9n70pm77246o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "eastasia",
+   "date": "2026-12-09",
+   "title": "Ulrich Siegmund's AfD Achieves Historic Success in Saxony-Anhalt",
+   "sum": "Ulrich Siegmund, a prominent figure in the Alternative for Germany (AfD) party, has led the party to its best electoral performance in the German state of Saxony-Anhalt. The AfD secured nearly 44% of the vote, benefiting from the unpopularity of Chancellor Friedrich Merz.",
+   "more": "This significant electoral success positions Siegmund and the AfD for increased influence in regional politics. The strong showing is attributed to a combination of local issues and dissatisfaction with the current leadership. Different outlets may emphasize the implications of the AfD's rise, with some focusing on the broader political ramifications, while others highlight the reaction from established parties.",
+   "coverage": [
+    {
+     "outlet": "The Japan Times",
+     "title": "Ulrich Siegmund, smiling face of the AfD, set for power in German state",
+     "title_en": "Ulrich Siegmund, smiling face of the AfD, set for power in German state",
+     "url": "https://www.japantimes.co.jp/news/2026/12/09/world/politics/ulrich-siegmund-afd-germany/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "eastasia",
+   "date": "2026-12-09",
+   "title": "Takaichi Relies on Inflation to Manage Debt Despite Public Opposition",
+   "sum": "Japanese Prime Minister Takaichi seeks to use inflation as a tool to address national debt, but this strategy may conflict with public sentiment. High inflation levels could pose a risk to her political support.",
+   "more": "While Takaichi's approach focuses on economic strategy, it highlights the delicate balance between fiscal policy and public approval. If inflation rises too much, it may jeopardize her standing with voters, which is crucial for her political power. Observers note that her authority is more derived from public popularity than from party support, further complicating her position.",
+   "coverage": [
+    {
+     "outlet": "The Japan Times",
+     "title": "Takaichi needs inflation to beat debt, even if voters hate it",
+     "title_en": "Takaichi needs inflation to beat debt, even if voters hate it",
+     "url": "https://www.japantimes.co.jp/business/2026/12/09/economy/takaichi-inflation-voter-frustrations/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "eastasia",
+   "date": "2026-12-09",
+   "title": "Road Closures Expand in Beirut Amid Hezbollah Supporter Protests",
+   "sum": "Hezbollah supporters are escalating their demonstrations in Beirut, leading to increased road closures. Key thoroughfares in the Lebanese capital are blocked by burning trash cans, tires, and earth mounds.",
+   "more": "The protests are part of ongoing pressures exerted by Hezbollah\u2019s supporters, who have intensified their actions recently. This situation has caused significant disruptions in the city, impacting daily life and mobility. Other news sources may frame the protests in the context of political instability in Lebanon, highlighting the broader implications of Hezbollah's influence.",
+   "coverage": [
+    {
+     "outlet": "The Japan Times",
+     "title": "Beirut road closures widen as Hezbollah supporters keep up pressure",
+     "title_en": "Beirut road closures widen as Hezbollah supporters keep up pressure",
+     "url": "https://www.japantimes.co.jp/news/2026/12/10/world/beirut-road-closures-hezbollah/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "southasia",
+   "date": "2026-12-09",
+   "title": "India's New Approaches to Public Health",
+   "sum": "India is reassessing its public health strategies in response to evolving global health challenges. The country is implementing measures such as increased public health spending and enhanced digital services.",
+   "more": "The article discusses five strategies India is adopting to improve its public health framework, including expanding insurance and disease surveillance systems. It highlights the reduction of out-of-pocket expenses for citizens as a significant improvement. The framing presents a positive outlook on India's efforts while emphasizing the importance of adaptation in a changing world.",
+   "coverage": [
+    {
+     "outlet": "Hindustan Times",
+     "title": "Five ways India is rethinking public health for a changing world",
+     "title_en": "Five ways India is rethinking public health for a changing world",
+     "url": "https://www.hindustantimes.com/ht-insight/public-health/five-ways-india-is-rethinking-public-health-for-a-changing-world-101796796927137.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-12-09",
+   "title": "Understanding KJSEA Grading System for Students",
+   "sum": "The KJSEA grading system utilizes a 20:20:60 formula to determine subject scores through three types of assessments. This method aims to provide a comprehensive evaluation of learners' performance.",
+   "more": "The formula consists of continuous assessment, term assessments, and the final exam, each contributing differently to the final score. This approach is designed to balance ongoing learning with end-of-term evaluations. Different educational outlets may emphasize the importance of each component in varying degrees, leading to diverse interpretations of how best to support learners under this grading system.",
+   "coverage": [
+    {
+     "outlet": "Nation.africa",
+     "title": "How to interpret KJSEA grading and what it means for learners",
+     "title_en": "How to interpret KJSEA grading and what it means for learners",
+     "url": "https://nation.africa/kenya/news/education/how-to-interpret-kjsea-grading-and-what-it-means-for-learners--11243984",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-09",
+   "title": "Hezbollah Supporters Protest in Lebanon",
+   "sum": "Pro-Hezbollah supporters have been staging protests in Beirut, intensifying political tensions with the government. The protests focus on the government's decision to prosecute individuals linked to Hezbollah.",
+   "more": "Clashes have occurred between Hezbollah supporters and riot police, particularly near the Grand Serail in Beirut, marking the ninth day of protests. Security forces and protesters have faced off as the government maintains its stance on the explosives case. The situation has raised concerns of broader unrest, especially with the proximity to the Christmas season. Haaretz highlights the potential for wider unrest and further economic repercussions from the escalating protests.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Hezbollah supporters block roads in latest protest",
+     "title_en": "Hezbollah supporters block roads in latest protest.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/hezbollah-supporters-block-roads-in-latest-protest",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Haaretz",
+     "title": "Hezbollah supporters escalate Beirut road closures, pressuring Lebanon's gov't",
+     "title_en": "Hezbollah supporters escalate Beirut road closures, pressuring Lebanon's gov't.",
+     "url": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-09/ty-article/.premium/hezbollah-protests-spread-across-lebanon-raising-fears-of-civil-unrest/000001a2-5b46-ddd5-afe6-5bd6799f0000",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-09",
+   "title": "Netanyahu Turns to the Streets Amid Declining Power",
+   "sum": "Netanyahu is struggling to maintain his position as fears of political violence and street protests are on the rise. His actions reflect a desperate attempt to hold onto power.",
+   "more": "Al Jazeera highlights the increasing tensions associated with Netanyahu's leadership and the potential for unrest. The framing suggests a critical view of his handling of the situation, emphasizing the consequences of a declining grip on power. The article portrays a scenario where public dissent may escalate into violence as political stability continues to waver.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Netanyahu turns to the streets as his grip on power fades",
+     "title_en": "Netanyahu turns to the streets as his grip on power fades.",
+     "url": "https://www.aljazeera.com/news/2026/12/9/netanyahu-turns-to-the-streets-as-his-grip-on-power-fades",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-09",
+   "title": "Protests Erupt in Canada Against Bill for Major Projects",
+   "sum": "Protests have occurred in Canada in response to a new bill aimed at accelerating major projects. Prime Minister Carney emphasized that the legislation is necessary to enhance the country's economic sovereignty amid US tariffs.",
+   "more": "The protests reflect a division among Canadians regarding the government's approach to economic growth and regulatory changes. While some support the bill as a means to strengthen economic independence, opponents argue it could undermine environmental protections. The framing of the media coverage varies, with some outlets focusing on the necessity of the bill for economic recovery, while others highlight the public dissent and concerns over potential environmental impacts.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Protests hit Canada over bill to speed major projects",
+     "title_en": "Protests hit Canada over bill to speed major projects",
+     "url": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-09",
+   "title": "Israel's Knesset Repeals Controversial Judicial Appointment Law",
+   "sum": "Israel's parliament has passed a bill that reverses a significant measure related to judicial appointments introduced by Prime Minister Benjamin Netanyahu. This legislative action represents a major victory for Eisenkot.",
+   "more": "The newly passed bill overturns a judicial reform law that has been the center of widespread protests in Israel. The framing of the event varies slightly across reporting, with one source highlighting it as a key achievement for Eisenkot, while another emphasizes the reversal of Netanyahu\u2019s reforms. Both sources agree on the significance of this legislative change.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Israel\u2019s Knesset repeals Netanyahu-backed law on judicial appointments",
+     "title_en": "Israel\u2019s Knesset repeals Netanyahu-backed law on judicial appointments.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-israel-knesset-repeals-netanyahu-judicial-selection-law",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-09",
+   "title": "Israel's Knesset to Vote on Confidence for New Eisenkot Government",
+   "sum": "The Knesset is set to hold a confidence vote regarding the new government led by Eisenkot. The outcome may hinge on the support of a single member following extensive negotiations among political parties.",
+   "more": "The article highlights the tense atmosphere surrounding the vote, suggesting that the negotiations have been complex and involve multiple stakeholders. The focus is on whether the new government will gain the necessary support to secure its position. There is no mention of potential consequences if the vote does not go as planned, which may differ in framing from other outlets covering the same event.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Israel\u2019s Knesset to hold confidence vote on new Eisenkot government",
+     "title_en": "Israel's Knesset to hold confidence vote on new Eisenkot government",
+     "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-09",
+   "title": "Wood Heating Pollutes Indoor and Outdoor Air, Study Reveals",
+   "sum": "A study indicates that wood heating contributes to air pollution both outside and inside homes. The organization Respire warns about the significant impact of this form of heating.",
+   "more": "According to 20 Minutes, the study highlights the pollution caused by wood heating in residential spaces. The HuffPost emphasizes that the report found wood heating significantly affects indoor air quality, not just outdoor environments. Both outlets present a unified message regarding the negative implications of wood heating, though they differ slightly in the emphasis on the extent of indoor pollution.",
+   "coverage": [
+    {
+     "outlet": "20 Minutes",
+     "title": "Le chauffage au bois pollue (y compris \u00e0 l\u2019int\u00e9rieur des logements), selon une \u00e9tude",
+     "title_en": "Wood heating pollutes (including inside homes), according to a study.",
+     "url": "https://www.20minutes.fr/planete/4268902-20261209-chauffage-bois-pollue-compris-interieur-logements-selon-etude",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Le HuffPost",
+     "title": "Le chauffage au bois pollue \u00ab\u00a0significativement\u00a0\u00bb l\u2019air de nos logements, selon cette \u00e9tude",
+     "title_en": "Wood heating significantly pollutes the air in our homes, according to this study.",
+     "url": "https://www.huffingtonpost.fr/environnement/article/le-chauffage-au-bois-pollue-significativement-l-air-de-nos-logements-selon-cette-etude_371993.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-09",
+   "title": "2026 in Photos: A Look at the Middle Months",
+   "sum": "This article reflects on significant events from mid-2026, including the World Cup held in North America and a severe drought affecting Europe. It captures noteworthy moments from that period.",
+   "more": "The focus on the World Cup highlights the global attention and excitement surrounding sports events, while the mention of the drought underscores environmental challenges faced during that time. Different outlets may emphasize the cultural significance of the World Cup or the urgency of addressing climate issues, reflecting varying editorial priorities. Overall, the presentation of these events offers a snapshot of a pivotal year in which both joy and adversity coexisted.",
+   "coverage": [
+    {
+     "outlet": "The Atlantic",
+     "title": "2026 in Photos: A Look at the Middle Months",
+     "title_en": "2026 in Photos: A Look at the Middle Months",
+     "url": "https://www.theatlantic.com/photography/2026/12/2026-photos-look-middle-months/689701/?utm_source=feed",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-09",
+   "title": "Tech Giants Surpass US Military in IPv4 Address Holdings",
+   "sum": "Amazon, Microsoft, and Google now control more IPv4 addresses than the US military. This shift highlights the growing dominance of major tech companies in internet infrastructure.",
+   "more": "The data underscores a significant trend in which leading tech firms are amassing internet resources that were once more closely held by government entities. As these companies expand their infrastructure, the implications for internet governance and regulation may become more pronounced. Different sources may emphasize varying aspects of this shift, such as its impact on cybersecurity or control over digital resources.",
+   "coverage": [
+    {
+     "outlet": "Ipinfo.io",
+     "title": "Amazon, Microsoft and Google now hold more IPv4 addresses than the US military",
+     "title_en": "Amazon, Microsoft, and Google Hold More IPv4 Addresses than US Military",
+     "url": "https://ipinfo.io/blog/state-of-the-internet-2026",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-09",
+   "title": "Apple Highlights French R&D Lab and Astronaut Encounter",
+   "sum": "Apple has showcased its research and development facility in Grenoble, France, focusing on the contributions of its engineers to iPhone hardware technologies. The announcement included a meeting between Apple executive Greg Joswiak and an astronaut who used an iPhone in space.",
+   "more": "The press release emphasizes the significance of the Grenoble lab in Apple's innovation ecosystem. It also highlights the collaborative spirit of Apple's teams in advancing technology used in their products. Notably, this meeting with the astronaut serves to illustrate the real-world applications and achievements of Apple's technology in extraordinary environments. The focus on the French facility may reflect Apple's commitment to global innovation hubs and its investment in local expertise.",
+   "coverage": [
+    {
+     "outlet": "9to5Mac",
+     "title": "Apple showcases French R&D lab as Ternus meets astronaut who used iPhone aboard the ISS",
+     "title_en": "Apple showcases French R&D lab as Ternus meets astronaut who used iPhone aboard the ISS",
+     "url": "https://9to5mac.com/2026/12/09/apple-showcases-french-rd-lab-as-ternus-meets-astronaut-who-used-iphone-aboard-the-iss/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-09",
+   "title": "Hezbollah Supporters Protest in Lebanon, Blocking Roads",
+   "sum": "Pro-Hezbollah supporters staged protests in Beirut, blocking roads amid an ongoing political standoff with the Lebanese government. The situation escalated as security forces confronted the protesters.",
+   "more": "Al Jazeera reported on the ongoing tensions, highlighting the government's increasing pressure in the explosives case against Hezbollah. RTE also covered the protests, noting the temporary blockade of major roads before Lebanese forces intervened to reopen them. While both outlets addressed similar events, Al Jazeera emphasized the political dimensions of the protests, whereas RTE focused more on the logistical aspects of roadblocks and police actions.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Lebanon protests live: Hezbollah supporters block roads in Beirut, Bekaa",
+     "title_en": "Lebanon protests live: Hezbollah supporters block roads in Beirut, Bekaa.",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "RTE",
+     "title": "Hezbollah supporters block roads around Beirut",
+     "title_en": "Hezbollah supporters block roads around Beirut.",
+     "url": "https://www.rte.ie/news/world/2026/1209/1602321-lebanon/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-09",
+   "title": "Israel's Knesset to Hold Confidence Vote on New Eisenkot Government",
+   "sum": "The Israeli Knesset is set to conduct a confidence vote regarding the new Eisenkot government. This vote may hinge on the support of a single member following intense party negotiations.",
+   "more": "Different outlets highlight the potential implications of the vote. While Al Jazeera focuses on the immediate context and the negotiations leading up to the vote, CNBC emphasizes the historical significance, suggesting that the country may be on the brink of a post-Netanyahu era. Additionally, some reports mention Netanyahu's response, urging his supporters to rally against the government's formation, indicating a politically charged atmosphere surrounding the vote.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Israel\u2019s Knesset to hold confidence vote on new Eisenkot government",
+     "title_en": "Israel\u2019s Knesset to hold confidence vote on new Eisenkot government",
+     "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Google News",
+     "title": "Israel\u2019s Knesset to hold confidence vote on new Eisenkot government - Al Jazeera",
+     "title_en": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
+     "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT016VXdsRDIta3p2WTNrYndscDVHaUNlUFNNV05HTXJrSEN0QVRCQjNEVmNGUDlvLWR3c2FLcW9PalN6b3licWlFU0tTX0xETlE1Z3ZuRlNpT093blRidzlXQS1GazhwQzRDOFRUME5NUFdoa3RJWEZvSmVRLVFQR21PaEk0eTdLSTNHeHNCVlVVVlpxMDRZT0pGSW5VSnVXY0tEQk00MHA4VEnSAbABQVVfeXFMTzJNdkdYWFB0LVdRT0dWdzZMaHY5QVlBSnFUeE1hSVQydjJfT01fdUNYMngwV3ZXakxzbFBJcktacHd2ejNvczZsbUVSWlJrRzhOb29hRHh2UGN0dkxkbDJkSk54X0Y4MXYwYmhxbVd0ZmxsVDNDOEFOMjhSX2dpRnNhTFh1cWxCNEZUNm1aWGNleGVvcVp5eXJxb2ZOYlZwSWQ1ZEFfdUp4aFRTeGF5UVk?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAGK8zSnVnqKMkXhpVayC9kL8utEC53Iaap0adASFmrndoudLXSG3VNExF0IxqC7tf_83jPpXl9KljAohkHriHYg3aEXoJC",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-09",
+   "title": "Netanyahu Refuses to Back Down Amid Protests",
+   "sum": "Israeli Prime Minister Netanyahu declared he will not retreat in the face of a 'government of terrorists' during protests outside the Knesset. Demonstrators gathered to oppose the new government led by opposition leader Gadi Eisenkot.",
+   "more": "Netanyahu's remarks were made as hundreds protested outside the Israeli Parliament in Jerusalem against the new government formation. He warned of 'stormy days' ahead and emphasized that 'our struggle has just begun.' The protests were fueled by concerns over the support for Eisenkot's government from Arab parties, indicating a shift in political alliances. Coverage from latercera.com and europapress.es highlights the rising tensions in Israeli politics and differing viewpoints on the implications of Eisenkot's leadership.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Netanyahu advierte que no \u201cretroceder\u00e1\u201d ante el \u201cgobierno de los terroristas\u201d en medio de protestas en la Knesset",
+     "title_en": "Netanyahu warns he will not 'back down' against the 'government of terrorists' amid protests at the Knesset.",
+     "url": "https://www.latercera.com/mundo/noticia/netanyahu-advierte-que-no-retrocedera-ante-el-gobierno-de-los-terroristas-en-medio-de-protestas-en-la-knesset/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Europapress.es",
+     "title": "Netanyahu avisa que no \"retroceder\u00e1\" ante el \"gobierno de los terroristas\" en medio de nuevas protestas ante la Knesset",
+     "title_en": "Netanyahu warns he will not 'back down' against the 'government of terrorists' amid new protests outside the Knesset.",
+     "url": "https://www.europapress.es/internacional/noticia-netanyahu-avisa-no-retrocedera-gobierno-terroristas-medio-nuevas-protestas-knesset-20261209194644.html",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-09",
+   "title": "National Guard Deployed in New York Subway After Migrant's Murder",
+   "sum": "New York has deployed the National Guard in subway stations following the murder of a migrant. Liang Jie Cai, a Chinese migrant, was brutally attacked by three teenagers on his way home from work.",
+   "more": "Both Latercera and Europapress report the deployment of the National Guard in response to this tragic event. However, the emphasis on the details of the attack and the subsequent actions taken by the authorities is slightly more pronounced in Europapress. They highlight the citywide measure taken to enhance security in the subway system, reflecting the severity of the situation. The brutal nature of the crime and the victim's background are consistent across the reports.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Nueva York despliega a la Guardia Nacional en estaciones de metro tras el asesinato de un migrante",
+     "title_en": "New York deploys National Guard in subway stations after migrant's murder.",
+     "url": "https://www.latercera.com/mundo/noticia/nueva-york-despliega-a-la-guardia-nacional-en-estaciones-de-metro-tras-el-asesinato-de-un-migrante/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Europapress.es",
+     "title": "Nueva York despliega a la Guardia Nacional en estaciones de metro tras el asesinato de un migrante",
+     "title_en": "New York deploys National Guard in subway stations after the murder of a migrant.",
+     "url": "https://www.europapress.es/internacional/noticia-nueva-york-despliega-guardia-nacional-estaciones-metro-asesinato-migrante-20261209134913.html",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-09",
+   "title": "Juli\u00e1n LeBar\u00f3n Registers as Candidate for Chihuahua Governorship",
+   "sum": "Juli\u00e1n LeBar\u00f3n will officially run for the governorship of Chihuahua as a candidate for the opposition party Somos. He announced his intentions earlier this year and has reportedly received death threats related to his decision.",
+   "more": "While both articles confirm LeBar\u00f3n's candidacy and his affiliation with the party Somos, El Financiero focuses on his future representation in the 2027 elections, highlighting his status as an opposition candidate. Tribuna.com.mx emphasizes the immediate act of registration and the threats he has faced, which adds a personal risk aspect to his political ambitions. The framing in El Financiero is more about his political strategy, while Tribuna.com.mx presents his candidacy in a context of personal danger.",
+   "coverage": [
+    {
+     "outlet": "El Financiero",
+     "title": "Juli\u00e1n Lebaron va por la gubernatura de Chihuahua: \u00bfA qu\u00e9 partido representar\u00e1 \u2018El Oso\u2019 en 2027?",
+     "title_en": "Juli\u00e1n LeBar\u00f3n Goes for the Governorship of Chihuahua: Which Party Will 'El Oso' Represent in 2027?",
+     "url": "https://www.elfinanciero.com.mx/cdmx/2026/12/08/julian-lebaron-va-por-la-gubernatura-de-chihuahua-a-que-partido-representara-el-oso-en-2027/",
+     "bias": "Lean Right",
+     "src": "ai"
+    },
+    {
+     "outlet": "Tribuna.com.mx",
+     "title": "VIDEO: Juli\u00e1n LeBar\u00f3n se registra como candidato a la gubernatura de Chihuahua con el partido Somos",
+     "title_en": "VIDEO: Juli\u00e1n LeBar\u00f3n Registers as Candidate for the Governorship of Chihuahua with the Somos Party",
+     "url": "https://tribuna.com.mx/politica-y-economia/2026/12/08/video-julian-lebaron-se-registra-como-candidato-a-la-gubernatura-de-chihuahua-con-el-partido-somos_732585/",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-09",
+   "title": "AOC to Run for Senate Instead of Presidency in 2028",
+   "sum": "Alexandria Ocasio-Cortez has announced her intention to run for Senate in New York in 2028, opting for this role rather than pursuing a presidential campaign. This decision was expected as hints about her choice emerged months prior to the announcement.",
+   "more": "The announcement, made on a Tuesday, comes after months of speculation regarding her political ambitions. Observers suggest that her strategy may be aimed at strengthening her influence in Congress rather than seeking the higher office of President. Different outlets may frame her decision in the context of political strategy or personal aspirations, highlighting the implications for progressive politics within the Democratic Party.",
+   "coverage": [
+    {
+     "outlet": "The New Republic",
+     "title": "With AOC Senate-Bound, Who\u2019s the Progressive Presidential Candidate?",
+     "title_en": "With AOC Senate-Bound, Who\u2019s the Progressive Presidential Candidate?",
+     "url": "https://newrepublic.com/article/218786/aoc-senate-progressive-2028-candidate",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-09",
+   "title": "The Evolution of Democratic Opinions on AOC",
+   "sum": "Five years ago, mainstream Democratic figures were critical of Alexandria Ocasio-Cortez. The article explores the shifting sentiments within the Democratic Party regarding her influence and role.",
+   "more": "The piece highlights how perceptions of Ocasio-Cortez have shifted from skepticism to acknowledgment of her significant role within the party. It contrasts previous resistance from establishment figures with their current recognition of her as a vital voice in progressive politics. The framing differs among various commentators, with some emphasizing her transformative impact while others reflect on the lingering tensions between the establishment and progressive factions.",
+   "coverage": [
+    {
+     "outlet": "The New Republic",
+     "title": "We\u2019re Old Enough to Remember When Mainstream Dems Hated AOC",
+     "title_en": "We\u2019re Old Enough to Remember When Mainstream Dems Hated AOC",
+     "url": "https://newrepublic.com/post/218794/aoc-senate-mainstream-democrats",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-09",
+   "title": "An Uncertain Presidential Race for Democrats",
+   "sum": "The Democratic Party faces a chaotic and unpredictable race for the presidency. Major figures within the party may choose not to enter the contest for the highest office in the country.",
+   "more": "The article highlights the potential absence of prominent candidates, leaving the field open for others. This could lead to a wider range of choices for voters, but also increases uncertainty about the party's direction. The framing suggests a sense of anxiety within the party about the upcoming elections and the need for strong leadership. Comparatively, other outlets may focus more on the opportunities that arise from this openness rather than the potential downsides.",
+   "coverage": [
+    {
+     "outlet": "The Atlantic",
+     "title": "A Messy, Wide-Open Race for President",
+     "title_en": "A Messy, Wide-Open Race for President",
+     "url": "https://www.theatlantic.com/politics/2026/12/2028-presidential-election-democrats/689712/?utm_source=feed",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-09",
+   "title": "Catalog of Trump's Misdeeds",
+   "sum": "A catalog of President Trump's misdeeds has been maintained by McSweeney\u2019s editors since the early days of his administration. The collection includes various documented atrocities and controversies attributed to his term.",
+   "more": "The list compiles a wide range of actions and decisions that have been deemed problematic, underscoring the perceived severity of his presidential conduct. Different outlets may emphasize various aspects of this catalog, with some focusing more on specific incidents of cruelty while others highlight systemic issues within the administration. Overall, the framing tends to reflect broader political sentiments and critiques regarding Trump's presidency.",
+   "coverage": [
+    {
+     "outlet": "Mcsweeneys.net",
+     "title": "Lest We Forget the Horrors: An Unending Catalog of Trump\u2019s Cruelties, Collusions, Corruptions, and Crimes: November 2026: Atrocities 1440-1503",
+     "title_en": "Lest We Forget the Horrors: An Unending Catalog of Trump\u2019s Cruelties, Collusions, Corruptions, and Crimes: November 2026: Atrocities 1440-1503",
+     "url": "https://www.mcsweeneys.net/articles/november-2026-atrocities-1440-1503",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-09",
+   "title": "GOP Struggles with Internal Disagreement Ahead of Government Shutdown",
+   "sum": "As the threat of a government shutdown approaches, GOP leaders in Congress are struggling to reach a consensus on legislation to keep the government open. Meanwhile, Trump appears preoccupied and disengaged.",
+   "more": "The article reflects on the chaotic state within the GOP, highlighting the challenges faced by lame-duck leaders in negotiating acceptable terms. It points to a lack of unity among party members, with differing opinions on the extent of legislation needed to avert the shutdown. Trump's distraction is noted as a contributing factor to the party's difficulties, suggesting a disconnect between the former president and current congressional leaders. This situation exemplifies broader tensions within the party as critical deadlines approach.",
+   "coverage": [
+    {
+     "outlet": "New York Magazine",
+     "title": "GOP in Disarray As Government Shutdown Looms",
+     "title_en": "GOP in Disarray As Government Shutdown Looms",
+     "url": "https://nymag.com/intelligencer/article/gop-in-disarray-as-government-shutdown-looms.html",
+     "bias": "Lean Left",
      "src": "ai"
     }
    ]
