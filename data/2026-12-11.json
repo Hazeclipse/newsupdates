@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-11",
+ "updated": "Dec 12, 03:52 UTC",
+ "stories": [
+  {
+   "cat": "crime",
+   "date": "2026-12-11",
+   "title": "Thomas Markle Pleads Not Guilty in Court Appearance",
+   "sum": "Thomas Markle, the estranged father of Meghan, Duchess of Sussex, appeared in court facing charges related to possessing child sex abuse images. He pleaded not guilty during the proceedings.",
+   "more": "The BBC's Shaimaa Khalil provided coverage from inside the courtroom, highlighting the atmosphere and Markle's reactions. The coverage did not delve into the specific details of the charges or the evidence presented. Differences in framing may arise in how various outlets describe Markle's relationship with his daughter or the public's perception of the case, but this was not detailed in the text.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Watch: Inside court as Thomas Markle pleads not guilty",
+     "title_en": "Watch: Inside court as Thomas Markle pleads not guilty",
+     "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-11",
+   "title": "Key Challenges for PM Before Christmas Break",
+   "sum": "PM faces unresolved issues including the BBC controversy and meetings with Manchester City. Social care also remains a significant topic ahead of the holiday season.",
+   "more": "Analysts suggest that these challenges could impact the PM's leadership and approval ratings. The BBC controversy appears to be particularly divisive, while the situation with Manchester City may attract both local and national attention. Social care is an ongoing issue that affects many constituents, making it a critical focus point before the break.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Chris Mason: Five big moments for PM before Christmas break",
+     "title_en": "Chris Mason: Five big moments for PM before Christmas break",
+     "url": "https://www.bbc.co.uk/news/articles/cr8942qej1nwo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-11",
+   "title": "Global Leaders Respond to Gadi Eisenkot's Leadership in Israel",
+   "sum": "International reactions are emerging as Gadi Eisenkot is set to lead Israel. World leaders are expressing support following a period of Israel's international isolation under former Prime Minister Netanyahu.",
+   "more": "The response to Eisenkot\u2019s appointment highlights a shift in diplomatic relations for Israel. While some leaders express optimism, others remain cautious due to ongoing regional tensions. The differences in framing from various outlets suggest a nuanced view of the potential for change under Eisenkot\u2019s leadership.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "World reacts as Gadi Eisenkot prepares to lead Israel",
+     "title_en": "World reacts as Gadi Eisenkot prepares to lead Israel",
+     "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  }
+ ]
+}

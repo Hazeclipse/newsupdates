@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "updated": "Dec 11, 04:00 UTC",
+ "updated": "Dec 12, 03:52 UTC",
  "stories": [
   {
    "cat": "politics",
@@ -35,6 +35,839 @@
      "url": "https://www.yahoo.com/news/world/articles/napoleon-sword-outlived-empire-now-011446720.html",
      "bias": "Center",
      "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-10",
+   "title": "Dario Amodei Named Time's 2026 Person of the Year",
+   "sum": "Dario Amodei, CEO of Anthropic, has been named Time's 2026 Person of the Year in recognition of his significant role in the advancing field of AI. This recognition comes on the heels of Anthropic's record-breaking IPO.",
+   "more": "Time's coverage highlights Amodei's influence in shaping the future of AI as the industry undergoes rapid change. Meanwhile, Business Insider points out that Amodei reflects on the challenges ahead, indicating that the path of the AI revolution may face difficulties. Different outlets emphasize various aspects of Amodei's journey, with CNET focusing on the contradictions of the AI revolution and Slashdot detailing the financial milestones of his company.",
+   "coverage": [
+    {
+     "outlet": "CNET",
+     "title": "Dario Amodei Is Time\u2019s Person of the Year Amid AI\u2019s \u2018Dizzying Moment\u2019",
+     "title_en": "Dario Amodei Is Time\u2019s Person of the Year Amid AI\u2019s \u2018Dizzying Moment\u2019",
+     "url": "https://www.cnet.com/tech/services-and-software/time-person-of-the-year-2026-dario-amodei/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Slashdot.org",
+     "title": "Anthropic CEO Dario Amodei Named Time's 2026 Person of the Year",
+     "title_en": "Anthropic CEO Dario Amodei Named Time's 2026 Person of the Year",
+     "url": "https://slashdot.org/story/26/12/10/1813209/anthropic-ceo-dario-amodei-named-times-2026-person-of-the-year",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Business Insider",
+     "title": "This quote in Dario Amodei\u2019s Time Person of the Year profile isn\u2019t exactly comforting",
+     "title_en": "This quote in Dario Amodei\u2019s Time Person of the Year profile isn\u2019t exactly comforting",
+     "url": "https://www.businessinsider.com/time-magazine-person-of-the-year-dario-amodei-anthropic-quote-2026-12",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-10",
+   "title": "AI Startup Aims to Challenge China's Manufacturing Dominance",
+   "sum": "Black Forest Labs is leveraging its AI expertise in image generation to develop robots. The startup's goal is to revitalize European manufacturing and reduce dependence on China.",
+   "more": "The company believes that by integrating advanced AI into robotics, they can enhance production capabilities in Europe. This initiative could potentially lead to a significant shift in the global manufacturing landscape. Other outlets might emphasize the broader implications for European industry or the specific technologies being employed.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "An AI Startup Is Enlisting Robots to Break China\u2019s Grip on Manufacturing",
+     "title_en": "An AI Startup Is Enlisting Robots to Break China\u2019s Grip on Manufacturing",
+     "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-10",
+   "title": "Nvidia Adjusts Business Model Amidst Controversy",
+   "sum": "Nvidia is altering its business strategy in response to concerns over the sale of advanced AI systems. CEO Jensen Huang announced a halt on selling these systems to specific clients, allowing the company greater control over their use.",
+   "more": "This decision comes amid growing scrutiny over the implications of advanced AI technology. By not selling to certain customers, Nvidia aims to ensure responsible deployment of its systems. This shift may also reflect broader industry trends regarding regulatory oversight and ethical considerations in AI development.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "The Nvidia Scandal Is Reshaping the Chipmaker\u2019s Business Model",
+     "title_en": "The Nvidia Scandal Is Reshaping the Chipmaker\u2019s Business Model",
+     "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-10",
+   "title": "Flaws in Border Systems Expose Passport Data of World Leaders and Others",
+   "sum": "Major vulnerabilities in border systems have led to the exposure of highly sensitive passport data belonging to millions of travelers. This breach affects government officials, executives, and celebrities, raising significant security concerns.",
+   "more": "The implications of these vulnerabilities are severe, as they not only compromise personal data but also pose risks of identity theft and manipulation of information. Different media outlets may emphasize the extent of the breach or the types of individuals affected, potentially framing it in terms of national security or personal privacy. Some may focus more on the technical aspects of the flaws, while others highlight the need for urgent reforms in border security protocols.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
+     "title_en": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
+     "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-10",
+   "title": "HomeView Update Introduces AI Chatbot Integration",
+   "sum": "The HomeView smart display has received its first major software update, enabling users to interact with popular AI assistants like ChatGPT and Claude. This update, designated as Software Version 27.3, was recently launched.",
+   "more": "The update enhances the functionality of the HomeView by allowing integration with third-party AI chatbots, expanding the device's capabilities. This move by Apple is seen as a significant step in their push toward incorporating more advanced AI features into their smart home products. Other outlets may highlight the competitive landscape of smart displays, emphasizing how this advancement positions HomeView against rivals.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "The HomeView\u2019s first big update lets you chat with AI assistants like ChatGPT and Claude",
+     "title_en": "The HomeView\u2019s first big update lets you chat with AI assistants like ChatGPT and Claude",
+     "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-10",
+   "title": "Judge Allows Murder Case Against Luigi Mangione to Proceed",
+   "sum": "A New York judge ruled that Luigi Mangione can be prosecuted on state murder charges despite his guilty plea in a federal case. The decision was made by Judge Gregory Carro, who rejected Mangione's double jeopardy claim.",
+   "more": "The ruling allows state prosecutors to move forward with their case against Mangione in connection with the killing of UnitedHealthcare CEO Brian Thompson. Judge Carro's denial of the double jeopardy argument indicates that the legal system is willing to treat the state and federal charges as separate issues. Other outlets emphasize that this decision reinforces the principle that different jurisdictions can prosecute the same individual for distinct offenses, highlighting the complex nature of the legal system in similar cases.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Judge rejects Luigi Mangione's double jeopardy claim and allows murder case to proceed",
+     "title_en": "Judge rejects Luigi Mangione's double jeopardy claim and allows murder case to proceed.",
+     "url": "https://www.yahoo.com/news/us/articles/judge-set-decide-future-luigi-010756578.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Abcnews.com",
+     "title": "Judge to decide if Luigi Mangione will face separate state murder prosecution",
+     "title_en": "Judge to decide if Luigi Mangione will face separate state murder prosecution.",
+     "url": "https://abcnews.com/US/judge-decide-luigi-mangione-face-separate-state-murder/story?id=138794939",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-10",
+   "title": "Critique of True Crime in JonBen\u00e9t Ramsey's Case",
+   "sum": "The limited series about the murder of JonBen\u00e9t Ramsey attempts to critique the true crime industrial complex while being complicit in it. The show details the troubled investigation into the case of the unsolved murder of a young girl.",
+   "more": "Jezebel argues that the series' critique is undermined by its own involvement in the true crime genre, raising questions about authenticity and exploitation. Meanwhile, IndieWire describes the retelling as bleak and senseless, highlighting the frustrations of the investigation without providing clear resolutions. Both outlets acknowledge the series' failure to fully escape the conventions of true crime even as it aims to criticize them, reflecting differing focuses on societal implications versus narrative execution.",
+   "coverage": [
+    {
+     "outlet": "Jezebel",
+     "title": "The Murder of JonBen\u00e9t Ramsey Buys Into the Very Thing It\u2019s Trying to Critique",
+     "title_en": "The Murder of JonBen\u00e9t Ramsey Buys Into the Very Thing It\u2019s Trying to Critique.",
+     "url": "https://www.jezebel.com/the-murder-of-jonbenet-ramsey-buys-into-the-very-thing-its-trying-to-critique",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "IndieWire",
+     "title": "\u2018The Murder of JonBen\u00e9t Ramsey\u2019 Review: Netflix\u2019s Bleak True-Crime Retelling Is as Senseless as Reality",
+     "title_en": "\u2018The Murder of JonBen\u00e9t Ramsey\u2019 Review: Netflix\u2019s Bleak True-Crime Retelling Is as Senseless as Reality.",
+     "url": "https://www.indiewire.com/criticism/shows/murder-of-jonbenet-ramsey-review-netflix-series-1235234351/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-10",
+   "title": "YouTube Introduces New Book Hub",
+   "sum": "YouTube is launching a dedicated space for book-related content. The new hub will feature organized audiobooks, book clubs, read-alongs, and more.",
+   "more": "The youtube.com/books section aims to provide users with easier access to various book-related videos and audio content. This initiative highlights YouTube's effort to diversify the type of content available on its platform. It is unclear how this will impact channel creators who focus on literary content or how this feature may compete with existing audiobook services.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "YouTube is launching a new hub that\u2019s all about books",
+     "title_en": "YouTube is launching a new hub that\u2019s all about books",
+     "url": "https://www.theverge.com/streaming/1053585/youtube-books-section-launch",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-10",
+   "title": "Anthropic's Unique Corporate Structure Explained by Designer Noah Feldman",
+   "sum": "Noah Feldman, a Harvard Law professor, discusses the unusual corporate structure he designed for Anthropic, which includes a Long-Term Benefit Trust. This structure allows for significant control over the board by a single share owner.",
+   "more": "Feldman's design introduces innovative governance features aimed at prioritizing long-term benefits. The Long-Term Benefit Trust is notable because it enables the majority of the board to be hired and fired by this trust, creating a unique dynamic in corporate oversight. Different outlets may emphasize varying aspects of the trust's implications on governance and corporate responsibility, framing the structure either as a progressive advancement or a complex challenge in traditional corporate practices.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "Meet the man who designed Anthropic\u2019s wild corporate structure",
+     "title_en": "Meet the man who designed Anthropic\u2019s wild corporate structure",
+     "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-10",
+   "title": "Trump Administration's Conflict with American Bar Association",
+   "sum": "The Trump administration is taking steps to revoke the American Bar Association's long-standing authority to grant accreditation. This conflict has been developing over several years.",
+   "more": "The administration's decision has stirred controversy, as critics argue it undermines a key aspect of legal standards in the United States. Advocates for legal education express concern that this move could impact the quality of legal training and practice. Different media outlets present varying viewpoints, with some emphasizing the potential impacts on legal education, while others highlight the administration's desire to reshape regulatory frameworks.",
+   "coverage": [
+    {
+     "outlet": "CNN",
+     "title": "Trump's clash with the American Bar Association has been years in the making",
+     "title_en": "Trump's clash with the American Bar Association has been years in the making.",
+     "url": "https://www.cnn.com/2026/12/10/politics/trump-american-bar-association",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-10",
+   "title": "Israel Votes on New Government Amid Persistent Inflation",
+   "sum": "Israel's parliament is set to vote on a new government that aims to remove Prime Minister Benjamin Netanyahu. The country continues to face ongoing inflation issues.",
+   "more": "The vote represents a significant shift in the political landscape of Israel, potentially ending Netanyahu's long tenure. Meanwhile, inflation remains a pressing concern for citizens, showing little signs of improvement. Different outlets emphasize either the political implications of the government change or the economic challenges facing Israel, highlighting a divide in focus between governance and economic stability.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Israel votes on a new government and inflation shows few signs of abating: Morning Rundown",
+     "title_en": "Israel votes on a new government and inflation shows few signs of abating: Morning Rundown",
+     "url": "https://www.nbcnews.com/news/us-news/israel-votes-new-government-inflation-interest-rate-morning-rundown-rcna613854",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-10",
+   "title": "Potential Male Dominance in the 2028 Democratic Primaries",
+   "sum": "The upcoming 2028 Democratic primaries may see a significant presence of male candidates. This observation comes from ongoing analysis and reporting by NBC News.",
+   "more": "The analysis reflects on the current landscape of potential contenders for the Democratic nomination, emphasizing the gender dynamics at play. While there is historical precedent for diverse candidacies, projections suggest a return to a predominantly male field. Different outlets may highlight various aspects, such as implications for party representation or the effect on voter sentiment.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "The 2028 Democratic field could be dominated by men: From the Politics Desk",
+     "title_en": "The 2028 Democratic field could be dominated by men",
+     "url": "https://www.nbcnews.com/politics/politics-news/2028-democratic-field-dominated-men-politics-desk-rcna613946",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-10",
+   "title": "Navi Pillay Defends International Legal Order Amid Challenges",
+   "sum": "Nobel Peace Prize winner Navi Pillay expressed confidence in the resilience of the international legal system. She highlighted her contributions to the system established post-World War II.",
+   "more": "Pillay's defense comes at a time when global courts face significant scrutiny and challenges. She emphasizes the importance of maintaining the integrity of these institutions despite rising tensions and political pressures. Her remarks underscore a commitment to the principles of justice and accountability that these courts represent.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "\u2018The woman who beat Trump\u2019: Nobel winner Navi Pillay defends global courts",
+     "title_en": "'The woman who beat Trump': Nobel winner Navi Pillay defends global courts",
+     "url": "https://www.nbcnews.com/world/europe/nobel-peace-prize-winner-navi-pillay-international-legal-order-rcna613856",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-10",
+   "title": "Milei Government Announces Legal Action Against Oil Company Executives Over Malvinas Operations",
+   "sum": "The Argentine government has announced criminal charges against executives of five oil companies for unauthorized operations in the Malvinas. The administration has identified 32 individuals connected to these companies.",
+   "more": "Both articles highlight the Argentine government's intent to pursue legal actions against those involved in hydrocarbon activities in the Malvinas without government permission. However, While Latercera focuses on the specific number of individuals identified, La Nacion emphasizes the government's broader stance on illegal activities. The framing in Latercera might suggest a more detailed procedural approach, whereas La Nacion underscores the punitive aspect of the government's decision.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Gobierno de Milei anuncia nuevas denuncias penales contra directivos de petroleras por operaciones en las Malvinas",
+     "title_en": "Milei Government Announces New Criminal Complaints Against Oil Executives Over Malvinas Operations",
+     "url": "https://www.latercera.com/mundo/noticia/gobierno-de-milei-anuncia-nuevas-denuncias-penales-contra-directivos-de-petroleras-por-operaciones-en-las-malvinas/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "La Nacion",
+     "title": "El Gobierno denunciar\u00e1 penalmente a directivos de cinco petroleras por la explotaci\u00f3n de hidrocarburos en Malvinas",
+     "title_en": "Government to Criminally Charge Executives of Five Oil Companies for Hydrocarbon Exploitation in Malvinas",
+     "url": "https://www.lanacion.com.ar/politica/el-gobierno-denunciara-penalmente-a-directivos-de-cinco-petroleras-por-la-explotacion-de-nid10122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-10",
+   "title": "Key Economic Sectors Under Milei's Administration",
+   "sum": "Executives from mining, oil, and agriculture sectors discussed multi-billion dollar projects at a ProPymes meeting. The challenge is to incorporate small and medium-sized enterprises into these economic chains.",
+   "more": "The meeting was organized by Grupo Techint and highlighted the successes in the copper, Vaca Muerta, and urea sectors. While the focus is on large projects, there is a notable concern about ensuring that smaller companies can also benefit from these developments. Different outlets may emphasize varying aspects of these discussions, including the potential impact on smaller businesses versus the larger economic picture.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Cobre, Vaca Muerta y urea: los n\u00fameros de los sectores ganadores en el gobierno de Milei",
+     "title_en": "Copper, Vaca Muerta, and Urea: The Numbers of Winning Sectors Under Milei's Government",
+     "url": "https://www.lanacion.com.ar/economia/cobre-vaca-muerta-y-urea-los-numeros-de-los-sectores-ganadores-en-el-gobierno-de-milei-nid10122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-10",
+   "title": "Government Achieves Opinion on Strategic Alliance with the United States Amid Criticism",
+   "sum": "The government has secured an opinion for a strategic alliance with the United States, facing criticism from Peronism and concerns from Pro. The initiative is now ready for debate in the Senate.",
+   "more": "Jorge Taiana and Felipe Sol\u00e1 highlighted potential losses of autonomy due to the alliance, while a senator from Macri's party raised concerns about its impact on the regional economy. The differing perspectives indicate a contention within the political landscape regarding foreign relations and economic implications. While some view the alliance as beneficial, others warn of possible negative effects on national sovereignty.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "El oficialismo logr\u00f3 dictamen para la alianza estrat\u00e9gica con Estados Unidos, entre cr\u00edticas del peronismo y un reparo de Pro",
+     "title_en": "The government achieved an opinion for the strategic alliance with the United States, amid criticism from Peronism and concerns from Pro.",
+     "url": "https://www.lanacion.com.ar/politica/el-oficialismo-logro-dictamen-para-la-alianza-estrategica-con-estados-unidos-entre-criticas-del-nid10122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-10",
+   "title": "Civil Organizations Warn of a Wave of Censorship Against Critical Voices",
+   "sum": "A document signed by various entities including Poder Ciudadano, Fopea, and Amnesty International raises alarms about restrictions on dissent and access to public information. The organizations are concerned about the implications for freedom of expression.",
+   "more": "The warning emphasizes the growing threat to critical voices and the fundamental need for transparency in public discourse. Different organizations in the collective have highlighted the importance of protecting dissenting opinions, framing these concerns as vital for democracy. While the overall message is unified, certain outlets may emphasize different aspects of the threats posed to free speech.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Organizaciones civiles advierten por una \u201cola de cancelaci\u00f3n de voces cr\u00edticas\u201d",
+     "title_en": "Civil Organizations Warn of a Wave of Censorship Against Critical Voices",
+     "url": "https://www.lanacion.com.ar/politica/organizaciones-civiles-advierten-por-una-ola-de-cancelacion-de-voces-criticas-nid10122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-10",
+   "title": "NASA and Italian Space Agency Sign Key Agreement for Lunar Living Module",
+   "sum": "NASA and the Italian Space Agency have signed a significant agreement to develop a pressurized module for lunar habitation. This module is intended to allow astronauts to live on the Moon for up to 30 days.",
+   "more": "The agreement outlines the construction of the module in Turin, highlighting a collaborative effort in lunar exploration. Different outlets may emphasize various aspects of the agreement, such as the technological advancements or the importance of international cooperation in space exploration.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "La NASA y la Agencia Espacial Italiana firman un acuerdo clave para construir un m\u00f3dulo que permita vivir en la Luna",
+     "title_en": "NASA and Italian Space Agency Sign Key Agreement for Lunar Living Module",
+     "url": "https://www.lanacion.com.ar/el-mundo/la-nasa-y-la-agencia-espacial-italiana-firman-un-acuerdo-clave-para-construir-un-modulo-que-permita-nid10122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-10",
+   "title": "Colombian President Claims Drone Strike Targeted Him",
+   "sum": "Colombian President Abelardo De La Espriella reported that a drone targeted his helicopter, resulting in a fatal incident. A woman was killed in the attack, which has been labeled a 'terrorist attack'.",
+   "more": "Both BBC and DW reported on the incident, highlighting the president's statement and the fatal consequences of the drone strike. DW included comments from US Secretary of State Marco Rubio, indicating international concern regarding the event. The framing from both outlets emphasizes the seriousness of the attack and the implications for security in Colombia, with BBC focusing on the president's experience and DW bringing in international reactions.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Colombian president says his helicopter was targeted in fatal drone attack",
+     "title_en": "Colombian president says his helicopter was targeted in fatal drone attack.",
+     "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "DW (English)",
+     "title": "Colombia president says he was targeted by drone strike",
+     "title_en": "Colombia president says he was targeted by drone strike.",
+     "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-10",
+   "title": "Israeli Parliament Set to Approve New Government",
+   "sum": "The Israeli parliament is expected to approve a new government, with Gadi Eisenkot set to replace Benjamin Netanyahu as prime minister. Eisenkot only requires a simple majority in the confidence vote on Thursday.",
+   "more": "This potential leadership change marks a significant moment in Israeli politics as it could end Netanyahu's long tenure. The confidence vote represents a critical step in solidifying Eisenkot's position in the new government. Different news outlets may emphasize the implications of this shift on domestic and foreign policy, reflecting varying perspectives on Netanyahu's legacy.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+     "title_en": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+     "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-10",
+   "title": "President Trump is Now an FBI Special Agent: An Explanation",
+   "sum": "President Trump has been assigned the title of FBI Special Agent, which raises questions about the implications of this designation. While the badge might be legitimate, the actual powers associated with this role are not.",
+   "more": "The article discusses the unique circumstances surrounding a sitting president receiving an FBI title. It emphasizes that despite the symbolic nature of the badge, it does not endow Trump with any official authority or responsibilities typically associated with an FBI agent. The framing suggests a distinction between the honorary title and its practical impact on presidential powers.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "President Trump is now an FBI Special Agent - but what does that mean?",
+     "title_en": "President Trump is now an FBI Special Agent - but what does that mean?",
+     "url": "https://www.bbc.co.uk/news/videos/c61k9yw283veo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-10",
+   "title": "Former BBC Rugby Union Correspondent Ian Robertson Passes Away",
+   "sum": "Ian Robertson, a long-serving rugby union correspondent for BBC Sport, has passed away after over 40 years in broadcasting. He was known for his impact on rugby journalism.",
+   "more": "Robertson's career was marked by his coverage of significant rugby events and his contributions to the sport's media landscape. His death is mourned by fans and colleagues alike, highlighting his legacy in sports commentary. Various outlets acknowledge his dedication and the influence he had on rugby broadcasting.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Former BBC rugby union correspondent Robertson dies",
+     "title_en": "Former BBC Rugby Union Correspondent Ian Robertson Passes Away",
+     "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3ewvprq5k5ko",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "southasia",
+   "date": "2026-12-10",
+   "title": "Bangladesh Telecom Regulator Approves Meta's Network Hubs Without License",
+   "sum": "Bangladesh's telecom regulator, BTRC, has permitted Meta to operate its own network hubs without a traditional telecom licence. This approval is contingent on receiving government consent.",
+   "more": "This decision marks a significant shift in regulatory policy towards major tech companies operating in Bangladesh. It highlights the growing acceptance of digital infrastructure managed by private companies like Meta, which could impact the telecommunications landscape in the country. However, the requirement for government approval indicates that oversight will still play a role in this new setup.",
+   "coverage": [
+    {
+     "outlet": "The Daily Star",
+     "title": "BTRC backs Meta running own network hubs without licence",
+     "title_en": "BTRC backs Meta running own network hubs without licence",
+     "url": "https://www.thedailystar.net/business/organisation-news/news/btrc-backs-meta-running-own-network-hubs-without-licence-4358016",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-10",
+   "title": "Gadi Eisenkot Sworn in as Israel's 15th Prime Minister",
+   "sum": "Gadi Eisenkot has been officially sworn in as the new prime minister of Israel following a vote by the Knesset. He succeeds former Prime Minister Netanyahu.",
+   "more": "Eisenkot, the leader of the Yashar party, secured his position with a 58-50 vote in the Knesset. Notably, a Likud MK was absent from this vote, and calls had been made for Netanyahu's resignation prior. Haaretz highlighted the party dynamics, noting that some members, including two from the Haredi parties, voted against the coalition. In contrast, Al Jazeera focused on Eisenkot's transition into leadership without deeper analysis of the political implications.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Gadi Eisenkot wins vote to become new prime minister of Israel",
+     "title_en": "Gadi Eisenkot wins vote to become new prime minister of Israel.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Haaretz",
+     "title": "Gadi Eisenkot becomes Israel's 15th prime minister after Knesset ousts Netanyahu",
+     "title_en": "Gadi Eisenkot becomes Israel's 15th prime minister after Knesset ousts Netanyahu.",
+     "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-10/ty-article/.premium/gadi-eisenkot-becomes-israels-15th-prime-minister-after-knesset-ousts-netanyahu/000001a2-614f-dc15-a3fb-fdefb0140000",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-10",
+   "title": "Eisenkot's Government Begins to Address Netanyahu's Judicial Reforms",
+   "sum": "The new government under Eisenkot is starting to tackle policies established during Netanyahu's administration. However, changing laws related to Palestinians is anticipated to be more challenging.",
+   "more": "Al Jazeera notes that while the new Knesset may find it relatively straightforward to reverse some of Netanyahu's judicial laws, those concerning Palestinians present a complex challenge. This suggests a divide in governance priorities that could affect the pace and nature of reforms. The framing around this topic emphasizes the political landscape's impact on judicial changes.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Eisenkot\u2019s government takes its first swing at Netanyahu\u2019s judicial legacy",
+     "title_en": "Eisenkot\u2019s government takes its first swing at Netanyahu\u2019s judicial legacy.",
+     "url": "https://www.aljazeera.com/news/2026/12/10/eisenkots-government-takes-its-first-swing-at-netanyahus-judicial-legacy",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-10",
+   "title": "South Korea Parliament Votes to Impeach Supreme Court Chief Justice",
+   "sum": "The South Korean parliament has voted to impeach Supreme Court Chief Justice Jo Hee-de. This marks a historic first for the country as the impeachment is connected to martial law cases.",
+   "more": "The impeachment vote led to chaotic scenes within the parliament. The decision reflects growing tensions and controversies surrounding the judiciary in South Korea. This unprecedented event may have significant implications for the country's legal and political landscape.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "South Korea parliament votes to impeach Supreme Court chief justice",
+     "title_en": "South Korea parliament votes to impeach Supreme Court chief justice",
+     "url": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-10",
+   "title": "Eisenkot's Minority Government Faces Confidence Vote; Thai Prime Minister Survives No-Confidence Vote",
+   "sum": "Eisenkot's minority government is preparing for a confidence vote. Meanwhile, Thai Prime Minister Anutin Charnvirakul has successfully survived a no-confidence vote.",
+   "more": "Eisenkot's government is noted for its minority status, which could make the confidence vote particularly challenging. In contrast, Anutin Charnvirakul received solid backing from a significant majority of lawmakers in Thailand, indicating strong support for his leadership despite the potential for political instability. These articles highlight different political dynamics, with Eisenkot facing uncertainty while Anutin demonstrates resilience within his government.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Eisenkot\u2019s minority government set for confidence vote",
+     "title_en": "Eisenkot\u2019s minority government set for confidence vote",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-10",
+   "title": "Ranking of the World's Most Powerful Passports and Best Food Cities",
+   "sum": "The Henley Passport Index has ranked the world's passports based on their power for visa-free travel, placing the US passport at 9th. Additionally, a ranking of the best food cities for 2026 highlights top destinations for food enthusiasts.",
+   "more": "The passport ranking indicates that the US is behind over 30 other countries in terms of visa-free access. This suggests a shift in global mobility and the varying strengths of different nations' passports. Meanwhile, the food city ranking from Mental Floss could be of interest to travelers looking for culinary experiences, although specific cities are not mentioned in the summary. The framing for the passport ranking highlights national strength, while the food city ranking caters to lifestyle and travel enthusiasts.",
+   "coverage": [
+    {
+     "outlet": "Business Insider",
+     "title": "The most powerful passports in the world, ranked",
+     "title_en": "The most powerful passports in the world, ranked.",
+     "url": "https://www.businessinsider.com/worlds-most-powerful-passports-ranked",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Mental Floss",
+     "title": "2026\u2019s Best Food Cities in the World, Ranked",
+     "title_en": "2026\u2019s Best Food Cities in the World, Ranked.",
+     "url": "https://www.mentalfloss.com/geography/cities/best-food-cities-world-ranked",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-10",
+   "title": "Gadi Eisenkot Sworn in as Israel's New Prime Minister",
+   "sum": "Former military chief of staff Gadi Eisenkot has been confirmed as Israel's new prime minister, replacing Benjamin Netanyahu. The transition has evoked celebrations among those who opposed Netanyahu.",
+   "more": "Yahoo Entertainment reports that Eisenkot was sworn in as Israel\u2019s 15th head of government after a parliamentary vote. In contrast, Dailymail.com focuses on the public's reaction, highlighting the celebrations in Tel Aviv following Netanyahu's ousting. Both articles emphasize the significance of the power change but frame it differently, with one focusing on the official confirmation and the other on the celebratory atmosphere.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Gadi Eisenkot sworn in as Israel's new prime minister, ousting Netanyahu",
+     "title_en": "Gadi Eisenkot sworn in as Israel's new prime minister, ousting Netanyahu.",
+     "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_6823f068-05b8-482e-a937-da1f306b6ab9",
+     "bias": null,
+     "src": "none"
+    },
+    {
+     "outlet": "Dailymail.com",
+     "title": "Celebrations in the streets of Tel Aviv as Eisenkot takes power as Israeli PM after ousting Netanyahu",
+     "title_en": "Celebrations in the streets of Tel Aviv as Eisenkot takes power as Israeli PM after ousting Netanyahu.",
+     "url": "https://www.dailymail.com/news/article-16361471/Celebrations-streets-Tel-Aviv-Eisenkot-Israeli-PM-Netanyahu.html",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-10",
+   "title": "Cloudflare to Cease DNS Service in Belgium Instead of Blocking Pirate Sites",
+   "sum": "Cloudflare announced it will discontinue its 1.1.1.1 DNS resolver service in Belgium starting January 2, 2027, due to legal obligations to block pirate sites. This decision follows a court ruling that compels the company to comply with these restrictions.",
+   "more": "The announcement has raised concerns about the impact on Internet users in Belgium, as the withdrawal of the service limits options for accessing DNS resolution. Cloudflare emphasizes its apprehensions regarding the broader implications such legal requirements may pose for internet freedom and accessibility. The framing in different outlets varies slightly, with Torrentfreak focusing on the legal aspects and obligations, while Cloudflare's own statement highlights user concerns and implications for internet use.",
+   "coverage": [
+    {
+     "outlet": "Torrentfreak.com",
+     "title": "Cloudflare Will Pull 1.1.1.1 From Belgium Rather Than Block Pirate Sites",
+     "title_en": "Cloudflare Will Pull 1.1.1.1 From Belgium Rather Than Block Pirate Sites",
+     "url": "https://torrentfreak.com/cloudflare-will-pull-1-1-1-1-from-belgium-rather-than-block-pirate-sites/",
+     "bias": "Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Cloudflare.com",
+     "title": "Cloudflare\u2019s forced withdrawal of 1.1.1.1 from Belgium",
+     "title_en": "Cloudflare\u2019s forced withdrawal of 1.1.1.1 from Belgium",
+     "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-10",
+   "title": "EU Delays Budget Talks to January Due to Spanish Elections",
+   "sum": "EU budget discussions originally set for December have been postponed to January. This delay is attributed to Spain's inability to negotiate until a new prime minister is appointed.",
+   "more": "Al Jazeera English emphasizes the impact of the Spanish political situation on the budget talks, highlighting the specific issues concerning Ukraine financing. RTE also focuses on the political context, noting the role of Spain's elections in the postponement. Both outlets agree on the reasons for the delay, but Al Jazeera specifies the timing of the summit, while RTE highlights the EU chief's direct involvement in postponing the talks.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "EU delays budget talks to January as Spain unable to negotiate",
+     "title_en": "EU delays budget talks to January as Spain unable to negotiate.",
+     "url": "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "RTE",
+     "title": "EU postpones budget talks to January over Spain election",
+     "title_en": "EU postpones budget talks to January over Spain election.",
+     "url": "https://www.rte.ie/news/europe/2026/1210/1602478-eu-budget/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-10",
+   "title": "Alexandria Ocasio-Cortez's Journey from Bartender to Senate Candidate",
+   "sum": "Eight years ago, Alexandria Ocasio-Cortez was employed as a bartender, and now she is a candidate for Chuck Schumer's Senate seat. Her journey to national politics has been marked by an unconventional trajectory.",
+   "more": "Ocasio-Cortez, at the age of 37, has become a prominent figure in U.S. politics, known for her progressive views. Her rise from a service industry job to a significant political role illustrates a shift in the traditional pathways to political office. While some outlets emphasize her groundbreaking status as a young, diverse candidate, others focus on her policy proposals and the challenges she may face in her campaign.",
+   "coverage": [
+    {
+     "outlet": "Business Insider",
+     "title": "8 years ago, Alexandria Ocasio-Cortez was working as a bartender. Now she's running for Chuck Schumer's Senate seat.",
+     "title_en": "8 years ago, Alexandria Ocasio-Cortez was working as a bartender.",
+     "url": "https://www.businessinsider.com/aoc-alexandria-ocasio-cortez-career-timeline-photos",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-10",
+   "title": "Fundraiser for Chef Killed in NYC Subway Attack Becomes Largest GoFundMe of the Year",
+   "sum": "An online fundraiser has been established for the family of a chef who was fatally attacked in a New York City subway. This fundraiser has gained immense support, making it the largest GoFundMe campaign of the year.",
+   "more": "The tragic incident has resonated with many, leading to a significant outpouring of donations. The campaign highlights the community's response to violence and the support for the victim's family during their time of grief. Coverage may vary in the emphasis placed on the circumstances of the attack and the larger implications for subway safety.",
+   "coverage": [
+    {
+     "outlet": "Abcnews.com",
+     "title": "Fundraiser for family of chef killed in NYC subway attack largest GoFundMe this year",
+     "title_en": "Fundraiser for family of chef killed in NYC subway attack largest GoFundMe this year",
+     "url": "https://abcnews.com/US/fundraiser-family-chef-killed-nyc-subway-attack-largest/story?id=138816384",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-10",
+   "title": "Save Mass Effect Campaign Targets The Game Awards",
+   "sum": "The #SaveMassEffect campaign has organized a mobile billboard protest at The Game Awards in Los Angeles. The protest communicates a message to Geoff Keighley while advocating for developer unions.",
+   "more": "The campaign highlights the community's passion for the Mass Effect franchise, leveraging the visibility of The Game Awards to emphasize their message. While various outlets may differ in their portrayal of the campaign's motivations or its impact, the central focus remains on advocating for game development rights. The participation at a prominent industry event underscores the group's commitment to both their specific cause and broader labor issues within the gaming industry.",
+   "coverage": [
+    {
+     "outlet": "Windows Central",
+     "title": "#SaveMassEffect campaigners target The Game Awards with a message for Geoff Keighley",
+     "title_en": "Save Mass Effect Campaign Targets The Game Awards",
+     "url": "https://www.windowscentral.com/gaming/save-mass-effect-game-awards-geoff-keighley",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-10",
+   "title": "Protests Erupt in Papua, Indonesia for Independence Referendum",
+   "sum": "Hundreds of Papuans are protesting in Indonesia, demanding a new referendum regarding their future. The protests highlight growing tensions in the region.",
+   "more": "Students and activists are leading the demonstrations, reflecting a significant desire for self-determination among the Papuan population. The calls for an independence referendum indicate a broader discontent with the current political situation. While Al Jazeera emphasizes the activists' push for a democratic process, there may be differing perspectives from local Indonesian media, focusing on stability and national unity.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Hundreds of Papuans protest in Indonesia, call for independence referendum",
+     "title_en": "Hundreds of Papuans protest in Indonesia, call for independence referendum",
+     "url": "https://www.aljazeera.com/news/2026/12/10/hundreds-of-papuans-protest-in-indonesia-call-for-independence-referendum",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-10",
+   "title": "Eisenkot's Government Targets Netanyahu's Judicial Legacy",
+   "sum": "The new Knesset under Eisenkot has begun to address laws established during Netanyahu's tenure. While some changes may be straightforward, those related to Palestinian issues remain complicated.",
+   "more": "Al Jazeera emphasizes the challenge Eisenkot's government faces in revising Netanyahu's judicial laws, particularly concerning Palestinian regulations. This highlights the continuing political tensions surrounding these laws, suggesting that their revision may provoke significant debate. Other outlets might focus on the broader implications for Netanyahu's legacy or the potential resistance from right-wing factions within the Knesset.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Eisenkot\u2019s government takes its first swing at Netanyahu\u2019s judicial legacy",
+     "title_en": "Eisenkot's government takes its first swing at Netanyahu's judicial legacy",
+     "url": "https://www.aljazeera.com/news/2026/12/10/eisenkots-government-takes-its-first-swing-at-netanyahus-judicial-legacy",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-10",
+   "title": "Dario Amodei Named TIME's Person of the Year for 2026",
+   "sum": "Dario Amodei, the CEO of Anthropic, has been recognized as TIME's Person of the Year for 2026. This announcement is strategically aligned with his company's significant initial public offering on the Nasdaq.",
+   "more": "The recognition highlights Amodei's increasing influence in the artificial intelligence sector, where advancements are sparking both optimism for potential scientific breakthroughs and apprehension regarding safety and societal impacts. While Breitbart News emphasizes the IPO timing in its coverage, The Times of India focuses more on the broader implications of AI technology and public sentiment towards it. This divergence illustrates differing editorial priorities concerning the impact of Amodei's work.",
+   "coverage": [
+    {
+     "outlet": "Breitbart News",
+     "title": "Time Magazine Names Anthropic CEO Dario Amodei as 2026 Person of the Year",
+     "title_en": "Time Magazine Names Anthropic CEO Dario Amodei as 2026 Person of the Year",
+     "url": "https://www.breitbart.com/tech/2026/12/10/time-magazine-names-anthropic-ceo-dario-amodei-as-2026-person-of-the-year/",
+     "bias": "Right",
+     "src": "table"
+    },
+    {
+     "outlet": "The Times of India",
+     "title": "Anthropic CEO Dario Amodei named TIME\u2019s 2026 Person of the Year",
+     "title_en": "Anthropic CEO Dario Amodei named TIME\u2019s 2026 Person of the Year",
+     "url": "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-ceo-dario-amodei-named-times-2026-person-of-the-year/articleshow/136627530.cms",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-10",
+   "title": "AOC\u2019s Decision on Senate Run Analyzed by Former Aide",
+   "sum": "Representative Alexandria Ocasio-Cortez's potential run for the Senate has been explained by a former aide. The context of this discussion comes after the midterm elections, as the race for the 2028 presidential election heats up.",
+   "more": "Both articles highlight Ocasio-Cortez's decision amid the shifting political landscape following the midterm elections. They emphasize the reactions within the Democratic Party, particularly following Senate Democratic leader Chuck Schumer's announcement. The framing in the pieces suggests varied perspectives on her political aspirations and the implications for the upcoming presidential race. While one outlet focuses on her influence and potential impact, the other may concentrate more on the strategic considerations for Democrats in 2028.",
+   "coverage": [
+    {
+     "outlet": "Biztoc.com",
+     "title": "AOC\u2019s choice to run for Senate, explained by a former aide",
+     "title_en": "AOC\u2019s choice to run for Senate, explained by a former aide.",
+     "url": "https://biztoc.com/x/444f8d1f1f12bac1",
+     "bias": null,
+     "src": "none"
+    },
+    {
+     "outlet": "Vox",
+     "title": "AOC\u2019s choice to run for Senate, explained by a former aide",
+     "title_en": "AOC\u2019s choice to run for Senate, explained by a former aide.",
+     "url": "https://www.vox.com/podcasts/513872/alexandria-ocasio-cortez-new-york-senate-presidential-race-2028",
+     "bias": "Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-10",
+   "title": "Exploring Democracy in Alabama's Historical Context",
+   "sum": "The article reflects on the author's upbringing in Alabama, particularly in relation to the Selma-to-Montgomery voting rights march. It discusses the lessons learned about democracy from both family and educational environments.",
+   "more": "The piece provides a personal narrative about the author's experiences in Montgomery and Lowndes County, emphasizing the importance of democracy in their life. It highlights the historical significance of the Selma-to-Montgomery march as a backdrop for understanding voting rights. While primarily focused on personal reflections, it implicitly critiques current democratic practices by drawing from historical lessons. The piece presents a perspective that intertwines personal history with broader democratic themes.",
+   "coverage": [
+    {
+     "outlet": "The New York Review of Books",
+     "title": "Alabama: Data and Democracy",
+     "title_en": "Alabama: Data and Democracy",
+     "url": "https://www.nybooks.com/online/2026/12/10/alabama-data-and-democracy/",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-10",
+   "title": "Investing in Democracy Beyond Elections",
+   "sum": "The piece advocates for investing in organizations that support democracy rather than focusing solely on media airtime. There is a call to build lasting power in communities to sustain democratic values.",
+   "more": "The article emphasizes the importance of grassroots movements and organizations that engage citizens consistently, rather than only during election seasons. By fostering a robust democratic infrastructure, the author argues for a shift in priorities towards community-based initiatives. This perspective shifts away from traditional campaigning methods and highlights the necessity of creating enduring structures for democratic engagement.",
+   "coverage": [
+    {
+     "outlet": "Thenation.com",
+     "title": "Stop Buying Airtime. Start Building Power.",
+     "title_en": "Stop Buying Airtime. Start Building Power.",
+     "url": "https://www.thenation.com/article/politics/democrats-2028-invest-grassroots-organizing/",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-10",
+   "title": "Maxine Waters Defeats Younger Opponent to Lead House Financial Services Committee",
+   "sum": "California Representative Maxine Waters successfully retained her position as the leader of the House Financial Services Committee. She faced a younger challenger during the race.",
+   "more": "This victory reinforces Waters' long-standing influence within the committee. The outcome may reflect the support she has maintained among her peers despite the challenge from a younger politician. Other sources might highlight the implications of her continued leadership for the committee's future direction, but the focus remains on her successful defense of her position.",
+   "coverage": [
+    {
+     "outlet": "The Daily Caller",
+     "title": "Maxine Waters Fends Off Younger Challenger In Committee Leadership Race",
+     "title_en": "Maxine Waters Fends Off Younger Challenger In Committee Leadership Race",
+     "url": "https://dailycaller.com/2026/12/10/maxine-waters-house-financial-services-committee/",
+     "bias": "Right",
+     "src": "table"
     }
    ]
   }
