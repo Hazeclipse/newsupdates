@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-12",
+ "updated": "Dec 13, 02:29 UTC",
+ "stories": [
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-12",
+   "title": "Calls for Government Oversight of Wellness Industry",
+   "sum": "Ministers are urged to take control of the wellness industry amid concerns for public safety. Health committee chair Layla Moran expresses belief that lives could be at risk without government intervention.",
+   "more": "The discussion focuses on the lack of regulation in the wellness sector and its potential dangers to consumers. Layla Moran highlights the urgent need for accountability to protect individuals who may be misled by unregulated wellness practices. Various viewpoints have emerged, with some emphasizing the necessity for oversight while others advocate for personal responsibility in choosing wellness treatments.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Ministers urged to 'get a grip' on wellness industry",
+     "title_en": "Ministers urged to 'get a grip' on wellness industry",
+     "url": "https://www.bbc.co.uk/news/articles/cw1mdyvekl0jo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-12",
+   "title": "Saturday Papers Review: Andy Burnham and Royal Returns",
+   "sum": "The Saturday papers discuss Andy Burnham's involvement with various events linked to Manchester City. Additionally, Princesses Beatrice and Eugenie are noted for their return to public appearances.",
+   "more": "The framing of Andy Burnham's activities suggests a focus on his visibility and connection to community events, potentially highlighting his role as a public figure in Manchester. Meanwhile, the mention of Princesses Beatrice and Eugenie implies a renewed interest in royal family engagements. Different outlets may emphasize the significance of these royal returns in light of current public interest in the monarchy. Overall, the topics reflect a mix of local political engagement and royal activity.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "The Papers: 'Slippery Burnham at 54 events' and 'Princesses return'",
+     "title_en": "'Slippery Burnham at 54 events'",
+     "url": "https://www.bbc.co.uk/news/articles/cqp86x7ddnddo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-12",
+   "title": "Israel After Netanyahu",
+   "sum": "The departure of Netanyahu from power marks the end of an era characterized by personal polarization and international strain following the conflicts in Gaza and Iran. However, it leaves intact the significant internal and regional dilemmas.",
+   "more": "Both articles emphasize the shift in Israeli politics with Netanyahu's exit, highlighting a transformative moment in governance. El Mundo focuses on the implications of his departure in relation to ongoing dilemmas, while Eldiario.es appears to frame the news as a moment for routine updates and future governance discussions without delving deeply into the consequences. This difference illustrates a more analytical approach by El Mundo compared to Eldiario.es's presentation of the news as part of a daily bulletin.",
+   "coverage": [
+    {
+     "outlet": "El Mundo",
+     "title": "Israel despu\u00e9s de Netanyahu",
+     "title_en": "Israel After Netanyahu. His exit from power ends an era marked by personal polarization and international strain after the wars in Gaza and Iran, but leaves intact the major internal and regional dilemmas.",
+     "url": "https://www.elmundo.es/internacional/2026/12/12/6b1c4510e4d4d8f8188b457a.html",
+     "bias": "Lean Right",
+     "src": "ai"
+    },
+    {
+     "outlet": "Eldiario.es",
+     "title": " BOLET\u00cdN | Israel se libra de Netanyahu",
+     "title_en": "BULLETIN | Israel escapes from Netanyahu.",
+     "url": "https://www.eldiario.es/un-boletin-al-dia/boletin-israel-libra-netanyahu_132_13729010.html",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  }
+ ]
+}

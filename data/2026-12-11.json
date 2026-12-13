@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "updated": "Dec 12, 03:52 UTC",
+ "updated": "Dec 13, 02:29 UTC",
  "stories": [
   {
    "cat": "crime",
@@ -50,6 +50,873 @@
      "title": "World reacts as Gadi Eisenkot prepares to lead Israel",
      "title_en": "World reacts as Gadi Eisenkot prepares to lead Israel",
      "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-11",
+   "title": "Maryland Declares State of Emergency Due to Cyberattacks",
+   "sum": "Maryland has declared a state of emergency in response to AI-powered cyberattacks affecting its systems. The Labor Department is investigating attacks on unemployment systems as a criminal case.",
+   "more": "Yahoo Entertainment reports that the federal government is also involved in investigating cyberattacks that could impact state payroll systems, potentially affecting workers' paychecks. Additionally, it was noted that at least 17 states' unemployment systems are impacted by these attacks. The framing from different outlets emphasizes the urgency and seriousness of the situation, with Business Insider focusing on the criminal investigation aspect while Yahoo highlights the potential consequences for state workers.",
+   "coverage": [
+    {
+     "outlet": "Business Insider",
+     "title": "Maryland declares a state of emergency over AI-powered cyberattacks",
+     "title_en": "Maryland declares a state of emergency over AI-powered cyberattacks.",
+     "url": "https://www.businessinsider.com/maryland-unemployment-cyberattack-state-of-emergency-wes-moore-2026-12",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Maryland governor declares state of emergency over cyberattack",
+     "title_en": "Maryland governor declares state of emergency over cyberattack.",
+     "url": "https://tech.yahoo.com/cybersecurity/breaking-news/article/cyberattacks-knocked-state-payroll-systems-offline-heres-what-we-know-so-far-140221860.html",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-11",
+   "title": "Best Entertainment of 2026: TV Shows and Albums",
+   "sum": "In 2026, notable TV shows and albums emerged, showcasing ambitious storytelling and artistic expression. Both forms reflect the changing dynamics of our world.",
+   "more": "The New Yorker highlights ten TV shows that navigate contemporary issues with depth and thoughtfulness, emphasizing the impact of streaming culture on content. Meanwhile, The Atlantic focuses on ten albums that not only capture the essence of the year but also reflect artists' responses to societal changes. While The New Yorker underscores the narrative quality of TV productions, The Atlantic portrays the emotional and transformative power of music. This contrast in focus illustrates the diverse ways different media engage with cultural and social themes.",
+   "coverage": [
+    {
+     "outlet": "The New Yorker",
+     "title": "The Best Ten TV Shows of 2026",
+     "title_en": "The Best Ten TV Shows of 2026",
+     "url": "https://www.newyorker.com/culture/2026-in-review/the-best-ten-tv-shows-of-2026",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "The Atlantic",
+     "title": "The 10 Best Albums of 2026",
+     "title_en": "The 10 Best Albums of 2026",
+     "url": "https://www.theatlantic.com/culture/2026/12/best-albums-2026/689458/?utm_source=feed",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-11",
+   "title": "Billy McFarland Aims to Revive Fyre Fest Under a New Name",
+   "sum": "Billy McFarland, the co-founder of the infamous Fyre Festival, is seeking to start a new version of the event under a different name after serving time in prison. A rival group also plans to launch a new Fyre Fest next year.",
+   "more": "McFarland claims he can successfully compete in the festival space despite his past, asserting that he has learned from previous mistakes. This attempt at revival comes as interest in live events continues to rebound post-pandemic. The differing approaches between McFarland and the rival group may highlight various strategies in the festival industry, particularly in handling reputation and trust.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "Fyre Fest Landed Billy McFarland in Prison. He Wants to Run It Back",
+     "title_en": "Fyre Fest Landed Billy McFarland in Prison. He Wants to Run it Back.",
+     "url": "https://www.wired.com/story/billy-mcfarland-still-wants-to-make-fyre-fest-happen-so-do-the-people-who-bought-his-notorious-brand/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-11",
+   "title": "Cybersecurity Researcher Exposes Vulnerabilities in Global Border Control",
+   "sum": "A cybersecurity researcher accessed the passport information of several high-profile individuals, including OpenAI CEO Sam Altman and Bill Gates. This was made possible by uncovering vulnerabilities in international border control systems.",
+   "more": "The incident highlights significant security flaws in border control processes that could affect many individuals. While some outlets focus on the implications for privacy and security for public figures, others emphasize the need for immediate reforms in border security systems. The researcher's actions may lead to a broader discussion on cybersecurity regulations and practices within government agencies.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "Researcher accessed Sam Altman, Bill Gates, and world leaders\u2019 passports after uncovering border control flaws",
+     "title_en": "Researcher accessed Sam Altman, Bill Gates, and world leaders\u2019 passports after uncovering border control flaws",
+     "url": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-11",
+   "title": "OpenAI Introduces GPT-6.3 Astra with Native Audio and Video Understanding",
+   "sum": "OpenAI has launched GPT-6.3 Astra, an advanced AI model capable of natively understanding audio and video. This marks a significant improvement over previous models that required audio and video to be converted into separate formats.",
+   "more": "The release of GPT-6.3 Astra is seen as a major step forward in AI capabilities, allowing more natural interaction with multimedia content. By eliminating the need for intermediate processing steps, the new model promises enhanced efficiency and accuracy in understanding complex information. Various media outlets highlight this advancement as part of a broader trend in AI development towards more integrated sensory understanding.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+     "title_en": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-11",
+   "title": "Shooting Incident at Milwaukee Islamic Center",
+   "sum": "Police in Milwaukee are responding to a shooting at an Islamic center, with reports of at least one fatality and possibly multiple victims. The situation is ongoing, and further updates are expected.",
+   "more": "Reports indicate that at least one person has died, with the suspect in critical condition. The mayor's office mentioned the possibility of multiple victims, highlighting the urgent nature of the incident. Al Jazeera focuses on the confirmed death, while other sources like Yahoo and CBC emphasize the potential for multiple casualties as police continue their investigation. The framing across sources shows a tension between confirmed fatalities and ongoing uncertainties regarding the number of victims.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Police respond to shooting at Milwaukee Islamic center; multiple victims possible",
+     "title_en": "Police respond to shooting at Milwaukee Islamic center; multiple victims possible.",
+     "url": "https://www.yahoo.com/news/us/article/police-respond-to-reports-of-shooting-at-milwaukee-islamic-center-202311301.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "At least one killed in shooting at Milwaukee Islamic centre",
+     "title_en": "At least one killed in shooting at Milwaukee Islamic centre.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "CBC News",
+     "title": "Milwaukee police respond to reported shooting at Islamic Dawa Center",
+     "title_en": "Milwaukee police respond to reported shooting at Islamic Dawa Center.",
+     "url": "https://www.cbc.ca/news/world/milwaukee-islamic-dawa-center-shooting-9.7458142",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Google News",
+     "title": "At least 1 killed in shooting at Milwaukee Islamic center, suspect in critical condition, sources say - CBS News",
+     "title_en": "At least 1 killed in shooting at Milwaukee Islamic center, suspect in critical condition, sources say.",
+     "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMigAFBVV95cUxPaTYtbW5NZFMtRGJxNlJYb0lRcWVZS3ZWb2Z2bmNiamhlSXBlTTZ3TEIwQVhZbU41OFB0M21nYU1yd0tlWGdSZVkxWXpsT2hZeTJSeUgtZUExd0JpYUlsUDZVMHIwekRJb05yVVg3SUgyb3RSRThWNHJmWUhoSTk3aw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jC0DBHCtaecolj8UeRvuRwET7Scqd2BaPcwwl4KXoMc0lnDvZaLSYSF2RveaWVuFdVIklT8VIKHdwoxdKU4RFTu5So5_p3b",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-11",
+   "title": "Billy McFarland Aims to Revive Fyre Fest Under a New Name",
+   "sum": "Billy McFarland, the cofounder of the infamous Fyre Fest, is expressing a desire to restart the event while serving his prison sentence. A rival group is also planning a new Fyre Fest for next year.",
+   "more": "McFarland claims he can successfully compete in the festival space again, albeit with a different name. The original Fyre Fest was marred by controversy and labeled a fraudulent event. The framing around McFarland's intentions varies, with some media focusing on his ambitions despite past failures, while others are skeptical of his ability to deliver a legitimate event this time around.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "Fyre Fest Landed Billy McFarland in Prison. He Wants to Run It Back",
+     "title_en": "Fyre Fest Landed Billy McFarland in Prison. He Wants to Run It Back.",
+     "url": "https://www.wired.com/story/billy-mcfarland-still-wants-to-make-fyre-fest-happen-so-do-the-people-who-bought-his-notorious-brand/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-11",
+   "title": "Google to Implement Biometric Verification for Play Store Purchases",
+   "sum": "Google is introducing biometric verification as the default method for purchasing apps in the Play Store. Users have the option to revert to password authentication if they prefer.",
+   "more": "This change aims to enhance security for users when making purchases on the platform. While the biometric option will be the default, it remains optional, allowing users flexibility in their payment preferences. The move reflects a broader trend in digital security, emphasizing the use of biometrics for convenience.",
+   "coverage": [
+    {
+     "outlet": "CNET",
+     "title": "Google Is Making Biometric Verification the Default for Buying Apps in the Play Store",
+     "title_en": "Google Is Making Biometric Verification the Default for Buying Apps in the Play Store",
+     "url": "https://www.cnet.com/tech/services-and-software/google-biometrics-default-buying-apps/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-11",
+   "title": "Oilers Secure 3-1 Victory Over Sabres",
+   "sum": "The Edmonton Oilers defeated the Buffalo Sabres 3-1 in a game on December 10, 2026. Connor McDavid played a pivotal role in the victory, helping the Oilers secure a rare road win.",
+   "more": "ESPN provided a straightforward recap of the game, highlighting the final score and important moments. Sportsnet.ca focused on McDavid's dominant performance, emphasizing its significance in this road win. The New York Times framed the win as part of the Oilers' sixth consecutive victory, underscoring McDavid's crucial contributions.",
+   "coverage": [
+    {
+     "outlet": "Google News",
+     "title": "Oilers 3-1 Sabres (Dec 10, 2026) Game Recap - ESPN",
+     "title_en": "Oilers 3-1 Sabres (Dec 10, 2026) Game Recap",
+     "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiW0FVX3lxTE80NkwwUFVNOGJoQUV6ODBFZnZpLWNiWTY0ZVc4YW1NZkZjbFJhTTVIOWZZRWxla3ZMbTlvTzlaMGJMTXhBSDcycnU3cXA4MWhGVzhqSnE4Q1lTUTQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCQvp2da8RfhmlrmTl_XUo8_Gbr3gzXBzJN-m5PZjFZomuzkEPHVCC-xaQ4X9koBm3rPKvQm_f8qoXPiGmzW-Rqk-atHbgi",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-11",
+   "title": "Trump Administration Takes Legal Actions and Embraces AI for Civil Rights Screening",
+   "sum": "The Trump administration is seeking to pause a Supreme Court ruling on Venezuelan TPS, citing potential implications for detainees. Additionally, the Education Department is utilizing AI for screening civil rights complaints.",
+   "more": "Fox News highlights the administration's concern over the release of detainees if the ruling is enacted, emphasizing the legal implications. NPR focuses on the shift in approach to handling civil rights complaints by involving AI and outsourcing, noting the potential impact on the efficiency of the process. Both articles indicate a significant transition in policy but from different angles\u2014one legal and protective while the other relates to modernization and efficiency.",
+   "coverage": [
+    {
+     "outlet": "Fox News",
+     "title": "Trump administration asks Supreme Court to block 9th Circuit ruling restoring Venezuelan TPS",
+     "title_en": "Trump administration asks Supreme Court to block 9th Circuit ruling restoring Venezuelan TPS.",
+     "url": "https://www.foxnews.com/politics/trump-administration-asks-supreme-court-block-9th-circuit-ruling-restoring-venezuelan-tps",
+     "bias": "Lean Right",
+     "src": "table"
+    },
+    {
+     "outlet": "NPR",
+     "title": "Trump administration turns to AI to screen civil rights complaints",
+     "title_en": "Trump administration turns to AI to screen civil rights complaints.",
+     "url": "https://www.npr.org/2026/12/11/nx-s1-6058153/education-civil-rights-artificial-intelligence",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-11",
+   "title": "Senate Advances Funding Measure to Prevent Government Shutdown",
+   "sum": "The Senate has advanced a short-term continuing resolution to avoid a government shutdown. However, a final vote on the funding, which is set to last until March 19, still faces uncertainty.",
+   "more": "CNN reports that the Senate voted to fund the government into March, effectively resolving the funding issue shortly before the midnight deadline. This framing suggests a successful outcome for the Senate. In contrast, Fox News emphasizes the uncertainty surrounding the final vote despite the hurdle being cleared, indicating a more cautious approach to the situation.",
+   "coverage": [
+    {
+     "outlet": "Fox News",
+     "title": "Senate clears key hurdle to avert shutdown, but midnight deadline still looms",
+     "title_en": "Senate clears key hurdle to avert shutdown, but midnight deadline still looms",
+     "url": "https://www.foxnews.com/politics/senate-clears-key-hurdle-avert-shutdown-midnight-deadline-looms",
+     "bias": "Lean Right",
+     "src": "table"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Senate votes to avert government shutdown ahead of midnight deadline | CNN Politics",
+     "title_en": "Senate votes to avert government shutdown ahead of midnight deadline",
+     "url": "https://www.cnn.com/2026/12/11/politics/government-shutdown-senate-vote",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-11",
+   "title": "Cyberattack Disrupts Principal Financial Group",
+   "sum": "A cyberattack has affected Principal Financial Group, blocking access to retirement accounts for over a week. The company's previous assurances regarding customer data have seemingly vanished.",
+   "more": "The disruption has raised concerns among customers who are unable to access their retirement funds. The situation has attracted media attention, particularly regarding the implications for data security and customer trust in the company. Different sources may vary in their emphasis on the impact of the breach on customers versus the company\u2019s response to the crisis.",
+   "coverage": [
+    {
+     "outlet": "Fox News",
+     "title": "Cyberattack disrupts major financial company",
+     "title_en": "Cyberattack disrupts major financial company",
+     "url": "https://www.foxnews.com/tech/cyberattack-disrupts-major-financial-company",
+     "bias": "Lean Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-11",
+   "title": "Eisenkot's Potential Impact on U.S.-Israel Relations and New Jersey's Gambling Addiction Crisis",
+   "sum": "Israel has a new prime minister who is perceived as willing to cooperate with U.S. leaders. Meanwhile, New Jersey is grappling with a growing gambling addiction crisis.",
+   "more": "The article highlights how the appointment of the new prime minister, Eisenkot, could pave the way for improved relations between Israel and the United States. Analysts suggest that this change in leadership may lead to more collaborative efforts on various issues. In contrast, the situation in New Jersey presents a significant public health challenge, reflecting the dual nature of current news narratives about political and social issues.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "How Eisenkot could repair Israel\u2019s ties with the U.S. and New Jersey faces gambling addiction crisis: Morning Rundown",
+     "title_en": "How Eisenkot could repair Israel\u2019s ties with the U.S.",
+     "url": "https://www.nbcnews.com/news/us-news/eisenkot-israel-prime-minister-new-jersey-gambling-morning-rundown-rcna614027",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-11",
+   "title": "Trump Announces Putin's Agreement to Holiday Ceasefires in Ukraine",
+   "sum": "President Donald Trump stated that Vladimir Putin has consented to two temporary ceasefires in Ukraine during the holiday season. This announcement follows a conversation between the two leaders.",
+   "more": "The news focuses on the diplomatic efforts between the US and Russia regarding the ongoing conflict in Ukraine. Trump's announcement may impact public perception of his foreign policy approach. Different media outlets may emphasize the significance of these ceasefires and their potential effects on the situation in Ukraine differently.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Trump says Putin has agreed to holiday ceasefires with Ukraine",
+     "title_en": "Trump says Putin has agreed to holiday ceasefires with Ukraine.",
+     "url": "https://www.nbcnews.com/world/russia/trump-putin-holiday-ceasefires-ukraine-prisoner-exchange-rcna614095",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-11",
+   "title": "Emiliano Yacobitti, Newly Elected UBA Rector, Plans University Reform",
+   "sum": "Emiliano Yacobitti, the newly elected rector of the University of Buenos Aires (UBA), emphasizes the need for reform in the university agenda. He discusses the ongoing conflict with the government regarding funding and the challenges universities face in the era of artificial intelligence.",
+   "more": "Yacobitti, representing the Radical Civic Union, will lead Argentina's foremost institution of higher education for the next four years. In his interview with La Nacion, he expresses his stance against being part of any elite or caste within the academic landscape. The financial disagreements with the government remain a critical issue, particularly in light of the evolving demands linked to technology and AI integration in education. Different outlets might highlight varying aspects of his leadership vision and the socio-political context fueling these educational discussions.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "\u201cNo me considero casta\u201d: Emiliano Yacobitti, rector electo de la UBA, anticipa una reforma de la agenda universitaria",
+     "title_en": "I do not consider myself part of the elite: Emiliano Yacobitti, newly elected rector of UBA, anticipates a reform of the university agenda.",
+     "url": "https://www.lanacion.com.ar/sociedad/no-me-considero-casta-emiliano-yacobitti-rector-electo-de-la-uba-anticipa-una-reforma-de-la-agenda-nid11122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-11",
+   "title": "Lawsuit Filed Against Meta for Protection of Argentine Children's Health",
+   "sum": "A legal action has been initiated against Meta regarding the health of Argentine minors. This case is being processed in the federal jurisdiction of Mendoza.",
+   "more": "The initiative is led by the civil association Pacto Parental. This lawsuit emphasizes the importance of not compromising the welfare of children. The framing of the issue highlights the intersection of digital platforms and child health, raising concerns about their impact on minors.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "\u201cLa infancia no se negocia\u201d: presentan un amparo contra Meta por la salud de los menores argentinos",
+     "title_en": "\"Childhood is Non-Negotiable\": A Lawsuit Against Meta for the Health of Argentine Minors",
+     "url": "https://www.lanacion.com.ar/sociedad/la-infancia-no-se-negocia-presentan-un-amparo-contra-meta-por-la-salud-de-los-menores-argentinos-nid11122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-11",
+   "title": "Bachelet and Boric Issue Joint Statement at Opposition Meeting",
+   "sum": "Former President Michelle Bachelet and current leader Gabriel Boric have made a joint statement emphasizing the need to avoid conflicts with the press. Boric criticized the government of Jos\u00e9 Antonio Kast, pointing out that blaming external factors will not resolve Chile's issues.",
+   "more": "Boric's remarks were particularly pointed towards the Kast administration, suggesting that it should take responsibility rather than shifting blame onto external circumstances like climate and mining. The joint statement also aimed to unify the opposition in the face of current governance challenges. Different outlets may emphasize various aspects of Boric\u2019s criticism, with some focusing more on his call for accountability and others highlighting the proposed unity among opposition parties.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Llamado a evitar peleas por la prensa y dardo al gobierno: Bachelet y Boric entregan declaraci\u00f3n conjunta tras c\u00f3nclave opositor",
+     "title_en": "Call to avoid fights with the press and jab at the government: Bachelet and Boric deliver joint statement after opposition meeting",
+     "url": "https://www.latercera.com/politica/noticia/llamado-a-evitar-peleas-por-la-prensa-y-dardo-al-gobierno-bachelet-y-boric-entregan-declaracion-conjunta-tras-conclave-opositor/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-11",
+   "title": "Netanyahu Calls for Protests in Tel Aviv Following Eisenkot's Appointment",
+   "sum": "Israeli Prime Minister Netanyahu has called for protests in Tel Aviv to 'save' Israel after the inauguration of Eisenkot. Eisenkot has already led the first meeting of the new government following parliamentary support.",
+   "more": "The context of the protests seems to be centered around political tensions following leadership changes. Different outlets may focus on the implications of these protests for the stability of the new government. Additionally, there might be varying interpretations of the urgency expressed by Netanyahu regarding the need to 'save' Israel amid the recent political developments.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Netanyahu convoca protestas este s\u00e1bado en Tel Aviv para \u201csalvar\u201d Israel tras la toma de posesi\u00f3n de Eisenkot",
+     "title_en": "Netanyahu Calls for Protests this Saturday in Tel Aviv to 'Save' Israel Following Eisenkot's Inauguration",
+     "url": "https://www.latercera.com/mundo/noticia/netanyahu-convoca-protestas-este-sabado-en-tel-aviv-para-salvar-israel-tras-la-toma-de-posesion-de-eisenkot/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-11",
+   "title": "The End of the Netanyahu Era?",
+   "sum": "Former Israeli Prime Minister Gadi Eisenkot has been sworn in as the new Prime Minister, marking the end of Benjamin Netanyahu's long tenure. Netanyahu, facing a corruption trial, is facing increasing calls for his departure from the Likud party.",
+   "more": "The change in leadership is significant as Netanyahu has been in power for many years. Eisenkot's ascension reflects a shift in the political landscape in Israel, while Netanyahu's legal troubles continue to pose challenges. Some Likud members are openly discussing the prospect of moving on from Netanyahu, signaling potential fractures within the party.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "\u00bfEl fin de la era Netanyahu? El expremier israel\u00ed que ya promete regresar al poder",
+     "title_en": "The End of the Netanyahu Era?",
+     "url": "https://www.latercera.com/mundo/noticia/el-fin-de-la-era-netanyahu-el-expremier-israeli-que-ya-promete-regresar-al-poder/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-11",
+   "title": "Senate Advances Legislation to Prevent US Government Shutdown",
+   "sum": "The Senate is moving forward with spending legislation that has already been approved by the House of Representatives. A final vote is expected later on Friday.",
+   "more": "The Senate's advancement of the spending legislation is a crucial step towards avoiding a government shutdown, which could significantly impact federal employees and services. Meanwhile, as lawmakers hesitate on reaching an agreement, concerns are rising about the implications for citizens who rely on government operations. Additionally, different media outlets frame the situation by highlighting either the urgency of passing the legislation or the challenges lawmakers face in reaching consensus on funding.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Senate moves closer to averting US government shutdown",
+     "title_en": "Senate moves closer to averting US government shutdown",
+     "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "DW (English)",
+     "title": "What is a US government shutdown?",
+     "title_en": "What is a US government shutdown?",
+     "url": "https://www.dw.com/en/us-government-shutdown-budget-spending-congress-economy-jobs-trump-v3/a-71119963",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-11",
+   "title": "Coventry to Report Premier League on Delayed Match Kick-off",
+   "sum": "Coventry City plans to file a report regarding the delayed kick-off of their recent match against Manchester United. The delay occurred last Saturday.",
+   "more": "This step signifies Coventry's intention to address the issues surrounding match scheduling. It remains to be seen how the Premier League will respond to the report. Different media outlets may frame this event in terms of accountability, while others might focus on the impact of the delay on teams and fans.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Coventry to file report over Man Utd delay",
+     "title_en": "Coventry to file report over Man Utd delay",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-12-11",
+   "title": "Universities Graduate Thousands Amid High Youth Unemployment",
+   "sum": "Six universities have graduated 25,000 students into a contracting job market. The situation is exacerbated by persistently high youth unemployment rates.",
+   "more": "The release of this large number of graduates comes at a time when job opportunities remain limited, leading to concerns about the future of the new entrants into the workforce. Various reports indicate that youth unemployment remains a critical issue, prompting discussions about the adequacy of educational outcomes in meeting market demands. There is a consensus among experts that without targeted interventions, many graduates may struggle to find suitable employment.",
+   "coverage": [
+    {
+     "outlet": "Nation.africa",
+     "title": "Six universities release 25,000 graduates into shrinking jobs market",
+     "title_en": "Six universities release 25,000 graduates into shrinking jobs market.",
+     "url": "https://nation.africa/kenya/news/education/six-universities-release-25-000-graduates-into-shrinking-jobs-market-11246994",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-12-11",
+   "title": "Court Rules Against Kiambu Ex-Governor Waititu",
+   "sum": "A court has dealt a setback to former Kiambu governor Waititu, denying his request for installment payments. Waititu cited financial difficulties due to the freezing of his bank accounts.",
+   "more": "This ruling is a significant blow to Waititu, who has been facing challenges in managing his finances. The implications of this decision may further complicate his situation as he navigates both legal and financial hurdles. The narrative surrounding Waititu's financial struggles is prominent, emphasizing the impact of the court's decision on his situation.",
+   "coverage": [
+    {
+     "outlet": "Nation.africa",
+     "title": "No instalments: Fresh court blow to Kiambu ex-governor Waititu",
+     "title_en": "No instalments: Fresh court blow to Kiambu ex-governor Waititu",
+     "url": "https://nation.africa/kenya/news/no-instalments-fresh-court-blow-to-kiambu-ex-governor-waititu--11246822",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-12-11",
+   "title": "South Africa Proposes $30 Billion Gas Deal to Attend G20 Summit",
+   "sum": "South Africa has proposed a deal to purchase $30 billion in liquefied natural gas from the US to secure an invitation to the upcoming G20 summit. This initiative appears to be part of a broader strategy to enhance its global standing.",
+   "more": "The Financial Times reports that this offer is significant, as it represents a long-term commitment from South Africa, aimed at increasing its energy security and enhancing its diplomatic ties. Different outlets may frame this as a strategic maneuver by South Africa to gain a foothold in global discussions. However, the specifics regarding the expectations from the G20 summit invite remain unclear, indicating possible varying perceptions around the legitimacy and impact of the proposal.",
+   "coverage": [
+    {
+     "outlet": "News24",
+     "title": "Meyer offered US a R545bn gas deal to get SA into G20 summit, FT reports",
+     "title_en": "Meyer offered US a R545bn gas deal to get SA into G20 summit, FT reports",
+     "url": "https://www.news24.com/business/economy/meyer-offered-us-a-r545bn-gas-deal-to-get-sa-into-g20-summit-ft-reports-20261211/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-11",
+   "title": "Ousted Israeli PM Netanyahu Calls for Protests Against Eisenkot",
+   "sum": "Former Prime Minister Netanyahu urges the public to protest against current government leader Eisenkot. He seeks to mobilize political and legal pressure to challenge the existing administration.",
+   "more": "Netanyahu labels the government as 'evil, leftist, and dangerous,' indicating a strong opposition stance. His call to protest reflects his intent to regain influence in Israeli politics. The framing in this context emphasizes the urgency and emotional appeal in Netanyahu's message, contrasting with potential neutral perspectives on the government.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Ousted Israeli PM Netanyahu calls for protests against Eisenkot",
+     "title_en": "Ousted Israeli PM Netanyahu calls for protests against Eisenkot",
+     "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-11",
+   "title": "Indonesia Appoints New Vice President Amid Ongoing Investigations",
+   "sum": "Indonesia has appointed Agriculture Minister Amran Sulaiman as the new vice president, succeeding Gibran. The move comes as authorities investigate an alleged plot to undermine President Prabowo's administration.",
+   "more": "The appointment of Amran Sulaiman marks a significant political shift in Indonesia as the nation grapples with internal challenges. The investigations into the purported plot could have implications for the stability of President Prabowo's government. Different news outlets may highlight the political ramifications of this appointment varying from support for the president to concerns about political dissent.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Indonesia picks agriculture minister Amran Sulaiman as new vice president",
+     "title_en": "Indonesia picks agriculture minister Amran Sulaiman as new vice president",
+     "url": "https://www.aljazeera.com/news/2026/12/11/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-11",
+   "title": "Thai Prime Minister Survives No-Confidence Vote",
+   "sum": "Anutin Charnvirakul has successfully passed a parliamentary no-confidence vote. He received support from 346 lawmakers.",
+   "more": "Al Jazeera reports that Anutin's victory in the no-confidence vote highlights the political support he maintains among a majority of lawmakers. This vote may strengthen his position as prime minister moving forward. Different outlets may frame the implications of this vote differently, particularly regarding the stability it brings to his administration.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Thai prime minister survives no-confidence vote",
+     "title_en": "Thai prime minister survives no-confidence vote",
+     "url": "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-11",
+   "title": "Israel's Ambassador to the US to Resign Amid Government Changes",
+   "sum": "Israeli ambassador to the US, Yechiel Leiter, is reported to have submitted his resignation following the transition to new Prime Minister Eisenkot. This change is noted to be aligned with the shifting political landscape in Israel.",
+   "more": "Leiter is described as a strong supporter of former Prime Minister Netanyahu, indicating that his resignation may reflect broader political realignments within the Israeli government. The report by Al Jazeera highlights the significance of diplomatic roles during government transitions. No distinctive framing from multiple outlets is provided in the presented text.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Israel\u2019s ambassador to the US to resign amid change of gov\u2019t: Reports",
+     "title_en": "Israel\u2019s ambassador to the US to resign amid change of gov\u2019t: Reports",
+     "url": "https://www.aljazeera.com/news/2026/12/11/israels-ambassador-to-the-us-to-resign-amid-change-of-govt-reports",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-11",
+   "title": "Grand Theft Auto VI Wins Game of the Year",
+   "sum": "The highly successful game Grand Theft Auto VI has been awarded Game of the Year at the Game Awards. This event is often referred to as the Oscars of the gaming industry.",
+   "more": "The coverage of this event emphasizes Grand Theft Auto VI's significant impact on the gaming landscape. Various outlets highlight its total of eight wins at the Game Awards, showcasing its sweep across multiple categories. Notably, France 24 and CNA focus on its win for Game of the Year, while Forbes provides live updates on all winners. NBC underscores the game's overall dominance at the awards.",
+   "coverage": [
+    {
+     "outlet": "CNA",
+     "title": "Megahit Grand Theft Auto VI wins Game of the Year at Game Awards",
+     "title_en": "Megahit 'Grand Theft Auto VI' wins Game of the Year at Game Awards",
+     "url": "https://www.channelnewsasia.com/lifestyle/living/grand-theft-auto-6-gta-game-year-winner-6709701",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Google News",
+     "title": "Megahit 'Grand Theft Auto VI' wins Game of the Year at Game Awards - France 24",
+     "title_en": "The Game Awards Winners List And GOTY With Live Updates",
+     "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMisAFBVV95cUxOTF9ER2dZa2ctaUNrRFRUcjZSbjBhWVJnZkk4SzlSV3ZfckNXVHpCSEFPSXJ1S09ncmN3QmdhNGVFVF9LaVdGRkdPSXdEbUhUUUZLRE9RNzhjOWwwclpObi14aUNlRE9VM0xkRWlLa05JMm00RnRTd2loampWZFhnRThCanBQS1BjTDQtVVR4YTBlZV9fRUhGVzBma1VGOWp4NXJ1bUdtLUxhbkRIY1l4Yg?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jC4OuJ858zakcbJXzwMbxMp9-nC-An9aITGnSI5-wFmuqSaokTfXqTviKIYaT--T3NngKVv4FPwK2hZ0u-FJ5A5rE1A_gcd",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-11",
+   "title": "Miss France 2027 Candidates Banned from Using Mobile Phones",
+   "sum": "Candidates for Miss France 2027 will not be allowed to use mobile phones during the ceremony to prevent potential controversies. This decision follows last year's incident where inappropriate comments were recorded among contestants.",
+   "more": "Both outlets report the ban on mobile phones to avoid further scandals similar to those experienced in previous competitions. '20 Minutes' highlights the incident from last year where insults were captured on film, triggering a public uproar. Similarly, 'Le HuffPost' emphasizes the organization's commitment to preventing new controversies by enforcing this rule. There is a consistent framing across the articles regarding the need for better conduct during the event.",
+   "coverage": [
+    {
+     "outlet": "20 Minutes",
+     "title": "Miss France 2027\u00a0: Pas de t\u00e9l\u00e9phones portables pour les candidates samedi soir, pour \u00e9viter un nouveau scandale",
+     "title_en": "Miss France 2027: No mobile phones for candidates on Saturday night to avoid a new scandal.",
+     "url": "https://www.20minutes.fr/arts-stars/television/miss_france/4269414-20261211-miss-france-2027-telephones-portables-candidates-samedi-soir-eviter-nouveau-scandale",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Le HuffPost",
+     "title": "Les candidates de Miss France 2027\u00a0seront priv\u00e9es de portable le soir de l\u2019\u00e9lection pour \u00e9viter une nouvelle pol\u00e9mique",
+     "title_en": "Candidates of Miss France 2027 will be deprived of mobile phones on the night of the election to avoid a new controversy.",
+     "url": "https://www.huffingtonpost.fr/divertissement/article/les-candidates-de-miss-france-2027-seront-privees-de-portable-le-soir-de-l-election-pour-eviter-une-nouvelle-polemique_372507.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-11",
+   "title": "Concerns Over AI Dependency: Anthropic Survey Reveals Users' Fears",
+   "sum": "Anthropic conducted a survey of approximately half a million Claude users across 180 countries, revealing users' fears regarding overreliance on artificial intelligence. Many responses highlighted deeply personal and troubling concerns.",
+   "more": "The survey's findings include a variety of poignant stories from users about their anxiety related to AI usage and its potential implications. While some outlets may emphasize the emotional weight of these narratives, others might focus on the broader implications for society and technology. The common thread is a recognition of the risks associated with increasing dependence on AI technologies. The results prompt important conversations about the balance between leveraging AI and maintaining human oversight.",
+   "coverage": [
+    {
+     "outlet": "Business Insider",
+     "title": "People confessed their fears of overreliance on AI to Anthropic. Their stories are bleak.",
+     "title_en": "People confessed their fears of overreliance on AI to Anthropic. Their stories are bleak.",
+     "url": "https://www.businessinsider.com/people-confessed-their-fears-of-overreliance-on-ai-to-anthropic-2026-12",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-11",
+   "title": "The Tragedy of Emmanuel Macron",
+   "sum": "An examination of how Emmanuel Macron, initially promising to revitalize France, became a symbol of its continued stagnation. The article discusses the paradox of his presidency.",
+   "more": "The article critiques Macron's policies and decisions, highlighting how they have inadvertently contributed to the very stagnation he sought to address. It suggests that his approach may have alienated parts of the French populace, leading to discontent. The framing showcases a deep contradiction in his leadership style, painting him as both a visionary and a failure in delivering change. This analysis contrasts with other narratives that may focus solely on his political aspirations or achievements.",
+   "coverage": [
+    {
+     "outlet": "Worksinprogress.co",
+     "title": "The Tragedy of Emmanuel Macron",
+     "title_en": "The Tragedy of Emmanuel Macron",
+     "url": "https://worksinprogress.co/issue/the-tragedy-of-emmanuel-macron/",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-11",
+   "title": "Three Mathematical Problems Still Unsolved by AI",
+   "sum": "Artificial intelligence has made significant advances in solving complex mathematical problems, yet there are still some challenges it has not overcome. These include questions related to twin primes, polynomials, and well-behaved shapes.",
+   "more": "Despite AI's remarkable capabilities, certain fundamental areas in mathematics remain resistant to current technology. The problems of twin primes, for instance, question the distribution of prime numbers and have puzzled mathematicians for centuries. Meanwhile, issues surrounding polynomials and well-behaved shapes pertain to mathematical structures that are essential for various applications. This highlights the ongoing relationship between AI and the evolving field of mathematics, suggesting that some questions may require deeper human insight.",
+   "coverage": [
+    {
+     "outlet": "Nature.com",
+     "title": "Three maths problems AI is yet to crack: \u2018twin primes\u2019, polynomials and well-behaved shapes",
+     "title_en": "Three maths problems that AI hasn't solved yet",
+     "url": "https://www.nature.com/articles/d41586-026-03914-2",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-11",
+   "title": "Coventry to Submit Report Regarding Delayed Kick-Off Against Manchester United",
+   "sum": "Coventry City intends to file a report to the Premier League concerning the delayed start to their recent match against Manchester United. The club is preparing a detailed account of the incident.",
+   "more": "Coventry manager Frank Lampard emphasized the club's perspective on the situation, indicating that they believe it warrants formal attention from the Premier League. Different media outlets report this intention, with some focusing more on Lampard's comments about the preparations of the dossier. Overall, the framing remains consistent among sources regarding the submission of the report but may differ in the emphasis placed on the manager's statements.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Coventry to file report over Man Utd delay",
+     "title_en": "Coventry to file report over Man Utd delay",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Coventry to file dossier over Man Utd delay, says Lampard",
+     "title_en": "Coventry to file dossier over Man Utd delay, says Lampard",
+     "url": "https://sports.yahoo.com/soccer/articles/coventry-file-dossier-over-man-170806883.html",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-11",
+   "title": "Trump Invites New Israeli Prime Minister Gadi Eisenkot for Talks",
+   "sum": "President Donald Trump has invited Israeli Prime Minister Gadi Eisenkot to the White House for their first meeting. Both leaders have expressed a willingness to collaborate on key issues including Iran and Gaza.",
+   "more": "While Yahoo Entertainment emphasizes the anonymity of the White House official sharing the invitation details, Military.com highlights the mutual focus on addressing challenges in Iran and Gaza. The framing from both outlets underscores the significance of this meeting in the context of regional tensions. Overall, both articles convey a sense of optimism for bilateral cooperation.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Trump invites new Israeli Prime Minister Gadi Eisenkot to the White House for talks",
+     "title_en": "Trump invites new Israeli Prime Minister Gadi Eisenkot to the White House for talks.",
+     "url": "https://www.yahoo.com/news/world/articles/world-leaders-congratulate-israel-prime-101317260.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Military.com",
+     "title": "Trump Invites New Israeli Prime Minister Eisenkot to the White House for Talks",
+     "title_en": "Trump Invites New Israeli Prime Minister Eisenkot to the White House for Talks.",
+     "url": "https://www.military.com/trump-invites-new-israeli-prime-minister-eisenkot-to-the-white-house-for-talks",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-11",
+   "title": "J.K. Rowling to Miss HBO's Harry Potter Series Premiere",
+   "sum": "J.K. Rowling has announced she will not attend the world premiere of the Harry Potter series in London. The event is scheduled for December 16 in Leicester Square.",
+   "more": "Both Deadline and Screen Rant report on Rowling's absence from the premiere. The framing is similar in both articles, emphasizing that the author will not be present for the event celebrating her creation. The reports highlight the significance of her absence as it relates to the franchise.",
+   "coverage": [
+    {
+     "outlet": "Deadline",
+     "title": "J.K. Rowling To Skip HBO\u2019s \u2018Harry Potter\u2019 Series World Premiere In London",
+     "title_en": "J.K. Rowling To Skip HBO\u2019s \u2018Harry Potter\u2019 Series World Premiere In London",
+     "url": "https://deadline.com/2026/12/jk-rowling-skip-hbo-harry-potter-series-premiere-london-1237246533/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Screen Rant",
+     "title": "J.K. Rowling Skipping HBO\u2019s Harry Potter World Premiere",
+     "title_en": "J.K. Rowling Skipping HBO\u2019s Harry Potter World Premiere",
+     "url": "https://screenrant.com/jk-rowling-harry-potter-hbo-premiere-attendance/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-11",
+   "title": "Netanyahu Calls for Protests in Tel Aviv to 'Save' Israel Following New Government's Inauguration",
+   "sum": "Former Israeli Prime Minister Benjamin Netanyahu has called for protests in Tel Aviv on Saturday in an effort to 'save the country' after the inauguration of the new government led by Gadi Eisenkot. This comes just hours after Eisenkot's government gained parliamentary support.",
+   "more": "Both articles report on Netanyahu's call for protests in response to the new government. They emphasize the timing of these protests following Eisenkot's inauguration and the first meeting of his cabinet. While Europapress.es and Latercera.com present similar information, the phrasing and emphasis might differ slightly, highlighting Netanyahu's role as the leader of the opposition and the new government's recent Parliamentary backing.",
+   "coverage": [
+    {
+     "outlet": "Europapress.es",
+     "title": "Netanyahu convoca protestas este s\u00e1bado en Tel Aviv para \"salvar\" Israel tras la toma de posesi\u00f3n de Eisenkot",
+     "title_en": "Netanyahu Calls for Protests in Tel Aviv to 'Save' Israel Following New Government's Inauguration",
+     "url": "https://www.europapress.es/internacional/noticia-netanyahu-convoca-protestas-sabado-tel-aviv-salvar-israel-toma-posesion-eisenkot-20261211094353.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Latercera.com",
+     "title": "Netanyahu convoca protestas este s\u00e1bado en Tel Aviv para \u201csalvar\u201d Israel tras la toma de posesi\u00f3n de Eisenkot",
+     "title_en": "Netanyahu Calls for Protests in Tel Aviv to 'Save' Israel Following New Government's Inauguration",
+     "url": "https://www.latercera.com/mundo/noticia/netanyahu-convoca-protestas-este-sabado-en-tel-aviv-para-salvar-israel-tras-la-toma-de-posesion-de-eisenkot/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-11",
+   "title": "Mississippi Lawmakers Approve New District Maps to Favor Republicans",
+   "sum": "Mississippi has approved new House and Senate district maps that are expected to benefit Republican candidates in upcoming elections. The decision is part of a broader national redistricting effort.",
+   "more": "The approval of these maps marks a significant win for Republicans in the state. While both articles agree on the potential impact of the new maps for Republican gains, the framing in Yahoo Entertainment emphasizes the strategic aspect of the decision in the context of a national redistricting battle. Abcnews.com also highlights the implications for the upcoming elections but does not elaborate on the broader strategic context.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Mississippi approves new House and Senate maps to boost Republican seats",
+     "title_en": "Mississippi approves new House and Senate maps to boost Republican seats.",
+     "url": "https://www.yahoo.com/news/politics/articles/mississippi-approves-house-senate-maps-205608286.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Abcnews.com",
+     "title": "Mississippi approves new House and Senate maps to boost Republican seats",
+     "title_en": "Mississippi approves new House and Senate maps to boost Republican seats.",
+     "url": "https://abcnews.com/Politics/wireStory/mississippi-approves-new-house-senate-maps-boost-republican-138859181",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-11",
+   "title": "Louisiana Runoffs to Decide Final House Seats from Midterm Elections",
+   "sum": "The last congressional seats from the 2026 midterm elections will be determined in Louisiana runoffs. Republicans are aiming to secure wins in two U.S. House races.",
+   "more": "These elections are particularly significant as one of the districts plays a crucial role in a recent Supreme Court ruling regarding race. The stakes are high for Republicans who are looking to minimize their losses in the House. Their efforts may influence future political dynamics, depending on the outcomes of these races.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Louisiana runoffs set to finalize last two House seats of midterm elections",
+     "title_en": "Louisiana runoffs set to finalize last two House seats of midterm elections",
+     "url": "https://www.yahoo.com/news/politics/articles/louisiana-decide-final-2-midterm-224933928.html",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-11",
+   "title": "Debate on Youth Crime Intensifies Following New York City Incident",
+   "sum": "The murder of Liang 'Jacky' Jie Cai in New York City has sparked a heated discussion regarding the left's approach to youth crime. This incident has intensified existing tensions on the subject.",
+   "more": "The article examines differing perspectives within the left on how to address youth crime, particularly in the wake of violent incidents. Some advocate for systemic reforms, while others emphasize the need for immediate action to address public safety concerns. The debate reflects broader societal divisions over crime, punishment, and justice, highlighting the complexities involved in formulating an effective response to youth crime. The framing of these issues varies among different media outlets, with some focusing on the urgency of safety and others emphasizing preventive measures and social justice.",
+   "coverage": [
+    {
+     "outlet": "The Intercept",
+     "title": "How Should the Left Respond to Youth Crime?",
+     "title_en": "How Should the Left Respond to Youth Crime?",
+     "url": "https://theintercept.com/2026/12/11/new-york-jacky-liang-juvenile-youth-crime/",
+     "bias": "Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-11",
+   "title": "Democrats Face Potential Surprise in Upcoming Louisiana Vote",
+   "sum": "Louisiana is set to vote tomorrow for two additional representatives, which may bring unexpected developments for the Democrats. This election could yield surprising results that may impact future political dynamics.",
+   "more": "The article hints at the possibility of an unexpected outcome that could shake up the current political landscape for Democrats. While details on specific candidates are not provided, the anticipation builds around the implications of the results on the broader midterm elections. Different news outlets may focus on various elements, such as candidate profiles or voter turnout rates, which could lead to differing interpretations of what 'surprise' might mean in this context.",
+   "coverage": [
+    {
+     "outlet": "Slate Magazine",
+     "title": "One Last Midterm Election Surprise May Be Looming for Democrats. It\u2019d Be a Shocker.",
+     "title_en": "One Last Midterm Election Surprise May Be Looming for Democrats. It\u2019d Be a Shocker.",
+     "url": "https://slate.com/news-and-politics/2026/12/louisiana-runoffs-voting-predictions.html",
+     "bias": "Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-11",
+   "title": "Mississippi Republicans Approve New Redistricting Plan",
+   "sum": "Mississippi Republican lawmakers have enacted a new state legislative redistricting plan. This plan aims to diminish Black-majority districts while creating more districts likely to elect Republicans.",
+   "more": "The approved redistricting plan has sparked discussions about its potential impact on political representation and racial equity in the state. Critics argue that the changes could undermine the voices of Black voters in Mississippi, suggesting that the intent is to consolidate Republican power. Meanwhile, supporters of the plan maintain that it is a necessary step to ensure fair representation of Republican interests in the legislature.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Mississippi Republicans pass state legislative redistricting plan",
+     "title_en": "Mississippi Republicans pass state legislative redistricting plan",
+     "url": "https://www.nbcnews.com/politics/elections/mississippi-republicans-pass-state-legislative-redistricting-plan-rcna613663",
      "bias": "Lean Left",
      "src": "table"
     }
