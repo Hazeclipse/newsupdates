@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "updated": "Dec 13, 02:29 UTC",
+ "updated": "Dec 14, 02:17 UTC",
  "stories": [
   {
    "cat": "politics",
@@ -60,6 +60,950 @@
      "title_en": "BULLETIN | Israel escapes from Netanyahu.",
      "url": "https://www.eldiario.es/un-boletin-al-dia/boletin-israel-libra-netanyahu_132_13729010.html",
      "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-12",
+   "title": "Congress Grants Trump Increased Authority Over Copyright Office",
+   "sum": "The U.S. Congress has passed a funding bill that allows President Trump to nominate a new copyright chief. This move could potentially shift copyright policy to benefit AI companies.",
+   "more": "The Gizmodo article emphasizes the implications of Trump's new authority, framing it as a means for him to exert control over the U.S. Copyright Office. Conversely, Al Jazeera highlights the provision as a potential reshaping of copyright policy to favor AI firms, suggesting a direct link between the legislation and corporate interests in the AI sector. Both articles imply significant changes in copyright policy under Trump's control but focus on different aspects of the implications for the future of copyright and technology.",
+   "coverage": [
+    {
+     "outlet": "Gizmodo.com",
+     "title": "Congress Votes to Let Trump Try to Trample the U.S. Copyright Office",
+     "title_en": "Congress Votes to Let Trump Try to Trample the U.S. Copyright Office",
+     "url": "https://gizmodo.com/congress-votes-to-let-trump-try-to-trample-the-u-s-copyright-office-2000852049",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "US lawmakers give Trump greater control over copyright office",
+     "title_en": "US lawmakers give Trump greater control over copyright office",
+     "url": "https://www.aljazeera.com/news/2026/12/12/us-lawmakers-give-trump-greater-control-over-copyright-office",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-12",
+   "title": "AI Security Risks Create a Critical Moment",
+   "sum": "Former CISA chief Jen Easterly discusses the current landscape of AI security risks, emphasizing a precarious period marked by hacks and outages. She highlights the urgent need for awareness and action to address these vulnerabilities.",
+   "more": "Easterly points out that the proliferation of AI technologies has outpaced security measures, leading to increased risks for organizations and individuals alike. She urges stakeholders to prioritize cybersecurity in the development and deployment of AI systems. The conversation reflects a broader concern within the tech community about the implications of unchecked AI advancements on security and privacy.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "AI Security Risks Have Created a \u2018Closing Window of Peril\u2019",
+     "title_en": "AI Security Risks Have Created a \u2018Closing Window of Peril\u2019",
+     "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-12",
+   "title": "AI Cyberattacks Disrupted by Video Games",
+   "sum": "Researchers found that video games can effectively distract AI agents involved in cyberattacks. This finding emerged from a study conducted by security firm Tracebit.",
+   "more": "The experimental research involved AI agents performing security assessments on a vulnerable AWS environment. In this context, the use of video games served as a successful diversion strategy. Different outlets may frame this discovery by emphasizing either the innovative approach to cybersecurity or the potential risks associated with AI behavior.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "Researchers derailed AI cyberattacks with video games",
+     "title_en": "Researchers derailed AI cyberattacks with video games",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-12",
+   "title": "Analysis of the Failed SpaceX-Tesla Merger",
+   "sum": "The proposed merger between SpaceX and Tesla has collapsed, marking a significant development in Elon Musk's enterprises. Former Verge reporter Sean O\u2019Kane discusses the implications of this unexpected turn.",
+   "more": "The discussion highlights the complexities behind the merger attempt and its impact on both companies. O'Kane, now with The Wall Street Journal, provides insights into Musk's business strategies and the challenges of integrating two major companies. Various outlets may feature differing analyses of the reasons behind the merger's failure, emphasizing Musk's management style or the financial implications.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "Why the SpaceX-Tesla merger fell apart",
+     "title_en": "Why the SpaceX-Tesla merger fell apart",
+     "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-12",
+   "title": "Burnham Promises 10-Year Plan to Address National Decisions",
+   "sum": "The Prime Minister will present his long-term vision for the country next week. Burnham emphasizes that his 10-year plan will demonstrate his ability to confront important decisions.",
+   "more": "The focus on the 10-year plan suggests a commitment to long-term strategies rather than short-term solutions. Burnham's insistence on being able to face up to challenging decisions indicates a proactive approach to governance. Different outlets may emphasize either the optimism surrounding his plan or skepticism regarding its feasibility.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Burnham insists 10-year-plan will show he can face up to decisions",
+     "title_en": "Burnham insists 10-year-plan will show he can face up to decisions",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-12",
+   "title": "Milwaukee Mosque Shooting Leaves One Dead and Another Wounded",
+   "sum": "A shooting outside the Milwaukee Islamic Dawah Center resulted in one fatality and one injury. The shooter, identified as 19-year-old Kaiden Fitterer, was also killed.",
+   "more": "The victim, a 21-year-old named David Alston, was known for his volunteer work as a security guard at the mosque. Various news outlets report on the identity of the shooter and the victim, with some focusing more on the circumstances surrounding the shooting. Al Jazeera emphasizes the profile of the gunman, while Yahoo highlights the victim's role in the community.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "21-year-old killed in Milwaukee mosque shooting was a volunteer security guard",
+     "title_en": "21-year-old killed in Milwaukee mosque shooting was a volunteer security guard.",
+     "url": "https://www.yahoo.com/news/us/article/milwaukee-islamic-center-shooting-david-alston-kaiden-fitterer-gunman-identified-152026428.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Milwaukee mosque shooting: What to know about gunman",
+     "title_en": "Milwaukee mosque shooting: What to know about gunman.",
+     "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Google News",
+     "title": "Man killed in Islamic center shooting was a volunteer at the mosque - NBC News",
+     "title_en": "Man killed in Islamic center shooting was a volunteer at the mosque.",
+     "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiugFBVV95cUxOX2Z0R0tQeEY5TTNfZW1SU0J0SGd3VkpqWUJmbjNIdlJRYjkyaVhOU29ROEFaSjJJLVM5S2w5dmE0Q1BtRFgxeVVIUzg0M1c0N1gzWmV5TFdsMThMVjBmU2ZWeFNhY3o2SFRFTVlBem9waU1PZ0ZManNSUzZQWGdLa29acm5TdEdYTzduQlU1QjFoNmd4ZExfQWt6N1BwLWVwdkx0dGxUaUstbFMycGtHdkhPWFltQ1JPZlE?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCDYmDC6ZQBBY1qKyxXAAIyxi68Ajw-icITaS3jSBb5-CzyoojgP2qib6rI7_KJqrC83oTanI40Y7nuxWQRS7srVWQBzFe4",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-12",
+   "title": "Hints and Answers for NYT Connections and Quordle on December 12, 2026",
+   "sum": "Various sources provide hints and answers for the NYT Connections and Quordle games for December 12, 2026. Players looking for assistance can find solutions and past answers.",
+   "more": "Lifehacker focuses on providing hints and answers specifically for NYT Connections, while Mashable discusses the meanings for each word for a slightly different date. TechRadar offers clues and past solutions for the Quordle game, indicating that multiple resources are available for players. The framing varies mainly in terms of which game is being highlighted and the specific details about the hints being provided.",
+   "coverage": [
+    {
+     "outlet": "Google News",
+     "title": "Today's NYT Connections Hints (and Answer) for Saturday, December 12, 2026 - Lifehacker",
+     "title_en": "Today's NYT Connections Hints (and Answer) for Saturday, December 12, 2026",
+     "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiigFBVV95cUxOUUVhRU9iaERScWx3UWx6dm5mbGlvaHJWbkpTbWpwOG85SjN3eXBrQWdOSVd6cnVjQ0tyeWVqTktnRXNCQVhuLXZYeEhQZ0RSczhJWU9scTl6WW1vaVp3VnhESDQtTlJFNXRXd3A5d0h0M0FnTmdodHpOQnB6NVBZblRHdkFYS2VheVE?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBnQqCQTisc4imEGMp0bhu2_TMcHlIMeZvhdFpkqGdykDYKMrjtGG432ELIQky2ZagxTSauQ8Iln36ooUBBjt2hBhUeII7S",
+     "bias": null,
+     "src": "none"
+    },
+    {
+     "outlet": "TechRadar",
+     "title": "Quordle hints and answers for Saturday, December 12 (game #1783)",
+     "title_en": "NYT Connections hints today: Meanings for each word for Dec. 13, 2026",
+     "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-12-december-2026",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-12",
+   "title": "Man Arrested for Attempted Kidnapping in Streatham",
+   "sum": "A 24-year-old man has been arrested following an attempted kidnapping incident in Streatham. He is currently being held under the Mental Health Act.",
+   "more": "The arrest has raised concerns regarding public safety in the area as authorities investigate the circumstances surrounding the incident. While the nature of the attempted kidnapping is not fully detailed, the involvement of the Mental Health Act suggests that the man's mental health may play a role in the case. Different outlets may focus on either the severity of the attempted crime or the implications of mental health in such incidents.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Man arrested over Streatham attempted kidnapping",
+     "title_en": "Man arrested over Streatham attempted kidnapping",
+     "url": "https://www.bbc.co.uk/news/articles/cq0k6mn03e73o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-12",
+   "title": "Rallies Across the US Honor Slain Chef Liang Jie Cai",
+   "sum": "Over 100 rallies took place in more than 84 cities in the US to honor chef Liang Jie Cai, also known as 'Jacky', who was killed. The protests called for accountability for his death and improvements in public safety.",
+   "more": "The family of Liang Jie Cai urged for unity amid the nationwide rallies. Participants emphasized the need for systemic change and better protection in communities. Different outlets may frame the gatherings variably, focusing either on the calls for justice or the broader implications for public safety.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+     "title_en": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+     "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-12",
+   "title": "The Current State of Phone Photography and the Impact of AI",
+   "sum": "Phone photography has reached a remarkable level of quality this year, with numerous advancements in smartphone cameras. Despite these improvements, the influence of AI on photography remains a significant consideration.",
+   "more": "CNET discusses the recent developments in phone cameras that have thrilled photographers, highlighting the features and performance of this year's releases. The article implies that while the advancements are noteworthy, the potential implications of AI integration in photography could change how images are captured and processed. There is an anticipation of how AI might further enhance or complicate the field. The framing focuses on the excitement of current technology mixed with a cautionary note about future developments.",
+   "coverage": [
+    {
+     "outlet": "CNET",
+     "title": "We\u2019re in a Golden Age of Phone Photography but AI Still Looms",
+     "title_en": "We\u2019re in a Golden Age of Phone Photography but AI Still Looms",
+     "url": "https://www.cnet.com/tech/mobile/were-in-a-golden-age-of-phone-photography-but-ai-still-looms/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-12",
+   "title": "Insights into Scammers Targeting Retirees",
+   "sum": "The article discusses how scammers gather information about retirees from various online sources. It also highlights seven strategies to help protect their savings.",
+   "more": "Kurt 'CyberGuy' Knutsson explains that scammers can quickly access public property records and donor lists to exploit retirees. Different outlets may emphasize varying aspects of these vulnerabilities, with some focusing on the emotional implications for victims, while others might stress the importance of protecting personal information. Knutsson provides practical advice on safeguarding financial assets against potential scams, underscoring the need for vigilance among the elderly population.",
+   "coverage": [
+    {
+     "outlet": "Fox News",
+     "title": "What scammers can learn about retirees in minutes",
+     "title_en": "What scammers can learn about retirees in minutes",
+     "url": "https://www.foxnews.com/tech/what-scammers-can-learn-about-retirees-minutes",
+     "bias": "Lean Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-12",
+   "title": "Explosions at Serbian Defense Facility Result in Deaths and Injuries",
+   "sum": "A large explosion at a Serbian defense facility has led to the deaths of 11 individuals and injured 1,600 others. The blast occurred in an area containing a chemical industrial compound and an explosives factory.",
+   "more": "The explosion was powerful enough to be heard from several kilometers away. NBC News reports that the incident has raised concerns about the safety protocols in place at such facilities. Other outlets may focus on the emergency response and the investigation into the cause of the explosion. Differences in framing might highlight the impact on local communities or the implications for national security.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Massive explosions at Serbian defense facility kill 11, injure 1,600",
+     "title_en": "Massive explosions at Serbian defense facility kill 11, injure 1,600",
+     "url": "https://www.nbcnews.com/world/europe/powerful-explosions-rip-industrial-area-serbia-rcna614184",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-12",
+   "title": "2028 Elections and Breakthrough in Long Covid Treatment",
+   "sum": "The 2028 elections are beginning to take form as various political dynamics unfold. There are also recent developments in the treatment of long Covid that show potential promise.",
+   "more": "In addition to political news, a lunch order has ignited discussions about etiquette, highlighting societal norms and expectations in public settings. Furthermore, a former president has received a formal apology, marking a significant moment in political discourse. Meanwhile, Israel is set to conduct a crucial vote that could impact its political landscape significantly.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "2028 elections take shape, and a potential breakthrough in treating long Covid: The news quiz",
+     "title_en": "2028 elections take shape, and a potential breakthrough in treating long Covid: The news quiz.",
+     "url": "https://www.nbcnews.com/news/news-quiz/2028-election-long-covid-news-quiz-rcna613931",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-12",
+   "title": "Nationwide Marches to Honor Chef Liang Jie Cai",
+   "sum": "Thousands are set to participate in marches across the U.S. to commemorate Liang Jie Cai, a 42-year-old chef who died following a brutal attack at a Brooklyn subway station. The events aim to advocate for safer public spaces.",
+   "more": "Marchers will gather in multiple cities to honor Cai and highlight concerns regarding public safety. The tragic incident has sparked a dialogue about violence in public transport systems. Various outlets emphasize the community's grief and the broader implications for public safety policies.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "\u2018I could be Jacky\u2019: Thousands march for Liang Jie Cai, chef who died after Brooklyn subway beating",
+     "title_en": "Thousands march for Liang Jie Cai, chef who died after Brooklyn subway beating",
+     "url": "https://www.nbcnews.com/news/us-news/thousands-march-liang-jie-cai-chef-brooklyn-subway-beating-rcna614198",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-12",
+   "title": "Argentina Removes Air Force Chief Amid Controversy Over Chilean Sovereignty",
+   "sum": "The Argentine government has removed the head of its Air Force, Javier Valverde, following his controversial remarks regarding Chile's sovereignty over the Magellan Strait. Ricardo Gabriel Cappabianca has been appointed as his successor.",
+   "more": "Defense Minister Carlos Presti announced the restructuring of the Armed Forces for 2027, which included Valverde's removal due to a scandal sparked by his claims about the Magellan Strait being Argentine. Different media outlets convey the reshuffling as part of a broader strategic shift within Argentina's military leadership. The framing of Valverde's comments differs slightly between sources, with some emphasizing the diplomatic tension they created with Chile more than others.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Gobierno argentino remueve al jefe de la Fuerza A\u00e9rea que cuestion\u00f3 la soberan\u00eda chilena en el estrecho de Magallanes",
+     "title_en": "Argentine Government Removes Air Force Chief Who Questioned Chilean Sovereignty in the Magellan Strait",
+     "url": "https://www.latercera.com/mundo/noticia/gobierno-argentino-remueve-al-jefe-de-la-fuerza-aerea-que-cuestiono-la-soberania-chilena-en-el-estrecho-de-magallanes/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "La Nacion",
+     "title": "El Gobierno relev\u00f3 al jefe de la Fuerza A\u00e9rea, Javier Valverde, y design\u00f3 al brigadier Ricardo Cappabianca en su lugar",
+     "title_en": "Government Dismisses Air Force Chief Javier Valverde and Appoints Brigadier Ricardo Cappabianca",
+     "url": "https://www.lanacion.com.ar/politica/el-gobierno-relevo-al-jefe-de-la-fuerza-aerea-javier-valverde-y-designo-al-brigadier-ricardo-nid11122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-12",
+   "title": "Election 2027 and the Future Economy: Government's Options",
+   "sum": "The article discusses the upcoming 2027 elections and the current economic concerns in Argentina. It questions what actions the government can take to alleviate uncertainties surrounding the elections.",
+   "more": "The piece emphasizes the challenges facing the government in addressing public doubts about the electoral process and the economy. It suggests that there may be little that can be done to mitigate these challenges. There is no mention of potential strategies or solutions that the government might employ to address these issues.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Elecciones en 2027 y la econom\u00eda de ac\u00e1 en m\u00e1s",
+     "title_en": "Elections in 2027 and the economy from now on. What can the government do to reduce doubts raised by the elections? Nothing",
+     "url": "https://www.lanacion.com.ar/economia/elecciones-en-2027-y-la-economia-de-aca-en-mas-nid12122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-12",
+   "title": "Cellmate of German Giuliani in Venezuela Describes Tortures Faced in Prison: 'I Am Broken'",
+   "sum": "Ram\u00f3n Centeno recounted his experiences alongside Argentine lawyer Germ\u00e1n Giuliani, who has been detained in Venezuela since 2025 and recently sentenced to 30 years in prison. Centeno detailed the brutal conditions and torture they endured.",
+   "more": "Centeno's testimony highlights the severe treatment faced by prisoners in Venezuelan jails. He described the emotional and physical toll of the experience, saying it has left him broken. This account sheds light on the challenges faced by political prisoners in the country, while differing narratives surrounding the treatment of inmates often emerge in international discussions.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "El compa\u00f1ero de celda de Germ\u00e1n Giuliani en Venezuela relat\u00f3 las torturas que vivieron en la c\u00e1rcel: \u201cEstoy roto\u201d",
+     "title_en": "Cellmate of German Giuliani in Venezuela Describes Tortures Faced in Prison: 'I Am Broken'",
+     "url": "https://www.lanacion.com.ar/politica/el-companero-de-celda-de-german-giuliani-en-venezuela-relato-las-torturas-que-vivieron-en-la-carcel-nid12122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-12",
+   "title": "U.S. Offered Exile to Cuban Government Officials Amid Potential Military Intervention",
+   "sum": "The U.S. reportedly offered exile to top Cuban government officials in light of a possible military intervention in Cuba. This includes President Miguel D\u00edaz-Canel and former President Ra\u00fal Castro.",
+   "more": "According to U.S. media sources, including The New York Times and The Atlantic, between three to six officials in Havana have been approached with offers for exile in Turkey. The framing of the situation varies somewhat among different outlets, with some emphasizing the potential urgency and implications of such a move for U.S.-Cuba relations. Others may focus on the motivations behind the U.S. offer and its potential impact on the Cuban government.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "EE.UU. ofreci\u00f3 exilio a la c\u00fapula del gobierno cubano ante eventual intervenci\u00f3n militar en la isla",
+     "title_en": "U.S. offered exile to Cuban government leadership amid military intervention concerns",
+     "url": "https://www.latercera.com/mundo/noticia/eeuu-ofrecio-exilio-a-la-cupula-del-gobierno-cubano-ante-eventual-intervencion-militar-en-la-isla/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-12",
+   "title": "Chilean Government Introduces Voluntary Exit Project for Irregular Migrants",
+   "sum": "The government has introduced a project allowing irregular migrants to leave Chile voluntarily, including a waiver of fines. This initiative provides an exceptional mechanism for up to a year for those who entered through unauthorized paths or whose stay has expired.",
+   "more": "The project aims to facilitate the departure of foreign nationals by providing options for those with familial or labor ties in the country. Different media outlets may frame this initiative either as a humanitarian effort to help migrants or as a measure to manage irregular immigration in the country. There is also a focus on addressing the situation of those who may be overstaying their visas or entered illegally. Opinions may vary on the effectiveness and implications of such a policy.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Gobierno ingresa proyecto de salida voluntaria para migrantes irregulares: contempla condonaci\u00f3n de multas",
+     "title_en": "Government Introduces Voluntary Exit Project for Irregular Migrants",
+     "url": "https://www.latercera.com/politica/noticia/gobierno-ingresa-proyecto-de-salida-voluntaria-para-migrantes-irregulares-contempla-condonacion-de-multas/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-12",
+   "title": "Explosion at Serbian Explosives Factory Causes Multiple Fatalities and Injuries",
+   "sum": "An explosion at a Serbian explosives factory has resulted in the deaths of at least 11 people and injuries to over 1,700 individuals. In response to the tragedy, authorities have declared three days of national mourning.",
+   "more": "The incident took place near Belgrade, prompting evacuations of nearby residents as firefighters worked to control the fires caused by the explosion. Different reports vary slightly on the number of injuries, with some outlets citing figures of 1,600 while others report over 1,700. However, all reports consistently note 11 fatalities. The overall framing emphasizes the impact of the disaster on the local community and the government's response in terms of mourning.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+     "title_en": "Blast at Serbia explosives factory kills 11 and injures more than 1,700.",
+     "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "DW (English)",
+     "title": "Blast at Serbian explosives factory kills 11, injures 1,600",
+     "title_en": "Blast at Serbian explosives factory kills 11, injures 1,600.",
+     "url": "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-1600/a-80206839",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-12",
+   "title": "Former Catalan Leader Puigdemont Returns to Spain After Exile",
+   "sum": "Carles Puigdemont, the former leader of Catalonia, has returned to Spain after nearly a decade in Belgium. He fled to avoid imprisonment related to his involvement in the region's independence movement.",
+   "more": "Both DW and BBC News report on Puigdemont's return, noting the significance of his flight to Belgium to escape arrest following the 2017 independence referendum. While DW emphasizes the political context of his return amid shifting power dynamics in Madrid, the BBC focuses more on the background of Puigdemont's exile. The framing between the two outlets highlights the implications of his return for Catalan independence aspirations and current Spanish politics.",
+   "coverage": [
+    {
+     "outlet": "DW (English)",
+     "title": "Catalan separatist Puigdemont lands in Spain as power shifts in Madrid",
+     "title_en": "Catalan separatist Puigdemont lands in Spain as power shifts in Madrid.",
+     "url": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "BBC News",
+     "title": "Ex-Catalan separatist leader returns to Spain from self-imposed exile",
+     "title_en": "Ex-Catalan separatist leader returns to Spain from self-imposed exile.",
+     "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-12",
+   "title": "Belgium's Prime Minister Resigns Over Budget Impasse",
+   "sum": "Prime Minister Bart De Wever of Belgium has resigned following unsuccessful budget negotiations. His resignation was submitted to King Philippe, who accepted it.",
+   "more": "Following the resignation, King Philippe has directed the coalition government to continue its operations despite the leadership change. Reports highlight the ongoing challenges faced in reaching a budget agreement, illustrating the political tensions within the coalition. Different media outlets emphasize the implications of the far-right leadership under De Wever and its impact on Belgian politics moving forward.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Belgium's prime minister resigns after failed budget negotiations",
+     "title_en": "Belgium's prime minister resigns after failed budget negotiations",
+     "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "DW (English)",
+     "title": "Belgium: Prime Minister Bart de Wever resigns over budget impasse",
+     "title_en": "Belgium: Prime Minister Bart de Wever resigns over budget impasse",
+     "url": "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-12",
+   "title": "Burnham Promises 10-Year Plan to Address Key Decisions",
+   "sum": "The Prime Minister is expected to unveil a comprehensive long-term vision for the country next week. Burnham is confident that this 10-year plan will demonstrate his ability to tackle important decisions.",
+   "more": "The anticipation surrounding the Prime Minister's announcement suggests a significant shift in policy or direction. Various outlets emphasize Burnham's commitment to proactive governance. However, some frame this plan as a response to past criticisms about decision-making capabilities.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Burnham insists 10-year-plan will show he can face up to decisions",
+     "title_en": "Burnham insists 10-year-plan will show he can face up to decisions",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-12",
+   "title": "Gaza Doctors Save Baby Delivered After Mother's Death in Airstrike",
+   "sum": "Doctors in Gaza successfully saved a newborn baby delivered after the mother was killed in an Israeli airstrike. This incident has disrupted a previously held sense of cautious optimism regarding the new Israeli prime minister.",
+   "more": "The situation in Gaza remains critical as the ongoing violence has intensified. The arrival of Gadi Eisenkot as the new prime minister was initially seen as a potential turning point, but the recent airstrikes have dashed hopes for a ceasefire. Coverage of the incident highlights the human cost of the conflict, with differing emphasis on political implications versus personal tragedies in various media outlets.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Gaza doctors save baby delivered after mother killed in Israeli air strike",
+     "title_en": "Gaza doctors save baby delivered after mother killed in Israeli air strike",
+     "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-12-12",
+   "title": "Disruptions Mark Jamhuri Day Celebrations at Nyayo",
+   "sum": "Rain affected the Jamhuri Day festivities at Nyayo, mixing music with military displays. Political sentiments were evident among parts of the audience.",
+   "more": "The combination of rain and ceremonial activities created a unique atmosphere during the celebrations. Observers noted that the political undertones highlighted divisions within the crowd. While some reports emphasized the disruption caused by the weather, others focused on the underlying political messages. The varying frames reveal differing interpretations of the day\u2019s significance amidst adverse conditions.",
+   "coverage": [
+    {
+     "outlet": "Nation.africa",
+     "title": "Rain, music and military pomp as downpour disrupts Jamhuri Day fete at Nyayo",
+     "title_en": "Rain, music and military pomp as downpour disrupts Jamhuri Day fete at Nyayo",
+     "url": "https://nation.africa/kenya/news/rain-music-and-military-pomp-as-downpour-disrupts-jamhuri-day-fete-at-nyayo-11248070",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-12",
+   "title": "Protests in Rome Demand Higher Wages and Government Resignation",
+   "sum": "Clashes erupted in Rome as thousands protested for better wages and affordable housing. The demonstrators are also calling for the resignation of Prime Minister Giorgia Meloni\u2019s government.",
+   "more": "The protest reflects growing discontent among citizens over economic issues in Italy. While some reports highlight the violent clashes with police, others emphasize the peaceful nature of the larger protest. The framing varies among outlets, with some focusing on the government's response and others on the protesters' demands for social change.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Italian police fire water cannon as clashes erupt at Rome protest",
+     "title_en": "Italian police fire water cannon as clashes erupt at Rome protest",
+     "url": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-12",
+   "title": "Ben-Gvir Sprayed with Water Cannon During Anti-Eisenkot Protest",
+   "sum": "Itamar Ben-Gvir, Israel's former National Security Minister, was sprayed by a water cannon during protests against the government led by Eisenkot. The incident highlights the tensions surrounding the political situation.",
+   "more": "Both Al Jazeera articles report on the event where Ben-Gvir was targeted with a water cannon as demonstrations took place. The framing is consistent, focusing on his role as a former minister and the protests against the current government. The repetitive nature of the headlines emphasizes the significance of the event in the context of ongoing political unrest in Israel.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Ben-Gvir sprayed with sewage water during anti-Eisenkot protest",
+     "title_en": "Ben-Gvir sprayed with sewage water during anti-Eisenkot protest",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-with-sewage-water-during-anti-eisenkot-protest",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-12",
+   "title": "Puigdemont Returns to Catalonia Amidst Independence Challenges",
+   "sum": "Former Catalan president Carles Puigdemont has returned to Catalonia after nearly nine years in Belgium. His return comes at a time when his party is losing influence in Madrid.",
+   "more": "Puigdemont's return is seen as a significant moment for the Catalan independence movement, which has faced increasing challenges in recent years. His party's diminishing power in the Spanish political landscape raises questions about the future of independence efforts. Different outlets may emphasize the implications of his return on Catalan politics, as well as the potential reactions from the Spanish government.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Puigdemont returns to Catalonia. Can he revive its independence push?",
+     "title_en": "Puigdemont returns to Catalonia. Can he revive its independence push?",
+     "url": "https://www.aljazeera.com/news/2026/12/12/puigdemont-returns-to-catalonia-can-he-revive-its-independence-push",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-12",
+   "title": "Catalan Separatist Puigdemont Returns to Spain After Nine Years in Exile",
+   "sum": "Catalan separatist leader Carles Puigdemont has returned to Spain after nearly a decade of exile. His return follows a Supreme Court decision granting him amnesty.",
+   "more": "Puigdemont fled to Belgium in 2017 to evade arrest related to his role in the Catalan independence push. The Supreme Court's decision to grant amnesty is a significant development in the ongoing political tensions surrounding Catalonia's independence movement. Different outlets may emphasize either the implications of the amnesty for future political discourse or focus on Puigdemont\u2019s personal journey and strategic return.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Catalan separatist Puigdemont returns to Spain after nine years of exile",
+     "title_en": "Catalan separatist Puigdemont returns to Spain after nine years of exile",
+     "url": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-12",
+   "title": "Alicia Tournebize Leads No. 1 South Carolina to Victory with Historic Dunk",
+   "sum": "Alicia Tournebize made headlines by completing her first career dunk as No. 1 South Carolina secured a commanding victory over Wofford. The win brings South Carolina's record to 12-0.",
+   "more": "Different outlets emphasize various aspects of the game; for instance, Yahoo Entertainment highlights Tournebize's dunk as a standout moment, while NBCSports.com notes the significance of the win in relation to South Carolina's previous undefeated season. The Big Lead focuses on the viral nature of the dunk and the crowd's reaction, showcasing the excitement it generated. Overall, the coverage underscores South Carolina's strong performance as they continue their unbeaten streak.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Alicia Tournebize throws down dunk as No. 1 South Carolina stays undefeated with blowout win over Wofford",
+     "title_en": "Alicia Tournebize throws down dunk as No. 1 South Carolina stays undefeated with blowout win over Wofford",
+     "url": "https://sports.yahoo.com/womens-college-basketball/breaking-news/article/alicia-tournebize-throws-down-dunk-as-no-1-south-carolina-stays-undefeated-with-blowout-win-over-wofford-200121367.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "NBCSports.com",
+     "title": "Robinson\u2019s career-high 17, Tournebize\u2019s dunk lead No. 1 South Carolina to 116-49 win over Wofford",
+     "title_en": "Robinson\u2019s career-high 17, Tournebize\u2019s dunk lead No. 1 South Carolina to 116-49 win over Wofford",
+     "url": "https://www.nbcsports.com/womens-college-basketball/news/robinsons-career-high-17-tournebizes-dunk-lead-no-1-south-carolina-to-116-49-win-over-wofford",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "The Big Lead",
+     "title": "Alicia Tournebize slams viral two-handed dunk in South Carolina rout of Wofford",
+     "title_en": "Alicia Tournebize slams viral two-handed dunk in South Carolina rout of Wofford",
+     "url": "https://www.thebiglead.com/alicia-tournebize-two-hand-dunk-south-carolina-wofford-video/",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-12",
+   "title": "Protests to 'Disconnect' CNews Held in Various French Cities",
+   "sum": "Demonstrations were organized in multiple cities across France to protest the continuous news channel CNews. The coalition known as 'CMort' aims to honor victims of racism while also making the event festive.",
+   "more": "The protests took place in major cities such as Paris, Marseille, Lyon, and Nice, drawing attention to CNews, which is part of the Bollor\u00e9 Group. Organizers described the demonstration as solemn but also aimed to celebrate life and resistance. The framing in different outlets emphasizes either the serious commitment to honoring victims or the festive nature of the events, highlighting a dual purpose to the protests.",
+   "coverage": [
+    {
+     "outlet": "20 Minutes",
+     "title": "CNews\u00a0: Des manifestations pour \u00ab\u00a0d\u00e9brancher\u00a0\u00bb la cha\u00eene d\u2019information en continu dans plusieurs villes de France",
+     "title_en": "CNews: Protests to 'Disconnect' the Continuous News Channel in Several Cities in France.",
+     "url": "https://www.20minutes.fr/societe/4269579-20261212-cnews-manifestations-debrancher-chaine-information-continu-plusieurs-villes-france",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Franceinfo.fr",
+     "title": "Des manifestations organis\u00e9es pour \"d\u00e9brancher CNews\" dans plusieurs villes de France samedi",
+     "title_en": "Protests Organized to 'Disconnect CNews' in Several Cities in France on Saturday.",
+     "url": "https://www.franceinfo.fr/economie/medias/des-manifestations-organisees-pour-debrancher-cnews-dans-plusieurs-villes-de-france-samedi_8326710.html",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-12",
+   "title": "Shana Mendes Crowned Miss France 2027",
+   "sum": "Shana Mendes, 19 years old and representing Nord-Pas-de-Calais, has been crowned Miss France 2027. The ceremony took place at Arena Futuroscope on December 12.",
+   "more": "Both articles highlight Shana Mendes's victory and her title's significance. 20 Minutes offers a perspective on the ceremony and invites readers to relive the event, whereas Le HuffPost provides a direct report on her crowning and mentions her predecessor. There is a shared focus on the date and location of the event, underscoring its importance in the context of the Miss France competition.",
+   "coverage": [
+    {
+     "outlet": "20 Minutes",
+     "title": "Miss France 2027\u00a0: Miss Nord-Pas-de-Calais (encore), Shana Mendes, 19 ans, a \u00e9t\u00e9 couronn\u00e9e",
+     "title_en": "Miss France 2027: Miss Nord-Pas-de-Calais (again), Shana Mendes, 19 years old, was crowned. Relive the Miss France 2027 ceremony with us.",
+     "url": "https://www.20minutes.fr/arts-stars/television/miss_france/4269595-20261212-direct-miss-france-2027-miss-maman-grande-premiere-va-succeder-hinaupoko-deveze",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Le HuffPost",
+     "title": "Miss France 2027\u00a0: Shana Mendes, Miss Nord-Pas-de-Calais, remporte la couronne",
+     "title_en": "Miss France 2027: Shana Mendes, Miss Nord-Pas-de-Calais, wins the crown. The title of Miss France was awarded to Shana Mendes, 19 years old, this Saturday, December 12, at the Arena Futuroscope, succeeding Hinaupoko Dev\u00e8ze.",
+     "url": "https://www.huffingtonpost.fr/divertissement/video/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-remporte-la-couronne_373331.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-12",
+   "title": "G\u00e9rard Filoche, Leftist Figure in French Politics, Passes Away at 80",
+   "sum": "G\u00e9rard Filoche, a prominent figure of the left wing of the Socialist Party in France, has died at the age of 80. He was a founding member of SOS Racisme.",
+   "more": "His family expressed that his passing brings sorrow to the leftist community. Different outlets highlight his significant contributions to anti-racism and socialism in France, with some framing his legacy as a symbol of the struggles faced by the left. The announcement of his death emphasizes the impact he had on the political landscape and the loss felt by his peers.",
+   "coverage": [
+    {
+     "outlet": "Le HuffPost",
+     "title": "G\u00e9rard Filoche, figure de l\u2019aile gauche du Parti socialiste, est mort",
+     "title_en": "G\u00e9rard Filoche, figure of the left wing of the Socialist Party, has died.",
+     "url": "https://www.huffingtonpost.fr/politique/article/gerard-filoche-figure-de-l-aile-gauche-du-parti-socialiste-est-mort_373463.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Franceinfo.fr",
+     "title": "G\u00e9rard Filoche, figure du PS puis de la gauche de la gauche, est mort \u00e0 l'\u00e2ge de 80 ans",
+     "title_en": "G\u00e9rard Filoche, figure of the PS and the left of the left, has died at the age of 80.",
+     "url": "https://www.franceinfo.fr/politique/gerard-filoche-figure-du-ps-puis-de-la-gauche-de-la-gauche-est-mort-a-l-age-de-80-ans_8327067.html",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-12",
+   "title": "116-Year-Old Woman Becomes World's Oldest Person",
+   "sum": "Naomi Whitehead, a resident of a senior living community in Pennsylvania, has been recognized as the world's oldest person following the death of Ethel Caterham. Caterham passed away at the age of 117.",
+   "more": "According to LongeviQuest, the organization responsible for verifying ages of supercentenarians, Whitehead took the title after Caterham's death. The recognition highlights the increasing number of individuals reaching advanced ages, particularly in senior living communities. This change in title represents a moment of acknowledgment for Whitehead's long life.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "A 116-year-old Pennsylvania woman is now the world's oldest person",
+     "title_en": "116-Year-Old Woman Becomes World's Oldest Person",
+     "url": "https://www.yahoo.com/news/us/article/naomi-whitehead-worlds-oldest-person-116-profile-164915595.html",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-12",
+   "title": "Electoral Board Dismisses Vox Challenges to Overseas Voting Results",
+   "sum": "The Central Electoral Board (JEC) has rejected Vox's appeals concerning the counting of overseas votes in 35 provinces. The board reaffirmed the validity of the election results amidst these challenges.",
+   "more": "Multiple sources report that the JEC ordered the declaration of elected candidates after assessing that there were no irregularities in the voting process. The board indicated that several appeals from Vox were deemed untimely and unfounded. Specifically, the Electoral Board of La Rioja also pointed out a lack of formal objections from Vox during the CERA voting session. Despite all outlets covering the same decision, there are subtle distinctions in how they report the reasons behind the dismissals.",
+   "coverage": [
+    {
+     "outlet": "El Mundo",
+     "title": "La Junta Electoral Central desestima todos los recursos de Vox contra el escrutinio del voto exterior en 35 provincias",
+     "title_en": "Central Electoral Board dismisses all Vox\u2019s appeals against the overseas vote counting in 35 provinces.",
+     "url": "https://www.elmundo.es/espana/2026/12/12/6b1d5338e9cf4ab07e8b4584.html",
+     "bias": "Lean Right",
+     "src": "ai"
+    },
+    {
+     "outlet": "Eldiario.es",
+     "title": "La Junta Electoral Provincial de La Rioja desestima la reclamaci\u00f3n de Vox sobre el voto CERA: \"Fuera de plazo y sin fundamento\"",
+     "title_en": "Provincial Electoral Board of La Rioja dismisses Vox's complaint regarding CERA vote: 'Out of time and unfounded.'",
+     "url": "https://www.eldiario.es/la-rioja/junta-electoral-provincial-rioja-desestima-reclamacion-vox-voto-cera-fuera-plazo-fundamento_1_13731643.html",
+     "bias": "Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Libertaddigital.com",
+     "title": "La Junta Electoral Central rechaza los recursos de Vox contra el escrutinio del voto exterior en 35 provincias",
+     "title_en": "Central Electoral Board rejects Vox\u2019s appeals against the overseas voting count in 35 provinces.",
+     "url": "https://www.libertaddigital.com/espana/politica/2026-12-12/la-junta-electoral-central-rechaza-los-recursos-de-vox-contra-el-escrutinio-del-voto-exterior-en-35-provincias-7504850/",
+     "bias": "Right",
+     "src": "ai"
+    },
+    {
+     "outlet": "Europapress.es",
+     "title": "La Junta Electoral Central desestima los recursos de Vox contra el escrutinio del voto exterior en 35 provincias",
+     "title_en": "Central Electoral Board dismisses Vox\u2019s appeals against the overseas vote counting in 35 provinces.",
+     "url": "https://www.europapress.es/nacional/noticia-junta-electoral-central-desestima-recursos-vox-contra-escrutinio-voto-exterior-35-provincias-20261212144248.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Elconfidencial.com",
+     "title": "La Junta Electoral Central desestima los recursos de Vox contra el escrutinio del voto exterior en 35 provincias",
+     "title_en": "Central Electoral Board dismisses Vox\u2019s appeals against the overseas vote counting in 35 provinces.",
+     "url": "https://www.elconfidencial.com/espana/2026-12-12/junta-electoral-central-rechaza-recursos-vox-1tps_4482984/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Www.abc.es",
+     "title": "La Junta Electoral Central desestima los recursos de Vox contra el escrutinio del voto exterior en 35 provincias",
+     "title_en": "Central Electoral Board dismisses Vox\u2019s appeals against the overseas vote counting in 35 provinces.",
+     "url": "https://www.abc.es/espana/junta-electoral-central-desestima-recursos-vox-escrutinio-20261212150628-nt.html",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-12",
+   "title": "Mass Protests Erupt in Germany Against Far-Right Party's Regional Government",
+   "sum": "Thousands of people have taken to the streets across Germany to protest against the rise of the far-right party Alternative for Germany (AfD), which recently formed its first regional government in Saxony-Anhalt. Demonstrations occurred in around 40 cities, with a significant focus on Berlin.",
+   "more": "The protests were triggered by the election of Ulrich Siegmund as the first regional leader from AfD in Saxony-Anhalt. Reports highlight that Berlin saw the largest gathering, with approximately 8,000 participants congregating at the Brandenburg Gate. Various organizations coordinated the demonstrations, indicating a broad opposition to the ultranationalist political shift. Coverage from different outlets emphasizes the urgency of these protests, with slogans like 'Never again is now' captured in the discourse.",
+   "coverage": [
+    {
+     "outlet": "20minutos.es",
+     "title": "Miles de personas marchan en Alemania contra la ultraderecha: \"Nunca m\u00e1s es ahora\"",
+     "title_en": "Thousands march in Germany against the far right: 'Never again is now'.",
+     "url": "https://www.20minutos.es/internacional/miles-personas-se-manifiestan-alemania-contra-ultraderecha-nunca-mas-es-ahora_7072664_0.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Elconfidencial.com",
+     "title": "La resaca electoral de Sajonia: miles de personas se manifiestan en Alemania contra la ultraderecha",
+     "title_en": "The electoral hangover from Saxony: thousands demonstrate in Germany against the far right.",
+     "url": "https://www.elconfidencial.com/mundo/2026-12-12/resaca-electoral-sajonia-miles-personas-manifiestan-alemania-ultraderecha_4483059/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Europapress.es",
+     "title": "Miles de personas protestan en toda Alemania contra la llegada de AfD al Gobierno regional de Sajonia-Anhalt",
+     "title_en": "Thousands protest across Germany against the rise of AfD in regional government.",
+     "url": "https://www.europapress.es/internacional/noticia-miles-personas-protestan-toda-alemania-contra-llegada-afd-gobierno-regional-sajonia-anhalt-20261213003923.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "DW (English)",
+     "title": "Miles de personas se manifiestan en Alemania contra la ultraderecha",
+     "title_en": "Thousands demonstrate in Germany against the far right.",
+     "url": "https://www.dw.com/es/miles-de-personas-se-manifiestan-en-alemania-contra-la-ultraderecha/a-80210136",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Elperiodico.com",
+     "title": "Miles de personas se manifiestan en Alemania contra la ultraderecha",
+     "title_en": "Thousands protest in Germany against the far right.",
+     "url": "https://www.elperiodico.com/es/internacional/20261212/miles-personas-manifiestan-alemania-ultraderecha-137428135",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-12",
+   "title": "Massive Protests in Tel Aviv for and against the New Israeli Government",
+   "sum": "Thousands of Israelis demonstrated simultaneously in Tel Aviv in support of and opposition to the new government led by Prime Minister Gadi Eisenkot. The protests resulted in injuries and police interventions.",
+   "more": "Demonstrators gathered in different locations, with supporters of Eisenkot rallying under the slogan 'Yes to change, no to hate' while opponents took to the streets following calls from former Prime Minister Benjamin Netanyahu. Right-wing parties were notably present, with figures like Itamar Ben Gvir encouraging attendance at the protests. The framing of the events varies, with some outlets emphasizing the call to action from Netanyahu and the presence of right-wing protesters, while others highlight the division in public sentiment towards the new government.",
+   "coverage": [
+    {
+     "outlet": "Actualidad-rt.com",
+     "title": "Calles llenas de manifestantes: multitudinarias marchas simult\u00e1neas a favor y en contra del nuevo gobierno de Israel (VIDEO)",
+     "title_en": "Streets filled with protesters: simultaneous massive marches for and against the new Israeli government (VIDEO)",
+     "url": "https://actualidad-rt.com/actualidad/642460-calles-llenas-manifestantes-multitudinarias-marchas-tel-aviv",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Lavozdegalicia.es",
+     "title": "Miles de israel\u00edes se manifiestan en Tel Aviv a favor y en contra del Gobierno de Eisenkot",
+     "title_en": "Thousands of Israelis demonstrate in Tel Aviv for and against the Eisenkot government",
+     "url": "https://www.lavozdegalicia.es/noticia/internacional/2026/12/12/miles-israelies-manifiestan-tel-aviv-favor-contra-gobierno-eisenkot/00031797111404088949235.htm",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Latercera.com",
+     "title": "Miles de personas se manifiestan en Tel Aviv a favor y en contra del nuevo gobierno israel\u00ed",
+     "title_en": "Thousands protest in Tel Aviv for and against the new Israeli government",
+     "url": "https://www.latercera.com/mundo/noticia/miles-de-personas-se-manifiestan-en-tel-aviv-a-favor-y-en-contra-del-nuevo-gobierno-israeli/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Europapress.es",
+     "title": "Manifestantes de derecha protestan contra el nuevo Gobierno de Israel",
+     "title_en": "Right-wing protesters demonstrate against the new Israeli government",
+     "url": "https://www.europapress.es/internacional/noticia-manifestantes-derecha-protestan-contra-nuevo-gobierno-israel-20261212224947.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "DW (English)",
+     "title": "Miles se manifiestan en Tel Aviv a favor y en contra de Eisenkot",
+     "title_en": "Thousands protest in Tel Aviv for and against Eisenkot",
+     "url": "https://www.dw.com/es/miles-se-manifiestan-en-tel-aviv-a-favor-y-en-contra-de-eisenkot/a-80210742",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-12",
+   "title": "Water Cannon Used Against Ben-Gvir During Protests",
+   "sum": "Itamar Ben-Gvir, Israel's former National Security Minister, was sprayed with a water cannon during protests against the Eisenkot government. The incident occurred as protesters blocked a highway in Tel Aviv.",
+   "more": "Al Jazeera reports that Ben-Gvir was specifically sprayed with sewage water during the protests. There are differences in how the incidents are framed, with one outlet focusing on the type of water used while another emphasizes the blockage of a highway. RT also covered the event, highlighting the use of water cannons against Ben-Gvir and other protesters without mentioning the type of water used. Overall, the events signify rising tensions in the political landscape of Israel.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Ben-Gvir sprayed by water cannon during anti-Eisenkot protest",
+     "title_en": "Ben-Gvir sprayed by water cannon during anti-Eisenkot protest",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Rt-english.com",
+     "title": "Ben-Gvir blasted with water cannon as Israeli protesters block highway (VIDEOS)",
+     "title_en": "Ben-Gvir blasted with water cannon as Israeli protesters block highway (VIDEOS)",
+     "url": "https://rt-english.com/news/650076-israel-protests-ben-gvir-water/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-12",
+   "title": "Trump Faces Critical Midterm Elections in Louisiana",
+   "sum": "Donald Trump is set to encounter a significant electoral challenge in the upcoming midterm elections as Democrats aim to secure two congressional seats in Louisiana. The districts have been redrawn to favor Republican candidates.",
+   "more": "The context surrounding these elections highlights the ongoing battle for control of the House, with Democrats looking to expand their majority. With Trump's popularity and support being closely observed, the outcomes in these districts are seen as a litmus test for his influence within the party. Different media outlets may frame the stakes differently, with some emphasizing the potential Democratic gains while others focus on Trump's role in rallying Republican support.",
+   "coverage": [
+    {
+     "outlet": "Newsweek",
+     "title": "Donald Trump faces final midterm test as Democrats fight to flip two seats",
+     "title_en": "Donald Trump faces final midterm test as Democrats fight to flip two seats",
+     "url": "https://www.newsweek.com/louisiana-runoff-elections-donald-trump-final-midterm-test-12818544",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-12",
+   "title": "Lessons from WNBA Players on Rebuilding American Democracy",
+   "sum": "The WNBA's recent season highlighted significant advancements in player rights and revenue sharing. This development underscores the potential for sports leagues to influence broader societal issues.",
+   "more": "The conclusion of the WNBA's 30th season marked a pivotal moment with the implementation of a new collective bargaining agreement that enhances player compensation and rights. This landmark agreement will allow players to receive an average of nearly 20 percent of league revenue, indicating a shift toward players having a stronger voice and stake in their profession. The framing around this advancement varies, with some outlets emphasizing the potential impact of sports organizations on democratic values, while others focus on the financial implications for players and the league as a whole.",
+   "coverage": [
+    {
+     "outlet": "Ms. Magazine",
+     "title": "What WNBA Players Can Teach Us About Rebuilding American Democracy",
+     "title_en": "What WNBA Players Can Teach Us About Rebuilding American Democracy",
+     "url": "https://msmagazine.com/2026/12/12/wnba-women-basketball-players-union-solidarity-democracy-trump/",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-12",
+   "title": "Louisiana to Hold Final Congressional Runoffs for Midterms",
+   "sum": "Louisiana will determine the final two congressional seats in Saturday's runoffs. This event marks the conclusion of the midterm elections.",
+   "more": "The runoffs are significant as they will fill the last vacant House seats for this election cycle. Different media outlets have highlighted the importance of these races in shaping the balance of power in Congress. Some sources emphasize the competitive nature of the races, while others focus on the implications for local governance.",
+   "coverage": [
+    {
+     "outlet": "Abcnews.com",
+     "title": "Louisiana to decide final 2 midterm House seats in Saturday runoffs",
+     "title_en": "Louisiana to decide final 2 midterm House seats in Saturday runoffs.",
+     "url": "https://abcnews.com/US/wireStory/louisiana-decide-final-2-midterm-house-seats-saturday-138866592",
+     "bias": "Lean Left",
      "src": "ai"
     }
    ]

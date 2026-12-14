@@ -1,0 +1,120 @@
+{
+ "date": "2026-12-13",
+ "updated": "Dec 14, 02:17 UTC",
+ "stories": [
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-13",
+   "title": "Family of Slain NYC Chef Arrives for Funeral",
+   "sum": "The family of Liang 'Jacky' Jie Cai has arrived in New York City from China for his funeral. Their arrival came after President Donald Trump approved a request for their visas made by Mayor Zohran Mamdani.",
+   "more": "Both NBC News and Fox News report on the arrival of Jacky Liang's family, emphasizing the role of President Trump and Mayor Mamdani in facilitating their U.S. visas. NBC News mentions the family's prior difficulty in obtaining visas, while Fox News quotes directly from Mayor Mamdani regarding the approval process. The framing is similar in both articles, highlighting a cooperative effort between Trump and Mamdani to assist the family during a tragic time.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Family of slain NYC chef arrives for funeral after joint effort by Trump and Mamdani",
+     "title_en": "Family of slain NYC chef arrives for funeral after joint effort by Trump and Mamdani.",
+     "url": "https://www.nbcnews.com/politics/donald-trump/family-slain-nyc-chef-arrives-funeral-joint-effort-trump-mamdani-rcna614263",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Fox News",
+     "title": "Family of slain subway victim Jacky Liang arrives in NYC after Trump approves visas, Mamdani says",
+     "title_en": "Family of slain subway victim Jacky Liang arrives in NYC after Trump approves visas, Mamdani says.",
+     "url": "https://www.foxnews.com/us/family-slain-subway-victim-jacky-liang-arrives-nyc-trump-approves-visas-mamdani-says",
+     "bias": "Lean Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-13",
+   "title": "Protests Erupt in Israel Over New Government",
+   "sum": "Thousands participated in opposing rallies in Tel Aviv addressing Gadi Eisenkot's new government. The protests reflect divisions within the public regarding the government's direction.",
+   "more": "On Gadi Eisenkot's second day as prime minister, rival demonstrations occurred, indicating a significant divide among the population. Netanyahu urged his supporters to rally in a location previously used for protests against his former government. In contrast, officials from Eisenkot's administration organized a separate event promoting positivity and change. The framing of these events highlights the contrasting messages from different political factions.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Israelis hold rival rallies for and against Eisenkot\u2019s new government",
+     "title_en": "Israelis hold rival rallies for and against Eisenkot\u2019s new government",
+     "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Haaretz",
+     "title": "Protests to be held in Tel Aviv for and against Eisenkot's government",
+     "title_en": "Protests to be held in Tel Aviv for and against Eisenkot's government",
+     "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-12/ty-article/.premium/protests-to-be-held-in-tel-aviv-for-and-against-eisenkots-government/000001a2-6af8-d505-a1e2-ebfb1e8a0000",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-13",
+   "title": "Massive Rallies Erupt in Israel for and Against New Government",
+   "sum": "Thousands of Israelis participated in rival demonstrations in Tel Aviv following Gadi Eisenkot's second day as prime minister. The protests highlight the polarized views surrounding Eisenkot's new government.",
+   "more": "The demonstrations featured both supporters and opponents of the new government, showcasing the division in public opinion. Ousted Prime Minister Benjamin Netanyahu urged people to express their opinions through participation in the rallies. While both pro and anti-government sentiments were present, the framing focuses on the scale of participation and the implications for Eisenkot's administration.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Israelis hold rival rallies for and against Eisenkot\u2019s new government",
+     "title_en": "Israelis hold rival rallies for and against Eisenkot\u2019s new government.",
+     "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "RTE",
+     "title": "Thousands join rallies for and against new Israeli govt",
+     "title_en": "Thousands join rallies for and against new Israeli govt.",
+     "url": "https://www.rte.ie/news/world/2026/1212/1602731-israel-protests/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-13",
+   "title": "Rebuilding the Republican Party in California",
+   "sum": "A plan has been proposed to revitalize the Republican Party in California. This agenda focuses on infrastructure, candidate training, and mobilizing voters in anticipation of Democratic actions.",
+   "more": "The proposed strategy aims to strengthen the Republican presence in California through targeted initiatives. Key components include enhancing infrastructure, preparing potential candidates for elections, and ensuring voter turnout. There is an emphasis on being proactive in response to the Democratic Party's initiatives. Different outlets may vary in their emphasis on the urgency of these actions or the specific challenges faced by the party.",
+   "coverage": [
+    {
+     "outlet": "Wnd.com",
+     "title": "The plan to rebuild the Republican party in California",
+     "title_en": "The plan to rebuild the Republican party in California",
+     "url": "https://www.wnd.com/2026/12/plan-rebuild-republican-party-california/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-13",
+   "title": "Miche\u00e1l Martin Prepares for G20 Summit at Trump\u2019s Golf Resort",
+   "sum": "Taoiseach Miche\u00e1l Martin is heading to a challenging G20 summit at Trump\u2019s golf resort. Key topics on his agenda include deregulation, artificial intelligence, and the golf course named the Blue Monster.",
+   "more": "The framing of the event underscores the potential challenges Martin may face at the summit, particularly in relation to his interactions with Donald Trump. Additionally, the choice of venue highlights the controversial aspects of the summit, given Trump's polarized reputation. The focus on specific issues like deregulation and AI suggests a strategic approach to the discussions that could resonate with various interests present at the summit.",
+   "coverage": [
+    {
+     "outlet": "TheJournal.ie",
+     "title": "What awaits Miche\u00e1l Martin as he heads to Trump\u2019s golf resort for a testy G20 summit?",
+     "title_en": "What awaits Miche\u00e1l Martin as he heads to Trump\u2019s golf resort for a testy G20 summit?",
+     "url": "https://www.thejournal.ie/micheal-martin-g20-summit-miami-florida-preview-7252846-Dec2026/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  }
+ ]
+}
