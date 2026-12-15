@@ -1,0 +1,156 @@
+{
+ "date": "2026-12-14",
+ "updated": "Dec 15, 08:08 UTC",
+ "stories": [
+  {
+   "cat": "tech",
+   "date": "2026-12-14",
+   "title": "Microsoft's President Warns of Human-Centric Cybersecurity Threats",
+   "sum": "Microsoft's president highlights that human factors are currently the most significant cybersecurity threats. Recent disruptions across various regions serve as a warning for future challenges.",
+   "more": "He emphasizes that the recent events, which have happened from Australia to Europe, illustrate an impending 'perfect storm' in cybersecurity. The focus is on how human behavior, rather than just technological vulnerabilities, plays a critical role in these threats. This framing places responsibility not just on technology, but also on individuals and organizations to enhance their cybersecurity practices.",
+   "coverage": [
+    {
+     "outlet": "Business Insider",
+     "title": "A cybersecurity \u2018perfect storm\u2019 is here, and Microsoft\u2019s president says the biggest near-term threat is human",
+     "title_en": "A cybersecurity \u2018perfect storm\u2019 is here, and Microsoft\u2019s president says the biggest near-term threat is human.",
+     "url": "https://www.businessinsider.com/microsoft-president-brad-smith-cybersecurity-ai-perfect-storm-bad-actors-2026-12",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-14",
+   "title": "Woman Shares Harrowing Experience of Being Raped After Husband Drugged Her",
+   "sum": "Joanne Young recounted her traumatic experience in an interview with BBC Newsnight, emphasizing that she once believed her long marriage was happy. She warns that such incidents could happen to anyone.",
+   "more": "In the interview, Young opens up about the betrayal she felt from her husband and the subsequent trauma of the assault. She highlights the importance of discussing such issues openly to raise awareness. The framing focuses on her personal narrative and the broader implications of trust and safety in relationships.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Woman raped by strangers after husband drugged her, tells BBC it could happen to anyone",
+     "title_en": "Woman raped by strangers after husband drugged her, tells BBC it could happen to anyone",
+     "url": "https://www.bbc.co.uk/news/articles/c3grek95n90xo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-14",
+   "title": "Returning to Argentina with Political Aspirations",
+   "sum": "A political figure returned to Argentina with the goal of transforming politics but faced significant challenges. The unexpected difficulty was the need to 'help Argentina.'",
+   "more": "The article discusses the individual's experiences abroad, highlighting the valuable lessons learned that were meant to aid their objectives upon returning. However, they encountered an unforeseen struggle that obstructed their dreams of political transformation. This framing emphasizes the contrast between aspirations and reality, focusing on the challenges faced in the local context.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Volvi\u00f3 al pa\u00eds con la meta de transformar la pol\u00edtica y tuvo que afrontar la batalla m\u00e1s dura: \u201cAyudar a la Argentina\u201d",
+     "title_en": "Returned to the country with the goal of transforming politics and faced the toughest battle: 'Help Argentina.'",
+     "url": "https://www.lanacion.com.ar/lifestyle/volvio-al-pais-con-la-meta-de-transformar-la-politica-y-tuvo-que-afrontar-la-batalla-mas-dura-ayudar-nid14122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-14",
+   "title": "Somali Airlines Resumes Operations After 35 Years",
+   "sum": "Somalia's national airline has resumed flights following a 35-year hiatus. This development is part of broader initiatives to restore the country's transportation infrastructure.",
+   "more": "Both articles note the significance of Somali Airlines' return after a lengthy absence due to the civil war. The BBC emphasizes the airline's role in re-establishing connections with the world, while DW focuses on the imagery of the planes landing at Mogadishu's airport. The framing highlights the airline's symbolic importance in the nation's recovery and redevelopment efforts.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Somalia's national airline takes off again after 35 years on the ground",
+     "title_en": "Somalia's national airline takes off again after 35 years on the ground",
+     "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "DW (English)",
+     "title": "Somali Airlines back in the sky after 35-year break",
+     "title_en": "Somali Airlines back in the sky after 35-year break",
+     "url": "https://www.dw.com/en/somali-airlines-back-in-the-sky-after-35-year-break/a-80214189",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-14",
+   "title": "Public Hearings Begin for Grooming Gangs Inquiry",
+   "sum": "The national inquiry into grooming gangs has commenced a week of public hearings. Some victims have expressed skepticism and are choosing not to participate.",
+   "more": "The inquiry aims to address the concerns raised by survivors regarding grooming gangs and their impact on communities. While some survivors are stepping forward to share their experiences, a notable number remain skeptical about the inquiry's intentions and effectiveness. This division among victims highlights the need for trust and transparency in the proceedings.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Survivors to address grooming gangs inquiry as public hearings begin",
+     "title_en": "Survivors to address grooming gangs inquiry as public hearings begin",
+     "url": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "eastasia",
+   "date": "2026-12-14",
+   "title": "Houthi Attacks Challenge Saudi Arabia's Vision",
+   "sum": "Recent Houthi attacks are posing significant threats to Crown Prince Mohammed bin Salman's ambitions for Saudi Arabia. These incidents have led to increased security concerns and disruptions in travel, pushing firms to consider other Gulf hubs for their operations.",
+   "more": "The Japan Times highlights the impact of these attacks on the broader economic aspirations of Saudi Arabia under MBS. While some outlets may focus on the geopolitical ramifications, this article emphasizes the direct effects on business and investment decisions. The framing in The Japan Times leans towards the economic implications rather than the political narrative surrounding the Houthi conflict.",
+   "coverage": [
+    {
+     "outlet": "The Japan Times",
+     "title": "Houthi attacks threaten MBS\u2019 grand ambitions for Saudi Arabia",
+     "title_en": "Houthi attacks threaten MBS\u2019 grand ambitions for Saudi Arabia",
+     "url": "https://www.japantimes.co.jp/news/2026/12/14/world/politics/houthi-attacks-mbs-saudi-arabia/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-14",
+   "title": "Democrats Choose Philadelphia for 2028 Presidential Convention",
+   "sum": "The Democratic National Committee has selected Philadelphia as the location for its 2028 presidential convention. They expressed that the city embodies the 'broad coalition' they aim to create.",
+   "more": "The announcement highlights the DNC's strategic focus on inclusivity, as Philadelphia is recognized for its diversity. This decision may also reflect an effort to engage various voter demographics ahead of the election. Different outlets might emphasize varying aspects of Philadelphia's significance to the party\u2019s mission based on historical context or geographic importance.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Democrats announce Philadelphia as pick for 2028 presidential convention",
+     "title_en": "Democrats announce Philadelphia as pick for 2028 presidential convention",
+     "url": "https://www.aljazeera.com/news/2026/12/14/democrats-announce-philadelphia-as-pick-for-2028-presidential-convention",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-14",
+   "title": "Trump to Host Israeli Prime Minister at Mar-a-Lago",
+   "sum": "Former President Donald Trump will welcome Israeli Prime Minister Gadi Eisenkot at his Mar-a-Lago estate next week. Their discussions are expected to focus on the situation in Gaza and the conflict in Iran.",
+   "more": "The meeting comes as the US-Israeli alliance faces increased scrutiny amid ongoing regional tensions. Different media outlets may highlight varying implications of their discussions, such as foreign policy shifts or the impact on domestic perceptions of Trump\u2019s relations with Israel. Additionally, perspectives on the significance of this meeting can differ based on the current political climate and ongoing conflicts in the region.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
+     "title_en": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week.",
+     "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  }
+ ]
+}
