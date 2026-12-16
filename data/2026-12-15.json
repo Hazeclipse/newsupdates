@@ -1,0 +1,104 @@
+{
+ "date": "2026-12-15",
+ "updated": "Dec 16, 04:55 UTC",
+ "stories": [
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-15",
+   "title": "Delcy Rodr\u00edguez Signs Pardon for Over 1,000 Political Prisoners in Venezuela",
+   "sum": "Delcy Rodr\u00edguez has signed a decree granting amnesty to more than 1,000 individuals linked to Venezuela's political conflict. This includes over 300 people who were imprisoned and extends benefits to others under precautionary measures or alternative penalties.",
+   "more": "The interim president emphasized the importance of national reconciliation through this action. Many of the pardoned individuals were involved in protests against the government over the past decades and faced detention under the Chavista regime. While both articles report on the pardon, 'Latercera' focuses on the extended benefits for those not included, whereas 'La Nacion' highlights the historical context of the political protests leading to these detentions.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Delcy Rodr\u00edguez firma indulto que beneficiar\u00e1 a m\u00e1s de mil personas vinculadas al conflicto pol\u00edtico venezolano",
+     "title_en": "Delcy Rodr\u00edguez Signs Pardon Benefiting More Than 1,000 People Linked to the Venezuelan Political Conflict",
+     "url": "https://www.latercera.com/mundo/noticia/delcy-rodriguez-firma-indulto-que-beneficiara-a-mas-de-mil-personas-vinculadas-al-conflicto-politico-venezolano/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "La Nacion",
+     "title": "Delcy Rodr\u00edguez firm\u00f3 un decreto para indultar a m\u00e1s de 1000 presos pol\u00edticos: \u201cReconciliaci\u00f3n nacional\u201d",
+     "title_en": "Delcy Rodr\u00edguez Signed a Decree to Grant Amnesty to Over 1,000 Political Prisoners: 'National Reconciliation'",
+     "url": "https://www.lanacion.com.ar/el-mundo/delcy-rodriguez-firmo-un-decreto-para-indultar-a-mas-de-1000-presos-politicos-reconciliacion-nid14122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-15",
+   "title": "Incidents at Clausura Final Attributed to Hats Bringing Uncredentialed People",
+   "sum": "The incidents during the Clausura final were attributed to fan groups bringing people without tickets. Government Minister Axel Kicillof highlighted that this led to problems and disturbances.",
+   "more": "Bianco pointed out that the actions of fan groups contributed to the overflow at the River-Central match, resulting in various issues. He emphasized the negative consequences of allowing uncredentialed individuals into the event. The framing across different outlets may differ in their focus on the role of fan organizations versus the overall management of the event.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Bianco atribuy\u00f3 los incidentes en la final del Clausura a que las pe\u00f1as llevaron gente sin \u201centradas\u201d",
+     "title_en": "Bianco attributed the incidents at the Clausura final to fan groups bringing people without tickets.",
+     "url": "https://www.lanacion.com.ar/deportes/futbol/bianco-atribuyo-los-incidentes-en-la-final-del-clausura-a-que-las-penas-llevaron-gente-sin-entradas-nid14122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-15",
+   "title": "Trump Addresses Ukraine War Amid G20 Talks",
+   "sum": "Trump emphasized the need for mutual effort to resolve the war in Ukraine, stating 'it takes two to tango.' This statement follows Russian President Putin's address at the G20 meeting.",
+   "more": "The commentary indicates that the G20 talks are concluding in Miami, with the presidency soon transitioning to the UK. Various media outlets may focus on the implications of Trump's remarks in relation to international diplomacy and the ongoing conflict. The framing of Trump's statement may differ, with some highlighting his perspective on negotiations while others might critique his stance on accountability.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+     "title_en": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "eastasia",
+   "date": "2026-12-15",
+   "title": "Trump Signs $500 Billion Trade Deal with India",
+   "sum": "President Trump has signed a significant trade deal with India, valued at $500 billion. This agreement may enhance diplomatic relations between the two nations following recent tensions over tariffs imposed by the U.S.",
+   "more": "The deal is viewed as a potential step towards resolving ongoing disputes stemming from President Trump's tariffs on Indian goods, which had caused friction between the two countries. By moving forward with this agreement, both nations aim to foster a more cooperative economic relationship. The framing of this development may vary among different outlets, with some emphasizing economic opportunities while others highlight the political context of the trade negotiations.",
+   "coverage": [
+    {
+     "outlet": "The Japan Times",
+     "title": "Trump signs trade deal with India, saying it is worth $500 billion",
+     "title_en": "Trump signs trade deal with India, saying it is worth $500 billion.",
+     "url": "https://www.japantimes.co.jp/business/2026/12/15/trump-trade-india-500-billion/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-15",
+   "title": "Senegal\u2019s Faye Enacts 2027 Budget to Secure IMF Loan",
+   "sum": "President Faye has decreed Senegal's 2027 budget, circumventing parliamentary approval to access a $2.2 billion loan from the IMF. This move marks another instance of the president bypassing parliament.",
+   "more": "By enacting the budget without parliamentary oversight, President Faye aims to address Senegal's financial needs more swiftly. This decision has sparked discussions about the implications for democratic processes and governance in the country. Different media outlets may frame this decision either as a necessary step for economic recovery or as a concerning trend towards authoritarianism.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Senegal\u2019s Faye bypasses parliament to enact 2027 budget for IMF bailout",
+     "title_en": "Senegal\u2019s Faye bypasses parliament to enact 2027 budget for IMF bailout",
+     "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  }
+ ]
+}

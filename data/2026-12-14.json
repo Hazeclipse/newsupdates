@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "updated": "Dec 15, 08:08 UTC",
+ "updated": "Dec 16, 04:55 UTC",
  "stories": [
   {
    "cat": "tech",
@@ -149,6 +149,799 @@
      "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week",
      "bias": "Lean Left",
      "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-14",
+   "title": "Apple Delays Siri Recap and Live Rewind Features",
+   "sum": "Apple has postponed the release of Siri Recap and Live Rewind features that would have made the Apple Watch Series 12 and Ultra 4 always-listening devices. The company aims to refine these features further before public release.",
+   "more": "The announcement came in conjunction with the iOS 27.3 release, where these features were notably absent. Users still have the option to test them out in public and developer betas. Different outlets maintain a similar framing around the delay, emphasizing the commitment to quality and refinement.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "Apple is delaying Siri Recap and Live Rewind",
+     "title_en": "Apple is delaying Siri Recap and Live Rewind",
+     "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "CNET",
+     "title": "Apple Delays Its Always-Listening Siri Recap and Live Rewind Features",
+     "title_en": "Apple Delays Its Always-Listening Siri Recap and Live Rewind Features",
+     "url": "https://www.cnet.com/tech/apple-siri-recap-live-rewind-delay/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-14",
+   "title": "Proposed Child Safety Bill Could Impact Encryption Practices for Companies",
+   "sum": "The STOP CSAM Act aims to hold platforms accountable for reckless behavior concerning child exploitation material. This legislation may compel companies to scan encrypted files to avoid liability.",
+   "more": "The bill, which is being attached to a defense bill, would allow survivors to sue platforms for any irresponsible actions they take. While the intention is to enhance child protection, there are concerns about the implications this could have for user privacy and the integrity of encryption. Different outlets may vary in emphasizing either the protective aspects of the legislation or the potential drawbacks regarding privacy rights.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "A Child Safety Bill Would Make Using Encryption a Liability for Companies",
+     "title_en": "A Child Safety Bill Would Make Using Encryption a Liability for Companies",
+     "url": "https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-14",
+   "title": "Apple Releases iOS 27.3 Update with Expanded Siri AI",
+   "sum": "Apple has released the iOS 27.3 update, which enhances Siri AI and includes updates to other apps. This marks another significant software update from Apple.",
+   "more": "The update not only focuses on Siri AI but also improves Safari, Health, and Apple TV apps, indicating Apple's commitment to enhancing user experience across all facets of its ecosystem. The release follows a major overhaul of Siri AI earlier this year, suggesting a continuing trend toward improved artificial intelligence integration in Apple's products. Different outlets may vary in emphasizing the impact of these AI enhancements, with some focusing on user engagement while others highlight the technical advancements.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "Apple\u2019s iOS 27.3 update expands Siri AI",
+     "title_en": "Apple\u2019s iOS 27.3 update expands Siri AI",
+     "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-14",
+   "title": "Kodiak Initiates Daily Driverless Freight Operations in Texas",
+   "sum": "Kodiak AI has launched daily driverless freight operations in Texas, specifically for Ikea between Dallas and Houston. This milestone marks the removal of the human safety driver from its long-haul semitrucks on public highways.",
+   "more": "The first run was completed on December 5th after four years of development. This step represents a significant advancement in autonomous logistics, showcasing Kodiak's capability to operate without human oversight. The implications for the freight industry could be considerable, as it sets a precedent for widespread adoption of driverless technology in logistics.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "Kodiak launches daily driverless freight runs in Texas",
+     "title_en": "Kodiak launches daily driverless freight runs in Texas",
+     "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-14",
+   "title": "Google Revamps Gemini AI to Resemble Meta's Muse",
+   "sum": "Google is significantly updating its Gemini AI to enhance its functionality and aesthetic appeal, making it resemble popular AI agents like Meta's Muse. This update comes as Google aims to catch up in the competitive AI landscape.",
+   "more": "The revamp positions Gemini to better compete with other AI agents that have gained traction in the market. While Google originally debuted Gemini Spark earlier in the year, the upcoming changes signify an effort to stay relevant and align with user expectations. Different outlets may highlight the competitive nature of this update, with some focusing on Google's historical lead in AI and others emphasizing the rapid advancements of rivals like Meta.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "Gemini AI is getting a Muse-like agentic makeover",
+     "title_en": "Gemini AI is getting a Muse-like agentic makeover.",
+     "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-14",
+   "title": "Judge Dismisses Classified Leak Case Against James Comey",
+   "sum": "A U.S. federal judge has dismissed the charges against former FBI Director James Comey related to an alleged classified leak. The judge cited a lapse in the five-year statute of limitations.",
+   "more": "The dismissal of the case has been characterized as a significant development amid ongoing legal battles involving Donald Trump. Comey has referred to the charges as an abuse of power, while Trump has expressed intentions to refile the charges against Comey. Different outlets have framed the developments with varying emphasis on the political context of the dismissal and its implications for Trump\u2019s legal strategy.",
+   "coverage": [
+    {
+     "outlet": "Google News",
+     "title": "Judge tosses Trump\u2019s classified leak case against ex-FBI head James Comey - Al Jazeera",
+     "title_en": "Judge tosses Trump\u2019s classified leak case against ex-FBI head James Comey",
+     "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMitAFBVV95cUxNd2NJdU0wY0tRWEljdXBuMkVVR0sxSFBwd0Y5enNiN1BXR3ZtWVg2ejg0bENiVlZDVm9XbWxGenBCdFByeHFVVVBVQ0NBX3FKQkNqU0hRbEc0S3VURzJZY2dQSEowZHlSZmk4ZEVFZ3pnZm40UmNtZjdEYWVBUXp2MnZyeUxvOWJwUS1kZmRhYVJ0cDVWaVBBRGJEUWFBUTRjam9YcW5UcFppN0phdWM1TDAzdHXSAboBQVVfeXFMTlM4WThFenpLUE5SVGZRbHNVUHdBeUZPOFlYeU8xZWs5UkN1WkRRLUhRQ2l4SHRsN1FvbnZpSFBsX2VrS3dGTzFLSGV5NnIzekNmemNYaVpPTXJhaFYxZ05VLWdGMmV1QnpwMVl4QjFIQVZqU3g5VHpmcjRvWUtOeXRtR3RiYlI0OFFBeW5vUTZGN2twVm41aHd4cVNBQ1lKVmFMaXZ1TUdwSW8ySTFzNl9XWGx5OEhFUFJ3?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9ycnNpX7Fgw4CzBkeERt5MXoexzAYZBZWUM-jk4tr7ohpbFd8ICMOm_9ifnTRN0op1Fs32ZDt6ai9hCThgjwWXlb4Nnht4n",
+     "bias": null,
+     "src": "none"
+    },
+    {
+     "outlet": "Abcnews.com",
+     "title": "Judge dismisses classified leaks charges against former FBI Director James Comey",
+     "title_en": "U.S. federal judge throws out charges against James Comey related to alleged classified leak",
+     "url": "https://abcnews.com/Politics/judge-dismisses-classified-leaks-charges-former-fbi-director/story?id=138918996",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Judge tosses Trump\u2019s classified leak case against ex-FBI head James Comey",
+     "title_en": "Judge dismisses Trump officials\u2019 classified leak charges",
+     "url": "https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-14",
+   "title": "Proposed Child Safety Bill Raises Concerns Over Encryption",
+   "sum": "A proposed bill aimed at child safety may compel companies to scan encrypted files. This legislation could also allow survivors to sue platforms for negligent behavior.",
+   "more": "The STOP CSAM Act, which is linked to a defense bill that the House plans to pass soon, has generated debate over its implications for privacy and security. While some argue it is necessary to protect children, others worry that requiring companies to scan encrypted files could compromise user privacy. The bill highlights the ongoing tension between safeguarding minors and maintaining data security.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "A Child Safety Bill Would Make Using Encryption a Liability for Companies",
+     "title_en": "A Child Safety Bill Would Make Using Encryption a Liability for Companies",
+     "url": "https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-14",
+   "title": "MPs Call for Urgent Review of Prince Harry's Family Security",
+   "sum": "Members of Parliament are urging the home secretary to reassess the security arrangements for Prince Harry and his family. They argue that his status as a highly recognizable public figure necessitates enhanced protection.",
+   "more": "The MPs emphasize the importance of ensuring the safety of the Duke of Sussex and his family, highlighting concerns related to their visibility and public attention. The call for a review comes amid ongoing debates regarding royal security and public funding. Different outlets may focus on varying aspects of the security measures and public opinion surrounding the royal family's protection needs.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "MPs urge home secretary to 'urgently review' Prince Harry's family security",
+     "title_en": "MPs urge home secretary to 'urgently review' Prince Harry's family security",
+     "url": "https://www.bbc.co.uk/news/articles/cm1j645ed4z0o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-14",
+   "title": "Ukrainian Man Sentenced for Islamophobic Attacks on Mosques in East London",
+   "sum": "Illia Bilyk has been sentenced for vandalizing east London mosques. He claimed to have been recruited and paid by a Russian speaker via Telegram.",
+   "more": "The case highlighted the intersection of individual hate crimes and broader geopolitical tensions. Bilyk's actions were described as part of a targeted campaign against Muslims, raising concerns about rising Islamophobia. Different outlets emphasize the role of social media in facilitating extremist behavior, noting that such recruitment can occur across borders, aggravating local hostilities.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Ukrainian man jailed for Islamophobic attacks on east London mosques",
+     "title_en": "Ukrainian man jailed for Islamophobic attacks on east London mosques",
+     "url": "https://www.bbc.co.uk/news/articles/c63egqxd358no",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-14",
+   "title": "Supreme Court Declines to Review Ten Commandments Display in Schools",
+   "sum": "The Supreme Court has decided not to hear challenges to laws mandating the display of the Ten Commandments in public schools in Texas and Louisiana. This decision allows the legal standing of these laws to remain intact.",
+   "more": "Both NBC News and CNN report that the Supreme Court's choice not to intervene confirms a ruling from a conservative appeals court that supported the display of the Ten Commandments. NBC News emphasizes the overall refusal to hear the case, while CNN highlights the specifics of how the ruling aligns with conservative judicial principles. Both outlets frame the decision as a significant moment in the ongoing debate over religious displays in public education.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Supreme Court rebuffs challenge to laws requiring Ten Commandments in public schools",
+     "title_en": "Supreme Court rebuffs challenge to laws requiring Ten Commandments in public schools",
+     "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-texas-louisiana-laws-ten-commandments-public-schools-rcna614509",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Supreme Court won\u2019t stop Texas from requiring display of Ten Commandments in schools | CNN Politics",
+     "title_en": "Supreme Court won\u2019t stop Texas from requiring display of Ten Commandments in schools",
+     "url": "https://www.cnn.com/2026/12/14/politics/supreme-court-texas-10-commandments",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-14",
+   "title": "Meta's 'Project Vellum' Aims to Train AI Using Millions of Books Without Author Compensation",
+   "sum": "Newly unsealed documents provide insight into Meta's 'Project Vellum,' a secretive initiative focused on training AI by scanning millions of books. The efforts have raised concerns about author compensation and intellectual property.",
+   "more": "The documents reveal that Meta seeks to utilize vast literary resources to enhance its AI capabilities, which has sparked significant debate regarding the ethical implications of using copyrighted materials without consent. Critics argue that this approach undermines the rights of authors and the value of their work. Conversely, proponents may argue that advancements in AI could potentially benefit the literary community in the long run through increased visibility and outreach.",
+   "coverage": [
+    {
+     "outlet": "Politico",
+     "title": "'Project Vellum': Inside Meta's effort to train AI on millions of books \u2014 without paying the authors",
+     "title_en": "'Project Vellum': Inside Meta's effort to train AI on millions of books \u2014 without paying the authors.",
+     "url": "https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-14",
+   "title": "Teen Charged in Jacky Liang's Killing Faces Arraignment Following Global Rallies",
+   "sum": "A teenage suspect in the murder of Jacky Liang is set to appear in court after widespread rallies took place over the weekend. People gathered internationally to honor Liang's memory and advocate for justice.",
+   "more": "The event, known as National Jacky Liang Day, saw thousands participating in rallies in various locations, including New York. Attendees expressed their sorrow and demanded accountability for Liang's death. Different outlets emphasize the public outcry and the sense of community that has emerged in response to the tragedy, highlighting the emotional impact on those involved.",
+   "coverage": [
+    {
+     "outlet": "CNN",
+     "title": "Teen charged in Jacky Liang's killing faces arraignment after a weekend of rallies",
+     "title_en": "Teen Charged in Jacky Liang's Killing Faces Arraignment after a Weekend of Rallies",
+     "url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-14",
+   "title": "New Technology Aims to Combat Used Car Scams",
+   "sum": "A new technology developed by TAMM Marketplace is designed to verify used car listings using records from Abu Dhabi police and government. This system is now available for licensing in U.S. cities.",
+   "more": "The technology could potentially reduce the prevalence of scams in the used car market by ensuring that listings are authentic and compliant with official records. While Fox News highlights the practical applications in the U.S., the focus on Abu Dhabi's existing systems may differ from other outlets that may emphasize broader implications for consumer protection. Overall, the initiative is welcomed as a step towards enhancing transparency and trust in the used car purchasing process.",
+   "coverage": [
+    {
+     "outlet": "Fox News",
+     "title": "Could new tech put an end to used car scams?",
+     "title_en": "Could new tech put an end to used car scams?",
+     "url": "https://www.foxnews.com/tech/new-tech-end-used-car-scams",
+     "bias": "Lean Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-14",
+   "title": "Settlement Reached in Lawsuit Over Federal Worker Job Cuts",
+   "sum": "The Trump administration and federal worker unions have reached a settlement in a significant lawsuit concerning job cuts. This agreement addresses the issues faced by federal employees impacted by the administration's actions.",
+   "more": "The settlement comes after employees were reportedly forced out of their jobs, igniting a legal battle with unions advocating for workers' rights. Both sides appear to have negotiated terms that help protect the interests of the affected workers. The framing of this settlement may vary among different outlets, with some focusing on the relief for workers while others highlight the implications for federal labor relations.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Trump administration and federal worker unions reach settlement over DOGE cuts",
+     "title_en": "Trump administration and federal worker unions reach settlement over DOGE cuts.",
+     "url": "https://www.nbcnews.com/politics/doge/trump-administration-federal-unions-reach-deal-doge-cuts-rcna614566",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-14",
+   "title": "Israel Launches Independent Investigation into October 7 Attack",
+   "sum": "Israel has initiated an independent investigation regarding the October 7 attack that resulted in significant casualties. The inquiry aims to assess political and military responsibilities surrounding the incident.",
+   "more": "This independent probe was a key electoral promise by Prime Minister Gadi Eisenkot. It will focus on the actions and decisions made before and after the attack that led to 1,200 deaths and 251 individuals being taken hostage. The investigation may require Prime Minister Netanyahu to testify, underscoring the high stakes involved in determining accountability.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Israel abre una investigaci\u00f3n independiente sobre el 7 de octubre que podr\u00eda obligar a Netanyahu a declarar",
+     "title_en": "Israel opens independent investigation into October 7 attack that could compel Netanyahu to testify.",
+     "url": "https://www.lanacion.com.ar/el-mundo/israel-abre-una-investigacion-independiente-sobre-el-7-de-octubre-que-podria-obligar-a-netanyahu-a-nid14122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-14",
+   "title": "When the Bonus Will Be Paid to Public Employees in C\u00f3rdoba Province",
+   "sum": "Public employees in C\u00f3rdoba Province will receive their aguinaldo (bonus) a few days earlier than the legally stipulated date. This measure is accompanied by other benefits for the workers.",
+   "more": "The announcement highlights the government's effort to support public employees through timely financial assistance. Some outlets focus on the positive impact of this early payment for workers, while others emphasize the broader economic implications for the province. Overall, the framing across different reports emphasizes the benefits for employees in a challenging economic environment.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Cu\u00e1ndo paga el aguinaldo la provincia de C\u00f3rdoba para trabajadores de la administraci\u00f3n p\u00fablica",
+     "title_en": "When the aguinaldo will be paid in C\u00f3rdoba Province for public administration workers",
+     "url": "https://www.lanacion.com.ar/economia/cuando-paga-el-aguinaldo-la-provincia-de-cordoba-para-trabajadores-de-la-administracion-publica-nid14122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-14",
+   "title": "Welsh Transport Minister's Frequent Use of Government Car",
+   "sum": "The transport minister in Wales has used a government car 100 times over a six-month period. This has drawn criticism from Plaid Cymru's Mark Hooper, who views private car use as a significant issue.",
+   "more": "The use of the government car has raised questions about transportation policies and the efficiency of using public resources. Critics argue that this level of usage may indicate a lack of transparency and accountability within the government. There appears to be a division in perspective, with some viewing this as a routine practice while others see it as a misuse of government assets.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Transport minister used Welsh government car 100 times in six months",
+     "title_en": "Transport minister used Welsh government car 100 times in six months",
+     "url": "https://www.bbc.co.uk/news/articles/c9y7rz2ym7pno",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-14",
+   "title": "Putin Addresses G20, Rejects 'Invasion' Label for Ukraine War",
+   "sum": "In a video address to the G20, Putin denied that the conflict in Ukraine constitutes an invasion, while condemning Western sanctions imposed on Russia. The remarks came amid calls from Burnham for an immediate cessation of violence.",
+   "more": "Putin's rejection of the 'invasion' characterization suggests a framing aimed at justifying Russian actions in Ukraine, contrasting with the perspectives of Western leaders who view it as an aggression. Burnham's plea for an immediate end to the violence highlights the contrasting humanitarian concerns raised by some G20 members. This divergence in framing reflects the broader geopolitical tensions surrounding the conflict.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+     "title_en": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+     "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-14",
+   "title": "MPs Call for Review of Prince Harry's Family Security",
+   "sum": "Members of Parliament are urging the Home Secretary to undertake an urgent review of security arrangements for Prince Harry and his family. They emphasize that he is among the most recognizable individuals globally.",
+   "more": "The MPs believe that given Prince Harry's visibility, his security should be a top priority. They have highlighted the potential risks associated with his fame and the implications for his family's safety. This request reflects ongoing concerns about the protection afforded to public figures and their families.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "MPs urge home secretary to 'urgently review' Prince Harry's family security",
+     "title_en": "MPs urge home secretary to 'urgently review' Prince Harry's family security",
+     "url": "https://www.bbc.co.uk/news/articles/cm1j645ed4z0o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "eastasia",
+   "date": "2026-12-14",
+   "title": "Balochistan's Mining Prospects Dimmed by Deadly Hostage Crisis",
+   "sum": "A recent hostage-taking incident has negatively impacted Pakistan's ambitions to mine Balochistan's resources. Baloch separatists claim the central government is exploiting the province's wealth.",
+   "more": "The hostage crisis has raised concerns about security and stability in the region, which could deter investment in mining ventures. Balochistan is rich in natural resources, but ongoing tensions between the local population and the government complicate development efforts. The framing in different outlets may vary, with some emphasizing the separatists' grievances while others focus on the implications for Pakistan's economy.",
+   "coverage": [
+    {
+     "outlet": "The Japan Times",
+     "title": "Deadly hostage-taking dims Pakistan\u2019s hopes of mining Balochistan\u2019s riches",
+     "title_en": "Deadly hostage-taking dims Pakistan\u2019s hopes of mining Balochistan\u2019s riches",
+     "url": "https://www.japantimes.co.jp/business/2026/12/14/companies/barrick-mining-pakistan-security-hostage/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-14",
+   "title": "Pro-Hezbollah Protests Intensify in Lebanon",
+   "sum": "Supporters of Hezbollah have blocked access to Lebanon's central bank as part of ongoing protests. These demonstrations are focused on pressuring the government regarding a weapons case.",
+   "more": "The protests, organized by the Iran-backed group, have been occurring for nearly two weeks, highlighting tensions within the country. A Hezbollah lawmaker has warned that failure to address the protesters' demands could lead to unforeseen repercussions for the authorities. While Al Jazeera emphasizes the blockade and ongoing pressure on the government, Haaretz adds a specific reference to an explosives-smuggling case and the potential legal implications.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Pro-Hezbollah protesters block roads near Lebanon\u2019s central bank",
+     "title_en": "Pro-Hezbollah protesters block roads near Lebanon\u2019s central bank.",
+     "url": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Haaretz",
+     "title": "Pro-Hezbollah protesters block roads near Lebanon's Central Bank as rallies expand",
+     "title_en": "Pro-Hezbollah protesters block roads near Lebanon's Central Bank as rallies expand.",
+     "url": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-14/ty-article/hezbollah-supporters-block-roads-near-lebanons-central-bank-as-rallies-expand/000001a2-745e-df23-afba-7efe77180000",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-14",
+   "title": "Israel's New Government to Investigate October 7 Attacks",
+   "sum": "Israel's new government plans to investigate the October 7 attacks by establishing a commission. This commission will look into the events leading up to the attacks and the response from officials.",
+   "more": "According to Al Jazeera, the focus will be on understanding the circumstances surrounding the attacks, while Haaretz outlines that the commission will also assess the actions of various officials during the conflict. The commission is set to have five members, with Esther Hayut identified as a leading candidate for leadership. The differing outlets highlight the scope of the investigation, with Haaretz emphasizing both the pre-attack context and the subsequent official conduct.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Jerusalem Daily: Israel\u2019s new government to investigate October 7 attacks",
+     "title_en": "Israel\u2019s new government to investigate October 7 attacks",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/jerusalem-daily-israels-new-government-to-investigate-october-7-attacks",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Haaretz",
+     "title": "Eisenkot government to establish October 7 inquiry commission",
+     "title_en": "Eisenkot government to establish October 7 inquiry commission",
+     "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-14/ty-article/.premium/eisenkot-government-to-establish-october-7-state-probe/000001a2-7340-dfa0-a5f2-f7c2d5740000",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-14",
+   "title": "Incoming Economy Minister Warns Against Sanctions Impact on Israel",
+   "sum": "Israel's new economy minister warns that the economy will not survive a sanctions regime. He emphasizes the importance of managing disagreements with allies through diplomacy.",
+   "more": "In his speech, Economy Minister Meridor addressed economic attaches, highlighting the need for cooperation to avoid isolation. His statements align with sentiments expressed by other government officials. Additionally, ministry data indicates a positive outlook for Israeli exports, which are expected to rise by 5.5 percent this year. This contrasting economic forecast presents a complex picture amid concerns about sanctions.",
+   "coverage": [
+    {
+     "outlet": "The Jerusalem Post",
+     "title": "Incoming Economy Minister: 'The economy will not survive sanctions'",
+     "title_en": "Incoming Economy Minister: 'The economy will not survive sanctions'",
+     "url": "https://www.jpost.com/business-and-innovation/all-news/article-918148",
+     "bias": "Lean Right",
+     "src": "ai"
+    },
+    {
+     "outlet": "Haaretz",
+     "title": "New economy minister says Israel can't survive 'sanctions regime'",
+     "title_en": "New economy minister says Israel can't survive 'sanctions regime'",
+     "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-14/ty-article/.premium/new-economy-minister-says-israel-cant-survive-sanctions-regime/000001a2-74f4-de8a-abe2-7cf4dabd0000",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-14",
+   "title": "Israel's New October 7 Commission and Its Powers",
+   "sum": "Prime Minister Gadi Eisenkot's government has announced the formation of an inquiry commission following the events of October 7. This commission is expected to have a wide-ranging scope and significant implications.",
+   "more": "Details regarding the specific powers and functions of the commission have not been extensively covered. Various media outlets may focus on the implications of this inquiry in terms of accountability and governance in Israel. Some may emphasize the political motivations behind the establishment of the commission, while others might highlight its potential impact on public trust in governmental institutions.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "What are the powers of Israel\u2019s new October 7 commission?",
+     "title_en": "What are the powers of Israel\u2019s new October 7 commission?",
+     "url": "https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-14",
+   "title": "EU Imposes New Sanctions on Iranian Cyber Unit Over Supermarket Hacks",
+   "sum": "The European Union has imposed sanctions on Iran's Islamic Revolutionary Guard Corps' cyber unit in response to cyberattacks that affected French supermarkets. These attacks caused perishable food to be discarded due to rising temperatures in fridges and freezers.",
+   "more": "The sanctions target the IRGC's 'offensive cyber unit' known as Shahid Kaveh, and also include measures against three officials associated with these attacks. Al Jazeera highlights the consequences of the cyberattacks, which resulted in fires and significant food wastage. DW focuses more explicitly on the operational details, emphasizing the impact on food safety and supermarket operations in France. Both outlets convey the EU's response but differ slightly in their emphasis on the consequences and technicalities of the cyberattacks.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "EU imposes new sanctions on Iran citing supermarket hacks",
+     "title_en": "EU imposes new sanctions on Iran citing supermarket hacks.",
+     "url": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "DW (English)",
+     "title": "EU targets Iranian unit over French supermarket hacks",
+     "title_en": "EU targets Iranian unit over French supermarket hacks.",
+     "url": "https://www.dw.com/en/eu-targets-iranian-unit-over-french-supermarket-hacks/a-80220810",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-14",
+   "title": "Trump Calls for Respect Toward Putin Amid Tensions at G20",
+   "sum": "Former President Trump emphasizes the need for respect towards President Putin as he prepares to participate virtually in the G20 summit. This comes as tensions rise due to ongoing conflicts in Ukraine.",
+   "more": "The atmosphere in Miami during the G20 summit is expected to be tense with Putin's participation. Trump's remarks highlight a contrasting viewpoint amidst global leaders who are critical of Putin's actions in Ukraine. In juxtaposition, UK Mayor Andy Burnham has committed to confronting Putin over the crisis, showcasing different international responses to his presence at the summit.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Trump urges respect for Putin as Russian leader\u2019s virtual return to G20 fuels tensions",
+     "title_en": "Trump urges respect for Putin as Russian leader\u2019s virtual return to G20 fuels tensions",
+     "url": "https://www.nbcnews.com/world/russia/putin-g20-summit-video-trump-respect-russian-leader-ukraine-burnham-rcna614467",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Google News",
+     "title": "Trump urges respect for Putin as Russian leader\u2019s virtual return to G20 fuels tensions - NBC News",
+     "title_en": "UK's Burnham vows to call out Putin over Ukraine at G20",
+     "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMitgFBVV95cUxNQTNFRk80dGd3c3hxMmRRT01zU2RJYzJYTG9YOUFfenpZaUlNbXNWamRmbmViZTQtUVdUUm9iNWN5aVNSNVQzZE80cTNHUTBTaHgwSEVISFNLalByZC1CZERETjBGbXRkWXN4Vm9zU0l6RGZLRGJ1X2hWckRtcFpuNHllaUZYc2JidGdkUjU3NFVuRmFEc01MeGtaLV90M19zSFZEWU9fLW5WeUNseHVzWDBCMGp1QQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBQW1fxjoUisRMY44VSPzB5DkXuYzi03t8CwhQd_E4Gc0Fkq--wh_NTMikDdcT6ZX57qyVf_xTaxxzIjojjYAWqOWBs2leL",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-14",
+   "title": "Parliament Extends Use of Restaurant Vouchers in Supermarkets",
+   "sum": "The Parliament has officially extended the use of restaurant vouchers to finance grocery purchases sustainably. This change affects around six million employees.",
+   "more": "In a unanimous decision, the Parliament solidified reforms regarding restaurant vouchers, which are set to take effect in 2028. While 20 Minutes emphasizes the immediate extension of these vouchers for supermarkets, Le HuffPost focuses on the upcoming changes that will be implemented later. The framing from 20 Minutes leans towards the current benefits and permanence, while Le HuffPost highlights future adjustments.",
+   "coverage": [
+    {
+     "outlet": "20 Minutes",
+     "title": "L\u2019utilisation des tickets-restaurant au supermarch\u00e9 est bel et bien prolong\u00e9e, tranche le Parlement",
+     "title_en": "The use of restaurant vouchers in supermarkets is definitely extended, the Parliament decides.",
+     "url": "https://www.20minutes.fr/economie/4270075-20261214-utilisation-tickets-restaurant-supermarche-bel-bien-prolongee-tranche-parlement",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Le HuffPost",
+     "title": "L\u2019utilisation des titres-restaurant va changer \u00e0 partir de 2028, voici comment",
+     "title_en": "The use of restaurant vouchers will change starting in 2028, here's how.",
+     "url": "https://www.huffingtonpost.fr/france/article/l-utilisation-des-titres-restaurant-va-changer-a-partir-de-2028-voici-comment_374487.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-14",
+   "title": "Putin Addresses G20, Downplays Ukraine War",
+   "sum": "Russian President Vladimir Putin, addressing world leaders at the G20 summit, claims that the conflict in Ukraine is not an invasion. He also criticizes Western sanctions imposed on Russia.",
+   "more": "Putin's remarks were delivered via video link, signaling his continued engagement with global leaders despite ongoing tensions. His comments reflect a defense of Russia's actions in Ukraine while simultaneously rejecting the narrative of invasion. The focus on Western sanctions highlights the international disputes surrounding the conflict, with Putin framing them as unjust attacks on Russia.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+     "title_en": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+     "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-14",
+   "title": "Women Share Experiences of Abuse Surrounded by Silence",
+   "sum": "Gis\u00e8le Pelicot and Joanne Young meet in Paris to discuss their experiences of being drugged and abused by their husbands without their consent. They reflect on the shared trauma and the importance of speaking out.",
+   "more": "The meeting, facilitated by BBC Newsnight, highlights the personal stories of the two women and the broader issue of domestic abuse. Both women emphasize the significance of breaking the silence surrounding their experiences. While the BBC focuses on their individual narratives, other outlets might frame this topic within a wider societal context of domestic violence awareness.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "'We've lived the same stories,' Gis\u00e8le Pelicot tells Joanne Young as they meet for the first time",
+     "title_en": "'We've lived the same stories,' Gis\u00e8le Pelicot tells Joanne Young as they meet for the first time.",
+     "url": "https://www.bbc.co.uk/news/articles/cqrkgv6787k1o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-14",
+   "title": "Hezbollah Supporters Block Roads Near Lebanon's Central Bank",
+   "sum": "Supporters of Hezbollah have organized protests for nearly two weeks, blocking access to the Lebanese central bank. These demonstrations are aimed at pressuring authorities regarding a weapons case.",
+   "more": "Different outlets emphasize various aspects of the protests. Al Jazeera highlights the context of maintaining pressure on authorities, while RT focuses on the blockade of access as a direct action taken by supporters. Hurriyet Daily News mentions the expansion of protests to other parts of Lebanon, indicating a growing discontent related to government actions.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Pro-Hezbollah protesters block roads near Lebanon\u2019s central bank",
+     "title_en": "Pro-Hezbollah protesters block roads near Lebanon\u2019s central bank",
+     "url": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Rt-english.com",
+     "title": "Hezbollah supporters block access to Lebanese central bank (VIDEOS)",
+     "title_en": "Hezbollah supporters block access to Lebanese central bank",
+     "url": "https://rt-english.com/news/650125-hezbollah-supporters-block-access-bank/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Hurriyet Daily News",
+     "title": "Hezbollah supporters close roads around Lebanon\u2019s central bank",
+     "title_en": "Hezbollah supporters close roads around Lebanon\u2019s central bank",
+     "url": "https://www.hurriyetdailynews.com/hezbollah-supporters-close-roads-around-lebanons-central-bank-230547",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-14",
+   "title": "Top Events and Ideas of 2026 Recap",
+   "sum": "The year 2026 featured outstanding live performances, controversial political ideas, and personal travel milestones. Key highlights included impressive concerts and a variety of political missteps.",
+   "more": "Consequence.net highlighted the best live music shows of 2026, showcasing notable performances from artists like Charli xcx and Nine Inch Noize, as well as reunions from RUSH and Phoebe Bridgers. New York Magazine focused on the worst political ideas of the year, criticizing actions from both Republicans and Democrats. Adventurouskate.com reflected on personal travel experiences, emphasizing significant moments such as visiting Botswana and solo travel in Central Asia. The framing varies across the outlets, with some focusing on artistic achievements and others on political failures or individual travel experiences.",
+   "coverage": [
+    {
+     "outlet": "Consequence.net",
+     "title": "The 15 Best Live Shows of 2026",
+     "title_en": "The 15 Best Live Shows of 2026",
+     "url": "https://consequence.net/2026/12/best-concerts-live-shows-2026/",
+     "bias": "Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "New York Magazine",
+     "title": "The 6 Worst Political Ideas of 2026",
+     "title_en": "The 6 Worst Political Ideas of 2026",
+     "url": "https://nymag.com/intelligencer/article/the-6-worst-political-ideas-of-2026.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Adventurouskate.com",
+     "title": "My Best Travel Moments of 2026",
+     "title_en": "My Best Travel Moments of 2026",
+     "url": "https://www.adventurouskate.com/my-best-travel-moments-of-2026/",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-14",
+   "title": "Aston Martin Terminates F1 Partnership with Drone Manufacturer Ondas",
+   "sum": "Aston Martin has ended its Formula 1 partnership with Ondas, a US drone manufacturer linked to Israel. This decision follows staff resignations reportedly due to pressure to promote Ondas' products.",
+   "more": "Several employees at Aston Martin resigned in protest after being asked to create marketing materials for Ondas, which produces attack drones. The situation has been covered by multiple outlets, highlighting differing emphasis on the staff's response and the implications of the partnership's termination. Al Jazeera focuses on the staff's exit as a form of protest, whereas Truthout emphasizes the actions leading to the resignations related to promotional duties.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel",
+     "title_en": "Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel",
+     "url": "https://www.aljazeera.com/sports/2026/12/14/aston-martin-ends-f1-deal-with-ondas-us-drone-maker-with-links-to-israel",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Truthout",
+     "title": "Aston Martin Ends F1 Deal With Israel Drone Supplier After Staff Resignations",
+     "title_en": "Aston Martin Ends F1 Deal With Israel Drone Supplier After Staff Resignations",
+     "url": "https://truthout.org/articles/aston-martin-ends-f1-deal-with-israel-drone-supplier-after-staff-resignations/",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-14",
+   "title": "Teen Charged in NYC Subway Beating Will Be Tried in Adult Court",
+   "sum": "A Brooklyn judge has ruled that a 17-year-old charged in the fatal subway beating will remain in adult court. This decision follows the prosecutor labeling him as the 'primary antagonist' in the incident.",
+   "more": "The case involves a 17-year-old who is the only one among three teens charged in connection with the fatal beating of a Chinese immigrant in the New York City subway. The ruling has garnered significant attention, particularly for its implications regarding the age of criminal responsibility and public safety. The framing differs slightly among outlets, with some emphasizing the outrage sparked in Asia due to the victim's nationality, while others focus on the legal ramifications of trying a minor as an adult.",
+   "coverage": [
+    {
+     "outlet": "Gothamist",
+     "title": "Brooklyn judge rules 17-year-old charged in Liang killing will stay in adult court",
+     "title_en": "Brooklyn judge rules 17-year-old charged in Liang killing will stay in adult court",
+     "url": "https://gothamist.com/news/brooklyn-judge-rules-17-year-old-charged-in-liang-killing-will-stay-in-adult-court",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "CBC News",
+     "title": "17-year-old charged in NYC subway beating death will be tried in adult court",
+     "title_en": "17-year-old charged in NYC subway beating death will be tried in adult court",
+     "url": "https://www.cbc.ca/news/world/new-york-subway-attack-teen-murder-charges-9.7460675",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-14",
+   "title": "PolitiFact Names Trump's Labeling of Protesters as Domestic Terrorists the 2026 Lie of the Year",
+   "sum": "PolitiFact has designated the Trump administration's claims that Renee Good and Alex Pretti were domestic terrorists as its 2026 Lie of the Year. These claims originated in response to the protests that followed the killings of the two protesters in Minneapolis.",
+   "more": "The framing differs slightly between outlets, with Poynter emphasizing the broader context of the protest and the reaction from the community. Mediaite focuses more specifically on the implications of the designation by PolitiFact and its political ramifications. Overall, both articles highlight the controversy surrounding the labeling of the individuals involved.",
+   "coverage": [
+    {
+     "outlet": "Poynter",
+     "title": "PolitiFact\u2019s 2026 Lie of the Year: Trump officials falsely labeled Renee Good and Alex Pretti domestic terrorists",
+     "title_en": "PolitiFact\u2019s 2026 Lie of the Year: Trump officials falsely labeled Renee Good and Alex Pretti domestic terrorists.",
+     "url": "https://www.poynter.org/fact-checking/2026/politifact-2026-lie-of-the-year-renee-good-alex-pretti-domestic-terrorism/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Mediaite",
+     "title": "Politifact Names Trump Administration Claims Renee Good and Alex Pretti Were Terrorists the 2026 Lie of the Year",
+     "title_en": "Politifact Names Trump Administration Claims Renee Good and Alex Pretti Were Terrorists the 2026 Lie of the Year.",
+     "url": "https://www.mediaite.com/media/news/politifact-names-trump-administration-claims-renee-good-and-alex-pretti-were-terrorists-the-2026-lie-of-the-year/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-14",
+   "title": "Supreme Court Declines to Hear Challenges to Ten Commandments Display Laws",
+   "sum": "The US Supreme Court has decided not to hear challenges to laws in Louisiana and Texas that mandate the display of the Ten Commandments in public schools. Legal experts consider this decision to conflict with First Amendment rights.",
+   "more": "The decision has left legal scholars, such as a Yale law expert, astonished, describing it as 'breathtaking.' Critics argue that enforcing such displays undermines constitutional principles of separation of church and state. Different outlets may emphasize the potential implications for religious freedom and constitutional law, reflecting varied perspectives on the role of religion in public education.",
+   "coverage": [
+    {
+     "outlet": "Raw Story",
+     "title": "'Breathtaking': Supreme Court's Ten Commandments move leaves Yale law expert stunned",
+     "title_en": "'Breathtaking': Supreme Court's Ten Commandments move leaves Yale law expert stunned",
+     "url": "https://www.rawstory.com/supreme-court-2678729407/",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-14",
+   "title": "Mediaite Reveals Most Influential Figures in News Media for 2026",
+   "sum": "Mediaite has released its annual list of the 75 Most Influential in Media for 2026. The list features prominent cable news hosts, podcasters, and pundits.",
+   "more": "The announcement generates excitement among media enthusiasts eager to see which figures have made the list this year. The criteria for influence may vary, affecting how different personalities are perceived across various platforms. While some outlets focus on mainstream media figures, others may highlight independent content creators. The diversity of the selections reflects the evolving landscape of news media.",
+   "coverage": [
+    {
+     "outlet": "Mediaite",
+     "title": "Mediaite\u2019s Most Influential in News Media 2026",
+     "title_en": "Mediaite's Most Influential in News Media 2026",
+     "url": "https://www.mediaite.com/media/news/mediaites-most-influential-in-news-media-2026/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-14",
+   "title": "Vote Buying Will Fail in 2027, Says APM Candidate",
+   "sum": "Sunday Falae, an APM senatorial candidate, asserts that attempts at vote buying will be ineffective in 2027 due to voter dissatisfaction. He also supports the removal of the fuel subsidy by President Tinubu.",
+   "more": "In his interview with The Punch, Falae emphasizes the changing sentiments among voters and their growing resentment towards corrupt practices. He believes this shift indicates a stronger democratic process ahead. Additionally, his support for the fuel subsidy removal suggests alignment with broader economic reforms.",
+   "coverage": [
+    {
+     "outlet": "The Punch",
+     "title": "Vote buying won\u2019t work in 2027 \u2013 Falae, APM stalwart",
+     "title_en": "Vote buying won't work in 2027 \u2013 Falae, APM stalwart",
+     "url": "https://punchng.com/vote-buying-wont-work-in-2027-falae-apm-stalwart/",
+     "bias": "Lean Left",
+     "src": "ai"
     }
    ]
   }
