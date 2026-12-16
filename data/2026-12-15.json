@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "updated": "Dec 16, 04:55 UTC",
+ "updated": "Dec 16, 20:08 UTC",
  "stories": [
   {
    "cat": "politics",
@@ -97,6 +97,364 @@
      "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout",
      "bias": "Lean Left",
      "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-15",
+   "title": "Tesla's Assisted Driving Feature Approved in Europe",
+   "sum": "Tesla's Full Self-Driving feature will now be referred to as 'Assisted Driving' in Europe after securing regulatory approval. This move aims to clarify the feature's capabilities.",
+   "more": "The approval by EU countries allows Tesla to move forward with the rollout of its assistive driving technology across Europe. Wired notes the name change as a measure of transparency, emphasizing that the feature cannot drive itself. The Verge focuses on the regulatory aspect, highlighting how this approval brings Tesla closer to offering its technology to a broader market. Despite the different emphasis, both outlets acknowledge the significant step for Tesla in Europe.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "Tesla Driver Assistance Gets the Green Light in Europe\u2014With a More Honest Name",
+     "title_en": "Tesla Driver Assistance Gets the Green Light in Europe\u2014With a More Honest Name",
+     "url": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "The Verge",
+     "title": "Tesla gets the green light for FSD rollout in Europe",
+     "title_en": "Tesla gets the green light for FSD rollout in Europe",
+     "url": "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-15",
+   "title": "Wikimedia Foundation Reports Tripled Hardware Costs",
+   "sum": "Wikimedia Foundation has revealed that the costs of its hardware have tripled due to a shortage of components. The annual expense for hardware purchases has reached $13 million.",
+   "more": "In a recent blog post, the foundation attributed the increase in costs to ongoing shortages of RAM and other essential components. This rise in expenses has put additional financial pressure on the organization. The impact of AI bot traffic on these costs was highlighted, suggesting it's not helping alleviate the financial burden.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "Wikimedia says its hardware costs have \u2018tripled,\u2019 and AI bot traffic isn\u2019t helping",
+     "title_en": "Wikimedia says its hardware costs have \u2018tripled,\u2019 and AI bot traffic isn\u2019t helping.",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-15",
+   "title": "FDA Approves First Blood Test for Multiple Cancers",
+   "sum": "The FDA has granted approval for Galleri, a blood test capable of screening for over 50 types of cancer using a single sample. This groundbreaking test is expected to enhance early detection efforts.",
+   "more": "Yahoo Entertainment highlights the approval of the Galleri test as a significant step in cancer screening, emphasizing its ability to identify multiple cancer types with one blood draw. Scientific American similarly acknowledges the innovation of Galleri, noting its capability to detect various cancers, including those without existing routine tests. While both outlets frame the approval positively, Yahoo focuses more on the technical aspect of the single blood draw, whereas Scientific American emphasizes the test's role in addressing the lack of routine assays for certain cancers.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "FDA approves first blood test that screens for about 100 types of cancer",
+     "title_en": "FDA approves first blood test that screens for about 100 types of cancer",
+     "url": "https://www.yahoo.com/lifestyle/article/the-fda-just-approved-a-blood-test-for-50-plus-cancers-doctors-explain-what-it-can-and-cant-do-181219607.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Scientific American",
+     "title": "The U.S. just approved Galleri, the first blood test of its kind to screen for multiple cancers",
+     "title_en": "The U.S. just approved Galleri, the first blood test of its kind to screen for multiple cancers",
+     "url": "https://www.scientificamerican.com/article/the-u-s-just-approved-galleri-the-first-blood-test-of-its-kind-to-screen-for-multiple-cancers/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-15",
+   "title": "Murdered Woman Attempted to Help Friend Who Later Killed Her, Claims Sister",
+   "sum": "Delia McInerney had a long-standing relationship with George Gordon, who ultimately murdered her. Her sister suggests that Delia's intention was to assist him.",
+   "more": "The article details the tragic circumstances surrounding McInerney's murder, emphasizing the betrayal felt by her family. While BBC News focuses on the victim's desire to help, it also highlights the shock of the crime committed by someone she trusted. The framing centers on the emotional impact of the crime, particularly on Delia's family and friends, rather than on the legal aspects of the case.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Murdered woman was trying to help friend who killed her, sister says",
+     "title_en": "Murdered woman was trying to help friend who killed her, sister says",
+     "url": "https://www.bbc.co.uk/news/articles/cm8942yj1lgno",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-15",
+   "title": "DOJ Claims Trump\u2019s Planned Arch is Essential for National Security",
+   "sum": "The Justice Department asserts that the construction of President Trump's proposed arch is crucial for national security. They warn that failure to build it could lead to significant risks to public safety.",
+   "more": "The DOJ's filings highlight the arch as a necessary measure to protect the public, framing it as a matter of life and death. This dramatic assertion raises questions about the motivations behind the project and the risks outlined. Other outlets may emphasize differing aspects of the argument, such as political implications or public sentiment regarding the arch.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "DOJ argues if Trump\u2019s arch isn\u2019t built, the public is at risk of \u2018harm and death\u2019",
+     "title_en": "DOJ argues if Trump\u2019s arch isn\u2019t built, the public is at risk of \u2018harm and death\u2019",
+     "url": "https://www.nbcnews.com/politics/justice-department/doj-argues-trumps-arch-isnt-built-public-risk-harm-death-rcna614713",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-15",
+   "title": "DHS News: TPS Validity Rule Extended for Immigrants",
+   "sum": "USCIS has published a rule extending the validity of TPS until February 12, 2027, for a specific group of immigrants. The U.S. has ended immigration protection and automatically extended certain expired EAD cards as the 60-day notice period before cancellation approaches.",
+   "more": "The article outlines the implications of the new rule, which provides some stability for affected immigrants facing uncertainty. It mentions the automatic extension of expired EAD cards as a temporary measure while highlighting the ending of immigration protections. Different outlets may frame this news by focusing on either the positive aspects of the extension or the challenges faced by immigrants due to the cancellation of protections.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Noticias del DHS: el Uscis public\u00f3 una regla de validez del TPS hasta el 12 de febrero de 2027 para un grupo de inmigrantes",
+     "title_en": "DHS News: TPS Validity Rule Extended for Immigrants",
+     "url": "https://www.lanacion.com.ar/estados-unidos/visas-y-tramites/noticias-del-dhs-el-uscis-publico-una-regla-de-validez-del-tps-hasta-el-12-de-febrero-de-2027-para-nid14122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "eastasia",
+   "date": "2026-12-15",
+   "title": "India Expands Lok Sabha by 50%",
+   "sum": "India's government has approved a constitutional amendment to increase the size of the Lok Sabha by 50%, resulting in approximately 815 seats. This expansion has raised concerns about its implications for representation.",
+   "more": "The amendment, approved on December 1, has been viewed by some as a way to dilute the representation of smaller parties and marginalized groups in Parliament. Critics argue that increasing the number of representatives does not necessarily lead to better representation for citizens. Various sources may emphasize either the potential benefits for governance or the downsides regarding political inclusivity.",
+   "coverage": [
+    {
+     "outlet": "The Japan Times",
+     "title": "More representatives means less representation in India",
+     "title_en": "More representatives means less representation in India.",
+     "url": "https://www.japantimes.co.jp/commentary/2026/12/15/world/india-massive-parliamentary-expansion/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-15",
+   "title": "Pakistani Kashmir Protest Ends Amid Lingering Tensions",
+   "sum": "A protest in Pakistani-administered Kashmir has concluded, but the underlying tensions remain unresolved. Analysts indicate that while the latest agreement may have quelled immediate unrest, it does not address the deeper grievances of the population.",
+   "more": "The ending of the protest is seen as a temporary solution rather than a permanent resolution to the issues faced by the residents of the region. Experts point out that the failure to address core grievances could lead to further unrest in the future. Different outlets highlight the fragile state of peace in the region, stressing the need for meaningful dialogue to address the root causes of discontent.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Pakistani Kashmir protest ends, but apparent calm masks lingering tensions",
+     "title_en": "Pakistani Kashmir protest ends, but apparent calm masks lingering tensions.",
+     "url": "https://www.aljazeera.com/news-analysis/2026/12/15/pakistani-kashmir-protest-ends-but-apparent-calm-masks-lingering-tensions",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-15",
+   "title": "Netanyahu Mobilizes Supporters Against Israel's New Government",
+   "sum": "Former Prime Minister Netanyahu is rallying his supporters to challenge the newly formed Eisenkot government in Israel. He is utilizing street violence as a strategy to undermine the stability of the government.",
+   "more": "This mobilization of support comes amidst tensions surrounding the new government's legitimacy. Netanyahu's approach suggests an escalation in political confrontations that could impact public safety and governance. Different outlets may vary in their focus on the implications of this street mobilization, highlighting either potential instability or the public's support for Netanyahu.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Netanyahu mobilises supporters against Israel\u2019s new Eisenkot government",
+     "title_en": "Netanyahu mobilizes supporters against Israel\u2019s new Eisenkot government",
+     "url": "https://www.aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-15",
+   "title": "EU and Israel to Reestablish Relations as New Government Seeks Change",
+   "sum": "The new Israeli government under Foreign Minister Eisenkot aims to alter its policy regarding the occupied West Bank. Additionally, the EU and Israel are looking to reset their relationship.",
+   "more": "There is an emphasis on the willingness of the new Israeli leadership to pursue a different approach towards the West Bank, signaling potential shifts in regional dynamics. The framing from Al Jazeera highlights the idea of change and adaptation in diplomatic relations. This signals a broader context of geopolitical challenges that the new government may address moving forward.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "EU and Israel to reset ties as Kallas says new government \u2018wants change\u2019",
+     "title_en": "EU and Israel to reset ties as Kallas says new government \u2018wants change\u2019",
+     "url": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-15",
+   "title": "Leaving Corporate America for Pastry School in France",
+   "sum": "Lesley Tai Cao left her tech career at 33 to pursue pastry training in France. Although she misses her corporate paycheck, she does not regret her decision.",
+   "more": "The articles emphasize her transition from a stable job to pursuing her passion. While both sources convey her sentiment about missing the paycheck, they focus more on her fulfillment in her new path. The article highlights the contrast between the corporate world and her culinary aspirations, underlining a sense of personal growth.",
+   "coverage": [
+    {
+     "outlet": "Business Insider",
+     "title": "I quit corporate America and moved to France for pastry school. I miss the paycheck, but don't regret a second of it.",
+     "title_en": "I quit corporate America and moved to France for pastry school. I miss the paycheck, but don't regret a second of it.",
+     "url": "https://www.businessinsider.com/quit-corporate-america-moved-france-pastry-school-2026-12",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Google News",
+     "title": "I quit corporate America and moved to France for pastry school. I miss the paycheck, but don't regret a second of it. - Business Insider",
+     "title_en": "I quit corporate America and moved to France for pastry school. I miss the paycheck, but don't regret a second of it. - Business Insider",
+     "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMikwFBVV95cUxQSXpXZWVsRGtVOHJWU2h3X05qU05kTVFPS3U1V3QwUFBPRHhJemRJWDZwSEdlQUdYOER3VFREZUtDZXF6Z1l1VUZSRmxteC02d2dXOW5NUGJURzJYbUFuSDFkazFyOFNFdkRJMUJMMldUMVBkMjl6U0x3S1dUTGZmUVJEYTJFRFBCMDB6ZVBtcldVamc?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAa80jLZwDuODJ8QWqrS48813CQZ4GaH1wTcchbONCQbkl6gaw4G9wip0HrLzAH2oY0DDpAVry3hKaTEhhgayKc3uhChCRl",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-15",
+   "title": "Spotify Launches New Audiobooks Plus Plan",
+   "sum": "Spotify has announced its Audiobooks Plus plan, which allows subscribers to increase their audiobook listening time. Premium subscribers can boost their listening from 15 to 30 hours per month.",
+   "more": "This new offering aims to enhance the audiobook experience for Spotify users, appealing especially to those who often consume audiobooks. The plan is available for subscribers on Premium Individual, Premium Duo, or Premium Family plans. While different outlets may highlight user benefits versus company growth, the core message remains the enhancement of the audiobook service.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening",
+     "title_en": "Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening",
+     "url": "https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-15",
+   "title": "Luxury and Security in Presidential Travel",
+   "sum": "World leaders utilize luxurious and heavily fortified aircraft for their official travels. Each country, including the US, has designated planes for their presidents.",
+   "more": "Air Force One is the aircraft specifically used by the US president, symbolizing the importance and security of presidential travel. Other nations have similar planes, each designed to offer both luxury and protection. The specifications and capabilities of these planes can vary, reflecting the individual country's priorities in terms of safety and comfort. The emphasis on fortification and luxury highlights the global standards expected for heads of state during their travels.",
+   "coverage": [
+    {
+     "outlet": "Business Insider",
+     "title": "See the luxurious, heavily fortified presidential planes that world leaders use for official travel",
+     "title_en": "See the luxurious, heavily fortified presidential planes that world leaders use for official travel.",
+     "url": "https://www.businessinsider.com/photos-show-presidential-jets-used-by-world-leaders-2026-12",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-15",
+   "title": "Colombia Cuts Diplomatic Ties with Cuba and Nicaragua",
+   "sum": "Colombia has severed diplomatic relationships with Cuba and Nicaragua, demanding that their diplomatic personnel leave the country within 24 hours. This action follows accusations against both governments of being authoritarian regimes.",
+   "more": "President De la Espriella shortened the departure deadline for the Cuban ambassador after a controversial message was posted on social media. The move is seen as a fulfillment of one of his campaign promises amidst increased pressure from Trump regarding Cuba and uncertainty surrounding Ortega's health. Different outlets emphasize the political implications of these actions, particularly with respect to the historical ties and regional dynamics in Latin America.",
+   "coverage": [
+    {
+     "outlet": "Aristeguinoticias.com",
+     "title": "Colombia rompe relaciones diplom\u00e1ticas con Cuba y Nicaragua",
+     "title_en": "Colombia breaks diplomatic relations with Cuba and Nicaragua.",
+     "url": "https://aristeguinoticias.com/1512/mundo/colombia-rompe-relaciones-diplomaticas-con-cuba-y-nicaragua/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Diario EL PAIS Uruguay",
+     "title": "Colombia rompe relaciones con Cuba y Nicaragua: De la Espriella da plazo hasta las seis de la tarde",
+     "title_en": "Colombia breaks relations with Cuba and Nicaragua: De la Espriella gives deadline until six in the afternoon.",
+     "url": "https://www.elpais.com.uy/mundo/colombia-rompe-relaciones-con-cuba-y-nicaragua-de-la-espriella-da-plazo-hasta-las-seis-de-la-tarde",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "La Nacion",
+     "title": "Colombia rompe relaciones con Cuba y Nicaragua y da 24 horas a sus diplom\u00e1ticos para abandonar el pa\u00eds",
+     "title_en": "Colombia cuts ties with Cuba and Nicaragua and gives diplomats 24 hours to leave the country.",
+     "url": "https://www.lanacion.com.ar/el-mundo/colombia-rompe-relaciones-con-cuba-y-nicaragua-y-da-24-horas-a-sus-diplomaticos-para-abandonar-el-nid15122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-15",
+   "title": "Netanyahu Mobilizes Supporters Against Israel's New Government Amid Violence",
+   "sum": "Former Prime Minister Benjamin Netanyahu has rallied supporters against Israel's new government, leading to outbreaks of violence. The situation highlights the tensions surrounding the fragile political landscape in Israel.",
+   "more": "Both Al Jazeera English and The Daily Caller report on the violence that erupted during Netanyahu's rally in Tel Aviv. However, Al Jazeera emphasizes Netanyahu's strategy of using street violence as a tool against the new government, while The Daily Caller focuses more on the immediate events of the violence itself. The differing frames illustrate the complex political dynamics at play, as Netanyahu's actions reflect deeper divisions in Israeli society.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Netanyahu mobilises supporters against Israel\u2019s new Eisenkot government",
+     "title_en": "Netanyahu Mobilises Supporters Against Israel\u2019s New Eisenkot Government",
+     "url": "https://www.aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "The Daily Caller",
+     "title": "Violence Erupts In Israel As Netanyahu Rallies Supporters Against New Government",
+     "title_en": "Violence Erupts In Israel As Netanyahu Rallies Supporters Against New Government",
+     "url": "https://dailycaller.com/2026/12/14/violence-erupts-israel-protests-benjamin-netanyahu-gadi-eisenkot/",
+     "bias": "Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-15",
+   "title": "Trump to be Deposed in $10 Billion Defamation Lawsuit Against BBC",
+   "sum": "President Trump is set to sit for a deposition in a defamation lawsuit against the BBC starting January 19. He is seeking $10 billion in damages related to a documentary about the January 6, 2021 attack on the US Capitol.",
+   "more": "Both Al Jazeera English and the New York Post report on President Trump's upcoming deposition in the defamation case against the BBC. The framing remains consistent across both outlets, focusing on the lawsuit's financial implications and the scheduled deposition date. The emphasis is placed on the $10 billion damages sought by Trump and the context of the lawsuit linked to the Capitol events.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Trump to sit for deposition in BBC defamation lawsuit starting January 19",
+     "title_en": "Trump to sit for deposition in BBC defamation lawsuit starting January 19.",
+     "url": "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "New York Post",
+     "title": "Trump will sit for deposition in $10B defamation suit against BBC",
+     "title_en": "Trump will sit for deposition in $10B defamation suit against BBC.",
+     "url": "https://nypost.com/2026/12/15/us-news/trump-will-sit-for-deposition-in-10b-defamation-suit-against-bbc/",
+     "bias": "Lean Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-15",
+   "title": "Michigan City Abandons Plan to Honor Rep. Haley Stevens Amid Public Backlash",
+   "sum": "A Michigan city has decided not to go forward with a plan to honor Rep. Haley Stevens after facing significant public outcry. The backlash was prompted by her controversial actions during the recent midterm elections.",
+   "more": "Citizens expressed their discontent towards Stevens' behavior, leading to a strong reaction against the proposed tribute. The city officials responded to this outrage by cancelling the honor. The situation highlights the impact of public opinion on local government decisions. Coverage of the incident focuses on the balance between political actions and community response.",
+   "coverage": [
+    {
+     "outlet": "Crooksandliars.com",
+     "title": "Michigan City Trashes Plan To Honor Haley Stevens Following Public Outrage",
+     "title_en": "Michigan City Trashes Plan To Honor Haley Stevens Following Public Outrage",
+     "url": "https://crooksandliars.com/2026/12/michigan-city-trashes-plan-honor-haley",
+     "bias": "Left",
+     "src": "ai"
     }
    ]
   }
