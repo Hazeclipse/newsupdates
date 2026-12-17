@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "updated": "Dec 16, 20:08 UTC",
+ "updated": "Dec 17, 17:02 UTC",
  "stories": [
   {
    "cat": "politics",
@@ -453,6 +453,177 @@
      "title": "Michigan City Trashes Plan To Honor Haley Stevens Following Public Outrage",
      "title_en": "Michigan City Trashes Plan To Honor Haley Stevens Following Public Outrage",
      "url": "https://crooksandliars.com/2026/12/michigan-city-trashes-plan-honor-haley",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-15",
+   "title": "Google Introduces New Features for Gemini Desktop App and AI Studio",
+   "sum": "Google has launched new free features for its Gemini desktop app, accessible to users with personal accounts. Additionally, updates have been made to Google AI Studio aimed at enhancing user experience for builders.",
+   "more": "CNET reports on the Gemini desktop app update, highlighting the availability of new tools for Windows and MacOS users. In contrast, Google News focuses on the three new features introduced in Google AI Studio, tailored for developers. While CNET emphasizes the broad accessibility of Gemini's updates, Google News points out the specific changes made for builders, such as improved publishing capabilities and data tracking.",
+   "coverage": [
+    {
+     "outlet": "CNET",
+     "title": "Google Adds Free New Features to Gemini Desktop App for Windows and MacOS",
+     "title_en": "Google Adds Free New Features to Gemini Desktop App for Windows and MacOS",
+     "url": "https://www.cnet.com/tech/services-and-software/google-free-features-gemini-desktop-app-windows-mac/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Google News",
+     "title": "Google AI Studio new features: 3 changes for builders - NeoTeo",
+     "title_en": "Google AI Studio new features: 3 changes for builders",
+     "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ0hBVS1WZWE0SnZTbUxfWGpCbURIOGlnTENFRGF3QUk5YkgtWlowMHQtLWU2NGFJbTZGc0tha2s3RG5IdzdZZDU5cURMTWVwbTF1cmp0TFAxWjJ5ZmtxMGNEeDZzWU4yYUZLaGZLbGNQRjZXUlI3REhqaGp1c0JkQzhYV0NOZUl3cWRoeGoxaklxT3JUaXc?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9w4VYYfVvWlf1X7mhTeu3kSq_sYElohWF6sZBezyqlAgc_SU0aeOAwudP36DioxpyNmW2P8v8soWPBaXB8tUQfuxcEvAKOk",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-15",
+   "title": "Man Convicted of Murdering Friend and Storing Body in Freezer",
+   "sum": "A man has been convicted of murdering his friend after her body was discovered in his freezer. The case highlights the grim nature of the crime.",
+   "more": "The trial revealed details about the relationship between the accused and the victim, shedding light on the circumstances that led to the murder. The defense argued various points, but the jury ultimately found the evidence overwhelming. Some reports emphasize the emotional impact on the victim's family, while others focus on the legal ramifications of the verdict.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Man found guilty of murdering friend whose body was found in freezer",
+     "title_en": "Man found guilty of murdering friend whose body was found in freezer",
+     "url": "https://www.bbc.co.uk/news/articles/c5742ykn02vro",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-15",
+   "title": "New Guidelines Warn Nurses and Midwives Against Snooping in Patient Records",
+   "sum": "The UK regulator has issued a significant update highlighting that inappropriate access to patient records will constitute a formal breach of the ethical code of conduct for nurses and midwives. This is aimed at protecting patient privacy.",
+   "more": "The guidance emphasizes the importance of maintaining patient confidentiality and the serious implications of unauthorized access to medical records. The regulator's decision reflects growing concerns about the misuse of personal health data. Different outlets may frame this update as either a necessary step for patient protection or as an additional burden on healthcare providers.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Nurses and midwives warned off snooping patient records",
+     "title_en": "Nurses and midwives warned off snooping patient records",
+     "url": "https://www.bbc.co.uk/news/articles/cmewve2p7xydo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-15",
+   "title": "Pennsylvania Governor Joins Trump-Backed School Tax Credit Program",
+   "sum": "Pennsylvania Governor Josh Shapiro has chosen to participate in a contentious federal scholarship program associated with former President Trump. This decision sets him apart from several other Democratic governors.",
+   "more": "Shapiro's move to opt Pennsylvania into the tax credit program has garnered attention, as it signifies a departure from the typical stance of Democratic leaders on education funding. Advocates for the program argue it could significantly benefit students, potentially providing up to $700 million. The framing differs between outlets, with NBC News emphasizing the controversy and break from party lines, while Fox News highlights Shapiro's divergence from Democratic norms and the potential financial benefits for students.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Pennsylvania Gov. Josh Shapiro opts in to Trump-backed school tax credit program",
+     "title_en": "Pennsylvania Gov. Josh Shapiro opts in to Trump-backed school tax credit program.",
+     "url": "https://www.nbcnews.com/politics/politics-news/pennsylvania-gov-josh-shapiro-opts-out-trump-school-tax-credit-rcna614770",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Fox News",
+     "title": "Josh Shapiro breaks from Democratic Party, joins Trump's education tax credit program",
+     "title_en": "Josh Shapiro breaks from Democratic Party, joins Trump's education tax credit program.",
+     "url": "https://www.foxnews.com/media/josh-shapiro-breaks-from-democratic-party-joins-trumps-education-tax-credit-program",
+     "bias": "Lean Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-15",
+   "title": "G20 Leaders' Summit Features Few Women Among Leaders",
+   "sum": "The G20 Leaders' Summit includes representatives from 19 countries, the European Union, and the African Union, although South Africa is not included this year. Only four of the leaders present are women.",
+   "more": "The article highlights the underrepresentation of women in leadership roles within the G20, drawing attention to the male-dominated nature of the summit. It also notes the absence of South Africa, which raises questions about inclusivity in the event. Different media outlets may emphasize the gender disparity more significantly or focus on the implications of excluding South Africa.",
+   "coverage": [
+    {
+     "outlet": "Business Insider",
+     "title": "Meet the leaders of every G20 member. Only 4 are women.",
+     "title_en": "Meet the leaders of every G20 member. Only 4 are women.",
+     "url": "https://www.businessinsider.com/heres-who-each-g20-summit-world-leader-is-2026-12",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-15",
+   "title": "Border Patrol Agent Charged with Murder in Minneapolis Shooting of Alex Pretti",
+   "sum": "A Border Patrol agent, Jesus Ochoa, has been charged with second-degree murder following the shooting death of Alex Pretti during an altercation in January. This incident occurred amid a federal immigration enforcement operation in Minneapolis.",
+   "more": "The framing of the incident varies among sources. Some outlets emphasize the context of the shooting as part of a violent ICE crackdown, while others focus primarily on the charges against the agent. The Daily Caller presents a straightforward account of the charge without additional context, whereas The Cut highlights the violent nature of the surrounding events. The overall consensus remains that the act of violence has serious legal repercussions for the involved Border Patrol agent.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Border Patrol agent charged with murder in Alex Pretti's Minneapolis shooting death",
+     "title_en": "Border Patrol agent charged with murder in Alex Pretti's Minneapolis shooting death.",
+     "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_7a235669-07d0-4b8f-95f0-091a29eb7411",
+     "bias": null,
+     "src": "none"
+    },
+    {
+     "outlet": "The Cut",
+     "title": "A Border Patrol Agent Is Charged in Alex Pretti\u2019s Murder",
+     "title_en": "A Border Patrol Agent Is Charged in Alex Pretti\u2019s Murder.",
+     "url": "https://www.thecut.com/article/a-border-patrol-agent-is-charged-in-alex-prettis-murder.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "The Hollywood Gossip",
+     "title": "Federal Immigration Officer Charged With Murder in Alex Pretti Shooting",
+     "title_en": "Federal Immigration Officer Charged With Murder in Alex Pretti Shooting.",
+     "url": "https://www.thehollywoodgossip.com/federal-immigration-officer-charged-with-murder-in-alex-pretti-shooting/",
+     "bias": null,
+     "src": "none"
+    },
+    {
+     "outlet": "The Daily Caller",
+     "title": "Border Patrol Agent Charged With Murder In Killing Of Alex Pretti",
+     "title_en": "Border Patrol Agent Charged With Murder In Killing Of Alex Pretti.",
+     "url": "https://dailycaller.com/2026/12/15/border-patrol-agent-charged-murder-killing-alex-pretti-jesus-och/",
+     "bias": "Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-15",
+   "title": "U.S. Federal Officer Charged in Shooting Death of Nurse During Immigration Operation",
+   "sum": "A federal officer has been charged in the fatal shooting of nurse Alex Pretti during an immigration enforcement operation in Minneapolis. This incident has raised significant public outcry and led to ongoing protests.",
+   "more": "The charge against officer Jes\u00fas Ochoa is for second-degree murder, marking a serious escalation in the scrutiny faced by federal law enforcement. This shooting occurred just weeks after another officer-involved fatality, compounding community tensions. While both outlets report on the filing of charges, CBC News emphasizes the broader context of protests and political reaction, whereas Eldiario.es highlights the judicial specifics surrounding the murder charge.",
+   "coverage": [
+    {
+     "outlet": "CBC News",
+     "title": "U.S. federal officer charged in fatal shooting of Alex Pretti during ICE crackdown in Minneapolis",
+     "title_en": "U.S. federal officer charged in fatal shooting of Alex Pretti during ICE crackdown in Minneapolis.",
+     "url": "https://www.cbc.ca/news/world/federal-officer-charged-death-alex-pretti-9.7462754",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Eldiario.es",
+     "title": "Un agente del ICE, acusado de matar a tiros a Alex Pretti en Minneapolis",
+     "title_en": "An ICE agent charged with shooting Alex Pretti in Minneapolis.",
+     "url": "https://www.eldiario.es/internacional/fiscal-minnesota-acusa-agente-ice-matar-tiros-alex-pretti-minneapolis_1_13739411.html",
      "bias": "Left",
      "src": "ai"
     }
