@@ -1,0 +1,278 @@
+{
+ "date": "2026-12-17",
+ "updated": "Dec 18, 16:34 UTC",
+ "stories": [
+  {
+   "cat": "tech",
+   "date": "2026-12-17",
+   "title": "Couples Therapists Utilize AI for Relationship Conflicts",
+   "sum": "An increasing number of couples therapists are incorporating AI into their practices to aid in resolving relationship conflicts. This approach, while promising, remains a topic of debate among mental health experts.",
+   "more": "Proponents argue that AI can provide valuable insights and facilitate communication between partners. However, critics express concerns regarding the potential limitations of AI in understanding complex human emotions and nuances in relationships. The discussion reflects a broader debate in the mental health community about the role of technology in therapy. Some therapists who embrace AI see it as a tool that, when used correctly, can enhance the effectiveness of traditional therapeutic methods.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+     "title_en": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+     "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-17",
+   "title": "Experts Submit Report Challenging Letby Appeal Evidence",
+   "sum": "Medical experts have submitted a new report that challenges the evidence presented in the appeal application of Lucy Letby. The Criminal Cases Review Commission is currently reviewing this application.",
+   "more": "The report aims to undermine the credibility of the evidence that Letby presented for her appeal. While some sources highlight the significance of this report in the context of her ongoing legal battles, others note the complexities involved in the appeal process. The Criminal Cases Review Commission's examination may take into account various aspects of the evidence and previous rulings.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Medical experts submit new report to challenge Letby appeal evidence",
+     "title_en": "Medical experts submit new report to challenge Letby appeal evidence",
+     "url": "https://www.bbc.co.uk/news/articles/cwkgrr3y0zreo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-17",
+   "title": "Howard Lutnick to Address Nvidia Chip Export Concerns in Senate Hearing",
+   "sum": "Howard Lutnick is set to defend his management of Nvidia chip exports during a Senate hearing. He plans to emphasize the consequences of smuggling American technology to adversaries.",
+   "more": "The Senate hearing is highly anticipated, as it comes amidst rising tensions regarding technology exports to rival nations. Lutnick's remarks suggest a firm stance against illegal technology trafficking. Different media outlets may vary in how they emphasize the implications of technology transfer and national security.",
+   "coverage": [
+    {
+     "outlet": "Politico",
+     "title": "Howard Lutnick to defend his handling of Nvidia chip exports in a much-anticipated Senate hearing",
+     "title_en": "Howard Lutnick to defend his handling of Nvidia chip exports in a much-anticipated Senate hearing.",
+     "url": "https://www.politico.com/liveupdates/2026/12/16/congress/howard-lutnick-testimony-senate-hearing-01217462",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-17",
+   "title": "Malvinas Law: Excludes UK Mentions and Faces Resistance",
+   "sum": "The government's Malvinas law excludes any references to the United Kingdom and modifies sanctions against companies, which has sparked opposition criticism. It also omits journalism and diplomacy from potential sanctions for interference in electoral processes.",
+   "more": "The government is facing pushback from opposition parties regarding these changes, as many view them as insufficient. Critics argue that the law could lead to a lack of accountability and transparency in sensitive areas. There are concerns that excluding journalism from potential sanctions may undermine the role of the press in democracy.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Ley Malvinas: sin menciones al Reino Unido, con retoques que todav\u00eda generan resistencia y la sombra de Santiago Caputo",
+     "title_en": "Malvinas Law: Excludes UK Mentions and Faces Resistance",
+     "url": "https://www.lanacion.com.ar/politica/ley-malvinas-sin-menciones-al-reino-unido-con-retoques-que-todavia-generan-resistencia-y-la-sombra-nid17122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-17",
+   "title": "Debate on Argentina-U.S. Trade Agreement Postponed",
+   "sum": "The Senate debate on the trade agreement between Argentina and the U.S. has been postponed until February. Officials stated they did not have the necessary votes to proceed.",
+   "more": "The postponement comes as the legislature prepares for a mega-session intending to advance various projects, including the super RIGI and Hojarasca, as well as the 2027 Budget. Different media outlets may emphasize the implications of this delay on international relations or on domestic policies, reflecting varied perspectives on the importance of the trade agreement. Furthermore, the framing may vary regarding the government's ability to secure votes and its overall legislative agenda leading into February.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "El debate del acuerdo comercial entre la Argentina y EE.UU. en el Senado se posterg\u00f3 hasta febrero",
+     "title_en": "Debate on Argentina-U.S. Trade Agreement Postponed Until February",
+     "url": "https://www.lanacion.com.ar/politica/el-debate-del-acuerdo-comercial-entre-la-argentina-y-eeuu-en-el-senado-se-postergo-hasta-febrero-nid17122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-17",
+   "title": "Alberto Fern\u00e1ndez Affirms Argentina Can Halt Chilean Ship Bound for Malvinas",
+   "sum": "Alberto Fern\u00e1ndez stated that Argentina has the ability to stop a Chilean vessel heading for the Malvinas. He compared this situation to the previous entry of a Chinese fishing ship.",
+   "more": "The statement emphasizes Argentina's stance on territorial waters and its readiness to assert control over maritime boundaries. Fern\u00e1ndez draws a parallel to the earlier incident with the Chinese fishing ship, indicating a pattern of response to foreign vessels. This framing suggests a commitment to national sovereignty and the importance of protecting Argentine interests.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Alberto Fern\u00e1ndez asegura que la Argentina puede frenar el paso del buque chileno que ir\u00e1 a Malvinas",
+     "title_en": "Alberto Fern\u00e1ndez Claims Argentina Can Stop Chilean Ship Going to Malvinas",
+     "url": "https://www.lanacion.com.ar/politica/alberto-fernandez-asegura-que-la-argentina-puede-frenar-el-paso-del-buque-chileno-que-ira-a-malvinas-nid17122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-17",
+   "title": "UK Prime Minister Proposes Replacement of House of Lords with Elected Senate",
+   "sum": "Prime Minister Andy Burnham has announced a 10-year national plan aimed at redistributing power from London to local regions and communities. The proposal includes plans to replace the House of Lords with an elected Senate.",
+   "more": "The announcement has sparked discussions about the future of the UK's legislative framework and the potential impact on regional governance. Critics may raise concerns about the effectiveness of a new Senate compared to the existing structure. Meanwhile, supporters argue that this move could enhance democratic representation and accountability at the national level.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "UK\u2019s Burnham announces plan to replace House of Lords with elected senate",
+     "title_en": "UK\u2019s Burnham announces plan to replace House of Lords with elected senate",
+     "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-17",
+   "title": "Former Kosovo Prime Minister Slaps Lawmaker in Parliament",
+   "sum": "Ramush Haradinaj, the former Prime Minister of Kosovo, slapped a lawmaker during a parliamentary session. This incident occurred amidst ongoing tensions in the political environment.",
+   "more": "The confrontation highlights the heightened tensions and conflicts within Kosovo's political arena. Such incidents may raise concerns about the decorum and behavior expected within parliamentary settings. Coverage may vary across outlets regarding the implications of this event for Kosovo's political landscape.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Former Kosovo prime minister slaps lawmaker in parliament",
+     "title_en": "Former Kosovo Prime Minister Slaps Lawmaker in Parliament",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-17",
+   "title": "BBC to Introduce New Funding Model with Reduced TV Licence Fee",
+   "sum": "The BBC will be funded by all households in the UK through a new National Media Licence. The new licence fee is set at \u00a3150, replacing the current fee of \u00a3180.",
+   "more": "The decision to implement a National Media Licence aims to simplify the funding model for the BBC, making it more equitable across all households. While some view this change as a positive step towards modernization, others may argue about the increase in the financial burden on households. Media outlets have framed this shift in various ways, with some focusing on the affordability aspect while others highlight potential controversies around public funding for media.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "BBC to be funded by all UK households under reduced TV licence fee",
+     "title_en": "BBC to be funded by all UK households under reduced TV licence fee",
+     "url": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-17",
+   "title": "France Proposes Social Media Ban for Under 15s",
+   "sum": "The French government is pushing for an official ban on social media for individuals under 15 years old. A potential application date has been considered.",
+   "more": "According to Presse-citron, Emmanuel Macron is advocating for this measure as part of his final initiatives before leaving office. 20 Minutes reports a specific implementation date of April 1, 2027, while also mentioning that exceptions may be made for 13 and 14-year-olds with parental consent. The framing differs slightly as Presse-citron emphasizes the government's revision process, whereas 20 Minutes highlights the set date and the details of the exceptions.",
+   "coverage": [
+    {
+     "outlet": "Presse-citron",
+     "title": "Interdiction des r\u00e9seaux sociaux aux moins de 15 ans\u00a0: Emmanuel Macron pousse une derni\u00e8re fois sa mesure avant son d\u00e9part",
+     "title_en": "Social media ban for those under 15: Emmanuel Macron pushes one last time for his measure before his departure.",
+     "url": "https://www.presse-citron.net/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-emmanuel-macron-pousse-une-derniere-fois-sa-mesure-avant-son-depart/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "20 Minutes",
+     "title": "Vers une interdiction des r\u00e9seaux sociaux aux moins de 15 ans d\u00e8s le 1er\u00a0avril",
+     "title_en": "Towards a social media ban for under 15s starting April 1.",
+     "url": "https://www.20minutes.fr/societe/4270549-20261216-vers-interdiction-reseaux-sociaux-moins-15-ans-1er-avril",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-17",
+   "title": "Life Changes in the French Countryside",
+   "sum": "A woman in her 40s shares her experience of moving from the Netherlands to the French countryside. While she finds it to be a dream come true, she also acknowledges significant adjustments.",
+   "more": "The article reflects on the challenges and joys of relocating to a rural area later in life. While the new environment offers beauty and tranquility, it also requires adapting to different lifestyles and cultural practices. This personal account emphasizes both the positive and negative aspects of such a major life change, capturing the complexity of rural living.",
+   "coverage": [
+    {
+     "outlet": "Business Insider",
+     "title": "I moved to the French countryside in my 40s. Living here is a dream come true, but it's also been a big adjustment.",
+     "title_en": "I moved to the French countryside in my 40s.",
+     "url": "https://www.businessinsider.com/moving-to-french-countryside-adjustment-challenges-lifestyle-changes-2026-12",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-17",
+   "title": "International Criminal Court Issues Arrest Warrants for Venezuelan Military Commanders",
+   "sum": "The International Criminal Court (ICC) has publicly announced arrest warrants for two Venezuelan military commanders, Iv\u00e1n Rafael Hern\u00e1ndez Dala and Alexander Enrique Granko Arteaga, for their alleged responsibility in crimes against humanity. These warrants have been issued in the context of actions taken during Nicol\u00e1s Maduro's government.",
+   "more": "The ICC's announcement marks its first such action against Venezuelan military officials, indicating a significant development in international legal proceedings related to alleged human rights violations in Venezuela. The charges include severe crimes such as imprisonment, torture, and political persecution reported to have occurred between 2017 and 2020. Various outlets emphasize the clandestine nature of the warrant issuance, with some notes highlighting the ongoing situation in Venezuela's military and political climate. The framing slightly varies; some sources focus more on the implications for justice in Venezuela, while others underline the specifics of the crimes alleged against the commanders.",
+   "coverage": [
+    {
+     "outlet": "Www.abc.es",
+     "title": "La Corte Penal Internacional hace p\u00fablicas las \u00f3rdenes de arresto contra dos altos mandos militares de Venezuela por cr\u00edmenes de lesa humanidad",
+     "title_en": "The International Criminal Court makes public the arrest warrants against two high-ranking military officials from Venezuela for crimes against humanity.",
+     "url": "https://www.abc.es/internacional/corte-penal-internacional-publicas-ordenes-arresto-dos-20261217124159-nt.html",
+     "bias": "Right",
+     "src": "ai"
+    },
+    {
+     "outlet": "Latercera.com",
+     "title": "La CPI publica sus primeras \u00f3rdenes de arresto contra militares venezolanos por cr\u00edmenes de lesa humanidad",
+     "title_en": "The ICC publishes its first arrest warrants against Venezuelan military officials for crimes against humanity.",
+     "url": "https://www.latercera.com/mundo/noticia/la-cpi-publica-sus-primeras-ordenes-de-arresto-contra-militares-venezolanos-por-crimenes-de-lesa-humanidad/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Elperiodico.com",
+     "title": "La Corte Penal Internacional emiti\u00f3 dos ordenes de arresto contra mandos militares por cr\u00edmenes en Venezuela",
+     "title_en": "The ICC issued two arrest warrants against military leaders for crimes in Venezuela.",
+     "url": "https://www.elperiodico.com/es/internacional/20261217/corte-penal-internacional-ordenes-arresto-militares-venezuela-137592815",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Eldiario.es",
+     "title": "La Corte Penal Internacional pide detener a dos mandos militares de Venezuela por cr\u00edmenes de lesa humanidad",
+     "title_en": "The ICC calls for the arrest of two Venezuelan military commanders for crimes against humanity.",
+     "url": "https://www.eldiario.es/internacional/corte-penal-internacional-pide-detener-mandos-militares-venezuela-crimenes-lesa-humanidad_1_13743522.html",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-17",
+   "title": "Italy Bans Children Under 13 from Social Media",
+   "sum": "Italy has implemented a ban on social media accounts for children under the age of 13. This decision aligns with an international trend aimed at limiting young people's access to online platforms due to concerns about mental health.",
+   "more": "The ban on children's social media accounts has been framed as a response to rising worries about the negative effects of social media on mental well-being. Multiple outlets highlight the growing global movement to protect children in digital environments. However, there may be differences in emphasis, such as the reasons for the ban or comparisons with other countries implementing similar regulations.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Italy joins global crackdown on children's social media use...",
+     "title_en": "Italy joins global crackdown on children's social media use.",
+     "url": "https://www.yahoo.com/news/world/articles/italy-joins-global-crackdown-childrens-201257010.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "CNA",
+     "title": "Italy joins global crackdown on children's social media use",
+     "title_en": "Italy joins global crackdown on children's social media use.",
+     "url": "https://www.channelnewsasia.com/business/italy-joins-global-crackdown-childrens-social-media-use-6721421",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  }
+ ]
+}
