@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "updated": "Dec 18, 16:34 UTC",
+ "updated": "Dec 19, 15:40 UTC",
  "stories": [
   {
    "cat": "tech",
@@ -270,6 +270,383 @@
      "title_en": "Italy joins global crackdown on children's social media use.",
      "url": "https://www.channelnewsasia.com/business/italy-joins-global-crackdown-childrens-social-media-use-6721421",
      "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-17",
+   "title": "Govee Addresses Security Vulnerability in Smart Christmas Lights",
+   "sum": "Govee has fixed a significant security vulnerability in its smart Christmas lights that could have allowed hackers to access users' home addresses and control their devices. This incident raises awareness about the potential risks associated with smart home technology during the holiday season.",
+   "more": "Both The Verge and CNET report on Govee's response to the security issue, emphasizing the potential dangers of smart home devices. The Verge mentions the implications of the vulnerability on user privacy, while CNET focuses on the company's quick remediation of the issue. The framing differs slightly, with The Verge portraying a sense of caution for consumers, whereas CNET highlights Govee's proactive measures to ensure safety.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "Your Govee smart Christmas lights could have given a hacker your home address",
+     "title_en": "Your Govee smart Christmas lights could have given a hacker your home address.",
+     "url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "CNET",
+     "title": "Govee Averts Christmas Lights Catastrophe After Accidental Hack",
+     "title_en": "Govee Averts Christmas Lights Catastrophe After Accidental Hack.",
+     "url": "https://www.cnet.com/home/kitchen-and-household/govee-christmas-holiday-lights-hack/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-17",
+   "title": "Key Takeaways from Lutnick's Testimony on Nvidia Chip Sales",
+   "sum": "Commerce Secretary Howard Lutnick underwent extensive questioning regarding the sale of advanced Nvidia chips to China. Lawmakers expressed their intention to further investigate this issue with other administration officials.",
+   "more": "During the Senate Banking Committee hearing, Lutnick faced more than three hours of inquiries and consistently directed responsibility to others. Different outlets emphasize varying aspects of this testimony, with some focusing more on the accountability Lutnick maintained while others highlight the ongoing bipartisan concern over advanced technology sales to rival nations.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Key takeaways from Lutnick's testimony on Nvidia and the flow of advanced chips to China",
+     "title_en": "Key takeaways from Lutnick's testimony on Nvidia and the flow of advanced chips to China",
+     "url": "https://www.yahoo.com/news/politics/article/lutnick-deflects-responsibility-for-nvidia-chip-smuggling-to-china-key-takeaways-from-the-commerce-secretarys-hearing-on-export-controls-huang-affair-and-national-security-204727584.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Abcnews.com",
+     "title": "Key takeaways from Lutnick's Senate grilling over Nvidia chip scandal",
+     "title_en": "Key takeaways from Lutnick's Senate grilling over Nvidia chip scandal",
+     "url": "https://abcnews.com/Politics/key-takeaways-howard-lutnicks-senate-grilling-nvidia-chip/story?id=139013374",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-17",
+   "title": "Police Investigate Spain's Vox Party Amid EU Fraud Inquiry",
+   "sum": "Spanish police have conducted a search at the headquarters of the far-right Vox party as part of an ongoing European Union probe into allegations of fraud. This investigation coincides with Vox's discussions about forming a coalition government.",
+   "more": "The police action focuses on alleged misappropriation of public funds and forgery related to the party's finances. While both BBC News and Al Jazeera report on the investigation, Al Jazeera emphasizes the specific allegations of financial misconduct. The framing from Al Jazeera leans towards detailing the nature of the accusations against Vox, whereas the BBC highlights the political context of coalition talks.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+     "title_en": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry.",
+     "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Police search Spain\u2019s Vox party offices as part of EU probe into fraud",
+     "title_en": "Police search Spain\u2019s Vox party offices as part of EU probe into fraud.",
+     "url": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-17",
+   "title": "House and Senate Override Trump's Veto of Epstein Files Enforcement Bill",
+   "sum": "The House and Senate voted to override President Trump's veto of the Epstein Files Transparency Act II. This action requires the Justice Department to release unredacted records related to Jeffrey Epstein.",
+   "more": "The House first voted on the measure, delivering a significant defeat to the president as the legislation originally passed with broad bipartisan support. Following the House's decision, the Senate also voted to override the veto, with only Senator Tuberville opposing the action. These votes reflect a rare unity between Republican and Democratic members in Congress regarding the release of the Epstein files.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "House votes to override Trump\u2019s veto of the Epstein files enforcement bill",
+     "title_en": "House votes to override Trump\u2019s veto of the Epstein files enforcement bill.",
+     "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Fox News",
+     "title": "House votes to override Trump veto of Epstein files bill, sends measure to Senate",
+     "title_en": "House votes to override Trump veto of Epstein files bill, sends measure to Senate.",
+     "url": "https://www.foxnews.com/politics/house-votes-override-trump-veto-epstein-files-bill-sends-measure-senate",
+     "bias": "Lean Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-17",
+   "title": "UK Prime Minister Proposes Abolition of House of Lords",
+   "sum": "Prime Minister Andy Burnham has announced a plan to abolish the House of Lords in Britain, a chamber that has existed for 700 years. This proposal aims to change the traditional structure of the UK Parliament.",
+   "more": "Burnham's radical proposal is part of a larger push for reform in the UK governance system. The abolition of the House of Lords could signify a shift towards a more democratic and representative parliamentary structure. However, reactions to this plan may vary, with some viewing it as a necessary update to ancient traditions, while others see it as a threat to historical institutions.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Britain\u2019s leader lays out a plan to abolish the House of Lords",
+     "title_en": "Britain to abolish its House of Lords, says Prime Minister Andy Burnham",
+     "url": "https://www.nbcnews.com/world/united-kingdom/britain-abolish-house-lords-andy-burnham-parliament-10-year-vision-rcna615128",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-17",
+   "title": "Efforts to Ban Stock Purchases by Lawmakers and President Stall in Senate",
+   "sum": "The House has approved a bill that prohibits members of Congress, the president, vice president, and Supreme Court justices from buying individual stocks. However, the bill's progress has stalled in the Senate.",
+   "more": "While the House passed the bill with significant support, the Senate has not yet taken action, indicating potential disagreements or delays in their chamber. This situation reflects ongoing challenges in implementing reforms aimed at reducing conflicts of interest among government officials. The differences between the two legislative bodies highlight the complexities of crafting and passing laws in the U.S. Congress.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Push to ban lawmakers and president from buying stocks stalls in Senate",
+     "title_en": "Push to ban lawmakers and president from buying stocks stalls in Senate",
+     "url": "https://www.nbcnews.com/politics/congress/push-ban-lawmakers-president-buying-stocks-stalls-senate-rcna614958",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-17",
+   "title": "Pressure Mounts on Jorge Macri to Suspend Buenos Aires Primaries",
+   "sum": "The Libertarians are urging Jorge Macri to suspend the upcoming primaries in Buenos Aires following Milei's success in Congress. However, there are claims from the local Pro party that they lack the necessary support for such a decision.",
+   "more": "The call to cancel the primaries is presented as a strategy by the Libertarian party, reflecting their growing influence after recent electoral wins. Meanwhile, the Pro party's response indicates internal challenges, as they claim insufficient votes to proceed with the suspension. This creates a contrast in political strategies between the Libertarians and the Pro party, highlighting divisions in the capital's political landscape.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "LLA redobla la presi\u00f3n sobre Jorge Macri para que suspenda las PASO porte\u00f1as, pero en la Ciudad dicen que no est\u00e1n los votos",
+     "title_en": "LLA intensifies pressure on Jorge Macri to suspend Buenos Aires primaries, but City says there aren't the votes.",
+     "url": "https://www.lanacion.com.ar/politica/lla-redobla-la-presion-sobre-jorge-macri-para-que-suspenda-las-paso-portenas-pero-en-la-ciudad-dicen-nid17122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-17",
+   "title": "Mixed Signals on Government Support and Bidding Times",
+   "sum": "Luis Caputo received renewed support from U.S. Treasury Secretary Scott Bessent in Miami, while situations in Buenos Aires presented a different picture. Locally, he denied cereal companies more time to enter the Belgrano Cargas bidding.",
+   "more": "The contrasting developments highlight a significant divergence in governmental support and expectations. In Miami, the support from the U.S. Treasury suggests positive international engagement. Conversely, the firm stance taken in Buenos Aires indicates a stricter approach to local economic policies. This disparity could pose challenges for foreign investors looking to engage in Argentina's market.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Un s\u00ed en Miami, un no en Buenos Aires y un lunes decisivo",
+     "title_en": "A yes in Miami, a no in Buenos Aires, and a decisive Monday",
+     "url": "https://www.lanacion.com.ar/economia/un-si-en-miami-un-no-en-buenos-aires-y-un-lunes-decisivo-nid17122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-17",
+   "title": "PM Unveils 10-Year Housing Plan in England",
+   "sum": "Prime Minister Andy Burnham has announced a comprehensive 10-year plan aimed at enhancing social and affordable housing. The initiative includes a significant investment of \u00a360 billion to address housing needs in England.",
+   "more": "The plan is seen as a crucial step in addressing the ongoing housing crisis in England, focusing on increasing the availability of council homes. While some reports emphasize the scale of the investment, others highlight the challenges that may arise in the implementation of such a large initiative over the next decade. Critics may question the feasibility of delivering the promised outcomes, considering historical challenges in the housing sector.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Watch: Will PM's 10-year plan build more council homes in England?",
+     "title_en": "Watch: Will PM's 10-year plan build more council homes in England?",
+     "url": "https://www.bbc.co.uk/news/videos/c6z0kkn8e8kmo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-17",
+   "title": "Zelensky Responds to Trump's Comments on Ukraine Peace Deal",
+   "sum": "Ukrainian President Zelensky criticized former President Trump's remarks made at the G20 summit, stating they were 'nonsense'. He accused Trump of siding with Russia in this context.",
+   "more": "Zelensky's response highlights ongoing tensions between Ukraine and Russia, as well as the differing perspectives on the conflict from global leaders. While Trump suggests that Ukraine is not seeking a peace deal, Zelensky's rebuttal emphasizes Ukraine's commitment to sovereignty and peace. The incident illustrates the polarizing nature of political discourse surrounding the Ukraine crisis, especially among leaders from Western nations. Various media outlets emphasize the ramifications of Trump's comments on Ukraine's international support.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+     "title_en": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+     "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-17",
+   "title": "Sicily Introduces \u20ac500 Monthly Incentive to Retain Youth",
+   "sum": "Sicily is implementing a \u20ac500 monthly payment to encourage young residents to stay and reduce emigration. This initiative is part of a broader effort to combat demographic decline in one of Italy's economically disadvantaged areas.",
+   "more": "The measure reflects ongoing concerns about the youth exodus from southern Italy, where opportunities are limited. While some view this financial support as a potential solution to retain talent, others argue it may not address the root causes of emigration, such as job availability and economic prospects. Different media outlets may emphasize varying aspects of the initiative, with some focusing on economic implications and others on the social impact of youth leaving the region.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Sicily to offer \u20ac500 a month to stop young people leaving",
+     "title_en": "Sicily to offer \u20ac500 a month to stop young people leaving",
+     "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-17",
+   "title": "Report Calls for Payouts for Miscarriage of Justice Victims",
+   "sum": "A report by the Law Commission advises that victims of miscarriages of justice should receive compensation for failures in the legal system. It highlights the challenges wrongly convicted individuals face in proving their innocence.",
+   "more": "The report emphasizes that current processes for obtaining payouts are burdensome for those who have been wrongfully convicted. It suggests reforms to simplify the compensation claims process. The framing in this report calls attention to the injustices faced by these individuals as they seek restitution.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Miscarriage of justice victims deserve payouts for failings, report urges",
+     "title_en": "Miscarriage of justice victims deserve payouts for failings, report urges",
+     "url": "https://www.bbc.co.uk/news/articles/ck868z8017p6o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-17",
+   "title": "Iraqi Forces Act Against Kataib Hezbollah",
+   "sum": "Iraqi forces are taking measures to centralize control by disbanding Iran-aligned brigades like Kataib Hezbollah, leading to the departure of its fighters. This move follows an order from Iraq's prime minister.",
+   "more": "After the prime minister's directive, numerous Kataib Hezbollah fighters have begun to leave their stronghold in Iraq. Al Jazeera reports on the reshaping of military alliances in the region, focusing on the implications of this disbandment for Iran's influence. Different outlets may place varying emphasis on the strategic ramifications of this order and the broader implications for Iraq's sovereignty.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
+     "title_en": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold.",
+     "url": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-17",
+   "title": "European Union Fines TikTok $2 Billion for Addictive Features",
+   "sum": "The European Union has imposed a $2 billion fine on TikTok for violating regulations regarding user well-being. The platform is criticized for its addictive features as it serves around 189 million users in the EU.",
+   "more": "The European Commission emphasized the need for TikTok to address these addictive features to protect its users. The framing of the fine highlights concerns about user safety and mental health on social media platforms. Both sources report on the significant financial penalty while underscoring the EU's focus on regulating online platform practices.",
+   "coverage": [
+    {
+     "outlet": "Deadline",
+     "title": "TikTok Hit With $2B European Union Fine Over \u2018Addictive Features\u2019",
+     "title_en": "TikTok Hit With $2B European Union Fine Over \u2018Addictive Features\u2019",
+     "url": "https://deadline.com/2026/12/tiktok-hit-2b-european-union-fine-addictive-features-1237253028/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Rt-english.com",
+     "title": "EU slaps TikTok with record $2bn fine over \u2018addictive\u2019 design",
+     "title_en": "EU slaps TikTok with record $2bn fine over \u2018addictive\u2019 design",
+     "url": "https://rt-english.com/news/650281-tiktok-record-fine-eu/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-17",
+   "title": "Public Access to Random Bits from Nuclear Decay",
+   "sum": "A new resource has been made available that provides random bits derived from nuclear decay processes. This offers a truly random option for generating numbers, differing from traditional pseudo-random methods.",
+   "more": "Nuclear decay is a natural process that can produce randomness, making these bits potentially more reliable than artificially generated alternatives. The availability of such data may spark interest in new applications or experiments. Different outlets may emphasize the significance of harnessing natural phenomena for technological advancements, while others might focus on the implications for security and cryptography.",
+   "coverage": [
+    {
+     "outlet": "Hackaday",
+     "title": "Random Bits From Nuclear Decay Made Publicly Available",
+     "title_en": "Random Bits From Nuclear Decay Made Publicly Available",
+     "url": "https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-17",
+   "title": "Police Investigate Spain's Far-Right Vox Party Amid EU Fraud Inquiry",
+   "sum": "The police have been dispatched to the headquarters of Spain's far-right Vox party as part of an investigation into EU fraud. This development occurs while Vox engages in discussions to form a potential coalition government.",
+   "more": "The inquiry into Vox is part of broader concerns regarding financial misconduct related to EU funds. As the party seeks to solidify its political standing, the context of the investigation may impact its coalition-building efforts. Different news outlets may emphasize the implications of this investigation for Vox's political future in varying degrees, with some framing it as a challenge to their legitimacy.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+     "title_en": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry.",
+     "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-17",
+   "title": "Efforts to Extradite Border Patrol Agent Charged in Alex Pretti's Murder",
+   "sum": "Prosecutors in Minnesota have charged a Border Patrol agent with two counts of second-degree murder in the shooting death of Alex Pretti. The case now focuses on locating the agent and the potential for extradition support from Texas.",
+   "more": "The Minnesota authorities emphasize the need to find the charged Border Patrol agent to proceed with the case. In Texas, the incoming governor has expressed a willingness to assist in extraditing the agent if requested by Minnesota officials. This reflects a cooperative stance within legal jurisdictions, though concerns remain about the implications of the case. The situation has drawn significant public interest due to its high-profile nature.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Minnesota seeks to locate Border Patrol agent charged in Alex Pretti's killing",
+     "title_en": "Minnesota seeks to locate Border Patrol agent charged in Alex Pretti's killing.",
+     "url": "https://www.yahoo.com/news/us/article/alex-pretti-murder-case-minnesota-authorities-work-to-locate-agent-charged-in-his-killing-230650613.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Texas\u2019 incoming governor says state would help extradite Border Patrol agent charged with Alex Pretti\u2019s murder",
+     "title_en": "Texas\u2019 incoming governor says state would help extradite Border Patrol agent charged with Alex Pretti\u2019s murder.",
+     "url": "https://www.nbcnews.com/news/us-news/texas-incoming-governor-says-state-help-extradite-border-patrol-agent-rcna615270",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-17",
+   "title": "Madrid Deputy Sings Mecano Song Against Regional President",
+   "sum": "A deputy from M\u00e1s Madrid performed a karaoke version of a Mecano song during a budget debate, targeting regional president Ayuso. This surprising act disrupted the usual monotony of the assembly session.",
+   "more": "During the budget debate for 2027, Alicia Torija of M\u00e1s Madrid took to the podium and began singing an adapted version of 'Un a\u00f1o m\u00e1s' by Mecano aimed at criticizing President Ayuso. This unexpected performance caught the attention of attendees and led to calls for her to return to more traditional speaking methods. While Libertad Digital emphasized the karaoke aspect of the event, ABC highlighted the context of the debate and the ordinary atmosphere that was interrupted by the song.",
+   "coverage": [
+    {
+     "outlet": "Libertaddigital.com",
+     "title": "Una diputada de M\u00e1s Madrid convierte la tribuna en un karaoke de Mecano contra Ayuso y le piden volver \"a la prosa\"",
+     "title_en": "A M\u00e1s Madrid deputy turns the podium into a karaoke of Mecano against Ayuso and is asked to return 'to prose'.",
+     "url": "https://www.libertaddigital.com/madrid/2026-12-17/una-diputada-de-mas-madrid-convierte-la-tribuna-en-un-karaoke-de-mecano-contra-ayuso-y-le-piden-volver-a-la-prosa-7506998/",
+     "bias": "Right",
+     "src": "ai"
+    },
+    {
+     "outlet": "Www.abc.es",
+     "title": "Una diputada de M\u00e1s Madrid arranca a cantar en el Pleno una canci\u00f3n de Mecano adaptada contra Ayuso",
+     "title_en": "A M\u00e1s Madrid deputy starts singing a Mecano song adapted against Ayuso during the Plenary session.",
+     "url": "https://www.abc.es/espana/madrid/diputada-madrid-arranca-cantar-pleno-cancion-mecano-20261217181112-nt.html",
+     "bias": "Right",
      "src": "ai"
     }
    ]

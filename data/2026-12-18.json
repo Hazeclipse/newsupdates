@@ -1,0 +1,406 @@
+{
+ "date": "2026-12-18",
+ "updated": "Dec 19, 15:40 UTC",
+ "stories": [
+  {
+   "cat": "tech",
+   "date": "2026-12-18",
+   "title": "Elizabeth Holmes Requests to Overturn Fraud Conviction",
+   "sum": "Elizabeth Holmes, the former CEO of Theranos, is seeking to have her fraud conviction vacated and is asking for release from prison. She claims that she still believes in the validity of her blood tests.",
+   "more": "Holmes has filed a motion in court asserting that prosecutors concealed evidence during her trial. Her legal team argues that this information could potentially impact the outcome of her case. Both Yahoo Entertainment and Abcnews.com report on her position, with Yahoo emphasizing her continued belief in the effectiveness of her blood tests more than Abcnews.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Elizabeth Holmes seeks to overturn conviction, claiming prosecutors hid evidence",
+     "title_en": "Elizabeth Holmes seeks to overturn conviction, claiming prosecutors hid evidence.",
+     "url": "https://www.yahoo.com/news/us/article/elizabeth-holmes-asks-court-to-overturn-her-fraud-conviction-claiming-evidence-was-suppressed-now-you-can-see-everything-she-says-091013885.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Abcnews.com",
+     "title": "Elizabeth Holmes asks court to vacate fraud conviction, be released from prison",
+     "title_en": "Elizabeth Holmes asks court to vacate fraud conviction, be released from prison.",
+     "url": "https://abcnews.com/US/elizabeth-holmes-asks-court-vacate-fraud-conviction-claims/story?id=139025686",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-18",
+   "title": "Top Recommended Media About Technology, AI, and Sci-Fi",
+   "sum": "WIRED editors have curated lists of the best TV shows, movies, and books that explore themes of technology, AI, and sci-fi. These selections aim to engage viewers and readers with pressing societal issues.",
+   "more": "The articles emphasize different media forms that reflect contemporary anxieties and aspirations related to technology. While the TV and movie recommendations focus on both entertainment and critical perspectives on tech, the book list encourages deeper engagement with the societal implications of technology. Each list has unique highlights but fundamentally targets audiences interested in understanding the digital landscape through storytelling.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+     "title_en": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+     "url": "https://www.wired.com/story/the-20-most-wired-tv-shows-of-all-time/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-18",
+   "title": "Navigating Personal Relationships in AI Research",
+   "sum": "Experts discuss the implications of being polyamorous while working in sensitive AI research positions. Transparency about personal relationships is emphasized as crucial for maintaining security clearances.",
+   "more": "The article highlights the unique challenges faced by individuals in the AI research field who have polyamorous relationships. It notes that while being honest about one's personal life is essential, the cultural stigma surrounding polyamory can complicate these situations. Different outlets stress varying degrees of acceptance and the importance of workplace culture in navigating such personal dynamics. The focus is on balancing personal identity with professional responsibilities.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
+     "title_en": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say.",
+     "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-18",
+   "title": "Luigi Mangione to Be Sentenced for Killing of UnitedHealthcare CEO",
+   "sum": "Luigi Mangione will be sentenced in federal court for the murder of Brian Thompson, the CEO of UnitedHealthcare. This high-profile case has drawn significant attention to issues within the health insurance industry.",
+   "more": "Mangione has admitted to both stalking and killing Thompson, which occurred nearly two years ago at a Manhattan hotel. Prosecutors are seeking a life sentence, reflecting the severity of the crime and its impact on corporate America. Different outlets emphasize the broader implications of the murder on the health insurance industry, with some framing it as a shocking event that ignited public outrage. The sentencing proceedings are set for Friday, and the outcome could have lasting implications for Mangione's future.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Luigi Mangione set to be sentenced on federal charges in killing of CEO",
+     "title_en": "Luigi Mangione set to be sentenced on federal charges in killing of CEO",
+     "url": "https://www.yahoo.com/news/us/article/luigi-mangione-set-to-be-sentenced-for-the-killing-of-unitedhealthcare-ceo-140622523.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Abcnews.com",
+     "title": "Luigi Mangione to be sentenced for killing of UnitedHealthcare CEO",
+     "title_en": "Luigi Mangione to be sentenced for killing of UnitedHealthcare CEO",
+     "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Luigi Mangione to be sentenced for killing US health chief: What to expect",
+     "title_en": "Luigi Mangione to be sentenced for killing US health chief: What to expect",
+     "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-18",
+   "title": "Elizabeth Holmes Seeks to Overturn Fraud Conviction",
+   "sum": "Elizabeth Holmes, the former CEO of Theranos, is attempting to have her fraud conviction vacated, claiming prosecutors withheld evidence. She firmly believes her blood testing technology worked.",
+   "more": "Holmes has filed a motion asking the court to release her from prison and overturn her conviction. Her legal team argues that there was prosecutorial misconduct involving the withholding of evidence. While different outlets report on her legal maneuvers, the framing varies slightly: Yahoo Entertainment emphasizes her conviction's basis, while Abcnews.com focuses more on the motion and her imprisonment. Jezebel's coverage highlights the dramatic aspects of her situation without extensive legal context.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Elizabeth Holmes seeks to overturn conviction, claiming prosecutors hid evidence",
+     "title_en": "Elizabeth Holmes seeks to overturn conviction, claiming prosecutors hid evidence.",
+     "url": "https://www.yahoo.com/news/us/article/elizabeth-holmes-asks-court-to-overturn-her-fraud-conviction-claiming-evidence-was-suppressed-now-you-can-see-everything-she-says-091013885.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Abcnews.com",
+     "title": "Elizabeth Holmes asks court to vacate fraud conviction, be released from prison",
+     "title_en": "Elizabeth Holmes asks court to vacate fraud conviction, be released from prison.",
+     "url": "https://abcnews.com/US/elizabeth-holmes-asks-court-vacate-fraud-conviction-claims/story?id=139025686",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Jezebel",
+     "title": "Elizabeth Holmes Files to Vacate Her Conviction",
+     "title_en": "Elizabeth Holmes Files to Vacate Her Conviction.",
+     "url": "https://www.jezebel.com/elizabeth-holmes-files-to-vacate-her-conviction",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-18",
+   "title": "Taxi Driver Facing Trial for Alleged Espionage for Iran",
+   "sum": "A taxi driver, Rastinifard, who is originally from Iran and became a British citizen in 2018, has been accused of spying for the Iranian government. He is set to stand trial regarding these allegations.",
+   "more": "The case involves serious accusations of espionage, highlighting tensions between Iran and the UK. Different news outlets may emphasize various aspects of the trial, such as the implications for national security or the personal background of the accused. The framing may also differ regarding the potential motivations behind the alleged spying activities.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Taxi driver accused of spying for Iran to face trial",
+     "title_en": "Taxi driver accused of spying for Iran to face trial",
+     "url": "https://www.bbc.co.uk/news/articles/cm9d77zz319xo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-18",
+   "title": "Elizabeth Holmes Requests Release from Prison, Claims Government Suppressed Evidence",
+   "sum": "Elizabeth Holmes, the founder of Theranos, is petitioning for her conviction to be vacated and for her release from prison. She claims to have obtained crucial evidence that her attorneys argue is vital for her defense.",
+   "more": "The filing indicates that Holmes believes this new data could significantly impact the outcome of her case. Her legal team is arguing that the government failed to disclose this information during the trial, which they believe could prove her innocence. This request follows a series of controversies surrounding her conviction and the practices of Theranos.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Elizabeth Holmes seeks prison release, alleges government suppressed evidence",
+     "title_en": "Elizabeth Holmes seeks prison release, alleges government suppressed evidence.",
+     "url": "https://www.nbcnews.com/news/us-news/elizabeth-holmes-seeks-prison-release-alleges-government-suppressed-ev-rcna615281",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-18",
+   "title": "Meta's Legal Challenge Against Ofcom's Fines Dismissed",
+   "sum": "Meta has lost a legal challenge against fines imposed by Ofcom under the Online Safety Act. The company argues that the regulator's method of calculating fines based on global revenue is excessive.",
+   "more": "The decision highlights the ongoing tensions between tech companies and regulatory bodies over compliance and financial penalties. Meta's position suggests concerns over the potential impact of such fines on its global operations. The ruling may set a precedent for how regulators approach financial penalties in the tech industry.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+     "title_en": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "eastasia",
+   "date": "2026-12-18",
+   "title": "U.S. Accuses China of Misquoting Trump on Taiwan Issue",
+   "sum": "The U.S. State Department has stated that China has inaccurately quoted former President Trump regarding Taiwan. They also confirmed that Washington's policy concerning Taiwan remains unchanged.",
+   "more": "The framing across different outlets highlights the U.S. response to China's claims, emphasizing that there is no shift in policy. Some articles may stress the implications of miscommunication between major powers, while others could focus on the ongoing tensions surrounding Taiwan. The U.S. position appears consistent, reinforcing its stance on Taiwan amid differing interpretations.",
+   "coverage": [
+    {
+     "outlet": "The Japan Times",
+     "title": "U.S. says China inaccurately quoted Trump on Taiwan",
+     "title_en": "U.S. says China inaccurately quoted Trump on Taiwan",
+     "url": "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/us-china-trump-taiwan-lai/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-18",
+   "title": "Pro-Netanyahu Protests Turn Violent in Israel",
+   "sum": "Israeli authorities have arrested 11 individuals amid rising violence at right-wing pro-Netanyahu protests. Journalists covering the demonstrations have reported attacks against them.",
+   "more": "The protests have become increasingly intense, leading to a significant police response and further escalation of tensions. Coverage varies across outlets, with some emphasizing the government's stance on the protests while others focus on the violence and journalists' safety. The implications of these demonstrations on Israeli politics and public opinion are also being discussed in various reports.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Israel arrests 11 as right-wing pro-Netanyahu protests turn violent",
+     "title_en": "Israel arrests 11 as right-wing pro-Netanyahu protests turn violent",
+     "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-18",
+   "title": "Far-Right Movements in Europe: Collaborations and Challenges",
+   "sum": "Far-right leaders are convening in Rome to discuss collaboration, despite existing divisions. Key issues of contention include Ukraine and the European Union's budget.",
+   "more": "The gathering highlights the growing influence of far-right movements across Europe, with leaders attempting to form a united front. However, internal divisions could undermine these efforts, particularly regarding support for Ukraine and differing stances on EU financial contributions. This reflects a larger struggle within the far-right to consolidate power while navigating contrasting national interests.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Europe\u2019s far-right movements are gaining power. Can they work together?",
+     "title_en": "Europe\u2019s far-right movements are gaining power. Can they work together?",
+     "url": "https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-18",
+   "title": "Kanye West Settles Lawsuit Over House Music Sample",
+   "sum": "Kanye West, now known as Ye, has settled a lawsuit regarding a sample from a 1980s house track used in his album Donda 2. The lawsuit alleged that he used the track without permission.",
+   "more": "The settlement resolves claims that Ye copied part of the music without obtaining the necessary rights. Different outlets may frame the settlement in terms of its implications for copyright in the music industry or Ye's legal challenges. Some sources may highlight the historical context of sampling in hip-hop, while others might focus on Ye's ongoing controversies.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Kanye West settles lawsuit over house music sample on Donda 2",
+     "title_en": "Kanye West settles lawsuit over house music sample on Donda 2",
+     "url": "https://www.bbc.co.uk/news/articles/ck62ppp9w4evo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-18",
+   "title": "Sara Duterte Ousted as Philippines Vice President",
+   "sum": "Sara Duterte has stated that she accepts the verdict that has led to her ousting as Vice President of the Philippines. This conviction also prevents her from participating in the 2028 presidential race, where she was considered a frontrunner.",
+   "more": "The removal of Sara Duterte from office has significantly affected the political landscape in the Philippines, particularly regarding the upcoming presidential race in 2028. Despite her loss, the political movement associated with her family, known as 'Dutertismo,' continues to have a strong influence in the country. Different outlets emphasize the implications of her ouster, with some focusing on the potential shift in political dynamics while others highlight the resilience of her family's political legacy.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
+     "title_en": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President.",
+     "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "DW (English)",
+     "title": "What Sara Duterte's ouster means for Philippine politics",
+     "title_en": "What Sara Duterte's ouster means for Philippine politics.",
+     "url": "https://www.dw.com/en/what-sara-dutertes-ouster-means-for-philippine-politics/a-80262201",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-18",
+   "title": "Protests and Government Crackdown in Israel",
+   "sum": "Violent anti-government protests erupted in Jerusalem, leading to confrontations between protesters and police. Israeli authorities also announced a crackdown on extremist violence from settlers in the occupied West Bank.",
+   "more": "The protests in Jerusalem involved road blockages, prompting police to respond with water cannons and stun grenades. Meanwhile, the Israeli Defense Minister condemned violent actions by settlers and indicated measures for administrative detention against alleged perpetrators. The framing differs slightly between the two outlets, with Al Jazeera focusing on the dynamics of the protests and their escalation, while Rt-english emphasizes government responses to settler violence.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Israelis block roads in violent anti-government protests",
+     "title_en": "Israelis block roads in violent anti-government protests",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Rt-english.com",
+     "title": "Israel vows to crack down on violent settlers",
+     "title_en": "Israel vows to crack down on violent settlers",
+     "url": "https://rt-english.com/news/650295-israel-crackdown-illegal-settlers/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-18",
+   "title": "Trump Endorses Potential Vance-Rubio Ticket for 2028 Presidential Race",
+   "sum": "Donald Trump has expressed support for a potential presidential ticket featuring JD Vance and Marco Rubio for the 2028 election. He believes such a combination would be formidable.",
+   "more": "Trump did not indicate which of the two candidates he thinks should be the lead on the ticket. The framing differs slightly across outlets, with The Punch emphasizing the challenge that such a ticket would pose in the race, while The Times of India focuses on Trump's endorsement of his top aides as potential presidential contenders.",
+   "coverage": [
+    {
+     "outlet": "The Punch",
+     "title": "Trump backs potential Vance-Rubio ticket for 2028 White House race",
+     "title_en": "Trump backs potential Vance-Rubio ticket for 2028 White House race.",
+     "url": "https://punchng.com/trump-backs-potential-vance-rubio-ticket-for-2028-white-house-race/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "The Times of India",
+     "title": "'Who could beat that?' Trump backs Vance-Rubio ticket for 2028 US presidential race",
+     "title_en": "'Who could beat that?' Trump backs Vance-Rubio ticket for 2028 US presidential race.",
+     "url": "https://timesofindia.indiatimes.com/world/us/who-could-beat-that-trump-backs-vance-rubio-ticket-for-2028-us-presidential-race/articleshow/136837165.cms",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-18",
+   "title": "Congress's Override Vote May Signal New Era",
+   "sum": "The Senate and House recently voted to override President Trump's decision. This legislative action may indicate a significant shift in political dynamics.",
+   "more": "The override vote has been viewed by some as a potential turning point in the relationship between Congress and the presidency. It reflects growing bipartisan support for certain issues, suggesting that lawmakers may be willing to challenge executive decisions more frequently in the future. Different outlets may emphasize the implications of this action, with some suggesting a new era of legislative assertiveness, while others focus on the potential for increased divisiveness in political discourse.",
+   "coverage": [
+    {
+     "outlet": "The New Republic",
+     "title": "Congress\u2019s Override Vote Just Might Be the Dawn of a New Era",
+     "title_en": "Congress's Override Vote Just Might Be the Dawn of a New Era",
+     "url": "https://newrepublic.com/post/219227/congress-override-veto-trump-new-era",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-18",
+   "title": "Congress Questions Commerce Secretary Howard Lutnick Amid Calls for Resignation",
+   "sum": "Commerce Secretary Howard Lutnick faced scrutiny during a Senate hearing, with calls for his resignation from Senators including Kennedy and Warren. The hearing was linked to ongoing investigations into corruption within the administration.",
+   "more": "Lutnick's performance was characterized as floundering as he responded to the tough questions posed by the lawmakers. The investigation into Nvidia also added context to the scrutiny of administrative actions. Different outlets may focus on varying aspects of the hearing, such as Lutnick's responses or the political implications of the senators' demands.",
+   "coverage": [
+    {
+     "outlet": "Nakedcapitalism.com",
+     "title": "Commerce Secretary Howard Lutnick Flails About in Senate Hearing as Kennedy, Warren and Others Call for Resignation",
+     "title_en": "Commerce Secretary Howard Lutnick Flails About in Senate Hearing as Kennedy, Warren and Others Call for Resignation",
+     "url": "https://www.nakedcapitalism.com/2026/12/commerce-secretary-howard-lutnick-flails-about-in-senate-hearing-as-kennedy-warren-and-others-call-for-resignation.html",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-18",
+   "title": "Texas Lieutenant Governor Dan Patrick's Push to Reshape Higher Education",
+   "sum": "Dan Patrick has used his position to advocate for significant changes in Texas higher education, focusing on reducing diversity and equity initiatives. His actions threaten longstanding protections for faculty and reduce their influence over curriculum.",
+   "more": "Over two decades in public office, Patrick has consistently aimed to modify the structure and priorities of colleges and universities in Texas. His efforts to diminish diversity, equity, and inclusion programs are particularly notable, as they reflect a broader political trend in some states. The changes he has initiated may create challenges for institutions seeking to maintain faculty autonomy and protect job security. Overall, the framing of these actions may vary across different outlets, with some emphasizing the potential risks to academic freedom while others focus on the push for accountability in higher education.",
+   "coverage": [
+    {
+     "outlet": "Houston Chronicle",
+     "title": "Dan Patrick Pushed to Take Power Away From Colleges and Universities in Texas. His Efforts May Be Hard to Undo.",
+     "title_en": "Dan Patrick Pushed to Take Power Away From Colleges and Universities in Texas",
+     "url": "https://www.houstonchronicle.com/news/houston-texas/education/article/dan-patrick-texas-higher-education-legacy-22375695.php",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-18",
+   "title": "Iowa's Shift Away From MAGA Politics",
+   "sum": "The Democratic Party's success in securing nearly all major offices in Iowa illustrates a potential path for moving away from the MAGA movement. This outcome reflects a significant political shift in the state.",
+   "more": "The article emphasizes Iowa's political transformation as a model for other states grappling with the influence of MAGA ideology. It suggests that this shift could signal broader changes in American politics, showcasing the role of local elections in influencing national trends. Despite the challenges posed by the MAGA movement, Iowa's results demonstrate the possibility of political realignment, particularly among voters who may feel disenchanted with extreme rhetoric.",
+   "coverage": [
+    {
+     "outlet": "Thenation.com",
+     "title": "How Iowa Defected From MAGA",
+     "title_en": "How Iowa Defected From MAGA",
+     "url": "https://www.thenation.com/article/politics/democrats-iowa-maga-purge/",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  }
+ ]
+}
