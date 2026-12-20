@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "updated": "Dec 19, 15:40 UTC",
+ "updated": "Dec 20, 15:56 UTC",
  "stories": [
   {
    "cat": "tech",
@@ -399,6 +399,362 @@
      "url": "https://www.thenation.com/article/politics/democrats-iowa-maga-purge/",
      "bias": "Left",
      "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-18",
+   "title": "Concerns Raised Over Proposed AI Chip Kill Switch",
+   "sum": "The US government is contemplating a regulation that would disable AI chips detected in prohibited regions. Experts, including those from Nvidia, express significant concern over this measure.",
+   "more": "The proposed mandate has been met with strong opposition from security professionals, who argue that such a kill switch could pose severe security risks. Nvidia has also voiced its disapproval, indicating that the measure could undermine the integrity of AI technology. Critics believe that the implementation of a kill switch could lead to unintended consequences, making systems less reliable and more vulnerable.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+     "title_en": "A Kill Switch for AI Chips Is a Security Nightmare",
+     "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-18",
+   "title": "Best Movies and Books About Technology and AI",
+   "sum": "Wired highlights its favorite movies and books related to technology, AI, and surveillance. These selections aim to engage audiences with critical themes and narratives in our tech-driven world.",
+   "more": "The first article on movies emphasizes how films can either draw us into the complexities of our technological reality or provide an escape. In contrast, the second article on books discusses the importance of reading as a means to confront and think critically about societal power dynamics. Both outlets focus on the relevance of these themes in contemporary society, reflecting on the pressing issues of the digital age. The framing in the movie article showcases entertainment value, while the book article stresses intellectual engagement and problem-solving.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
+     "title_en": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
+     "url": "https://www.wired.com/story/the-20-most-wired-movies-of-all-time/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-18",
+   "title": "Soldier Convicted of Wire Fraud for Betting on Maduro's Downfall",
+   "sum": "An Army soldier involved in the operation to capture ex-Venezuelan President Nicol\u00e1s Maduro has been convicted of wire fraud. He reportedly used inside information to profit from bets totaling $400,000.",
+   "more": "The case highlights concerns over the use of classified information for personal gain, as the soldier gained an advantage through his role in the operation. Both Yahoo Entertainment and ABC News report on the conviction, emphasizing the soldier's connection to the raid and the financial implications of his actions. While the core details remain consistent, variations may exist in the emphasis on the soldier's background and the legal consequences he faces.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Soldier who helped capture Maduro and won $400,000 in bets convicted of wire fraud",
+     "title_en": "Soldier who helped capture Maduro and won $400,000 in bets convicted of wire fraud.",
+     "url": "https://www.yahoo.com/news/us/articles/us-soldier-convicted-wire-fraud-224253643.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Abcnews.com",
+     "title": "Soldier who placed Polymarket bets on Maduro raid convicted of wire fraud",
+     "title_en": "Soldier who placed Polymarket bets on Maduro raid convicted of wire fraud.",
+     "url": "https://abcnews.com/US/soldier-polymarket-bets-maduro-raid-convicted-wire-fraud/story?id=139022648",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-18",
+   "title": "Delphi Murder Case Conviction Overturned by Appeals Court",
+   "sum": "The Indiana Court of Appeals has overturned the conviction of Richard Allen in the Delphi murders case. He was previously accused of killing two teenage girls in 2017.",
+   "more": "The court emphasized the importance of a trustworthy trial in its decision. Both articles mention that Allen's conviction was overturned but highlight different aspects of the ruling. While ABC News focuses on the basic announcement of the appeal outcome, Rolling Stone dives into the implications of the court's reasoning regarding the reliability of the initial trial.",
+   "coverage": [
+    {
+     "outlet": "Abcnews.com",
+     "title": "Convictions in Delphi murder case overturned by appeals court",
+     "title_en": "Convictions in Delphi murder case overturned by appeals court.",
+     "url": "https://abcnews.com/US/convictions-delphi-murder-case-overturned-appeals-court/story?id=139037868",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Man Convicted in Delphi Murders Case to Receive New Trial, Appeals Court Rules",
+     "title_en": "Man Convicted in Delphi Murders Case to Receive New Trial, Appeals Court Rules.",
+     "url": "https://www.rollingstone.com/culture/culture-news/delphi-murders-conviction-overturned-new-trial-appeals-1235679222/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-18",
+   "title": "Residents Urged to Stockpile Supplies Amid Digital Outages",
+   "sum": "Residents are being advised to stock up on essential supplies such as food, water, and cash. This recommendation comes as officials warn about potential digital outages.",
+   "more": "The coverage emphasizes the urgency of the situation, highlighting the potential risks associated with the outages. Different outlets may convey varying levels of concern regarding the impact of these outages on everyday life. Some may focus on the logistical challenges of stocking up, while others might highlight the broader implications for community preparedness.",
+   "coverage": [
+    {
+     "outlet": "Fox News",
+     "title": "Fox News AI Newsletter: Residents told to stock up on key supplies",
+     "title_en": "Fox News AI Newsletter: Residents told to stock up on key supplies",
+     "url": "https://www.foxnews.com/tech/fox-news-ai-newsletter-residents-told-stock-key-supplies",
+     "bias": "Lean Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-18",
+   "title": "Nvidia's Influence on the Trump Administration",
+   "sum": "The Trump administration is facing challenges related to Nvidia's role in the tech landscape. This newsletter provides insights into the ongoing political dynamics involving the company.",
+   "more": "The article discusses how Nvidia's technology and market position are affecting political decisions. It highlights potential implications for the administration as they navigate relationships with major tech firms. Different outlets may frame Nvidia's influence in varying contexts, focusing either on economic ramifications or national security concerns.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "The Trump administration can\u2019t escape Nvidia: From the Politics Desk",
+     "title_en": "The Trump administration can\u2019t escape Nvidia",
+     "url": "https://www.nbcnews.com/politics/politics-news/trump-administration-cant-escape-nvidia-politics-desk-rcna615403",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-18",
+   "title": "Republican Challenge to Trump's Veto Reveals Limits of His Power",
+   "sum": "The legislative setback exposes fractures within the Republican Party as influential leaders and conservative supporters begin to vocalize their dissatisfaction with the president. This situation suggests a difficult end to his term.",
+   "more": "Different media outlets may emphasize the internal divisions within the Republican Party more or less, framing them as a challenge to Trump's authority. Some might highlight the significance of influential leaders speaking out, while others could focus on the potential implications for Trump's future presidency. The narrative may vary in tone, with some portraying it as a critical turning point for the party.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "El desaf\u00edo republicano al veto de Trump expone los l\u00edmites de su poder y anticipa un final de mandato cuesta arriba",
+     "title_en": "The Republican challenge to Trump's veto exposes the limits of his power and anticipates a difficult end to his term.",
+     "url": "https://www.lanacion.com.ar/estados-unidos/el-desafio-republicano-al-veto-de-trump-expone-los-limites-de-su-poder-y-anticipa-un-final-de-nid18122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-18",
+   "title": "Civil Society to the Rescue of Democratic Values",
+   "sum": "The role of civil society is crucial in upholding democratic values, particularly in the context of public policy formation. Without reliable statistics, it is challenging to create and implement effective public policies.",
+   "more": "Fear among policymakers inhibits the development of sound public policy. This situation underscores the importance of confidence and transparency in democratic processes. Civil society is urged to take proactive steps to promote trust and ensure that informed decisions can be made for the benefit of democracy.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "La sociedad civil, de nuevo al rescate de los valores democr\u00e1ticos",
+     "title_en": "Civil Society to the Rescue of Democratic Values",
+     "url": "https://www.lanacion.com.ar/opinion/la-sociedad-civil-de-nuevo-al-rescate-de-los-valores-democraticos-nid18122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-18",
+   "title": "US Soldier Convicted of Fraud for Betting on Maduro's Ouster",
+   "sum": "A US soldier, Gannon Ken Van Dyke, has been found guilty of wire fraud for betting over $400,000 on the ouster of Venezuelan leader Nicolas Maduro. He was acquitted of four other charges related to the unlawful use of confidential information.",
+   "more": "The conviction centers around Van Dyke's use of insider knowledge concerning plans to capture Maduro to place bets on the Polymarket platform. While both outlets report on the conviction and focus on the financial aspect of the betting, the BBC highlights the soldier's acquittal on additional charges, providing a more nuanced view of the case. DW emphasizes the accusations surrounding his alleged insider knowledge, framing it as a breach of ethical conduct regarding military secrets.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+     "title_en": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster.",
+     "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "DW (English)",
+     "title": "US soldier convicted of fraud over Polymarket bets on Maduro's capture",
+     "title_en": "US soldier convicted of fraud over Polymarket bets on Maduro's capture.",
+     "url": "https://www.dw.com/en/us-soldier-convicted-of-fraud-over-polymarket-bets-on-maduros-capture/a-80265434",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-18",
+   "title": "Government Releases Foreign National Conviction Data Amid Legal Challenge",
+   "sum": "The government has published data regarding convictions of foreign nationals following a legal challenge. However, officials cautioned that the data has significant limitations.",
+   "more": "The department emphasized that the data should not be utilized to compare crime rates between different nationalities. This warning suggests that the information may not provide a comprehensive or fair representation of offending patterns. Various media outlets may interpret the implications of this data release differently, particularly in terms of its potential impact on public perceptions of crime among foreign nationals.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Government publishes data on foreign national convictions after legal challenge",
+     "title_en": "Government publishes data on foreign national convictions after legal challenge",
+     "url": "https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-18",
+   "title": "UK Plans to Abolish House of Lords: Future Implications",
+   "sum": "The UK is considering abolishing the House of Lords, a body that has existed for over 700 years. This move has been a long-standing aim of Labour leaders since the early 1900s.",
+   "more": "The proposal reflects ongoing debates about the role of unelected institutions in modern governance. Critics argue that abolishing the House of Lords could disrupt the balance of power in parliament, while proponents believe it would enhance democracy. Some Labour leaders have emphasized the urgency of reforming the political system to make it more representative of the public.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "UK plans to abolish 700-year-old House of Lords: What happens next?",
+     "title_en": "UK plans to abolish 700-year-old House of Lords: What happens next?",
+     "url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-18",
+   "title": "Israeli Troops to Remain in Gaza, Prime Minister Promises to Dismantle Hamas",
+   "sum": "Israeli Prime Minister Gadi Eisenkot has announced that Israeli troops will continue their presence in Gaza. He has pledged to dismantle Hamas as part of this military strategy.",
+   "more": "The announcement reflects a continued commitment to military operations in Gaza, signaling a long-term approach toward addressing the threats posed by Hamas. Eisenkot's bold statement may indicate potential escalations in military actions and ongoing conflict in the region. While Al Jazeera emphasizes the military aspect of the announcement, other outlets might focus on the implications for the local civilian population and international responses.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Eisenkot: Israeli troops to stay in Gaza, vows to \u2018dismantle\u2019 Hamas",
+     "title_en": "Eisenkot: Israeli troops to stay in Gaza, vows to 'dismantle' Hamas",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-18",
+   "title": "Reflecting on Scientific History from the Past",
+   "sum": "A retrospective on science history highlights notable events from 50, 100, and 150 years ago. One significant event discussed is the description of a peculiar society among physicians in France in 1877.",
+   "more": "The article provides insights into historical practices and societal dynamics within the medical community. It showcases the evolution of scientific understanding and the societal implications of such practices. Additionally, the framing of these historical events may differ among outlets, with some focusing more on the peculiarities of the society while others emphasize the broader implications for medical ethics and practice.",
+   "coverage": [
+    {
+     "outlet": "Scientific American",
+     "title": "January 2027: Science history from 50, 100 and 150 years ago",
+     "title_en": "Scientific history from the past",
+     "url": "https://www.scientificamerican.com/article/january-2027-science-history-from-50-100-and-150-years-ago/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-18",
+   "title": "Luigi Mangione Sentenced to Over 35 Years in Prison for the Murder of UnitedHealthcare CEO",
+   "sum": "Luigi Mangione has been sentenced to more than 35 years in prison for the murder of Brian Thompson, the CEO of UnitedHealthcare, the largest health insurer in the United States. The sentencing took place on Friday, with various outlets reporting slightly different details on the nature of the charges and remarks made by the judge.",
+   "more": "The sentencing reflects a serious judicial stance against violence related to professional roles, as emphasized by Judge Margaret Garnett, who indicated that a civilized society should not condone such acts. Various outlets similarly report on the sentence length but differ in their emphasis on the judicial comments surrounding the case. Some articles highlight Mangione's additional charges related to harassment connected to the crime, while others focus more on the implications of the judge's remarks about societal norms. Overall, the case underscores the severe consequences of violent actions against individuals in their professional capacities.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Condenan a Luigi Mangione a m\u00e1s de 35 a\u00f1os de prisi\u00f3n por el asesinato del director de la mayor aseguradora de salud de EE.UU.",
+     "title_en": "Luigi Mangione sentenced to over 35 years in prison for the murder of the CEO of the largest health insurer in the U.S.",
+     "url": "https://www.bbc.com/mundo/articles/cwyvdv4m885po",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Www.abc.es",
+     "title": "Luigi Mangione, sentenciado a 35 a\u00f1os y cinco meses de c\u00e1rcel por el asesinato del CEO de la mayor aseguradora m\u00e9dica de EE.UU.",
+     "title_en": "Luigi Mangione sentenced to 35 years and five months in prison for the murder of the CEO of the largest health insurer in the U.S.",
+     "url": "https://www.abc.es/internacional/sentencia-luigi-mangione-asesinato-ceo-aseguradora-sanitaria-20261218222703-nt.html",
+     "bias": "Right",
+     "src": "ai"
+    },
+    {
+     "outlet": "Europapress.es",
+     "title": "Luigi Mangione, condenado a 35 a\u00f1os de c\u00e1rcel por el asesinato del CEO de UnitedHealthCare",
+     "title_en": "Luigi Mangione sentenced to 35 years in prison for the murder of UnitedHealthcare's CEO.",
+     "url": "https://www.europapress.es/internacional/noticia-luigi-mangione-condenado-35-anos-carcel-asesinato-ceo-unitedhealthcare-20261218222913.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Elconfidencial.com",
+     "title": "Luigi Mangione, condenado a 35 a\u00f1os de c\u00e1rcel por el asesinato del CEO de UnitedHealthCare",
+     "title_en": "Luigi Mangione sentenced to 35 years in prison for the murder of UnitedHealthcare's CEO.",
+     "url": "https://www.elconfidencial.com/mundo/2026-12-18/mangione-condena-35-anos_4488224/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Elperiodico.com",
+     "title": "Luigi Mangione, condenado a m\u00e1s de 35 a\u00f1os de prisi\u00f3n por el asesinato del CEO de UnitedHealthcare",
+     "title_en": "Luigi Mangione sentenced to more than 35 years in prison for the murder of UnitedHealthcare's CEO.",
+     "url": "https://www.elperiodico.com/es/internacional/20261218/luigi-mangione-condenado-35-anos-137657280",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-18",
+   "title": "Top Cultural Highlights of 2026",
+   "sum": "As the year closes, various outlets highlight the best of 2026 in literature, film, and documentaries. From books to movies to documentaries, there's a rich selection to explore.",
+   "more": "KDO lists notable books released throughout the year, offering guidance on what to read next. AnOther Magazine presents a curated list of impactful documentaries that span various themes, including love and war. TheWrap focuses on the cinematic landscape of 2026, showcasing a range of films from superhero blockbusters to indie projects. Differences in framing arise with KDO emphasizing literature, while AnOther and TheWrap concentrate on visual storytelling.",
+   "coverage": [
+    {
+     "outlet": "kottke.org",
+     "title": "The Best Books of 2026",
+     "title_en": "The Best Books of 2026",
+     "url": "https://kottke.org/26/12/the-best-books-of-2026",
+     "bias": null,
+     "src": "none"
+    },
+    {
+     "outlet": "AnOther Magazine",
+     "title": "The Very Best Documentaries of 2026",
+     "title_en": "The Very Best Documentaries of 2026",
+     "url": "https://www.anothermag.com/design-living/17698/the-very-best-documentaries-of-2026",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "TheWrap",
+     "title": "The 25 Best Films of 2026",
+     "title_en": "The 25 Best Films of 2026",
+     "url": "https://www.thewrap.com/creative-content/movies/best-2026-movies/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-18",
+   "title": "US State of Publishing: Search Demand Rises Amid Midterms",
+   "sum": "U.S. publishers experienced a 9.4% increase in daily visits in November, driven by heightened search demand related to the midterm elections. Broadcasters emerged as the biggest beneficiaries of this trend.",
+   "more": "The increase in search demand suggests that the digital publishing industry is still vibrant, contrary to claims that search is diminishing in significance. Different outlets may emphasize the unexpected growth in a time of political activity, while some might focus on the implications for broadcasters. Overall, the results highlight the ongoing importance of search traffic for publishers, especially during key events like elections.",
+   "coverage": [
+    {
+     "outlet": "Leadershipinseo.com",
+     "title": "US State Of Publishing (Nov. 2026) \u2013 Search Isn\u2019t Dead Yet",
+     "title_en": "US State Of Publishing (Nov. 2026) \u2013 Search Isn\u2019t Dead Yet",
+     "url": "https://www.leadershipinseo.com/p/us-publishing-state-of-play-november",
+     "bias": null,
+     "src": "none"
     }
    ]
   }

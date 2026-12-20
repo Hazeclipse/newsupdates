@@ -1,0 +1,296 @@
+{
+ "date": "2026-12-19",
+ "updated": "Dec 20, 15:56 UTC",
+ "stories": [
+  {
+   "cat": "tech",
+   "date": "2026-12-19",
+   "title": "Challenges for Computer Science Graduates Entering Tech Industry",
+   "sum": "Seven computer science graduates' experiences transitioning into the tech industry reveal unexpected hurdles. Their journey towards securing full-time positions diverges significantly from their initial expectations.",
+   "more": "The article discusses the disparity between the promising narratives associated with computer science degrees and the actual challenges graduates face in the job market. It highlights their struggles with finding suitable roles and the competitive nature of the tech industry. In contrast, another piece addresses the phenomenon of AI fatigue and suggests that engaging in different forms of writing can provide relief. This reflects a broader conversation about the impact of AI on creativity and mental engagement.",
+   "coverage": [
+    {
+     "outlet": "Business Insider",
+     "title": "Too junior for the future",
+     "title_en": "Too junior for the future. We followed seven computer science graduates breaking into the tech industry. The path to a full-time job is nothing like what was promised to them.",
+     "url": "https://www.businessinsider.com/computer-science-graduates-job-market-ai-era-2026-12",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "The Atlantic",
+     "title": "A Cure for AI Fatigue",
+     "title_en": "A Cure for AI Fatigue. Immersion in a kind of writing that\u2019s distinctly different from Claude\u2019s gently authoritative chatbot monotone can have a snap-out-of-it effect.",
+     "url": "https://www.theatlantic.com/newsletters/2026/12/a-cure-for-ai-fatigue/689863/?utm_source=feed",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-19",
+   "title": "US Officials Consider Deportation of Somali Refugees Lacking Permanent Residency",
+   "sum": "The US State Department has indicated that thousands of Somali refugees without green cards may face deportation. Officials cite a potential national security threat from these individuals.",
+   "more": "The framing of the issue varies slightly across sources, with BBC News emphasizing the 'persistent terrorist threat' posed by Somali refugees, while Yahoo Entertainment focuses on Secretary of State Marco Rubio's characterization of these individuals as potential national security threats. Al Jazeera echoes the national security concern but highlights the specific context of green card status. Overall, the narrative paints a concerning picture regarding the status of many Somali refugees in the US.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "US says thousands of Somali refugees could be deported",
+     "title_en": "US says thousands of Somali refugees could be deported",
+     "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Rubio opens door to deporting thousands of Somali refugees without green cards",
+     "title_en": "Rubio opens door to deporting thousands of Somali refugees without green cards",
+     "url": "https://www.yahoo.com/news/us/articles/rubio-determines-somali-refugees-without-000329584.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Rubio clears way to deport Somali refugees without permanent residence",
+     "title_en": "Rubio clears way to deport Somali refugees without permanent residence",
+     "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-19",
+   "title": "Former Employees Claim OpenAI and Anthropic Emphasized Winning Over Safety",
+   "sum": "A lawsuit from former employees alleges that OpenAI and Anthropic compromised safety for competitive gain. The filings include new details regarding OpenAI's hack on Hugging Face.",
+   "more": "The allegations suggest a significant shift in company policies, as leadership reportedly relaxed safety commitments to prioritize winning in the tech landscape. This revelation raises concerns about the implications for safety practices in AI development. Multiple outlets, including NPR, have focused on the ethical ramifications of these decisions, emphasizing the potential risks to consumers and the broader tech community.",
+   "coverage": [
+    {
+     "outlet": "NPR",
+     "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+     "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+     "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-19",
+   "title": "Weekly News Roundup: Major Events and Donations",
+   "sum": "This news quiz highlights significant events including a major rebuke to Trump and a large donation from MacKenzie Scott. Additionally, it covers the mass resignation of Oklahoma officers and a new initiative from Britain's prime minister.",
+   "more": "The framing around Trump's rebuke suggests a growing discontent among political circles, while MacKenzie Scott's donation is positioned as a major philanthropic move. The mass resignation of officers in Oklahoma points to potential issues within law enforcement, reflecting broader concerns about police practices. The announcement from Britain's prime minister indicates a shift towards more radical governance approaches, sparking discussions about its implications.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "A massive rebuke to Trump, and MacKenzie Scott\u2019s mega donation: The news quiz",
+     "title_en": "A massive rebuke to Trump, and MacKenzie Scott\u2019s mega donation",
+     "url": "https://www.nbcnews.com/news/news-quiz/epstein-files-news-quiz-rcna615228",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-19",
+   "title": "The Price Milei Pays for a Happy End of Year",
+   "sum": "Milei's internal and external policies are conditioned by the fragility of the economy. Concerns about Bullrich's re-election and the role of Ambassador Lamelas highlight the risks of underestimating Peronism.",
+   "more": "The article discusses the challenges Milei faces as he approaches the end of the year, emphasizing the delicate state of the economy which impacts his governance. It points out potential threats to his political stability, especially regarding Bullrich's ambitions for re-election. Additionally, the implications of the role of Ambassador Lamelas are explored, along with the historical context of underestimating the Peronist movement. Different outlets may stress varying aspects, particularly regarding the political maneuvers and economic indicators affecting Milei's administration.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "El precio que paga Milei por su fin de a\u00f1o feliz",
+     "title_en": "The Price Milei Pays for a Happy End of Year",
+     "url": "https://www.lanacion.com.ar/ideas/el-precio-que-paga-milei-por-su-fin-de-ano-feliz-nid18122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-19",
+   "title": "Argentina Takes First Step Towards New Nuclear Reactor Construction",
+   "sum": "Argentina is set to begin the construction of a new nuclear reactor, with a tender to be published on Monday. The initiative, presented by Meitner Energy, is expected to create 2,000 jobs.",
+   "more": "The private initiative comes under the framework of either the Super RIGI or the RIGI. This development marks a significant move in Argentina's energy sector. Different outlets may emphasize the job creation aspect more heavily or focus on the international collaboration with Meitner Energy.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Dan el primer paso para la construcci\u00f3n de un nuevo reactor nuclear en la Argentina",
+     "title_en": "First step taken for the construction of a new nuclear reactor in Argentina",
+     "url": "https://www.lanacion.com.ar/economia/dan-el-primer-paso-para-la-construccion-de-un-nuevo-reactor-nuclear-en-la-argentina-nid19122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-19",
+   "title": "Insfr\u00e1n Plans Succession as Court Denies Another Re-election",
+   "sum": "Governor Insfr\u00e1n is preparing a succession plan involving his daughter, Yanina, following the court's decision to deny him another re-election. Yanina, a 44-year-old provincial deputy and lawyer, is being positioned as his successor while Insfr\u00e1n continues to influence power.",
+   "more": "The article suggests a significant political strategy as Insfr\u00e1n transitions power to his daughter, indicating his continued involvement in governance. The focus on family succession reflects broader themes of political dynasties in the region. Other media may frame this development as either a continuation of political stability or a concern about nepotism in leadership.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Al ver que la Corte no le dar\u00e1 otra reelecci\u00f3n, Insfr\u00e1n prepara un plan B: su hija Yanina",
+     "title_en": "Seeing that the Court will not give him another re-election, Insfr\u00e1n prepares a Plan B: his daughter Yanina.",
+     "url": "https://www.lanacion.com.ar/politica/al-ver-que-la-corte-no-le-dara-otra-reeleccion-insfran-prepara-un-plan-b-su-hija-yanina-nid19122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-19",
+   "title": "Nandy's Business Class Flights for World Cup Cost \u00a325,000",
+   "sum": "A recent Freedom of Information disclosure reveals that Labour's Lisa Nandy spent \u00a325,000 on business class flights to the World Cup. This comes in the wake of controversy surrounding similar travel expenditures by another political figure.",
+   "more": "The disclosure has sparked discussions about the appropriateness of such expenses by politicians, especially when compared to a recent controversy involving Scottish First Minister John Swinney. Reactions may differ among political commentators, with some emphasizing the need for accountability in public spending. Others may argue that high-profile events necessitate such expenditures to represent the country effectively. The case highlights contrasting perspectives on political travel and its implications.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Nandy's business class flights to World Cup cost \u00a325,000, BBC learns",
+     "title_en": "Nandy's business class flights to World Cup cost \u00a325,000",
+     "url": "https://www.bbc.co.uk/news/articles/ck9872g0z686o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-19",
+   "title": "Philippines' Former VP Sara Duterte Addresses Impeachment",
+   "sum": "Former Philippine Vice President Sara Duterte has accepted her removal and stated she will not ask her followers to protest. She claims her impeachment trial was rigged and will make a decision on her future next year.",
+   "more": "In her statements, Sara Duterte emphasized that her impeachment was expected and asserted that she did not engage in lobbying among senators. This framing suggests a belief that the impeachment process was predetermined rather than a reaction to her actions. Al Jazeera's coverage presents her position with a sense of inevitability, focusing on her acceptance and future decisions rather than protests. There is no indication of dissenting opinions or reactions from opposing political figures in the provided articles.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Philippines\u2019 ex-VP Duterte accepts removal, asks followers not to protest",
+     "title_en": "Philippines\u2019 ex-VP Duterte accepts removal, asks followers not to protest.",
+     "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-19",
+   "title": "Nandy's Business Class Flights for World Cup Cost Significant Amount",
+   "sum": "BBC News reveals that Nandy's business class flights to the World Cup totaled \u00a325,000. This disclosure comes amid controversy surrounding comparable flights taken by Scottish First Minister John Swinney.",
+   "more": "The information has sparked discussions about the appropriateness of such expenses among public officials. While some may view these expenditures as excessive, others argue they are necessary for representing the country effectively. The juxtaposition of Nandy's spending with Swinney's actions highlights the scrutiny faced by political figures regarding travel expenses.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Nandy's business class flights to World Cup cost \u00a325,000, BBC learns",
+     "title_en": "Nandy's business class flights to World Cup cost \u00a325,000, BBC learns",
+     "url": "https://www.bbc.co.uk/news/articles/ck9872g0z686o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-19",
+   "title": "A French Mother's Reflection on Holiday Card Traditions in the US",
+   "sum": "A French mother living in the US expresses discomfort with the tradition of sending holiday cards featuring family portraits. She contrasts this with the French value of privacy, which does not emphasize such practices.",
+   "more": "The article highlights the cultural differences in attitudes toward holiday greetings between France and the United States. The author feels that while holiday cards may be a cherished tradition in the US, they do not resonate with her sense of privacy and personal boundaries. This discomfort reflects broader themes of cultural adaptation and the challenges of integrating into a different societal norm.",
+   "coverage": [
+    {
+     "outlet": "Business Insider",
+     "title": "I'm a French mom living in the US, and I get uncomfortable when I receive a holiday card. I'll never understand the tradition.",
+     "title_en": "I'm a French mom living in the US, and I get uncomfortable when I receive a holiday card.",
+     "url": "https://www.businessinsider.com/french-mom-hate-holiday-cards-american-tradition-2026-12",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-19",
+   "title": "Limestone-Clad Conference Centre in N\u00eemes Divided by Road",
+   "sum": "Danish studio 3XN has designed a limestone-clad conference centre in N\u00eemes, France. The structure's design seemingly incorporates an existing road that bisects the building in the historic city center.",
+   "more": "The design presents a modern architectural approach while respecting the historical context of N\u00eemes. The intersection of the street with the building may be viewed as a challenge to conventional layouts, fostering a dialogue between the old and new. Different outlets may emphasize either the innovative aspects of the architecture or the integration into the historical setting.",
+   "coverage": [
+    {
+     "outlet": "Dezeen",
+     "title": "Street bisects limestone-clad conference centre in N\u00eemes by 3XN",
+     "title_en": "Street bisects limestone-clad conference centre in N\u00eemes by 3XN",
+     "url": "https://www.dezeen.com/2026/12/19/centre-des-congres-nimes-3xn/",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-19",
+   "title": "Nepal and Syria Seek Justice for Peacekeepers Killed in Israeli Strikes",
+   "sum": "Nepal's foreign minister calls for accountability following an Israeli strike that resulted in the deaths of four Nepali peacekeepers in Syria. Protests have erupted in Nepal in response to the incident.",
+   "more": "The articles highlight the outrage in Nepal over the killings and the diplomatic efforts by Nepal's foreign minister, who is visiting both Syria and Israel. While Al Jazeera emphasizes the demand for justice from those responsible, RT focuses on the protests that have erupted in Nepal as a direct reaction to the incident. The framing in RT's coverage shows a more immediate public response, whereas Al Jazeera places importance on the diplomatic aspect of the situation.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Nepal, Syria want \u2018accountability\u2019 after Israeli strike killed peacekeepers",
+     "title_en": "Nepal, Syria want \u2018accountability\u2019 after Israeli strike killed peacekeepers",
+     "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Rt-english.com",
+     "title": "Protests erupt in Nepal over Israeli strikes on UN peacekeepers",
+     "title_en": "Protests erupt in Nepal over Israeli strikes on UN peacekeepers",
+     "url": "https://rt-english.com/news/650320-protests-nepal-israel-peacekeepers/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-19",
+   "title": "Former Philippine Vice President Duterte Accepts Conviction and Calls for Calm",
+   "sum": "Sara Duterte has accepted her impeachment trial's verdict and has requested her supporters to refrain from protesting. She claims that the trial was unfair and intends to deliberate on her next steps until next year.",
+   "more": "In her initial comments following the impeachment court's decision, Duterte stated she did not campaign for votes. While Al Jazeera emphasizes her call for calm among supporters, CNA highlights her focus on not considering future political ambitions. Both sources present her acceptance of the verdict but differ in the framing of her future political intentions.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Philippines\u2019 ex-VP Duterte accepts removal, asks followers not to protest",
+     "title_en": "Philippines\u2019 ex-VP Duterte accepts removal, asks followers not to protest",
+     "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "CNA",
+     "title": "Ousted Philippine VP Duterte says she accepts her conviction, did not lobby for votes",
+     "title_en": "Ousted Philippine VP Duterte says she accepts her conviction, did not lobby for votes",
+     "url": "https://www.channelnewsasia.com/asia/ousted-philippine-vp-duterte-says-accepts-conviction-did-not-lobby-votes-6725006",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  }
+ ]
+}
