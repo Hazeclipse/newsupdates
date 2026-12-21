@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "updated": "Dec 20, 15:56 UTC",
+ "updated": "Dec 21, 20:01 UTC",
  "stories": [
   {
    "cat": "tech",
@@ -289,6 +289,301 @@
      "url": "https://www.channelnewsasia.com/asia/ousted-philippine-vp-duterte-says-accepts-conviction-did-not-lobby-votes-6725006",
      "bias": "Center",
      "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-19",
+   "title": "Investigations Opened into Travel Data Exposures Following WIRED Report",
+   "sum": "Following a WIRED report on travel-data exposures, various countries have begun investigations into the issues raised. However, affected individuals have not been informed about possible privacy risks.",
+   "more": "The investigations aim to address the flaws in border control data practices that have come to light. While celebrity cases have drawn attention, the broader implications for privacy and data protection are significant. The lack of communication to affected individuals raises concerns about transparency and accountability in how sensitive data is managed.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "Celebrities Aren\u2019t the Worst Part of the Border Control Data Exposures",
+     "title_en": "Celebrities Aren\u2019t the Worst Part of the Border Control Data Exposures",
+     "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-19",
+   "title": "Experience of Using a Smart Wheelchair",
+   "sum": "The author shares their personal experience spent in a smart wheelchair developed by Strutt. Initially skeptical, circumstances led them to explore its features and accessibility.",
+   "more": "The article reflects on the functionality and usability of the smart wheelchair after the author suffered a broken leg. It provides insights into the real-world application of smart technology in mobility aids. Different outlets may emphasize the technological advancements versus the personal user experience, but the author focuses on both aspects comprehensively.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "I Spent Months in Strutt\u2019s Smart Wheelchair. Here\u2019s What It\u2019s Actually Like",
+     "title_en": "I Spent Months in Strutt\u2019s Smart Wheelchair. Here\u2019s What It\u2019s Actually Like.",
+     "url": "https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-19",
+   "title": "New Findings from a 20-Year Cosmological Survey Reveal Missing Elements",
+   "sum": "A comprehensive cosmological survey lasting two decades has uncovered results that do not align with established cosmological theories. Experts express mixed feelings about these findings, citing both discomfort and excitement.",
+   "more": "The survey's results challenge a long-standing central theory in cosmology, suggesting that there are elements of the universe that remain unexplained. Different experts have differing interpretations of the implications, indicating a divide in the scientific community regarding the significance of these findings. Some view this as a potential breakthrough, while others are more cautious and emphasize the need for further research.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing",
+     "title_en": "The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing",
+     "url": "https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-19",
+   "title": "The Year AI Advanced and Faced Increased Backlash",
+   "sum": "The Verge's year-end review examines the significant advancements in AI technology and the corresponding public backlash. The report highlights the evolution of AI from simple chatbots to more advanced agents.",
+   "more": "The article features insights from Verge senior AI reporter Hayden Field and addresses questions from readers about the implications of AI developments. It emphasizes not only technological progress but also the societal concerns and criticisms that have emerged alongside these advancements. Different outlets may focus on varying aspects of AI's growth versus public sentiment, leading to diverse portrayals of the technology's implications on society.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "The year AI got better, and the backlash got worse",
+     "title_en": "The year AI got better, and the backlash got worse",
+     "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-19",
+   "title": "DAZN Offers 8-Day Free Trial and Promo Codes",
+   "sum": "DAZN is providing an 8-day free trial available with a Pay-Per-View purchase. Customers can also find verified promo codes and discounts for live sports streaming.",
+   "more": "The article outlines how to redeem gift codes and the potential savings available through these promotions. There may be variations in the details of the promo offer based on the region or specific subscriptions. Overall, DAZN aims to attract new customers by offering these incentives for trying out their service.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027",
+     "title_en": "DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027",
+     "url": "https://www.wired.com/story/dazn-promo-code/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-19",
+   "title": "Investigations Launched into Border Control Data Exposures",
+   "sum": "Multiple countries are investigating the widespread travel-data exposures revealed by WIRED. However, affected individuals have not been informed about potential privacy risks.",
+   "more": "The revelations have sparked concerns over privacy and data protection, prompting governmental responses. While many countries are taking the exposure seriously, the lack of notification to those impacted raises additional questions about accountability. Different outlets may emphasize the celebrities involved or the broader implications for privacy rights, but the core issue remains the same: inadequate safeguarding of personal travel data.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "Celebrities Aren\u2019t the Worst Part of the Border Control Data Exposures",
+     "title_en": "Celebrities Aren\u2019t the Worst Part of the Border Control Data Exposures",
+     "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-19",
+   "title": "The Verge's 2026 Holiday Gift Guide for Kids",
+   "sum": "The Verge provides a holiday gift guide specifically curated for children, recognizing the challenges in selecting appropriate gifts. The guide aims to help readers navigate the frequently changing toy and game trends for various age groups.",
+   "more": "The article emphasizes the importance of considering age ranges and play styles when choosing gifts for kids, making the shopping experience less daunting for parents and gift-givers. The guide is designed to highlight popular options that resonate with children, making it easier to find something that will truly delight them. The framing reflects an understanding of the complexities involved in children's gift giving, with an aim to provide practical solutions.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "The Verge\u2019s 2026 holiday gift guide for kids",
+     "title_en": "The Verge\u2019s 2026 holiday gift guide for kids",
+     "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-19",
+   "title": "Immigrant Families Sue CoreCivic Over Water Quality and Costs",
+   "sum": "Former immigrant detainees are suing CoreCivic, claiming that the tap water at a detention facility made them sick. They allege that they had to purchase water at high prices due to the poor quality of the tap water.",
+   "more": "The lawsuit highlights the deteriorating living conditions that immigrant families face in detention centers, with health impacts emerging from inadequate water quality. While the plaintiffs argue that the water caused health issues, CoreCivic and ICE have denied these allegations, complicating the narrative around treatment in these facilities. The framing from different outlets may emphasize the health risks versus the corporate response, highlighting broader concerns about immigrant detention practices.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "\u2018Afraid to drink\u2019: Immigrant families detained in Dilley sue CoreCivic over water costs",
+     "title_en": "'Afraid to drink': Immigrant families detained in Dilley sue CoreCivic over water costs",
+     "url": "https://www.nbcnews.com/news/us-news/afraid-drink-immigrant-families-detained-dilley-sue-corecivic-water-co-rcna615168",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-19",
+   "title": "Bullrich Distances Herself from Milei, Emphasizes Need to Restore Argentina's Economy",
+   "sum": "Senator Patricia Bullrich highlights the necessity for the Argentine government to focus on economic restoration. She acknowledges that while she exchanges views with President Milei, they may have differing opinions.",
+   "more": "Bullrich's comments indicate a pragmatic approach amid political differences, suggesting that collaboration is possible even with divergent perspectives. The framing showcases her intent to prioritize economic recovery over political alignment. This stance may resonate with segments of the populace who are concerned about the country's economic challenges as they look for effective governance.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Bullrich se desmarca de Milei y subraya que gobierno argentino necesita enfocarse en restaurar la econom\u00eda del pa\u00eds",
+     "title_en": "Bullrich Distances Herself from Milei and Emphasizes Need to Restore Argentina's Economy",
+     "url": "https://www.latercera.com/mundo/noticia/bullrich-se-desmarca-de-milei-y-subraya-que-gobierno-argentino-necesita-enfocarse-en-restaurar-la-economia-del-pais/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-19",
+   "title": "Romania Accuses Russia of Attacking Three Cargo Ships",
+   "sum": "Romania has accused Russia of attacking three cargo ships in its territorial waters. This incident has heightened concerns in Europe regarding Russia's actions against countries supporting Ukraine.",
+   "more": "Analysis of the UAV trajectories led Romanian authorities to attribute responsibility for the attacks to Russia. On December 19, 2026, the Romanian government formally concluded its assessment of the incidents. The situation underscores growing tensions in the region as Russia takes aggressive actions against NATO member states backing Ukraine. Different outlets highlight varying aspects of the incident, with BBC emphasizing regional concerns, while DW focuses more on the investigative findings of Romanian officials.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Rumania acusa a Rusia de atacar tres buques de carga en aguas territoriales de ese pa\u00eds miembro de la OTAN",
+     "title_en": "Romania accuses Russia of attacking three cargo ships in its territorial waters.",
+     "url": "https://www.bbc.com/mundo/articles/c6pw4wezp1zjo",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "DW (English)",
+     "title": "Rumania acusa a Rusia de ataques a tres buques en el mar Negro",
+     "title_en": "Romania accuses Russia of attacks on three ships in the Black Sea.",
+     "url": "https://www.dw.com/es/rumania-acusa-a-rusia-de-ataques-a-tres-buques-en-el-mar-negro/a-80266793",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-19",
+   "title": "Romania Accuses Russia of Targeting Cargo Ships in Black Sea",
+   "sum": "Romania has accused Russia of attacking three cargo ships in its waters, with evidence suggesting the drones were launched from Russian-occupied Crimea. The conflict has heightened tensions in the region.",
+   "more": "According to Romanian officials, the evidence indicates a deliberate targeting of merchant vessels. The situation escalated further when a Romanian F-16 fighter jet shot down a hostile drone in its airspace. Different outlets frame the narrative around the urgency of military readiness and the implications for security in the Black Sea region.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+     "title_en": "Romania accuses Russia of attacking three cargo ships in Nato country's waters.",
+     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "DW (English)",
+     "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
+     "title_en": "Romania says Russia is targeting ships in Black Sea drone attacks.",
+     "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-19",
+   "title": "No 10 Calls for End to Briefings Against the King Regarding Lords Plan",
+   "sum": "The UK government has urged an end to the negative briefings against the monarch related to a proposed House of Lords plan. This follows Conservative calls for an investigation into comments made by an unnamed government source.",
+   "more": "BBC News highlights that the criticism arose from internal disagreements within the government, while other outlets may focus on the potential implications for the monarchy's reputation. The Conservative Party's demand for an investigation indicates a serious concern about the respect afforded to the monarchy. The government's response underlines a desire to maintain stability and decorum in royal matters.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Briefings against King over Lords plan must stop, says No 10",
+     "title_en": "Briefings against King over Lords plan must stop, says No 10",
+     "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-19",
+   "title": "France Prepares for Nationwide Protests with Increased Security Measures",
+   "sum": "As cost-of-living protests approach, France is deploying police across the country and has imposed a ban on demonstrations in key cities. This decision follows previous clashes and looting incidents that occurred on October 17.",
+   "more": "Both Al Jazeera English and RTE highlight the French government's concern over potential unrest during the upcoming protests. Al Jazeera focuses on the Interior Ministry's bans on protests in specific areas, while RTE emphasizes the fear of riots and looting similar to those experienced two months prior, particularly during the busy Christmas shopping period.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "France deploys police nationwide ahead of cost-of-living protests",
+     "title_en": "France deploys police nationwide ahead of cost-of-living protests.",
+     "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "RTE",
+     "title": "France deploys heavy security ahead of protests",
+     "title_en": "France deploys heavy security ahead of protests.",
+     "url": "https://www.rte.ie/news/world/2026/1219/1603476-france-protests/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-19",
+   "title": "Limited Availability of Post-Credit Scene in Avengers: Doomsday",
+   "sum": "The post-credit scene of Avengers: Doomsday will only be shown in select theaters in France with a new Disney label. This decision has upset some viewers who will not have access to it.",
+   "more": "The reactions from the media differ slightly in their emphasis. Les Num\u00e9riques focuses on the implications of the new 'Infinity Vision' label restricting access, whereas Le HuffPost expresses a broader disappointment from fans who have come to expect post-credit scenes in Marvel films since Iron Man. There is a general consensus that this change deviates from the longstanding tradition of including additional scenes after credits in the MCU.",
+   "coverage": [
+    {
+     "outlet": "Les Num\u00e9riques",
+     "title": "Avengers: Doomsday : pourquoi tous les spectateurs n'auront pas le droit \u00e0 la sc\u00e8ne post-g\u00e9n\u00e9rique",
+     "title_en": "Avengers: Doomsday: Why Not All Viewers Will Get to See the Post-Credit Scene",
+     "url": "https://www.lesnumeriques.com/cine-svod/avengers-doomsday-pourquoi-tous-les-spectateurs-n-auront-pas-le-droit-a-la-scene-post-generique-411-n269711.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Le HuffPost",
+     "title": "\u00ab\u00a0Avengers\u00a0: Doomsday\u00a0\u00bb prive certains spectateurs de sa sc\u00e8ne post-g\u00e9n\u00e9rique et \u00e7a ne passe pas du tout",
+     "title_en": "Avengers: Doomsday Denies Some Viewers the Post-Credit Scene and It's Not Going Over Well",
+     "url": "https://www.huffingtonpost.fr/culture/article/avengers-doomsday-prive-certains-spectateurs-de-sa-scene-post-generique-et-ca-ne-passe-pas-du-tout_375610.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-19",
+   "title": "Trump Accused of Delusional Claims Regarding GOP Lawmakers",
+   "sum": "Trump has been criticized for his assertion that GOP lawmakers apologized to him for their votes related to Epstein. Commenters have highlighted his detachment from reality.",
+   "more": "The criticism largely centers on Trump's perceived inability to engage with actual political dynamics, as reflected in the responses from commentators on social media. Different views may emerge regarding how serious or far-fetched his claims are, with some viewing them as merely political rhetoric while others see them as indicative of deeper issues. Overall, the response appears to stem from frustration among his critics in the GOP and the public at large.",
+   "coverage": [
+    {
+     "outlet": "HuffPost",
+     "title": "Trump Branded 'Beyond Delusional' After Claiming GOP Lawmakers Apologized To Him For Epstein Vote",
+     "title_en": "Trump Branded 'Beyond Delusional' After Claiming GOP Lawmakers Apologized To Him For Epstein Vote",
+     "url": "https://www.huffpost.com/entry/donald-trump-epstein-files-gop-popularity_n_6b25c2e7e4b0df74abc387e3",
+     "bias": "Left",
+     "src": "table"
     }
    ]
   }

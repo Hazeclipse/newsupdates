@@ -1,0 +1,476 @@
+{
+ "date": "2026-12-20",
+ "updated": "Dec 21, 20:01 UTC",
+ "stories": [
+  {
+   "cat": "tech",
+   "date": "2026-12-20",
+   "title": "OpenAI's Skydive Agent Shows Impressive Capabilities on iPhone",
+   "sum": "An experiment with OpenAI's Skydive on an iPhone reveals its speed and efficiency. The AI managed to play games, respond to messages, and negotiate discounts.",
+   "more": "The author found the AI's performance to be astonishing, highlighting its ability to multitask quickly and effectively. It was able to handle various tasks, from gaming to online shopping, showcasing its potential for practical use in daily activities. Despite the impressive results, there may be concerns about the implications of such fast AI capabilities in terms of privacy and dependence on technology.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "I Let OpenAI\u2019s Skydive Loose on My iPhone\u2014and I Could Barely Keep Up",
+     "title_en": "I Let OpenAI\u2019s Skydive Loose on My iPhone\u2014and I Could Barely Keep Up",
+     "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-20",
+   "title": "Jordan Carries Out Mass Execution for Church Attack",
+   "sum": "Jordan executed three men in connection with a deadly church shooting, marking the largest mass execution in nearly a decade. The executions included a total of nine individuals.",
+   "more": "According to BBC News, this event highlights Jordan's response to violent crimes, whereas Al Jazeera emphasizes the specifics of the men's identities and prior sentencing. Both outlets cover the executions but differ in framing the scope and implications of the event. While BBC focuses on the mass execution aspect, Al Jazeera provides more detail on the background of the sentenced individuals.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Jordan executes three men over deadly church shooting",
+     "title_en": "Jordan executes three men over deadly church shooting.",
+     "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Jordan to execute three men for deadly church attack, state media say",
+     "title_en": "Jordan to execute three men for deadly church attack, state media say.",
+     "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-20",
+   "title": "Timoth\u00e9e Chalamet Advocates for AI Regulations on SNL",
+   "sum": "During his time hosting 'Saturday Night Live,' Timoth\u00e9e Chalamet emphasized the need for regulations on artificial intelligence. His comments came in the closing moments of the show.",
+   "more": "The framing of Chalamet's remarks highlights a growing concern about the ethical use of AI technology. While some media outlets focus on his celebrity status and influence, others emphasize the urgency of the issue he raised. Chalamet's call for action reflects a broader dialogue in society about the implications of AI in everyday life.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Timoth\u00e9e Chalamet calls for AI guardrails while hosting \u2018SNL\u2019",
+     "title_en": "Timoth\u00e9e Chalamet calls for AI guardrails while hosting \u2018SNL\u2019",
+     "url": "https://www.nbcnews.com/news/us-news/timothee-chalamet-calls-ai-guardrails-hosting-snl-rcna615581",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-20",
+   "title": "The Creator of Emily In Paris Discusses the Series' Conclusion",
+   "sum": "As the final season approaches, the creator highlights the show\u2019s intention of following a traditional romantic comedy structure. He notes the importance of a conclusive ending after six seasons of development.",
+   "more": "The creator emphasizes the series' long build-up and the need for a satisfying wrap-up. The focus on romantic comedy conventions has shaped the narrative throughout the seasons. Different outlets may frame this discussion by highlighting either the anticipation for the ending or the audience's emotional investment in the characters' journeys.",
+   "coverage": [
+    {
+     "outlet": "The Washington Post",
+     "title": "The Man Who Made Emily In Paris Explains Its End Game",
+     "title_en": "The Man Who Made Emily In Paris Explains Its End Game",
+     "url": "https://www.washingtonpost.com/entertainment/tv/2026/12/19/emily-paris-creator-darren-star-bids-adieu-hit-show/",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-20",
+   "title": "Cuban President Promises Defense Against Invaders",
+   "sum": "Cuban President D\u00edaz-Canel asserts that Cuba is preparing to be a formidable challenge for any potential invader. He also expressed willingness to engage in dialogue with the United States to resolve some existing differences.",
+   "more": "The statements come in response to perceived threats from former U.S. President Trump, who suggested there could be significant changes in Cuba. D\u00edaz-Canel emphasized the ongoing military preparations in Cuba throughout 2026. While both articles highlight the defensive stance of Cuba, Latercera focuses more on dialogue with the U.S., whereas La Nacion emphasizes the threats posed by Trump and the military implications.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "D\u00edaz-Canel afirma que Cuba se alista para ser \u201cel infierno en tierra para cualquier invasor\u201d",
+     "title_en": "D\u00edaz-Canel claims that Cuba is preparing to be 'hell on earth for any invader.'",
+     "url": "https://www.latercera.com/mundo/noticia/diaz-canel-afirma-que-cuba-se-alista-para-ser-el-infierno-en-tierra-para-cualquier-invasor/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "La Nacion",
+     "title": "El presidente de Cuba promete \u201cel infierno en la Tierra para cualquier invasor\u201d tras las amenazas de Trump",
+     "title_en": "Cuban president promises 'hell on earth for any invader' following Trump\u2019s threats.",
+     "url": "https://www.lanacion.com.ar/el-mundo/el-presidente-de-cuba-promete-el-infierno-en-la-tierra-para-cualquier-invasor-tras-las-amenazas-de-nid19122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-20",
+   "title": "Police Officers Injured in Violent Anti-Government Protests in Israel",
+   "sum": "Thousands of protesters gathered in Tel Aviv as anti-government demonstrations escalated into violence. The protests were initiated following calls from former Prime Minister Benjamin Netanyahu.",
+   "more": "The article highlights the intensity of the clashes between police and protesters, indicating that several officers sustained injuries during the unrest. It notes the significant turnout of demonstrators, reflecting widespread discontent with the current government. Other outlets may frame the protests as a struggle for democracy, while some might emphasize the role of Netanyahu in inciting the unrest.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Police officers injured as Israel anti-government protests turn violent",
+     "title_en": "Police officers injured as Israel anti-government protests turn violent",
+     "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-20",
+   "title": "Protests Intensify in Israel Against New Government",
+   "sum": "Thousands of demonstrators have taken to the streets in Israel to protest against the new government. The situation has escalated, resulting in injuries to police officers and several arrests.",
+   "more": "The protests have seen a significant turnout, with reports indicating over 7,000 participants, particularly blocking major highways such as Tel Aviv's Ayalon. While both articles cover the same events, Al Jazeera English emphasizes the scale of the protests and the police response, highlighting injuries and arrests. Comparatively, the focus on the government's impact and the intensity of dissent is consistent in both reports.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Thousands join Israel\u2019s biggest protest yet against new government",
+     "title_en": "Thousands join Israel\u2019s biggest protest yet against new government.",
+     "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-20",
+   "title": "Iraqi Militias Rally Against Government Disarmament Order",
+   "sum": "Supporters of Iraqi militia group Kataib Hezbollah protested in Basra following a disarmament order issued by the government. The protest highlights tensions between the government and armed groups.",
+   "more": "The protest in Basra was organized in response to the government's directive aimed at disarming militias, a move that some view as an infringement on their autonomy. Kataib Hezbollah has positioned itself as a significant power within Iraq, and such disarmament orders could threaten its influence. Different media outlets may emphasize varying perspectives on the implications of these militias on Iraq's stability and governance.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Iraqi militias protest government disarmament order",
+     "title_en": "Iraqi militias protest government disarmament order",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-20",
+   "title": "Eisenkot's Gaza Strategy Combines Trump Diplomacy and War Threats",
+   "sum": "Israel's new prime minister, Eisenkot, plans to maintain troop presence in Gaza while engaging in discussions with the US president. This strategy blends elements of previous diplomatic approaches with aggressive military posturing.",
+   "more": "Eisenkot's approach highlights a dual strategy of diplomacy alongside the threat of military action, reminiscent of tactics used during the Trump administration. This positioning may seek to leverage US support while signaling a strong stance to adversaries in the region. Different outlets may frame Eisenkot's dual approach either as a pragmatic strategy or as a dangerous escalation in tensions, reflecting varying perspectives on Israeli military policy.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Eisenkot\u2019s Gaza strategy mixes Trump diplomacy with renewed war threats",
+     "title_en": "Eisenkot\u2019s Gaza strategy mixes Trump diplomacy with renewed war threats",
+     "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-20",
+   "title": "Cuba Warns Against Potential US Invasion",
+   "sum": "Cuban President Diaz-Canel has issued a strong warning regarding the potential for US military action, stating that any invaders will face 'hell on earth.' The remarks come amid rising reports of possible invasion plans targeting the communist government of Cuba.",
+   "more": "The article emphasizes the heightened tension between Cuba and the United States, particularly in the context of recent political dynamics under President Trump. It highlights the seriousness of the Cuban government's response to any military threats, indicating a resolve to defend their sovereignty. The framing in this piece is focused on the defensive posture of Cuba and the aggressive implications of US actions.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
+     "title_en": "Cuba warns against US invasion: Will Trump topple its communist government?",
+     "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-20",
+   "title": "December 19 Mobilization in France: Low Tensions Reported",
+   "sum": "The December 19 mobilization in France saw some tensions but no incidents on the scale of previous protests. Authorities implemented heightened security measures to manage the situation.",
+   "more": "While one source reported that mobilization levels remained on the low end compared to past protests, another emphasized the government's concerns about possible insurrectionist behavior, particularly in light of social media calls for action. The general framing suggests that the anticipated violence did not materialize, with security measures proving effective. Both articles convey a sense of relief that the situation did not escalate as feared.",
+   "coverage": [
+    {
+     "outlet": "20 Minutes",
+     "title": "Mobilisation du 19\u00a0d\u00e9cembre\u00a0: Quelques tensions mais pas d\u2019incidents du niveau du 17\u00a0octobre",
+     "title_en": "December 19 Mobilization: Some Tensions but No Incidents Like October 17",
+     "url": "https://www.20minutes.fr/societe/4271140-20261220-mobilisation-19-decembre-quelques-tensions-incidents-niveau-17-octobre",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Le HuffPost",
+     "title": "Mobilisation du 19\u00a0d\u00e9cembre : Malgr\u00e9 les craintes et des tensions, un nouveau 17\u00a0octobre n\u2019a pas eu lieu en France",
+     "title_en": "December 19 Mobilization: Despite Fears and Tensions, No New October 17 Occurred in France",
+     "url": "https://www.huffingtonpost.fr/france/article/mobilisation-du-19-decembre-malgre-les-craintes-et-des-tensions-un-nouveau-17-octobre-n-a-pas-eu-lieu-en-france_375872.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-20",
+   "title": "Anti-Government Protests Erupt Worldwide",
+   "sum": "Anti-government protests have erupted in Israel, France, and Lebanon, leading to confrontations between demonstrators and police. The protests represent rising tensions against current governments in these regions.",
+   "more": "In Israel, former Prime Minister Benjamin Netanyahu's calls sparked significant unrest in Tel Aviv, resulting in injuries among police officers. France witnessed chaotic scenes as police employed tear gas and made hundreds of arrests amid widespread demonstrations. Meanwhile, in Lebanon, Hezbollah supporters intensified their opposition to the government, highlighting a broader struggle within the country. Different outlets emphasize varying aspects of these protests, such as the focus on violent clashes in Israel and France versus the political dynamics in Lebanon.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Police officers injured as Israel anti-government protests turn violent",
+     "title_en": "Police officers injured as Israel anti-government protests turn violent.",
+     "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Police fire tear gas as anti-government protests sweep France",
+     "title_en": "Police fire tear gas as anti-government protests sweep France.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "ABC News (AU)",
+     "title": "Hezbollah supporters in stage biggest anti-government protests in Beirut",
+     "title_en": "Hezbollah supporters in stage biggest anti-government protests in Beirut.",
+     "url": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Rt-english.com",
+     "title": "French police tear-gas and arrest anti-government protesters (VIDEOS)",
+     "title_en": "French police tear-gas and arrest anti-government protesters (VIDEOS).",
+     "url": "https://rt-english.com/news/650355-french-police-tear-gas-arrest/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "CNA",
+     "title": "Twenty-nine police officers wounded as protests against new Israeli govt turn violent",
+     "title_en": "Twenty-nine police officers wounded as protests against new Israeli govt turn violent.",
+     "url": "https://www.channelnewsasia.com/world/twenty-nine-police-officers-wounded-protests-against-new-israeli-government-turn-violent-6727641",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-20",
+   "title": "Israeli Prime Minister Refuses to Surrender Amid Violent Protests",
+   "sum": "Israeli Prime Minister Gadi Eisenkot has declared he will not yield following violent anti-government protests. Authorities reported multiple injuries and numerous detentions during the unrest.",
+   "more": "The protests erupted against Eisenkot's new government and quickly turned chaotic, leading to significant law enforcement involvement. While the tone of the reports is consistent regarding the upheaval, the number of injured officers reported varies slightly among outlets. Additionally, Yahoo Entertainment noted the chaotic nature of the protests specifically, suggesting a more vivid picture of the events as they unfolded.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Israel's new prime minister vows not to surrender after violent anti-government protests",
+     "title_en": "Israel's new prime minister vows not to surrender after violent anti-government protests.",
+     "url": "https://www.yahoo.com/news/politics/articles/israel-pm-vows-no-surrender-083412313.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "RTE",
+     "title": "Israel PM vows no 'surrender' after anti-govt protests",
+     "title_en": "Israel PM vows no 'surrender' after anti-govt protests.",
+     "url": "https://www.rte.ie/news/middle-east/2026/1220/1603525-israel-protests/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "CNA",
+     "title": "Israel PM vows no 'surrender' after violent anti-government protests",
+     "title_en": "Israel PM vows no 'surrender' after violent anti-government protests.",
+     "url": "https://www.channelnewsasia.com/world/israel-pm-no-surrender-violent-anti-government-protests-6727841",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-20",
+   "title": "JD Vance Faces Heckling at Conservative Event",
+   "sum": "Vice President JD Vance encountered significant heckling and negative reactions during his speech at a Turning Point USA gathering. This incident highlights existing divisions among young conservatives.",
+   "more": "Vance's reception at the event indicates a challenging landscape for the Republican Party, especially as younger members express dissatisfaction with past administrations. Coverage from different outlets emphasizes the intensity of the heckling, with some noting that it reflects deeper frustrations within the party regarding the direction of MAGA. ABC News highlights the event's organization by a notable conservative figure, while TheWrap focuses on the specific critiques coming from younger attendees. Overall, the framing suggests an urgent need for the Republican Party to address these emerging divisions.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Vance hears jeers and gets heckled at Turning Point USA event",
+     "title_en": "Vance hears jeers and gets heckled at Turning Point USA event",
+     "url": "https://www.yahoo.com/news/articles/vance-tests-2028-message-young-110446795.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "ABC News (AU)",
+     "title": "JD Vance faces hostile reception at Turning Point USA gathering",
+     "title_en": "JD Vance faces hostile reception at Turning Point USA gathering",
+     "url": "https://www.abc.net.au/news/2026-12-20/vice-presient-jd-vance-heckled-at-turning-point-americafest/107521102",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "TheWrap",
+     "title": "JD Vance Faces Boos and Hecklers at Turning Point USA\u2019s AmericaFest",
+     "title_en": "JD Vance Faces Boos and Hecklers at Turning Point USA\u2019s AmericaFest",
+     "url": "https://www.thewrap.com/media-platforms/politics/jd-vance-booed-heckled-turning-point-americafest/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-20",
+   "title": "Violence and Protests Erupt Against New Israeli Government",
+   "sum": "Protests in Israel against the new government, called by former Prime Minister Benjamin Netanyahu, have resulted in violence and dozens of injuries. Netanyahu has urged for an end to the current coalition leadership.",
+   "more": "Protesters have blocked roads and caused chaos, while Netanyahu condemned the violence but failed to address calls for violence against Arabs among demonstrators. The tension has been heightened by recent military actions in the West Bank, particularly during a Friday marked by prayers. The situation reflects deep divisions within Israeli society as well as the complexities of the ongoing Israeli-Palestinian conflict.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Violencia y decenas de heridos en protestas contra el nuevo gobierno en Israel convocadas por Netanyahu",
+     "title_en": "Violence and dozens injured in protests against the new government in Israel called by Netanyahu.",
+     "url": "https://www.bbc.com/mundo/articles/ck1ll542jv61o",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Actualidad-rt.com",
+     "title": "Carreteras bloqueadas, fuego y caos: escalan las protestas contra el nuevo Gobierno de Israel (VIDEOS)",
+     "title_en": "Blocked roads, fire, and chaos: protests against the new Israeli Government escalate.",
+     "url": "https://actualidad-rt.com/actualidad/643689-carreteras-bloqueadas-fuegos-caos-escalan",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Www.abc.es",
+     "title": "Tensi\u00f3n en Israel por las protestas contra el nuevo Gobierno convocadas por Netanyahu",
+     "title_en": "Tension in Israel amid protests against the new Government called by Netanyahu.",
+     "url": "https://www.abc.es/internacional/israel-cierra-frontera-cisjordania-emprende-operaciones-frustrar-20261219190725-nt.html",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-20",
+   "title": "Protests Erupt in Tel Aviv Against New Israeli Government",
+   "sum": "Thousands of protesters have gathered in Tel Aviv in response to the newly elected government led by Prime Minister Gadi Eisenkot. This marks a significant mobilization called for by former Prime Minister Benjamin Netanyahu.",
+   "more": "The protests are particularly notable as they represent the largest rally organized since Eisenkot assumed office. While the BBC emphasizes the call from Netanyahu for nationwide action, CBS focuses on the scale and right-wing nature of the Tel Aviv protests. Both outlets depict the protests as a substantial opposition movement against the new government, highlighting a growing divide in Israeli politics.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+     "title_en": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+     "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "CBS News",
+     "title": "Thousands of anti-government protesters rally in Tel Aviv",
+     "title_en": "Thousands of anti-government protesters rally in Tel Aviv",
+     "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-20",
+   "title": "Vice President JD Vance Confronts Critics at Turning Point USA Convention",
+   "sum": "Vice President JD Vance faced criticism during the Turning Point USA convention as divisions within the Republican Party intensified. Speculation regarding his potential plans for the 2028 presidential election is growing.",
+   "more": "During the event, Vance encountered boos and heckling from attendees, highlighting the ongoing tensions within the conservative movement. The reactions from the audience reflect broader divisions among Republican supporters, particularly as multiple candidates begin to emerge for the upcoming election. Various outlets may frame this confrontation differently, with some focusing on the implications for Vance's political future while others emphasize the challenges facing the Republican Party as a whole.",
+   "coverage": [
+    {
+     "outlet": "Israelnationalnews.com",
+     "title": "Watch: Vance confronts conservative critics amid 2028 speculation",
+     "title_en": "Watch: Vance confronts conservative critics amid 2028 speculation",
+     "url": "https://www.israelnationalnews.com/news/439061",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-20",
+   "title": "The Future of AI Regulation and Development",
+   "sum": "The competition in AI development is increasingly focused on how to effectively regulate its use. As various stakeholders engage in discussions about guardrails, significant transformations are expected by the year 2027.",
+   "more": "Different state entities are vying to establish controls over AI technology, indicating a shift in focus from mere advancement to oversight. The conversations around regulation suggest a growing awareness of the potential risks of AI, prompting action plans. While some entities may emphasize stringent regulations, others could advocate for a more lenient approach, highlighting a divide in perspectives.",
+   "coverage": [
+    {
+     "outlet": "Fortune",
+     "title": "The race to build AI is turning into a race to keep it in check",
+     "title_en": "The race to build AI is turning into a race to keep it in check.",
+     "url": "https://fortune.com/2026/12/20/the-race-to-build-ai-is-turning-into-a-race-to-keep-it-in-check/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-20",
+   "title": "JD Vance Heckled at Turning Point USA Convention Following GOP Midterm Losses",
+   "sum": "JD Vance confronted boos and heckles at a recent Turning Point USA convention while discussing divisions within the Republican Party. He encouraged open debate on economic issues alongside President Trump.",
+   "more": "The atmosphere at the convention highlighted frustrations within the GOP and differing opinions on leadership and future direction. Vance's attempt to engage the audience was met with mixed reactions, indicating a discontent with the party's current standing. Some attendees felt strongly about the need to prioritize economic policies, while others remained skeptical of Vance's suggestions.",
+   "coverage": [
+    {
+     "outlet": "Economictimes.com",
+     "title": "JD Vance faces boos and heckles at Turning Point USA convention after GOP midterm losses",
+     "title_en": "JD Vance faces boos and heckles at Turning Point USA convention after GOP midterm losses",
+     "url": "https://m.economictimes.com/news/international/world-news/jd-vance-booed-and-heckled-at-turning-point-usa-as-midterm-losses-shake-gop-and-2028-plans/articleshow/136887772.cms",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-20",
+   "title": "Pro-Israel Donors Push for Rubio's Presidential Run Amid Vance's Potential Candidacy",
+   "sum": "Pro-Israel donors are encouraging Marco Rubio to enter the 2028 presidential race, especially if JD Vance decides to run for the Republican nomination. This dynamic could impact Rubio's decision-making regarding his campaign.",
+   "more": "According to a report from Bloomberg, Rubio is hesitant about launching a campaign for the presidency if Vance, currently the Vice President, opts to run. The influence of pro-Israel donors appears to be significant in shaping Rubio's potential candidacy. There may be different perspectives on the viability of Rubio versus Vance within Republican circles, but the pressure from these influential donors is clear. This situation highlights the intersection of fundraising, foreign policy interests, and presidential aspirations in American politics.",
+   "coverage": [
+    {
+     "outlet": "Zerohedge.com",
+     "title": "Pro-Israel Donors Want Rubio In The Race. A Vance Run Could Keep Him Out",
+     "title_en": "Pro-Israel Donors Want Rubio In The Race. A Vance Run Could Keep Him Out.",
+     "url": "https://www.zerohedge.com/political/pro-israel-donors-want-rubio-race-vance-run-could-keep-him-out",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  }
+ ]
+}
