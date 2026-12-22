@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "updated": "Dec 21, 20:01 UTC",
+ "updated": "Dec 22, 17:48 UTC",
  "stories": [
   {
    "cat": "tech",
@@ -469,6 +469,208 @@
      "url": "https://www.zerohedge.com/political/pro-israel-donors-want-rubio-race-vance-run-could-keep-him-out",
      "bias": "Right",
      "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-20",
+   "title": "OpenAI Claims to Solve Millennium Prize Math Problem",
+   "sum": "OpenAI asserts it has solved a significant Millennium Prize problem in mathematics. This achievement, if verified, would enhance the list of remarkable milestones in AI advancements.",
+   "more": "The claim has the potential to shift perceptions about the capabilities of artificial intelligence, especially in complex fields like mathematics. Different media outlets may focus on the implications of this achievement for the future of AI and its trustworthiness in solving intricate problems. Some may express skepticism regarding the verification process and the authenticity of the claim.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+     "title_en": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-20",
+   "title": "AI Bots Make Millions of Phone Calls on Behalf of Humans",
+   "sum": "AI bots are increasingly taking over the task of making phone calls for people. However, there are warnings regarding their use.",
+   "more": "The article discusses the phenomenon of AI bots handling phone calls, emphasizing both the benefits and the potential drawbacks. While many users find them convenient, there are concerns about transparency and ethical considerations. Different media outlets may frame these technologies in varied ways, focusing either on their efficiency or on the implications for privacy and human interaction.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "I asked an AI bot to make my phone calls. Here's what happened",
+     "title_en": "I asked an AI bot to make my phone calls. Here's what happened.",
+     "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-20",
+   "title": "Local Governments Sue Trump Over Lake Ontario Name Change",
+   "sum": "Two local governments in upstate New York have filed a lawsuit against President Donald Trump regarding the renaming of Lake Ontario to 'Lake America'. They argue that this change negatively impacts Canadian tourism.",
+   "more": "The lawsuit, initiated by Monroe County and Rochester, criticizes the name change as detrimental to local interests. Both articles highlight the local governments' view of the renaming as a reflection of Trump's administration's attitude. While Fox News emphasizes the harm to Canadian tourism, NBC News describes the action as 'petty and unlawful,' framing the lawsuit as a challenge to presidential authority.",
+   "coverage": [
+    {
+     "outlet": "Fox News",
+     "title": "Trump faces new lawsuit over the renaming of Lake Ontario to 'Lake America'",
+     "title_en": "Trump faces new lawsuit over the renaming of Lake Ontario to 'Lake America'",
+     "url": "https://www.foxnews.com/politics/trump-faces-new-lawsuit-renaming-lake-ontario-lake-america",
+     "bias": "Lean Right",
+     "src": "table"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Upstate New York governments sue Trump over renaming Lake Ontario \u2018Lake America\u2019",
+     "title_en": "Upstate New York governments sue Trump over renaming Lake Ontario \u2018Lake America\u2019",
+     "url": "https://www.nbcnews.com/politics/trump-administration/new-york-lawsuit-trump-rename-lake-ontario-canada-trade-war-rcna615771",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-20",
+   "title": "Mayors to Challenge National Government in Supreme Court Over Transport Subsidies",
+   "sum": "Mayors from different regions, notably Daniel Passerini from C\u00f3rdoba and Pablo Javkin from Rosario, are planning to take legal action against the national government regarding transport subsidies. This follows a recent acceptance of a petition by the Supreme Court from Buenos Aires Governor Kicillof.",
+   "more": "The legal move indicates rising tensions between local authorities and the national government over financial support for transport services. The Supreme Court's earlier decision to hear Kicillof's case may set a precedent for how such disputes are handled. Different media outlets may emphasize the implications for local governance versus the national budget in their framing of the story.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Intendentes ir\u00e1n a la Corte Suprema contra el gobierno nacional por los subsidios al transporte",
+     "title_en": "Mayors to Challenge National Government in Supreme Court Over Transport Subsidies",
+     "url": "https://www.lanacion.com.ar/politica/intendentes-iran-a-la-corte-suprema-contra-el-gobierno-nacional-por-los-subsidios-al-transporte-nid20122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-20",
+   "title": "Hezbollah Protest in Beirut Draws Large Crowd",
+   "sum": "A significant protest organized by Hezbollah in Beirut attracted over 150,000 supporters, according to a report by AFP. This event highlights the mobilization of Hezbollah's base in the region.",
+   "more": "The protest has been depicted as a demonstration of support for Hezbollah, with AFP citing an unnamed security source for the crowd size. Different outlets may focus on the implications of such a large turnout, suggesting varying interpretations of public sentiment towards Hezbollah. The scope and visibility of the protest reflect the group's influence in Lebanese politics, and reactions to it may vary across different media platforms based on their political leanings.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Watch: BBC reports from Hezbollah protest in Beirut",
+     "title_en": "Watch: BBC reports from Hezbollah protest in Beirut",
+     "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-20",
+   "title": "Maldives Releases Documents Supporting Historic Claim to Chagos Islands",
+   "sum": "The Maldives government has disclosed documents that it asserts back its historical claim to the Chagos Islands. These documents date back to the 16th century.",
+   "more": "The revelation aims to strengthen the Maldives' position regarding its claim to the Chagos Islands, which has been a matter of contention for a long time. The released documents may contribute to ongoing discussions about sovereignty and territorial rights in the region. There are differing perspectives on the validity and implications of these documents within the broader context of international law and historical claims.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+     "title_en": "Maldives says it has documents showing historic claim to Chagos Islands",
+     "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "southasia",
+   "date": "2026-12-20",
+   "title": "Health Insurance for Advocates Announced by Chief Minister",
+   "sum": "The Chief Minister has announced a health insurance scheme providing \u20b910 lakh coverage for advocates. He emphasized the important role advocates play in the justice delivery system.",
+   "more": "The announcement highlights the government's acknowledgment of advocates as a vital part of society. Such initiatives may enhance the welfare of legal professionals, improving access to healthcare. The move could be seen as part of a broader strategy to support those in the legal field amid ongoing health challenges.",
+   "coverage": [
+    {
+     "outlet": "Hindustan Times",
+     "title": "Advocates to get \u20b910 lakh health insurance: Sukhu",
+     "title_en": "Advocates to get \u20b910 lakh health insurance: Sukhu",
+     "url": "https://www.hindustantimes.com/cities/chandigarh-news/advocates-to-get-10-lakh-health-insurance-sukhu-101797787681820.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-20",
+   "title": "Iran Appoints Hamid Bovard as New Oil Minister",
+   "sum": "Iran's parliament has approved Hamid Bovard as the new oil minister. His appointment comes during a time of increasing US sanctions and energy challenges.",
+   "more": "The approval highlights Iran's ongoing struggle to manage its oil sector under external pressures. Bovard's experience in the industry will be crucial as the country seeks to navigate these difficulties. Different outlets may emphasize varying aspects of his past roles or potential strategies for addressing the sanctions, but the overarching narrative remains focused on the immediate challenges facing Iran's oil industry.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Who is Iran\u2019s new oil minister, Hamid Bovard?",
+     "title_en": "Who is Iran\u2019s new oil minister, Hamid Bovard?",
+     "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-20",
+   "title": "Pakistan and India Diplomatic Tensions Triggered by Border Incident",
+   "sum": "Pakistan and India have engaged in a diplomatic spat over a recent border killing. Pakistan rejects India's claims of cross-border infiltration and asserts that Indian forces fired on an unarmed civilian.",
+   "more": "The situation highlights the ongoing tensions between Pakistan and India, which have persisted since a brief military conflict last year. Different media outlets frame the incident by focusing on either the specifics of the diplomatic protests or the broader implications for bilateral relations. Al Jazeera emphasizes Pakistan's denial of the infiltration claims, while CNA points to the larger context of strained relations between the two nations.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Pakistan and India summon diplomats over border incident",
+     "title_en": "Pakistan and India summon diplomats over border incident",
+     "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "CNA",
+     "title": "Pakistan and India in diplomatic spat over border killing",
+     "title_en": "Pakistan and India in diplomatic spat over border killing",
+     "url": "https://www.channelnewsasia.com/asia/pakistan-and-india-in-diplomatic-spat-over-border-killing-6727896",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-20",
+   "title": "Israeli PM Refuses to Yield to Protests",
+   "sum": "Prime Minister Gadi Eisenkot has stated he will not succumb to violent demonstrations against his leadership. Clashes between protesters and police have resulted in injuries among law enforcement.",
+   "more": "In Tel Aviv, thousands have rallied in support of former Prime Minister Benjamin Netanyahu, calling for Eisenkot's removal. The protests have escalated, leading to confrontations with police, with reports of 43 officers injured. Eisenkot's stance reflects a commitment to maintaining his position despite the unrest and pressure from Netanyahu's supporters. The framing in different outlets highlights the tensions within Israeli politics but maintains a focus on Eisenkot\u2019s determination to resist external pressures.",
+   "coverage": [
+    {
+     "outlet": "Rt-english.com",
+     "title": "Israeli PM refuses to \u2018surrender\u2019 to Netanyahu\u2019s rioters (VIDEOS)",
+     "title_en": "Israeli PM refuses to \u2018surrender\u2019 to Netanyahu\u2019s rioters (VIDEOS)",
+     "url": "https://rt-english.com/news/650382-eisenkot-israel-surrender-netanyahu/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "DW (English)",
+     "title": "Israel: Eisenkot 'won't surrender' to Netanyahu's attempts to oust him",
+     "title_en": "Israel: Eisenkot 'won't surrender' to Netanyahu's attempts to oust him",
+     "url": "https://www.dw.com/en/israel-eisenkot-wont-surrender-to-netanyahus-attempts-to-oust-him/a-80267265",
+     "bias": "Center",
+     "src": "table"
     }
    ]
   }
