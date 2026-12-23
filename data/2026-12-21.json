@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "updated": "Dec 22, 17:48 UTC",
+ "updated": "Dec 23, 17:42 UTC",
  "stories": [
   {
    "cat": "tech",
@@ -544,6 +544,231 @@
      "title_en": "FOS Crystal Ball: Predictions for the Business of Sports in 2027",
      "url": "https://frontofficesports.com/article/fos-crystal-ball-predictions-for-the-business-of-sports-in-2027/",
      "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-21",
+   "title": "US Congress Strengthens Export Controls on AI Technology",
+   "sum": "The US Congress has passed legislation aimed at tightening export controls on advanced computer chips. This move follows heightened concerns about maintaining a competitive edge over China in chip technology.",
+   "more": "The House of Representatives unanimously approved the bill, reflecting a strong bipartisan effort. Lawmakers have been motivated particularly by recent Nvidia hearings which raised alarms about foreign adversaries accessing sensitive technology. The urgency to act appears to have united both parties, leading to a swift congressional response. Different outlets highlight the bipartisan nature of the decision, while some emphasize the implications of the legislation amidst growing geopolitical tensions.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "US Congress passes export control legislation in wake of Nvidia scandal",
+     "title_en": "US Congress passes export control legislation in wake of Nvidia scandal.",
+     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+     "title_en": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings.",
+     "url": "https://www.yahoo.com/news/politics/articles/house-passes-bill-tighten-ai-213504001.html",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-21",
+   "title": "Timoth\u00e9e Chalamet Urges for AI Regulations on SNL",
+   "sum": "Actor Timoth\u00e9e Chalamet advocated for the implementation of AI safeguards during his appearance on Saturday Night Live. Prominent Senate Democrats have voiced their support for his message.",
+   "more": "Chalamet's appeal for AI regulations garnered attention not only for its content but also for its context, being featured in a widely viewed comedy program. Senate Democrats, including Chuck Schumer, responded positively, signaling a possible bipartisan interest in the issue of AI safety. While CNET focused on the entertainment aspect of Chalamet's message, Yahoo Entertainment emphasized the political response, showcasing a divergence in framing between entertainment commentary and political analysis.",
+   "coverage": [
+    {
+     "outlet": "CNET",
+     "title": "Timoth\u00e9e Chalamet Uses SNL to Call for AI Guardrails",
+     "title_en": "Timoth\u00e9e Chalamet Uses SNL to Call for AI Guardrails.",
+     "url": "https://www.cnet.com/tech/services-and-software/timothee-chalamet-uses-snl-to-call-for-ai-guardrails/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Senate Democrats rally behind Timoth\u00e9e Chalamet's 'SNL' plea for AI safeguards",
+     "title_en": "Senate Democrats rally behind Timoth\u00e9e Chalamet's 'SNL' plea for AI safeguards.",
+     "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_f2298a7b-e2d7-4589-a100-3f0a18655ec6",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-21",
+   "title": "Congress Takes Action Against China's AI Advancement",
+   "sum": "Congress has enacted significant measures in response to Nvidia CEO Jensen Huang\u2019s activities aimed at curbing China's progress in advanced AI technology. These sweeping actions reflect growing concerns about the competitive landscape in AI.",
+   "more": "The decisions made by Congress demonstrate a proactive stance in the ongoing AI chip war with China. While some view these measures as necessary to protect national security and preserve technological leadership, others express concerns about potential negative impacts on global tech collaboration. Different outlets highlight varying perspectives on the effectiveness and consequences of such legislative actions.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+     "title_en": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+     "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-21",
+   "title": "Economy Continues to Decline for Fourth Consecutive Month",
+   "sum": "The economy did not improve in October, marking four consecutive months of year-on-year decline. The EMAE recorded a decrease of 1.8% compared to October of the previous year.",
+   "more": "Additionally, there were no changes in the economic activity indicator compared to September. This ongoing decline raises concerns about the country's economic stability. Analysts suggest that continued downturns might lead to more significant repercussions if not addressed promptly.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "La econom\u00eda no mejor\u00f3 en octubre y acumula cuatro meses consecutivos de ca\u00edda interanual",
+     "title_en": "The economy did not improve in October and accumulates four consecutive months of year-on-year decline.",
+     "url": "https://www.lanacion.com.ar/economia/la-economia-no-mejoro-en-octubre-y-acumula-cuatro-meses-consecutivos-de-caida-interanual-nid21122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-21",
+   "title": "PM Orders Briefing Inquiry Amid Anonymous Criticism of the King",
+   "sum": "Monday's papers focus on a briefing inquiry ordered by the Prime Minister and significant hopes surrounding a new dementia vaccine. Anonymous criticism of the King by government figures is also a prominent topic.",
+   "more": "The framing around the Prime Minister's inquiry suggests a serious investigation into the criticisms, highlighting tensions between the monarchy and government officials. Meanwhile, the discussion about the dementia vaccine offers a contrasting sense of hope, indicating advances in medical research. The tone surrounding the vaccine is generally positive, while the revelations about the King's treatment hint at underlying unrest within political circles. Different outlets may emphasize either the governmental inquiry or advancements in healthcare more heavily.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "The Papers: 'PM orders briefing inquiry' and 'Dementia jab offers major hope'",
+     "title_en": "PM orders briefing inquiry",
+     "url": "https://www.bbc.co.uk/news/articles/c699904zmj8vo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-21",
+   "title": "Councils Assured to Provide Solutions for Rough Sleepers by Christmas",
+   "sum": "Local councils in England are optimistic about finding solutions for all rough sleepers by Christmas. This follows government data released in November regarding the initiative.",
+   "more": "The government's commitment has been backed by ongoing efforts at the local level, with councils preparing to offer various support services. Some councils may face challenges in meeting the deadline, but many express confidence in their abilities. Reports differ on the adequacy of the resources available to tackle rough sleeping, with some areas facing more significant hurdles than others.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Councils confident they can offer all rough sleepers route off street by Christmas",
+     "title_en": "Councils confident they can offer all rough sleepers route off street by Christmas",
+     "url": "https://www.bbc.co.uk/news/articles/ckreed217w3zo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-21",
+   "title": "Allegations Against ShinyHunters Members Include Murder-for-Hire",
+   "sum": "The DOJ has indicted two French nationals linked to the ShinyHunters cybercrime group, which is notorious for data theft and extortion. Accusations include connections to a murder-for-hire plot related to a former Google threat hunter.",
+   "more": "The framing of the indictments emphasizes the serious nature of the allegations, particularly the murder-for-hire aspect, which raises questions about the group's prior claims of non-violence. Theregister.com highlights skepticism regarding the ShinyHunters' stated intentions to avoid harming individuals. The overall narrative suggests a significant escalation in the group's criminal activities beyond cyber extortion.",
+   "coverage": [
+    {
+     "outlet": "Krebs on Security",
+     "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+     "title_en": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+     "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+     "bias": null,
+     "src": "none"
+    },
+    {
+     "outlet": "Theregister.com",
+     "title": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
+     "title_en": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
+     "url": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-21",
+   "title": "Former Serbian Prime Minister Vucevic Arrested for Influence Peddling",
+   "sum": "Milos Vucevic, the former Prime Minister of Serbia, has been arrested on suspicions of influence peddling, money laundering, and tax evasion. The allegations pertain to his tenure as mayor of Novi Sad, where he is accused of causing significant financial harm to the municipal budget.",
+   "more": "The Serbian Prosecutor's Office claims Vucevic's actions resulted in over \u20ac325,000 in damages due to the expropriation of land at inflated prices for a road that was never built. This case highlights issues of corruption in Novi Sad, a city marked by historical tragedy and significant protests against the current government. Different sources emphasize various aspects of Vucevic's political career and the ongoing implications of his arrest on local governance and public trust.",
+   "coverage": [
+    {
+     "outlet": "Lavozdegalicia.es",
+     "title": "Detenido el ex primer ministro serbio Vucevic por tr\u00e1fico de influencias",
+     "title_en": "Former Serbian Prime Minister Vucevic Arrested for Influence Peddling",
+     "url": "https://www.lavozdegalicia.es/noticia/internacional/2026/12/22/detenido-ex-primer-ministro-serbio-vucevic-trafico-influencias/0003_202612G22P20992.htm",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Elespanol.com",
+     "title": "La Fiscal\u00eda serbia detiene al ex primer ministro Milos Vucevic por sospechas de tr\u00e1fico de influencias, blanqueo y evasi\u00f3n",
+     "title_en": "Serbian Prosecutor Arrests Former Prime Minister Milos Vucevic on Suspicion of Influence Peddling, Money Laundering, and Tax Evasion",
+     "url": "https://www.elespanol.com/mundo/europa/20261221/fiscalia-serbia-detiene-ex-primer-ministro-milos-vucevic-sospechas-trafico-influencias-blanqueo-evasion/1003744502131_0.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Europapress.es",
+     "title": "Detenido el ex primer ministro Vucevic por un caso de corrupci\u00f3n en la emblem\u00e1tica ciudad de Novi Sad",
+     "title_en": "Former Prime Minister Vucevic Arrested in Corruption Case in the Iconic City of Novi Sad",
+     "url": "https://www.europapress.es/internacional/noticia-detenido-ex-primer-ministro-serbio-caso-corrupcion-urbanistica-20261221105110.html",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-21",
+   "title": "Protests Against Anglo American Over River Pollution",
+   "sum": "Demonstrators have gathered in front of Anglo American's offices due to pollution concerns regarding the Mapocho River. The protest caused significant traffic disruptions in the area during rush hour.",
+   "more": "Approximately 600 people participated in the protest, which was organized via social media. The event resulted in nine arrests and four injuries, including three police officers and a municipal inspector. Different outlets emphasize the scale of the mobilization, highlighting both the public's concerns and the involvement of law enforcement.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Manifestantes protestan frente a oficinas de Anglo American por contaminaci\u00f3n del r\u00edo Mapocho",
+     "title_en": "Protesters demonstrate outside Anglo American offices over Mapocho River pollution.",
+     "url": "https://www.latercera.com/nacional/noticia/manifestantes-protestan-frente-a-oficinas-de-anglo-american-por-contaminacion-del-rio-mapocho/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Cnnchile.com",
+     "title": "Protesta contra Anglo American por contaminaci\u00f3n del r\u00edo Mapocho deja nueve detenidos y cuatro lesionados",
+     "title_en": "Protest against Anglo American over Mapocho River pollution results in nine arrests and four injuries.",
+     "url": "https://www.cnnchile.com/pais/protesta-anglo-american-contaminacion-rio-mapocho-detenidos-carabineros-lesionados/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-21",
+   "title": "Pushback Against Anthropic's Claude Restrictions",
+   "sum": "A portion of internet users is actively boycotting Claude, an AI model by Anthropic, due to new restrictions on its use for pretraining. The backlash has led to several subscriptions being canceled as a form of protest.",
+   "more": "The situation highlights rising tensions between AI developers and users who feel restricted by new policies. While some users are vocally canceling their subscriptions, others remain supportive of Anthropic's decision to control how their technology is used. The dialogue around ethical AI usage is becoming increasingly pertinent in these discussions.",
+   "coverage": [
+    {
+     "outlet": "Business Insider",
+     "title": "Why a subset of the internet is hellbent on boycotting Claude",
+     "title_en": "Why a subset of the internet is hellbent on boycotting Claude",
+     "url": "https://www.businessinsider.com/internet-hellbent-boycotting-claude-anthropic-restricting-ai-model-development-i2026-12",
+     "bias": "Lean Left",
      "src": "ai"
     }
    ]
