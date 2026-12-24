@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "updated": "Dec 23, 17:42 UTC",
+ "updated": "Dec 24, 17:31 UTC",
  "stories": [
   {
    "cat": "tech",
@@ -404,6 +404,292 @@
      "title_en": "Big Money, Red Tech, and the Blue Wave: A First Quantitative Reassessment",
      "url": "https://www.nakedcapitalism.com/2026/12/big-money-red-tech-and-the-blue-wave-a-first-quantitative-reassessment.html",
      "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-22",
+   "title": "Trump Hesitant to Sign Semiconductor Export Control Bill",
+   "sum": "Former President Trump expressed uncertainty about signing a significant semiconductor export control bill. He raised concerns that the legislation might negatively impact the U.S. chip industry.",
+   "more": "In an interview with the Wall Street Journal, Trump voiced his resistance to the bill, which aims to establish two tiers of chips based on congressional metrics. Different news outlets emphasize varying aspects of his hesitation, with some highlighting the potential economic implications while others focus on the political ramifications of his stance. The framing largely suggests a concern for U.S. competitiveness in the semiconductor sector. The degree of optimism or pessimism regarding the bill's prospects also varies across sources.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "'We'll see': Trump signals hesitation over signing AI export control bill",
+     "title_en": "Trump signals hesitation over signing AI export control bill",
+     "url": "https://finance.yahoo.com/markets/article/trump-signals-hesitation-over-signing-chip-export-control-bill-230811228.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Abcnews.com",
+     "title": "'We'll see': Trump noncommittal on signing chip export control bill",
+     "title_en": "Trump noncommittal on signing chip export control bill",
+     "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-22",
+   "title": "FTC and States Sue Roblox Over Child Safety Claims",
+   "sum": "The Federal Trade Commission and additional states have filed a lawsuit against Roblox, alleging the company misled parents regarding child safety. The suit claims that children and teens were exploited by adult predators on the platform.",
+   "more": "According to multiple sources, the lawsuit asserts that Roblox's management failed to adequately protect young users and provided deceptive information to parents. The framing from Yahoo Entertainment highlights the involvement of state governments alongside the federal suit, while ABC News focuses on the allegations specifically against the CEO of Roblox. Both articles emphasize the serious nature of the claims regarding child exploitation.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "FTC joins states suing Roblox over claims it deceived parents on child safety",
+     "title_en": "FTC joins states suing Roblox over claims it deceived parents on child safety.",
+     "url": "https://www.yahoo.com/news/us/articles/feds-2-states-sue-roblox-182502331.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Abcnews.com",
+     "title": "FTC sues Roblox, alleging it misled parents on child safety",
+     "title_en": "FTC sues Roblox, alleging it misled parents on child safety.",
+     "url": "https://abcnews.com/GMA/News/FTC-sues-roblox-parents-child-safety/story?id=139120121",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-22",
+   "title": "Offices Address Misuse of EV Charging Stations",
+   "sum": "Companies are implementing measures to discourage employees from monopolizing electric vehicle chargers at work. This issue is creating tension among coworkers who rely on these charging stations.",
+   "more": "The article highlights that while free charging is a convenient benefit, it can lead to frustration if not used considerately. Some workplaces are becoming more vocal about their policies, leading to passive-aggressive responses from employees affected by such behavior. There are varying degrees of enforcement and employee reactions, with some organizations taking a more proactive approach to ensure fair access to charging resources.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers",
+     "title_en": "Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers",
+     "url": "https://www.wired.com/story/workplaces-are-cracking-down-on-jerks-who-hog-the-ev-chargers/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-22",
+   "title": "50 Cent's Drug Conviction Pardoned by New York Governor",
+   "sum": "Rapper 50 Cent has received a pardon for a drug possession conviction from New York Governor Kathy Hochul. He expressed gratitude for the recognition of his past mistakes.",
+   "more": "Both articles report on Governor Hochul's decision to pardon 50 Cent, emphasizing the rapper's appreciation for the governor's acknowledgment of his past. Yahoo Entertainment highlights the emotional aspect of 50 Cent's gratitude, while Rolling Stone emphasizes the significance of recognizing one's past mistakes. The framing is similar in both articles, focusing on forgiveness and growth over time.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "50 Cent's decades-old drug possession conviction pardoned by N.Y. Gov. Hochul",
+     "title_en": "50 Cent's decades-old drug possession conviction pardoned by N.Y. Gov. Hochul",
+     "url": "https://www.yahoo.com/news/us/article/50-cents-decades-old-drug-possession-conviction-pardoned-by-new-york-gov-hochul-174711919.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "50 Cent Drug Possession Conviction Pardoned by New York Governor",
+     "title_en": "50 Cent Drug Possession Conviction Pardoned by New York Governor",
+     "url": "https://www.rollingstone.com/music/music-news/50-cent-pardoned-drug-charges-new-york-governor-1235681807/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-22",
+   "title": "Jarrod Agen Appointed as New White House Communications Director",
+   "sum": "President Donald Trump has appointed Jarrod Agen as the new White House communications director. Agen replaces Steven Cheung, who has served in the role for nearly two years.",
+   "more": "Both NBC News and Fox News report on Jarrod Agen's appointment as White House communications director. NBC News emphasizes Agen's position as the executive director of the National Energy Dominance Council, while Fox News highlights his direct replacement of Steven Cheung. The framing in both articles focuses on the transition in leadership within the White House communications team and provides details about Agen's prior role and Cheung's tenure.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "White House names Trump energy adviser Jarrod Agen as new communications director",
+     "title_en": "White House names Trump energy adviser Jarrod Agen as new communications director.",
+     "url": "https://www.nbcnews.com/politics/white-house/jarrod-agen-named-new-white-house-communications-director-trump-adviso-rcna616036",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Fox News",
+     "title": "Trump taps Jarrod Agen as White House communications director, replacing Steven Cheung",
+     "title_en": "Trump taps Jarrod Agen as White House communications director, replacing Steven Cheung.",
+     "url": "https://www.foxnews.com/politics/trump-taps-jarrod-agen-white-house-communications-director-replacing-steven-cheung",
+     "bias": "Lean Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-22",
+   "title": "Right Encourages McEntee to Consider 2028 Bid",
+   "sum": "The right wing is pushing McEntee toward a possible run for the presidency in 2028, reflecting ongoing support within this political faction. This development comes amid various shifts in party dynamics and leadership contests.",
+   "more": "Different outlets frame this push in varied contexts, with some focusing on the implications for the broader Republican strategy. Others highlight the urgency for a new leader who embodies 'America First' principles. Speculation about McEntee's potential candidacy seems to coincide with discussions on party unity and direction, especially following recent electoral challenges.",
+   "coverage": [
+    {
+     "outlet": "Politico",
+     "title": "Right pushes McEntee toward 2028 bid...",
+     "title_en": "Right pushes McEntee toward 2028 bid",
+     "url": "https://www.politico.com/news/2026/12/22/mcentee-fuentes-president-2028-01223758",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-22",
+   "title": "Trump and Eisenkot Open a New Chapter in US-Israel Relations",
+   "sum": "US President Trump held his first in-person meeting with new Israeli Prime Minister Eisenkot. The agenda mainly focused on Iran's nuclear program and the possibility of new military operations.",
+   "more": "The discussions signal a strengthening of ties between the two nations, with a focus on security and military collaboration. While both leaders emphasize the importance of countering Iranian influence, the framing may vary based on their respective domestic concerns. Different media outlets might highlight the significance of military operations differently, reflecting varying perspectives on regional stability.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Trump y Eisenkot abren un nuevo cap\u00edtulo en la relaci\u00f3n entre ambos pa\u00edses: armas e ir\u00e1n, en la agenda",
+     "title_en": "Trump and Eisenkot open a new chapter in the relationship between both countries: weapons and Iran on the agenda.",
+     "url": "https://www.lanacion.com.ar/estados-unidos/trump-recibio-a-eisenkot-en-un-encuentro-que-puede-marcar-el-rumbo-de-la-relacion-entre-los-dos-nid22122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-22",
+   "title": "Republican Party's Vicente Bruna Addresses Cabinet Changes",
+   "sum": "Vicente Bruna, Secretary General of the Republican Party, acknowledged internal dissatisfaction regarding the inclusion of members from the Chile Vamos coalition in the new cabinet. He affirmed party unity in support of President Jos\u00e9 Antonio Kast's decisions.",
+   "more": "Bruna's comments reflect divisions within the Republican Party, particularly concerning the integration of Chile Vamos figures into the government. Despite differing views, he emphasized the importance of aligning with the President's strategies moving forward. This situation underscores ongoing tensions within the coalition as it navigates governance and party cohesion.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Vicente Bruna: \u201cLo que entendemos y lo que estamos tratando es que en ese nuevo cambio de gabinete entre republicanos\u201d",
+     "title_en": "Vicente Bruna: 'What we understand and are trying is that in this new cabinet change between Republicans.'",
+     "url": "https://www.latercera.com/politica/noticia/vicente-bruna-lo-que-entendemos-y-lo-que-estamos-tratando-es-que-en-ese-nuevo-cambio-de-gabinete-entre-republicanos/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-22",
+   "title": "Analysis Reveals Routine Baby Checks in England Conducted by Less Qualified Staff",
+   "sum": "A BBC analysis indicates that in some regions of England, essential health checks for babies are being performed by less qualified personnel. This raises concerns about the quality of care provided to infants.",
+   "more": "The findings reveal a significant reliance on staff without proper qualifications to conduct routine checks, which are crucial for early childhood health. While some areas are maintaining standard practice, others are falling short, potentially impacting child health outcomes. The report highlights a disparity in health services across different regions, underscoring the need for uniform standards in health visitor employment.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
+     "title_en": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
+     "url": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-22",
+   "title": "Serbian ex-PM Arrested for Alleged Corruption",
+   "sum": "The former Serbian Prime Minister has been arrested on corruption charges, raising questions about the potential involvement of current President Vucic. Vucic has indicated that he could also face arrest following the detention of several of his allies.",
+   "more": "This arrest comes amid a broader investigation into corruption that has implicated various government officials. The framing in different news outlets may emphasize the implications for Vucic's presidency and the stability of his administration. Some reports may focus on the legal ramifications, while others might highlight the political turmoil that could result.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
+     "title_en": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
+     "url": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-22",
+   "title": "Sixth Man Jailed for Sexual Abuse of British Woman",
+   "sum": "A sixth man has been sentenced for the sexual abuse of British woman Joanne Young. This case has prompted UK Prime Minister Andy Burnham to consider strengthening consent laws.",
+   "more": "The articles from Al Jazeera English and ABC News (AU) both report on the sentencing of the sixth man involved in the sexual abuse case against Joanne Young, highlighting the severity of the situation. Al Jazeera focuses on Prime Minister Burnham's commitment to reforming consent laws in response to the case, indicating a potential policy change. In contrast, ABC News emphasizes the circumstances surrounding the abuse, mentioning that Young was drugged and exploited online by her ex-husband. Both outlets present serious concerns regarding the legal system's handling of consent and exploitation.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
+     "title_en": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case.",
+     "url": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "ABC News (AU)",
+     "title": "Sixth man jailed over sexual abuse of British woman Joanne Young",
+     "title_en": "Sixth man jailed over sexual abuse of British woman Joanne Young.",
+     "url": "https://www.abc.net.au/news/2026-12-23/sixth-man-jailed-in-joanne-young-rape-trial/106984402",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-22",
+   "title": "Post-Credit Scene of Avengers: Doomsday Now Accessible to All",
+   "sum": "The post-credit scene of 'Avengers: Doomsday' is now available to all audiences, following its initial exclusivity to Infinity Vision screenings. This change comes shortly after the film's release.",
+   "more": "Both Numerama and Le HuffPost report on the changes regarding the accessibility of the post-credit scene. Numerama emphasizes that the scene was initially reserved for Infinity Vision screenings, while Le HuffPost highlights the negative reception from fans regarding the exclusivity, which prompted Disney to reassess its decision. Despite the differing focuses, both outlets agree on the outcome: the scene is now available to a wider audience. This marks a shift in Disney's strategy in response to audience demand.",
+   "coverage": [
+    {
+     "outlet": "Numerama",
+     "title": "La sc\u00e8ne post-g\u00e9n\u00e9rique d\u2019Avengers: Doomsday enfin accessible \u00e0 tous, moins d\u2019une semaine apr\u00e8s sa sortie",
+     "title_en": "The post-credit scene of Avengers: Doomsday finally accessible to all, less than a week after its release.",
+     "url": "https://www.numerama.com/pop-culture/2405953-la-scene-post-generique-davengers-doomsday-enfin-accessible-a-tous-moins-dune-semaine-apres-sa-sortie.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Le HuffPost",
+     "title": "La sc\u00e8ne post-g\u00e9n\u00e9rique d\u2019\u00ab\u00a0Avengers Doomsday\u00a0\u00bb finalement ajout\u00e9e \u00e0 toutes les s\u00e9ances",
+     "title_en": "The post-credit scene of 'Avengers Doomsday' finally added to all screenings.",
+     "url": "https://www.huffingtonpost.fr/culture/article/la-scene-post-generique-d-avengers-doomsday-finalement-ajoutee-a-toutes-les-seances_377501.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-22",
+   "title": "Trump Meets Newly Elected Israeli Prime Minister Gadi Eisenkot",
+   "sum": "Donald Trump held his inaugural face-to-face meeting with Israel's new Prime Minister Gadi Eisenkot at Mar-a-Lago. This meeting marks a significant moment as it follows Eisenkot's recent appointment on December 10.",
+   "more": "The meeting occurred in the context of a tense post-war transition for Israel. Trump has expressed positivity regarding Eisenkot thus far, which may indicate a cooperative spirit between the two leaders. Different outlets emphasize the diplomatic significance of this meeting amid ongoing regional challenges. The framing shifts from highlighting the personal rapport between Trump and Eisenkot to focusing on the broader geopolitical implications of their discussions.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Trump has 1st face-to-face meeting with new Israeli leader Gadi Eisenkot",
+     "title_en": "Trump has 1st face-to-face meeting with new Israeli leader Gadi Eisenkot",
+     "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_0faea7cc-f701-4afd-9679-97f493438275",
+     "bias": null,
+     "src": "none"
+    },
+    {
+     "outlet": "Naturalnews.com",
+     "title": "Trump and Eisenkot Hold First Face-to-Face Meeting as Israel Navigates Tense Post-War Transition",
+     "title_en": "Trump and Eisenkot Hold First Face-to-Face Meeting as Israel Navigates Tense Post-War Transition",
+     "url": "https://www.naturalnews.com/2026-12-23-trump-eisenkot-hold-first-in-person-meeting.html",
+     "bias": "Right",
      "src": "ai"
     }
    ]

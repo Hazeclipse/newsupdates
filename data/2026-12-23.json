@@ -1,0 +1,296 @@
+{
+ "date": "2026-12-23",
+ "updated": "Dec 24, 17:31 UTC",
+ "stories": [
+  {
+   "cat": "tech",
+   "date": "2026-12-23",
+   "title": "Comparative Test of Meta and Google's AI Agents in Smart Glasses",
+   "sum": "A test was conducted using the latest smart glasses from Meta and Google, which feature their respective AI agents. The results of the comparison were mixed.",
+   "more": "The article discusses the experience of wearing both smart glasses simultaneously and highlights the strengths and weaknesses of each AI agent. While one may perform better in certain tasks, the other may excel in different areas. The performance was not definitively superior for either, suggesting a competitive landscape in AI integration within wearable technology.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "I Put Both Meta\u2019s and Google\u2019s AI Agents on My Face",
+     "title_en": "I Put Both Meta\u2019s and Google\u2019s AI Agents on My Face",
+     "url": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-23",
+   "title": "Woman Charged with Murder Following Death of 60-Year-Old",
+   "sum": "A woman has been charged with murder after a 60-year-old man died. The incident occurred at The Esplanade in Penmaenmawr, where the victim was initially taken to the hospital.",
+   "more": "Details surrounding the incident remain limited, and the police are continuing their investigation. The charge has raised concerns in the local community about safety. No additional information regarding the circumstances of the death or the relationship between the suspect and the victim has been disclosed.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Woman charged with murder after death of 60-year-old",
+     "title_en": "Woman charged with murder after death of 60-year-old.",
+     "url": "https://www.bbc.co.uk/news/articles/cvp88ex08gl5o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-23",
+   "title": "Russian Missile Attacks Strike Ukraine Before Christmas Ceasefire",
+   "sum": "Russia conducted missile and drone strikes on Ukraine just hours ahead of a Christmas ceasefire, resulting in civilian casualties. Ukrainian President Volodymyr Zelenskyy condemned Russian President Vladimir Putin in response to the attacks.",
+   "more": "Both NBC News and Fox News report on the missile strikes, highlighting the timing of the attacks just before the holiday ceasefire. While NBC News emphasizes the act of launching missiles and drones in major cities, Fox News focuses on the impact of the strikes, specifically the civilian deaths, and includes a strong reaction from Zelenskyy. The framing by each outlet reflects a focus on distinct aspects of the same incident, with NBC reporting on the military action and Fox on the humanitarian consequences.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Russia launches deadly missile barrage on Ukraine hours before Christmas ceasefire",
+     "title_en": "Russia launches deadly missile barrage on Ukraine hours before Christmas ceasefire.",
+     "url": "https://www.nbcnews.com/world/ukraine/russia-deadly-missile-barrage-ukraine-christmas-ceasefire-rcna616099",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Fox News",
+     "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
+     "title_en": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire.",
+     "url": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire",
+     "bias": "Lean Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-23",
+   "title": "Scrutiny Over Red Cross Headquarters Sale and Tribute to Clint Eastwood",
+   "sum": "The Red Cross headquarters sale by the Trump administration is facing increased scrutiny. Meanwhile, Hollywood pays tribute to filmmaker Clint Eastwood.",
+   "more": "The Red Cross headquarters sale has raised concerns regarding the implications and motivations behind the decision during the Trump administration. Critics are examining the potential impact on the organization and its operations. In contrast, the Hollywood tribute to Clint Eastwood highlights his contributions to cinema and celebrates his legacy, showcasing a different narrative from the scrutiny surrounding the Red Cross sale.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Red Cross headquarters sale draws scrutiny and Hollywood pays tribute to Clint Eastwood: Morning Rundown",
+     "title_en": "Red Cross headquarters sale draws scrutiny",
+     "url": "https://www.nbcnews.com/news/us-news/red-cross-trump-eisenkot-clint-eastwood-morning-rundown-rcna616095",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-23",
+   "title": "Iran to Grant Women's Motorcycle Driving Licenses",
+   "sum": "The Iranian government has decided to start officially granting motorcycle driving licenses to women. However, they will only be able to obtain these licenses if they wear a hijab.",
+   "more": "Despite the new policy, thousands of women in Iran have already been using motorcycles for transportation in cities. This move could be seen as a step toward increased mobility for women, but the requirement of wearing a hijab remains a significant condition. Different outlets may emphasize either the positive aspect of women gaining official recognition for driving or criticize the hijab requirement.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Gobierno de Ir\u00e1n cede y comenzar\u00e1 a dar licencias a mujeres para conducir motos",
+     "title_en": "Iran to Start Issuing Motorcycle Licenses to Women",
+     "url": "https://www.latercera.com/mundo/noticia/gobierno-de-iran-cede-y-comenzara-a-dar-licencias-a-mujeres-para-conducir-motos/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-23",
+   "title": "Trump After Meeting with Israeli Prime Minister: No Immediate Military Action Planned for Iran",
+   "sum": "President Trump stated there are no immediate plans for further military action in Iran following his meeting with Israeli Prime Minister Eisenkot. Eisenkot referred to Trump as Israel's 'best friend'.",
+   "more": "This meeting marks the first encounter between Trump and the new Israeli prime minister, which has drawn attention to the U.S.-Israel relationship. The phrase 'best friend of Israel' used by Eisenkot highlights the positive diplomatic tone from Israel's leadership toward the Trump administration. While the focus was on Iran, the absence of immediate military strategies could suggest a cautious approach to escalating tensions in the region.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+     "title_en": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+     "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-23",
+   "title": "Controversy Over Planned Sale of Red Cross Headquarters to Trump Foundation",
+   "sum": "The Trump administration's proposal to sell the Red Cross headquarters has generated significant debate. Concerns have been raised regarding the implications of selling a building associated with a humanitarian organization.",
+   "more": "Critics argue that selling the Red Cross HQ could undermine the organization's mission and public trust. Supporters of the sale suggest it could provide financial benefits and advance the foundation's initiatives. Various news outlets have highlighted differing public reactions, with some emphasizing humanitarian concerns while others focus on the potential advantages of the transaction.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "What we know about the planned sale of Red Cross HQ to Trump foundation",
+     "title_en": "What we know about the planned sale of Red Cross HQ to Trump foundation",
+     "url": "https://www.bbc.co.uk/news/articles/c50mm0gknjn0o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-23",
+   "title": "Protests Disrupt Access to Beirut Airport",
+   "sum": "Protesters in Beirut are blocking roads, causing disruptions to access the city's airport. The demonstrations are a response to calls for the disarmament of Hezbollah.",
+   "more": "The protests have intensified recently, with supporters of Hezbollah taking to the streets to voice their opposition. The situation has raised concerns about safety and public order in the capital. Different news outlets may emphasize varying aspects of the protests, such as the political implications or the impact on civilian life.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+     "title_en": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+     "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-23",
+   "title": "Argentine President Mocks Opposition in Parliament",
+   "sum": "Argentina's President Javier Milei ridiculed opposition lawmakers during a parliamentary session. He used fake crying gestures to express his disdain.",
+   "more": "The incident highlights the ongoing tensions between Milei's administration and opposition parties in the legislature. While some view his actions as a theatrical display of political rivalry, others criticize it as unprofessional behavior for a sitting president. This mockery could exacerbate the already polarized political environment in Argentina.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Argentine president mocks opposition members of parliament",
+     "title_en": "Argentine president mocks opposition members of parliament",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/argentine-president-mocks-opposition-members-of-parliament",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-23",
+   "title": "Trump Discusses Israel and Iran with Eisenkot",
+   "sum": "US President Trump met with Israel's Eisenkot and stated he has no immediate plan regarding Iran. He expressed support for Israel's actions against Hamas if they do not disarm.",
+   "more": "The meeting took place in Florida, highlighting Trump's ongoing dialogue with Israeli officials. Although he mentioned a lack of immediate plans for Iran, his backing of Israel's potential actions against Hamas signals a continued US-Israel alliance. The emphasis on Hamas's disarmament is particularly relevant amid ongoing regional tensions. Different outlets may frame the discussion around Trump\u2019s stance on Iran and Israel's security in varying contexts.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Trump meets Israel\u2019s Eisenkot, says he has \u2018no immediate plan\u2019 on Iran",
+     "title_en": "Trump meets Israel\u2019s Eisenkot, says he has \u2018no immediate plan\u2019 on Iran",
+     "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-23",
+   "title": "Tour de France Returns to the UK: A New Era for Cycling?",
+   "sum": "The Tour de France is set to have a significant 'super grand depart' in the UK this summer. There are questions about whether this will foster a renewed enthusiasm for cycling and showcase emerging local talent.",
+   "more": "The article discusses the potential impact of the Tour de France returning to the UK, highlighting the opportunity for local cyclists to gain recognition. It raises the question of whether the event could inspire a new generation of cycling enthusiasts. Different outlets may emphasize various aspects of the event's significance, from its economic implications to its cultural impact on UK sports.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Will Tour's super grand depart spark new golden era in UK?",
+     "title_en": "Will Tour's super grand depart spark new golden era in UK?",
+     "url": "https://www.bbc.co.uk/sport/cycling/articles/cwj335jrg6zko",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-23",
+   "title": "Spain Boycotts Eurovision for Second Consecutive Year",
+   "sum": "Spain has announced its decision to withdraw from the Eurovision Song Contest for the second year in a row, joining Ireland and the Netherlands in the boycott. The protest is reportedly related to Israel's involvement in the contest.",
+   "more": "Multiple outlets reported on Spain's boycott, with varying emphasis on the context of the protest. Al Jazeera highlighted the boycott as part of a trend, while Breitbart focused on the implications related to Israel. DW confirmed that the public broadcaster\u2019s head stated the boycott is a direct response to Israel's participation, suggesting a clear political motive behind the decision.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
+     "title_en": "Spain withdraws from Eurovision over Gaza for second consecutive year",
+     "url": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Breitbart News",
+     "title": "Spain to Boycott Eurovision for Second Straight Year Because... Israel",
+     "title_en": "Spain to Boycott Eurovision for Second Straight Year Because... Israel",
+     "url": "https://www.breitbart.com/entertainment/2026/12/23/spain-to-boycott-eurovision-for-second-straight-year-because-israel/",
+     "bias": "Right",
+     "src": "table"
+    },
+    {
+     "outlet": "DW (English)",
+     "title": "Spain to boycott Eurovision for second year in a row",
+     "title_en": "Spain to boycott Eurovision for second year in a row",
+     "url": "https://www.dw.com/en/spain-eurovision-boycott-2027-israel-gaza/a-80288942",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-23",
+   "title": "Protests Disrupt Access to Beirut Airport as Hezbollah Supporters Block Roads",
+   "sum": "Protests against the disarmament of Hezbollah are intensifying in Beirut, leading to road blockages that disrupt access to the city's airport. Supporters of Hezbollah are actively participating in these demonstrations.",
+   "more": "Both BBC News and RTE report on the growing protests in Beirut, highlighting the blockade of roads and the disruption to airport access. While BBC emphasizes the intensity of demonstrations specifically against Hezbollah's disarmament, RTE focuses more broadly on the government's actions in relation to the militant group. The framing in both articles indicates a significant public response to governmental policies concerning Hezbollah.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+     "title_en": "Hezbollah supporters disrupt Beirut airport access as protests intensify.",
+     "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "RTE",
+     "title": "Hezbollah supporters block Beirut roads as protests grow",
+     "title_en": "Hezbollah supporters block Beirut roads as protests grow.",
+     "url": "https://www.rte.ie/news/2026/1223/1603892-hezbollah-lebanon/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-23",
+   "title": "Hezbollah Supporters Block Roads in Beirut Amid Protests",
+   "sum": "Hezbollah supporters have blocked multiple roads in Beirut, Lebanon. The situation escalated following protests against the militia's actions.",
+   "more": "The protests were marked by the lighting of fires and some road blockages, highlighting the ongoing tensions in the region. A Hezbollah supporter was reported killed during the unrest, which contributed to the intensity of the demonstrations. Al Jazeera focused on the road blockages while DW emphasized the broader anti-government context of the protests and the specific incidents involving fires and fatalities.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Hezbollah supporters block many roads in Lebanon\u2019s Beirut",
+     "title_en": "Hezbollah supporters block many roads in Lebanon\u2019s Beirut.",
+     "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "DW (English)",
+     "title": "Lebanon: Hezbollah supporters block roads, light fires",
+     "title_en": "Lebanon: Hezbollah supporters block roads, light fires.",
+     "url": "https://www.dw.com/en/lebanon-hezbollah-supporters-block-roads-light-fires/a-80283740",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  }
+ ]
+}
