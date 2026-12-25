@@ -1,0 +1,315 @@
+{
+ "date": "2026-12-24",
+ "updated": "Dec 25, 17:28 UTC",
+ "stories": [
+  {
+   "cat": "tech",
+   "date": "2026-12-24",
+   "title": "Rabbit R1 Receives Major Software Overhaul",
+   "sum": "Rabbit has introduced a significant software update for its R1 device, referred to as OS3. The company describes this update as a 'rebirth' for the gadget, which had previously faced criticism.",
+   "more": "The update aims to enhance the functionality of the R1, which was one of the first dedicated AI gadgets on the market but struggled with initial reception. The new OS3 is characterized as an 'agentic operating system,' suggesting a shift towards more autonomous features. This move could potentially revitalize interest in the gadget, as it seeks to address past shortcomings and improve user experience.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul",
+     "title_en": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-24",
+   "title": "Top Podcasts and Reads of 2026",
+   "sum": "The Atlantic highlights the best podcasts of 2026, focusing on masterful storytelling without the need for visual elements. Rolling Stone showcases its most popular long-form articles of the past year, covering a range of topics including investigations and pop culture.",
+   "more": "Both articles reflect a celebration of storytelling in different formats, with The Atlantic emphasizing auditory experiences through podcasts, and Rolling Stone focusing on written narratives. The Atlantic's approach is centered on artistic expression in audio form, while Rolling Stone balances serious journalism with lighter, entertaining pieces. Each outlet presents a unique perspective on popular media, catering to different audience preferences.",
+   "coverage": [
+    {
+     "outlet": "The Atlantic",
+     "title": "The 18 Best Podcasts of 2026",
+     "title_en": "The 18 Best Podcasts of 2026. Masterful storytelling, no camera required",
+     "url": "https://www.theatlantic.com/culture/2026/12/the-best-podcasts-of-2026-onlyfantasy-paper-trail/689461/?utm_source=feed",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "The Top \u2018Rolling Stone\u2019 Reads of 2026",
+     "title_en": "The Top \u2018Rolling Stone\u2019 Reads of 2026. From news-breaking investigations to wild yarns.",
+     "url": "https://www.rollingstone.com/culture/culture-lists/most-read-popular-stories-2026-1235679094/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-24",
+   "title": "Boys Charged with Attempted Murder Following Shooting Incident",
+   "sum": "Two boys are facing attempted murder charges related to a shooting incident in Alum Rock. They are also accused of multiple other offenses connected to the same event.",
+   "more": "The article reports on the serious nature of the charges against the boys, highlighting the implications of such accusations at a young age. It also notes that the authorities are treating this case with considerable gravity. Different outlets may vary in their focus, with some emphasizing the potential consequences for the minors involved and others highlighting the broader community impact of the shooting.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Boys face attempted murder charges over shooting",
+     "title_en": "Boys face attempted murder charges over shooting",
+     "url": "https://www.bbc.co.uk/news/articles/cmlyygxd8w3go",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-24",
+   "title": "Plan to Arrest Suspect in Alex Pretti's Killing Underway",
+   "sum": "Minnesota authorities are planning to arrest federal immigration agent Jesus Ochoa, who is charged with two counts of second-degree murder related to the death of protester Alex Pretti. The arrest follows a nationwide warrant issued for Ochoa's capture.",
+   "more": "The situation involves complex jurisdictional issues as Ochoa is a federal agent, which may affect the execution of the arrest warrant. Local law enforcement appears to be coordinating with federal agencies to ensure compliance with legal protocols. Different media outlets may emphasize the implications of this case on federal-state relations and law enforcement practices, though all generally focus on the gravity of the charges against Ochoa.",
+   "coverage": [
+    {
+     "outlet": "CNN",
+     "title": "How the plan to bring the suspect in Alex Pretti's killing into custody could play out",
+     "title_en": "How the plan to bring the suspect in Alex Pretti's killing into custody could play out",
+     "url": "https://www.cnn.com/2026/12/17/us/jesus-ochoa-authorities-custody-efforts-hnk",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-24",
+   "title": "Clash at Mar-a-Lago Gathering Involving Trump Officials",
+   "sum": "A gathering at Mar-a-Lago experienced a heated confrontation among attendees who are officials associated with Donald Trump. The incident highlights tensions within Trump's inner circle.",
+   "more": "Different outlets report on various aspects of the clash, with some focusing on the personal conflicts between officials. There are also mentions of the escalating rhetoric used during the encounter, indicating a breakdown in relationships within the team. While some articles frame it as a typical political disagreement, others suggest deeper divisions that could impact future alliances.",
+   "coverage": [
+    {
+     "outlet": "Politico",
+     "title": "Mar-a-Lago gathering erupts into clash between Trump officials...",
+     "title_en": "Mar-a-Lago gathering erupts into clash between Trump officials",
+     "url": "https://www.politico.com/news/2026/12/23/ratcliffe-pulte-security-clearance-01226654",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-24",
+   "title": "Gaza Deaths Increase Under New Israeli Administration Amid U.N. Warnings",
+   "sum": "The death toll in Gaza has continued to rise following the leadership change in Israel. The Palestinian Health Ministry reported an increase of six deaths overnight.",
+   "more": "These reports come as the U.N. raises alarms about worsening humanitarian conditions as winter approaches. Observers note that as the Israeli government changes, the situation in Gaza remains critical, with ongoing conflict contributing to rising casualties. Different media outlets emphasize varying aspects of the situation, particularly the humanitarian crisis facing civilians during the winter months.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Gaza deaths rise under new Israeli government as U.N. warns of dire winter conditions",
+     "title_en": "Gaza deaths rise under new Israeli government as U.N. warns of dire winter conditions",
+     "url": "https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-24",
+   "title": "New Texas Law Alters Property Taxes for Border Homeowners",
+   "sum": "Texas has enacted a law that changes property tax assessments for homeowners in border counties. The law exempts the value added by a wall, fence, or other border infrastructure from property taxes.",
+   "more": "The new legislation, known as HB 247, specifically affects properties in counties adjacent to the Mexico border. Supporters of the law believe it will benefit homeowners by lowering their tax burdens, while critics argue it may encourage the militarization of the border. Local governments may face challenges in adjusting to these changes in tax revenue. Overall, the law represents a significant shift in property tax policy in Texas.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "La ley que ya se aplica en Texas y cambia los taxes para los due\u00f1os de casas en la frontera con M\u00e9xico",
+     "title_en": "The law that is already in effect in Texas and changes the taxes for homeowners on the border with Mexico.",
+     "url": "https://www.lanacion.com.ar/estados-unidos/texas/la-ley-que-ya-se-aplica-en-texas-y-cambia-los-taxes-para-los-duenos-de-casas-en-la-frontera-con-nid24122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-24",
+   "title": "Dollar Deposits Increase Significantly",
+   "sum": "Dollar deposits rose by more than $2.2 billion in just over a month, surpassing $45 billion. This level is comparable to that seen in late 2001.",
+   "more": "The increase in dollar deposits indicates a growing preference for holding savings in a stable currency amid economic uncertainty. This trend could reflect public confidence in the dollar versus local currency stability. Different outlets may emphasize varying economic implications or concerns surrounding this shift in savings behavior.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Los dep\u00f3sitos en d\u00f3lares subieron en m\u00e1s de US$2200 millones en poco m\u00e1s de un mes",
+     "title_en": "Dollar deposits increased by more than $2.2 billion in just over a month",
+     "url": "https://www.lanacion.com.ar/economia/los-depositos-en-dolares-subieron-en-mas-de-us2200-millones-en-poco-mas-de-un-mes-nid24122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-24",
+   "title": "Ukraine and Allies Propose Extension of Ceasefire",
+   "sum": "Ukraine and European allies are advocating for the extension of a 48-hour ceasefire. They suggest it should be extended for two weeks or potentially longer.",
+   "more": "The call for a ceasefire extension involves multiple nations, including the UK and France, indicating a collective stance on the issue. The framing from BBC News highlights the collaborative efforts of Ukraine with its allies, emphasizing the proposal for a longer ceasefire period. This approach underscores the urgency and importance of diplomatic negotiations to enhance stability in the region.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Ukraine and European allies call for 48-hour truce to be extended",
+     "title_en": "Ukraine and European allies call for 48-hour truce to be extended.",
+     "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "eastasia",
+   "date": "2026-12-24",
+   "title": "Takaichi Criticizes Delay in Defense Ministry Report on GSDF Officer's Death",
+   "sum": "Takaichi has expressed criticism regarding the delay in the defense ministry's report concerning the death of a GSDF officer. The Prime Minister mentioned that she was informed about the incident via her secretary on the morning of December 8, coinciding with the first media reports.",
+   "more": "The criticism highlights concerns over the government's communication and response times in matters of national security. Different outlets may frame this incident in various ways, with some emphasizing governmental accountability, while others may focus on the implications for public trust in the defense ministry. Such framing can affect public perception regarding the effectiveness of the administration's response to critical incidents. Overall, the narrative revolves around the importance of timely transparency from government officials.",
+   "coverage": [
+    {
+     "outlet": "The Japan Times",
+     "title": "Takaichi critical of delay in defense ministry report of GSDF officer\u2019s death",
+     "title_en": "Takaichi critical of delay in defense ministry report of GSDF officer\u2019s death",
+     "url": "https://www.japantimes.co.jp/news/2026/12/24/japan/politics/takaichi-raps-late-gsdf-death-report/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "eastasia",
+   "date": "2026-12-24",
+   "title": "Former GSDF Officer Receives Suspended Sentence for Incident Involving Chinese Embassy",
+   "sum": "A former officer of the Japan Ground Self-Defense Force has been handed an 18-month suspended sentence following an incident at the Chinese Embassy. The judge emphasized the seriousness of the offense due to its impact on diplomatic relations.",
+   "more": "The ruling highlights the judicial system's stance on actions that threaten diplomatic ties. Such incidents can lead to significant diplomatic strains between nations, making the judge's comments particularly relevant. There may be differing opinions on the appropriateness of the sentenced term across various media outlets, but the central focus remains on the implications for international diplomacy.",
+   "coverage": [
+    {
+     "outlet": "The Japan Times",
+     "title": "Ex-GSDF officer gets 18-month suspended sentence over Chinese Embassy incident",
+     "title_en": "Ex-GSDF officer gets 18-month suspended sentence over Chinese Embassy incident",
+     "url": "https://www.japantimes.co.jp/news/2026/12/24/japan/crime-legal/chinese-embassy-ruling/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-24",
+   "title": "Serbia's Former Central Bank Chief Designated to Form Next Government",
+   "sum": "Dejan Soskic, the former central bank chief of Serbia, has been asked to form the next government. The student movement that won the recent election in October has named him as their prime minister designate.",
+   "more": "The selection of Soskic reflects the influence of the student movement in Serbian politics following their electoral victory. This development signifies a potential shift in governance as the movement seeks to implement their agenda. Notably, different outlets may emphasize the significance of this appointment in terms of youth involvement in politics and the changing political landscape in Serbia.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Serbia\u2019s ex-central bank chief Dejan Soskic asked to form next government",
+     "title_en": "Serbia\u2019s ex-central bank chief Dejan Soskic asked to form next government",
+     "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-24",
+   "title": "Anwar Ibrahim Remains in Power Amid Barisan Nasional Exit",
+   "sum": "Anwar Ibrahim continues to hold his position despite Barisan Nasional's departure from the coalition. However, he is expected to face significant challenges in the coming months, especially with the election approaching in 2028.",
+   "more": "The article highlights the political landscape in Malaysia as Anwar navigates his leadership following the split with Barisan Nasional. Analysts suggest that the departure may weaken his administration's stability, raising concerns about future governance. Different outlets may emphasize various facets of the upcoming challenges, such as internal party dynamics or the implications for Malaysia's political future.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Malaysia\u2019s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+     "title_en": "Malaysia\u2019s Anwar survives Barisan Nasional exit, but tough tests lie ahead.",
+     "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-24",
+   "title": "South Korean Students Protest Against Impeachment of Chief Justice",
+   "sum": "Thousands of students in South Korea have mobilized to protest the government's decision to impeach the Supreme Court chief justice. This political turmoil comes as President's approval ratings have declined.",
+   "more": "The protests signify growing discontent among the youth regarding judicial independence and governmental authority. Different media outlets might frame the protests as either a defense of judicial independence or a challenge to the government's actions. Amidst the protests, President's decreasing popularity has become a focal point in the coverage of the political situation.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "South Korean students protest against chief justice\u2019s impeachment",
+     "title_en": "South Korean students protest against chief justice\u2019s impeachment.",
+     "url": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-24",
+   "title": "Kader Bueno Wins 'La France a un incroyable talent'",
+   "sum": "Kader Bueno has won the grand finale of 'La France a un incroyable talent' on M6. The magician and rapper captivated both the jury and the audience with his performance.",
+   "more": "Kader Bueno's victory marks a significant recognition for the 31-year-old artist, who moved the audience with his talent. The competition featured the eight best candidates of the season, highlighting the intensity and stakes of the final event. Different outlets emphasize Bueno's background as a magician and rapper, showcasing his unique blend of performance styles.",
+   "coverage": [
+    {
+     "outlet": "20 Minutes",
+     "title": "\u00ab\u00a0La magie m\u2019a sauv\u00e9\u00a0\u00bb, confie Kader Bueno, le grand gagnant de \u00ab\u00a0La France a un incroyable talent\u00a0\u00bb sur M6",
+     "title_en": "The magic saved me, confides Kader Bueno, the big winner of 'La France a un incroyable talent' on M6.",
+     "url": "https://www.20minutes.fr/arts-stars/television/4271973-20261224-magie-sauve-confie-kader-bueno-grand-gagnant-france-incroyable-talent-m6",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Le HuffPost",
+     "title": "Kader Bueno remporte \u00ab\u00a0La France a un incroyable talent\u00a0\u00bb saison 21",
+     "title_en": "Kader Bueno wins 'La France a un incroyable talent' season 21.",
+     "url": "https://www.huffingtonpost.fr/divertissement/article/kader-bueno-remporte-la-france-a-un-incroyable-talent-saison-21_375352.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-24",
+   "title": "South Korean Students Protest Chief Justice's Impeachment",
+   "sum": "Thousands of South Korean students have staged protests against the impeachment of the Supreme Court chief justice. The protests come amid declining popularity ratings for the South Korean president.",
+   "more": "The students, organized into groups, gathered in the Sinchon area before marching peacefully to parliament. This action reflects broader concerns regarding democracy in South Korea, sparked by the impeachment proceedings. Al Jazeera emphasizes the impact of the president's declining popularity on public sentiment, while CNA focuses more on the peaceful nature of the protests and the significant turnout from the student body.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "South Korean students protest against chief justice\u2019s impeachment",
+     "title_en": "South Korean students protest against chief justice\u2019s impeachment.",
+     "url": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "CNA",
+     "title": "South Korean students march on parliament for democracy over judge impeachment",
+     "title_en": "South Korean students march on parliament for democracy over judge impeachment.",
+     "url": "https://www.channelnewsasia.com/east-asia/south-korean-students-march-parliament-democracy-over-judge-impeachment-6734321",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  }
+ ]
+}

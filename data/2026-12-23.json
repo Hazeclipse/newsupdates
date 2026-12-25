@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "updated": "Dec 24, 17:31 UTC",
+ "updated": "Dec 25, 17:28 UTC",
  "stories": [
   {
    "cat": "tech",
@@ -289,6 +289,399 @@
      "url": "https://www.dw.com/en/lebanon-hezbollah-supporters-block-roads-light-fires/a-80283740",
      "bias": "Center",
      "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-23",
+   "title": "Best Dell Laptops and Monitors (2026)",
+   "sum": "Dell continues to produce high-quality laptops and monitors, including offerings from their gaming brand, Alienware. The article highlights some of the best selections available.",
+   "more": "The article serves as a guide for consumers looking to invest in Dell technology for gaming and professional use. It emphasizes the variety of options available under the Dell and Alienware brands. The recommendations may vary based on individual needs, whether they be for gaming or general productivity.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "Best Dell Laptops and Monitors (2026)",
+     "title_en": "Best Dell Laptops and Monitors (2026)",
+     "url": "https://www.wired.com/story/best-dell-laptops-and-monitors/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-23",
+   "title": "Friend's AI Pendant Now Priced at $999 Monthly",
+   "sum": "Friend, a startup known for its extensive advertising, has introduced a pricey AI companionship pendant. The device, along with its subscription service, is aimed at a niche market.",
+   "more": "The pricing reflects the high-end positioning of the product within the wearable technology sector. While some might view it as a luxury item, others may criticize the approach given the economic climate. Various outlets emphasize the extravagant nature of the subscription model, with some noting the potential novelty appeal for certain consumers. Overall, the reaction to the price point indicates a divided opinion on its value proposition.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "Friend\u2019s AI pendant is now $999 per month",
+     "title_en": "Friend\u2019s AI pendant is now $999 per month",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-23",
+   "title": "Affordable Phone Features Customizable AI-Coded Software",
+   "sum": "The Violet Phone, priced at $99, allows users to create custom applications using a 'vibe-codable' operating system. This device aims to provide an alternative to traditional platforms such as iOS.",
+   "more": "The Violet Phone, developed by Immortal Protocols, represents a trend towards personalization in mobile technology, enabling users to program their own software through AI. While some outlets highlight the innovative aspect of coding through vibes, others focus on the affordability and accessibility of such tech. The framing varies with some emphasizing user empowerment through customization, while others critique the practicality of a low-cost device in a competitive market.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "This $99 phone has a vibe-codable OS",
+     "title_en": "This $99 phone has a vibe-codable OS",
+     "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-23",
+   "title": "Greek PM's Nephew Detained Over Spyware Testimony Refusal",
+   "sum": "Grigoris Dimitriadis, the nephew of Greece's Prime Minister, was briefly detained for refusing to testify in a trial related to a wiretap scandal involving Predator spyware. His detention highlights the ongoing legal controversies surrounding the use of such surveillance technology in Greece.",
+   "more": "Different media outlets may frame Dimitriadis's detention in various ways, focusing on the implications for the Prime Minister's administration or the broader impact on public trust in government oversight. Some may emphasize the legal and ethical concerns associated with surveillance practices, while others might highlight the political ramifications for the ruling party. The scandal has garnered significant attention, reflecting the heightened scrutiny of government actions in the context of privacy rights and accountability.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Greek PM's nephew briefly detained over refusal to testify in wiretap scandal",
+     "title_en": "Greek PM's nephew briefly detained over refusal to testify in wiretap scandal",
+     "url": "https://www.bbc.co.uk/news/articles/ck622rypgmezo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-23",
+   "title": "Clint Eastwood: From Gunslinger to Oscar-Winning Director",
+   "sum": "Clint Eastwood is renowned as a Hollywood giant and a significant figure in the revival of the western genre. He has demonstrated considerable success as both an actor and a director.",
+   "more": "Many outlets highlight Eastwood's dual impact on cinema, showcasing his evolution from a famous actor known for his tough-guy roles to a highly regarded filmmaker. BBC News emphasizes his success behind the camera, marking him as a pivotal figure in modern film. Various media may frame his contributions to the western genre as either a celebration of nostalgia or a commentary on contemporary cinematic themes.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Clint Eastwood: gunslinging Hollywood giant turned Oscar-winning director",
+     "title_en": "Clint Eastwood: gunslinging Hollywood giant turned Oscar-winning director",
+     "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-23",
+   "title": "ICE Officer Fired After Shooting Colombian Father in Maine",
+   "sum": "An ICE officer has been dismissed following a fatal shooting of a Colombian father during a traffic stop in Maine. The Department of Homeland Security confirmed the officer's termination due to a policy violation.",
+   "more": "Fox News reported additional details regarding the officer's background, indicating that he had undergone an incomplete background check and a database investigation prior to the incident. This emphasizes potential issues regarding the officer's readiness for duty. While NBC News focused on the termination of the officer and the implications of the shooting, Fox News provided insights into the circumstances surrounding the shooting, suggesting concerns about the officer's vetting process.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "ICE officer who fatally shot Colombian father in Maine is fired over policy violation",
+     "title_en": "ICE officer who fatally shot Colombian father in Maine is fired over policy violation.",
+     "url": "https://www.nbcnews.com/news/us-news/ice-officer-fatally-shot-colombian-father-maine-fired-policy-violation-rcna616136",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Fox News",
+     "title": "DHS fires ICE officer who shot and killed Colombian national during Maine traffic stop",
+     "title_en": "DHS fires ICE officer who shot and killed Colombian national during Maine traffic stop.",
+     "url": "https://www.foxnews.com/us/dhs-fires-ice-officer-who-shot-killed-colombian-national-during-maine-traffic-stop",
+     "bias": "Lean Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-23",
+   "title": "Viral Detail in Rosemblat's Interview with Milei",
+   "sum": "A minor detail in an interview between Rosemblat and Milei has gained viral attention. The small helmet featuring the FIA insignia stood out during their conversation.",
+   "more": "This detail has generated interest on social media, with viewers discussing the implications of the helmet's presence. Some commentators see it as a symbolic touch, while others focus on the casual nature of the interview. The framing varies between outlets, with some emphasizing the significance of such details in political discourse.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "El detalle viral en el fondo de la entrevista de Rosemblat a Milei",
+     "title_en": "The Viral Detail in Rosemblat's Interview with Milei",
+     "url": "https://www.lanacion.com.ar/politica/el-detalle-viral-en-el-fondo-de-la-entrevista-de-rosemblat-a-milei-nid23122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-23",
+   "title": "France Moves 2027 Presidential Elections Up to Avoid May Day Conflict",
+   "sum": "The French government has changed the dates for the 2027 presidential elections to prevent overlap with May Day celebrations. The first round will now take place on April 11, and the second round on April 25, a week earlier than originally scheduled.",
+   "more": "This decision highlights the government's effort to sidestep potential disruptions that could arise from the coinciding of the elections with a significant national event. Different media outlets may emphasize the implications of this change on voter turnout and public sentiment, with some framing it as a strategic move to ensure a smoother electoral process. Others could focus on the historical significance of aligning the election dates away from labor celebrations, which are deeply rooted in French culture.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Francia adelanta las presidenciales de 2027 para evitar coincidir con el 1 de mayo",
+     "title_en": "France Moves 2027 Presidential Elections Up to Avoid May Day Conflict",
+     "url": "https://www.latercera.com/mundo/noticia/francia-adelanta-las-presidenciales-de-2027-para-evitar-coincidir-con-el-1-de-mayo/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-23",
+   "title": "Greek PM's Nephew Detained in Wiretap Scandal",
+   "sum": "Grigoris Dimitriadis, the nephew of the Greek Prime Minister, was briefly detained for refusing to testify in a trial related to a wiretap scandal involving Predator spyware. His detention highlights ongoing tensions over the use of surveillance technology in Greece.",
+   "more": "The incident is part of a larger investigation into the use of Predator spyware by the Greek government. Dimitriadis' refusal to cooperate has raised questions about the state's security practices and transparency. While some outlets emphasize the implications for government accountability, others focus on the legal ramifications for Dimitriadis and his family ties to power.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Greek PM's nephew briefly detained over refusal to testify in wiretap scandal",
+     "title_en": "Greek PM's Nephew Briefly Detained Over Refusal to Testify in Wiretap Scandal",
+     "url": "https://www.bbc.co.uk/news/articles/ck622rypgmezo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-23",
+   "title": "Catherine Pollard Sworn in as Interim UN Chief",
+   "sum": "Catherine Pollard has been appointed as the interim leader of the United Nations following a unanimous approval by the General Assembly. The decision comes amid a deadlock in leadership within the Security Council regarding her successor.",
+   "more": "Both Al Jazeera and RTE report on the appointment of Catherine Pollard, emphasizing her role as an interim leader. Al Jazeera highlights the divide within the Security Council that continues to linger, while RTE focuses on the specific dates of her service as Secretary-General, from January 1 to February 28. This framing indicates a broader discussion about the challenges faced by the UN in leadership transitions. Overall, both sources celebrate her appointment while noting the ongoing political complexities surrounding it.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+     "title_en": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock.",
+     "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "RTE",
+     "title": "Catherine Pollard sworn in as UN interim leader",
+     "title_en": "Catherine Pollard sworn in as UN interim leader.",
+     "url": "https://www.rte.ie/news/2026/1223/1603966-catherine-pollard-un/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-23",
+   "title": "Florida Blacklists EU Nations Over Israeli Settlement Trade Restrictions",
+   "sum": "Florida has implemented measures to blacklist European Union nations that impose restrictions on trade with Israeli settlements. This action is part of a broader push encouraged by the Israeli government against boycotts.",
+   "more": "The recent blacklisting by Florida adds to the at least 38 states that have enacted similar anti-boycott legislation aimed at Israel. However, Florida's approach is considered more aggressive than that of most other states. The legislation reflects an ongoing tension between state policies and international trade practices concerning Israel's settlements, which has sparked significant debate and criticism. Critics argue that such measures promote censorship and undermine free trade principles.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "\u2018Outrageous\u2019: Florida blacklists EU nations over Israeli settlement curbs",
+     "title_en": "\u2018Outrageous\u2019: Florida blacklists EU nations over Israeli settlement curbs",
+     "url": "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Common Dreams",
+     "title": "Florida \u201cBlacklists\u201d 3 More Countries for Cutting Trade With Israeli Settlements",
+     "title_en": "Florida \u201cBlacklists\u201d 3 More Countries for Cutting Trade With Israeli Settlements",
+     "url": "https://www.commondreams.org/news/florida-israel-boycott-blacklist",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-23",
+   "title": "Tesla Launches Bidirectional Charging V2L in France with Limitations",
+   "sum": "Tesla has officially launched its bidirectional charging feature V2L in France. However, not all electric vehicle owners will have access to it.",
+   "more": "The launch of Powershare, as it is also known, allows Model 3 and Model Y owners to power devices using their car's battery, but requires a separate adapter that costs 115 euros. This has raised concerns about accessibility for all Tesla owners, as compatibility is limited. Different outlets highlight that the rollout may primarily benefit certain models while leaving others, particularly Model 3 and Model Y, excluded from this feature, despite being crucial to the Tesla lineup.",
+   "coverage": [
+    {
+     "outlet": "Frandroid",
+     "title": "Tesla lance enfin la charge bidirectionnelle V2L en France, mais la plupart des propri\u00e9taires n\u2019y auront pas droit",
+     "title_en": "Tesla Finally Launches Bidirectional Charging V2L in France, but Most Owners Will Not Have Access",
+     "url": "https://www.frandroid.com/marques/tesla/3375363_tesla-lance-enfin-la-charge-bidirectionnelle-v2l-en-france-mais-la-plupart-des-proprietaires-ny-auront-pas-droit",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Numerama",
+     "title": "Tesla lance Powershare (V2L) en France\u00a0: pourquoi votre Model 3 ou Model Y n\u2019y aura pas droit",
+     "title_en": "Tesla Launches Powershare (V2L) in France: Why Your Model 3 or Model Y Will Not Be Eligible",
+     "url": "https://www.numerama.com/vroom/2406863-tesla-lance-powershare-v2l-en-france-pourquoi-votre-model-3-ou-model-y-ny-aura-pas-droit.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-23",
+   "title": "Catherine Pollard to Serve as Acting UN Secretary-General",
+   "sum": "Catherine Pollard from Guyana will serve as the acting Secretary-General of the UN from January 1 to February 28, 2027. The Security Council remains divided over the succession of Ant\u00f3nio Guterres after eleven votes.",
+   "more": "Both articles confirm Catherine Pollard's interim appointment as Secretary-General of the UN starting in January 2027. While they agree on her role and the duration of her tenure, they highlight ongoing divisions within the Security Council regarding the next permanent successor. These conflicting opinions on succession underscore the challenges faced by the UN in achieving a unified decision. The articles suggest that the situation remains politically charged and unresolved.",
+   "coverage": [
+    {
+     "outlet": "20 Minutes",
+     "title": "ONU\u00a0: La Guyanienne Catherine Pollard prend les fonctions de secr\u00e9taire g\u00e9n\u00e9rale par int\u00e9rim",
+     "title_en": "UN: Guyanese Catherine Pollard Takes Office as Acting Secretary-General",
+     "url": "https://www.20minutes.fr/monde/4271918-20261223-onu-guyanienne-catherine-pollard-prend-fonctions-secretaire-generale-interim",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Le HuffPost",
+     "title": "La Guyanienne Catherine Pollard va bien prendre la t\u00eate de l\u2019ONU par int\u00e9rim au 1er\u00a0janvier\u00a02027",
+     "title_en": "Guyanese Catherine Pollard Officially to Head UN Temporarily from January 2027",
+     "url": "https://www.huffingtonpost.fr/international/article/la-guyanienne-catherine-pollard-va-bien-prendre-la-tete-de-l-onu-par-interim-au-1er-janvier-2027_377654.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-23",
+   "title": "Serbia's Student Movement Selects Former Central Bank Governor as Prime Minister Candidate",
+   "sum": "Serbia's student movement has nominated former central bank governor Dejan Soskic for the position of prime minister amid an ongoing interim government. This decision comes as the country investigates a factory explosion that resulted in 20 deaths.",
+   "more": "Reports highlight the student movement's shift two months after elections, reflecting a desire for change after over a decade of nationalist governance. While some outlets emphasize the urgency of this leadership change amidst diplomatic tensions with Russia, others focus on the broader implications for Serbia's direction in Europe and Kosovo. There is a noted framing of Soskic's nomination as a necessary step to redirect Serbia's political landscape, particularly against the backdrop of the ongoing crisis.",
+   "coverage": [
+    {
+     "outlet": "EL PA\u00cdS",
+     "title": "La Lista Estudiantil de Serbia elige a un exgobernador del banco central como candidato a primer ministro",
+     "title_en": "The Student List of Serbia chooses a former central bank governor as a candidate for prime minister. The country continues with a caretaker government while investigating the explosion at the Baric factory, which has left 20 dead.",
+     "url": "https://elpais.com/internacional/2026-12-23/la-lista-estudiantil-de-serbia-elige-a-un-exgobernador-del-banco-central-como-candidato-a-primer-ministro.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Lavozdegalicia.es",
+     "title": "Los estudiantes serbios proponen a un exgobernador del Banco Nacional como nuevo primer ministro",
+     "title_en": "Serbian students propose a former governor of the National Bank as the new prime minister. The movement that swept the elections two months later opts for economist Dejan Soskic to lead the country's transformation after over a decade of nationalism in power.",
+     "url": "https://www.lavozdegalicia.es/noticia/internacional/2026/12/24/estudiantes-serbios-proponen-exgobernador-banco-nacional-nuevo-primer-ministro/0003_202612G24P28995.htm",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Elespanol.com",
+     "title": "Los estudiantes eligen al exjefe del Banco Central Dejan Soskic como primer ministro para cerrar la era de Vucic en Serbia",
+     "title_en": "Students elect former Central Bank chief Dejan Soskic as prime minister to close the Vucic era in Serbia. The economist will lead the regeneration of Serbia amidst diplomatic tension with Russia due to the Bari\u010d explosion.",
+     "url": "https://www.elespanol.com/mundo/europa/20261223/estudiantes-eligen-exjefe-banco-central-dejan-soskic-primer-ministro-cerrar-vucic-serbia/1003744506296_0.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-23",
+   "title": "2028 Presidential Candidates Begin Preparations for Campaigns",
+   "sum": "Potential presidential candidates are actively engaging in activities to prepare for the 2028 election cycle. This includes traveling to important states, hiring staff, and establishing crucial relationships.",
+   "more": "The candidates' early moves suggest a strategic focus on key states that are vital for their campaigns. Many are prioritizing staff recruitment to strengthen their teams ahead of the election. The relationships being built could play a crucial role in their overall support and success in the upcoming primaries. Different outlets might emphasize varying candidates, but all agree on the importance of groundwork in political campaigns.",
+   "coverage": [
+    {
+     "outlet": "CBS News",
+     "title": "How 2028 hopefuls are laying the groundwork for White House bids",
+     "title_en": "How 2028 hopefuls are laying the groundwork for White House bids",
+     "url": "https://www.cbsnews.com/news/2028-presidential-hopefuls-lay-groundwork/",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-23",
+   "title": "Democrats Develop AI Tool for 2026 Midterms",
+   "sum": "Democratic election lawyer Marc Elias has created a team focused on leveraging an AI-powered database for the upcoming 2026 midterm elections. This system is designed to conduct extensive checks on government websites to identify local issues that could influence election outcomes.",
+   "more": "The initiative aims to streamline the investigative process by running approximately 20,000 checks daily, potentially giving Democrats a strategic advantage. While the article primarily highlights the use of AI technology, it does not provide detailed insights into how this approach will be implemented on the ground. Different sources might frame this story either as a significant technological advancement in political campaigning or as a controversial measure that raises concerns about election integrity.",
+   "coverage": [
+    {
+     "outlet": "Breitbart News",
+     "title": "Democrats Built an AI-Powered Election Machine to Steamroll 2026 Midterms",
+     "title_en": "Democrats Built an AI-Powered Election Machine to Steamroll 2026 Midterms",
+     "url": "https://www.breitbart.com/tech/2026/12/23/democrats-built-an-ai-powered-election-machine-to-steamroll-2026-midterms/",
+     "bias": "Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-23",
+   "title": "Katie Britt Critiques Senate Colleagues in Farewell Speech",
+   "sum": "Senator Katie Britt expressed her gratitude to Senator Susan Collins during a farewell tribute, but also seemed to aim a subtle critique at her fellow lawmakers. Collins is recognized as the longest-serving Republican woman in Senate history.",
+   "more": "The speech was delivered as Collins prepared to leave the Senate after losing her reelection bid. Britt's remarks indicated a level of dissatisfaction with the current state of collaborative efforts among senators. While the focus was on honoring Collins, Britt's comments suggested a call for more unity and support among her congressional peers. Different outlets may emphasize Britt's critique or the context of honoring Collins in varying degrees.",
+   "coverage": [
+    {
+     "outlet": "Raw Story",
+     "title": "Katie Britt swipes at Senate colleagues during Susan Collins' farewell tribute",
+     "title_en": "Katie Britt swipes at Senate colleagues during Susan Collins' farewell tribute",
+     "url": "https://www.rawstory.com/katie-britt-susan-collins/",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-23",
+   "title": "Joe Liemandt Praises Timeback as His Best Product Ever",
+   "sum": "In a recent interview, Joe Liemandt described Timeback as the best product he has created in his career spanning four decades. He emphasized its advanced features and the absence of human involvement in the process.",
+   "more": "The interview highlights Liemandt's belief in the groundbreaking potential of Timeback, positioning it as a significant advancement in technology. Different outlets may frame this product as either a technological innovation or raise concerns about the implications of its human-free approach. Liemandt's strong endorsement suggests a high level of confidence in the product\u2019s impact and capability, opening discussions on the future of AI-driven solutions in education and industry.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "No human in the loop",
+     "title_en": "No human in the loop.",
+     "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-23",
+   "title": "Lancaster County's Major Stories of 2026",
+   "sum": "Lancaster County has identified its top ten stories for 2026, highlighting significant events ranging from public health issues to the rise of data centers. The previous year's leading story featured the collapse of entrepreneur Daryl Heller's business empire.",
+   "more": "These stories reflect a diverse range of issues affecting the community, showcasing both challenges and developments in various sectors. The emphasis on disease and data centers suggests a growing concern for public health and technological advancements. While some outlets may focus more on the implications of Heller's business fallout, others could prioritize community responses or economic impact.",
+   "coverage": [
+    {
+     "outlet": "LancasterOnline",
+     "title": "Lancaster County's top 10 stories of 2026, from disease to data centers",
+     "title_en": "Lancaster County's top 10 stories of 2026, from disease to data centers",
+     "url": "https://lancasteronline.com/news/local/lancaster-countys-top-10-stories-of-2026-from-disease-to-data-centers/article_4756ba76-5205-4b0d-b112-aac146811ebd.html",
+     "bias": "Center",
+     "src": "ai"
     }
    ]
   }
