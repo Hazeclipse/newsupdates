@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "updated": "Dec 25, 17:28 UTC",
+ "updated": "Dec 26, 16:45 UTC",
  "stories": [
   {
    "cat": "tech",
@@ -308,6 +308,399 @@
      "url": "https://www.channelnewsasia.com/east-asia/south-korean-students-march-parliament-democracy-over-judge-impeachment-6734321",
      "bias": "Center",
      "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-24",
+   "title": "China Warns of Retaliation as Trump Plans AI Chip Export Control Bill",
+   "sum": "US President Donald Trump plans to sign a bill that imposes restrictions on China's access to advanced AI chips. In response, China has issued a warning of potential countermeasures.",
+   "more": "The bill in question received unanimous support from Congress, highlighting a bipartisan effort to address concerns over technological competition with China. Trump's announcement came during a Christmas Eve event, where he interacted with children, adding a festive context to the political news. Different outlets emphasize varying angles of the story, with a focus on either the legislative aspect or the international ramifications of the bill.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "China threatens retaliation as Trump says he'll sign AI chip export control bill",
+     "title_en": "China threatens retaliation as Trump says he'll sign AI chip export control bill",
+     "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Abcnews.com",
+     "title": "Trump says he'll sign chip export control bill that Congress passed unanimously",
+     "title_en": "Trump says he'll sign chip export control bill that Congress passed unanimously",
+     "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-24",
+   "title": "The Hallmark Christmas Juggernaut",
+   "sum": "An article explores the popularity of Hallmark Christmas movies through the perspective of a fan trying to convince a skeptic. It highlights the cultural significance and widespread appeal of these films during the holiday season.",
+   "more": "The article presents a scenario where a devoted fan of Hallmark Christmas movies seeks to change a skeptic's mind about their charm and value. It emphasizes the emotional connections people make with these films and their role in holiday traditions. The framing here focuses on the contrast between fan enthusiasm and skepticism, showcasing differing attitudes toward Hallmark's cinematic offerings. Various comments on platforms like Hacker News reveal a mix of sentiments about the films, reflecting a broader conversation about holiday media consumption.",
+   "coverage": [
+    {
+     "outlet": "The Atlantic",
+     "title": "The Hallmark Christmas Juggernaut",
+     "title_en": "The Hallmark Christmas Juggernaut",
+     "url": "https://www.theatlantic.com/podcasts/2026/12/hallmark-christmas-juggernaut/689932/?utm_source=feed",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Hacker News",
+     "title": "Tell HN: Merry Christmas",
+     "title_en": "Tell HN: Merry Christmas",
+     "url": "https://news.ycombinator.com/item?id=51042923",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-24",
+   "title": "Review of Adam Mosseri's Negroni Recipe",
+   "sum": "Adam Mosseri, the head of Instagram, has introduced a $300 Negroni recipe that has garnered attention. The author of the article shares their experience with this cocktail, noting its impressive quality.",
+   "more": "The review highlights the unusual price of the drink, which is steep even for a cocktail. Despite this, the taste is described as very good, which adds to the intrigue of the extravagant recipe. The piece also conveys a sense of surprise at how effective the recipe turned out to be. Other outlets may focus on the luxury aspect of the drink, emphasizing the high price point more than the taste.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "I tried Adam Mosseri\u2019s $300 Negroni and unfortunately it\u2019s very good",
+     "title_en": "I tried Adam Mosseri\u2019s $300 Negroni and unfortunately it\u2019s very good.",
+     "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-24",
+   "title": "Trump to Sign Export Controls Bill",
+   "sum": "President Trump has announced his intention to sign a new export controls bill into law. This decision comes despite his reservations regarding the legislation.",
+   "more": "The bill was passed unanimously by Congress, indicating strong bipartisan support. Trump's hesitations suggest that he may have concerns about the implications of the controls. However, his ultimate decision to proceed with signing highlights the administration's commitment to national security and trade regulation.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Trump will sign sweeping export controls bill despite reservations",
+     "title_en": "Trump will sign sweeping export controls bill despite reservations",
+     "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-24",
+   "title": "Coloma Acknowledges Government's Delayed Response to Environmental Emergency",
+   "sum": "Coloma (UDI) admits that the government's communication during the environmental emergency was slower than desired. He also mentioned that there is an intention to use old statements from President Jos\u00e9 Antonio Kast to hold the Executive accountable for the environmental crisis.",
+   "more": "Coloma emphasized the need to advance projects while adhering to regulations. His comments come amid criticism of the government's handling of the environmental situation. While he acknowledges past communication failures, there is a clear focus on balancing progress with legal frameworks to address the crisis effectively.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Coloma (UDI) reconoce que ante emergencia ambiental las vocer\u00edas del gobierno \u201cfueron m\u00e1s tard\u00edas de lo que hubi\u00e9semos querido\u201d",
+     "title_en": "Coloma (UDI) acknowledges that the government's responses to the environmental emergency were slower than desired.",
+     "url": "https://www.latercera.com/politica/noticia/coloma-udi-reconoce-que-ante-emergencia-ambiental-las-vocerias-del-gobierno-fueron-mas-tardias-de-lo-que-hubiesemos-querido/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-24",
+   "title": "Spanish Conservatives Take Control of New Parliament with Far-Right Support",
+   "sum": "The Spanish conservative party, Popular Party, has assumed control of both chambers of the newly elected legislature with the support of far-right party Vox. This solidifies their dominance over budget and legislative initiatives.",
+   "more": "Cayetana \u00c1lvarez de Toledo was elected as president, indicating a shift in legislative leadership aligned with conservative values. The collaboration between the Popular Party and Vox underscores a significant political alliance that may influence future policymaking. Different outlets may emphasize various aspects of this partnership, particularly the implications for Spain's political landscape and far-right influence.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Los conservadores espa\u00f1oles toman el control del nuevo parlamento con el apoyo de la extrema derecha",
+     "title_en": "Spanish conservatives take control of new parliament with far-right support",
+     "url": "https://www.latercera.com/mundo/noticia/los-conservadores-espanoles-toman-el-control-del-nuevo-parlamento-con-el-apoyo-de-la-extrema-derecha/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-24",
+   "title": "Chilean Government Files Legal Action Against Anglo American for Environmental Crisis",
+   "sum": "The Chilean government has announced it will file a legal complaint against Anglo American under the Security of the State Law. This decision stems from allegations of water contamination based on information from the State Defense Council.",
+   "more": "The legal action will specifically accuse Anglo American of poisoning the waters of the Mapocho River. The complaint, filed by delegate Germ\u00e1n Codina, implicates executives Felipe Rau, Kattherine Ferrada, and others deemed responsible. Additionally, the government has requested that prosecution and police investigate the role of another high-ranking executive at the mining company. Different outlets may emphasize various aspects of the government's environmental concerns or the seriousness of the accusations.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Crisis ambiental: gobierno anuncia querella contra Anglo American por Ley de Seguridad del Estado",
+     "title_en": "Environmental Crisis: Government Announces Lawsuit Against Anglo American for State Security Law",
+     "url": "https://www.latercera.com/nacional/noticia/crisis-ambiental-gobierno-anuncia-querella-contra-anglo-american-por-ley-de-seguridad-del-estado/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-24",
+   "title": "Increased Speculation on US Military Action Against Cuba",
+   "sum": "Discussion surrounding potential US military action against Cuba is becoming more prevalent. This is highlighted by both political leaders and analysts who foresee escalating tensions in the region.",
+   "more": "BBC identifies three key reasons for this intensifying speculation, which may include geopolitical considerations and security concerns. In a separate report by DW, Cuban President Miguel Diaz-Canel issues a warning of a strong response to any potential US attack. Meanwhile, former President Trump remarks that he believes Cuba should not possess any weapons that threaten US security. This framing reflects a contentious atmosphere, where diplomatic dialogue appears to be overshadowed by military rhetoric.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Why talk of US military action against Cuba is growing",
+     "title_en": "Why talk of US military action against Cuba is growing",
+     "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "DW (English)",
+     "title": "Trump doesn't rule out US military action against Cuba",
+     "title_en": "Trump doesn't rule out US military action against Cuba",
+     "url": "https://www.dw.com/en/trump-doesnt-rule-out-us-military-action-against-cuba/a-80293716",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-24",
+   "title": "Ukraine and Russia Observe Christmas Ceasefire Amid Accusations of Violations",
+   "sum": "Both Ukraine and Russia are experiencing a Christmas ceasefire that appears to be holding, with leaders from both nations acknowledging the truce. This ceasefire is the first of three planned during the holiday season.",
+   "more": "While the ceasefire has largely been observed, both sides have accused each other of minor violations. Reports suggest that Ukrainians feel a sense of relief as the truce begins. The truce coincides with significant holiday dates, indicating a temporary pause in hostilities.",
+   "coverage": [
+    {
+     "outlet": "DW (English)",
+     "title": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
+     "title_en": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding.",
+     "url": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "BBC News",
+     "title": "Ukrainians relieved as 48-hour Christmas ceasefire begins",
+     "title_en": "Ukrainians relieved as 48-hour Christmas ceasefire begins.",
+     "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-24",
+   "title": "Uneasy Calm for Ukrainians During Christmas Ceasefire",
+   "sum": "A ceasefire has introduced a brief quiet for the people of Sumy, Ukraine, during Christmas. However, the situation remains tense and unsettling for the residents.",
+   "more": "An article by the BBC features a family from Sumy expressing their fears and concerns despite the ceasefire. They share that the silence brought by the truce is disquieting, highlighting the psychological toll of ongoing conflict. While the ceasefire offers a moment of respite, the war-weary population grapples with the uncertainty of the future. The framing centers around the emotional state of residents rather than the broader geopolitical implications of the ceasefire.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+     "title_en": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+     "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-24",
+   "title": "Hezbollah Suspends Protests for Christmas Amid Tensions in Lebanon",
+   "sum": "Hezbollah has paused its protests in Lebanon to observe Christmas as calls for stricter action against violent protests arise. The suspension follows incidents of road blockages and unrest in Christian-majority areas.",
+   "more": "Prime Minister Nawaf Salam condemned the violent rioters, urging for stronger measures against disruptive actions. While Al Jazeera focuses on Salam's condemnation of rioters and the action against them, Haaretz highlights the sectarian tensions that led to the suspension of protests on Christmas. Both sources share the context of the protests but emphasize different aspects of the situation.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Hezbollah pauses protests for Christmas as Lebanon\u2019s PM condemns rioters",
+     "title_en": "Hezbollah pauses protests for Christmas as Lebanon\u2019s PM condemns rioters.",
+     "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Haaretz",
+     "title": "Hezbollah suspends Lebanon protests for Christmas amid sectarian tensions",
+     "title_en": "Hezbollah suspends Lebanon protests for Christmas amid sectarian tensions.",
+     "url": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-24/ty-article/hezbollah-suspends-lebanon-protests-for-christmas-amid-sectarian-tensions/000001a2-a740-dba8-a5f6-afda0f740000",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-24",
+   "title": "The Last and Biggest Supermoon of 2026 Shines Bright",
+   "sum": "The last supermoon of 2026, known as the Cold Moon, illuminated night skies globally. It is noted to be the largest supermoon in the past eight years.",
+   "more": "As the supermoon approached its closest point to Earth, many observers noted the stunning sight it provided. The phenomenon was particularly evident in cities like Karachi, Pakistan, where the celestial event was celebrated. Various news outlets highlighted the supermoon's significance, with some emphasizing its rarity given the eight-year gap since the last largest supermoon. There was a diverse range of public reactions, from awe to social media sharing of personal experiences witnessing the event.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "The last supermoon of 2026 is also the biggest in 8 years",
+     "title_en": "The last supermoon of 2026 is also the biggest in 8 years.",
+     "url": "https://www.bbc.com/news/articles/c84gg2ew9rdgo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-24",
+   "title": "Hezbollah Halts Protests for Christmas in Lebanon",
+   "sum": "Hezbollah has announced a pause on its protests in Lebanon for the Christmas period. This comes amid increasing concerns over potential disruptions to holiday celebrations.",
+   "more": "Prime Minister Nawaf Salam has condemned violent protesters, urging for stricter measures against them, particularly following an incident where a Christmas tree was torched. Different outlets frame the motivations behind the protests' suspension differently; RTE emphasizes the concerns about disrupting Christmas, while Free Malaysia Today highlights the opportunity for authorities to reconsider their decisions. Overall, the messaging reflects a call for reflection during the holiday season amidst ongoing tensions.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Hezbollah pauses protests for Christmas as Lebanon\u2019s PM condemns rioters",
+     "title_en": "Hezbollah pauses protests for Christmas as Lebanon\u2019s PM condemns rioters.",
+     "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "RTE",
+     "title": "Hezbollah suspends Lebanon protests for Christmas",
+     "title_en": "Hezbollah suspends Lebanon protests for Christmas.",
+     "url": "https://www.rte.ie/news/world/2026/1224/1603993-hezbollah-lebanon/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Free Malaysia Today",
+     "title": "Hezbollah announces Christmas pause on protests",
+     "title_en": "Hezbollah announces Christmas pause on protests.",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/25/hezbollah-announces-christmas-pause-on-protests",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-24",
+   "title": "Government Confirms Arrest in Protest Against Minister Quiroz",
+   "sum": "A man was arrested for vandalizing the home of Minister Quiroz during cyclist protests. The incident took place in Las Condes amid demonstrations against pollution in the Mapocho River.",
+   "more": "The protests were focused on environmental issues related to the pollution of the river. The vandalism incident occurred late at night, suggesting a chaotic atmosphere during the protests. Different outlets highlight the unusual method of the protester, who was dressed as Santa Claus while defacing the minister's residence. The framing of the event emphasizes both the act of vandalism and the underlying reasons for the protests.",
+   "coverage": [
+    {
+     "outlet": "Cnnchile.com",
+     "title": "Gobierno confirma detenci\u00f3n de sujeto que ray\u00f3 casa del ministro Quiroz en protesta de ciclistas: \u201cHay cosas que son inaceptables\u201d",
+     "title_en": "Government confirms arrest of individual who vandalized Minister Quiroz's home during cyclist protests: 'Some things are unacceptable.'",
+     "url": "https://www.cnnchile.com/pais/gobierno-confirma-detencion-de-sujeto-que-rayo-casa-del-ministro-quiroz-en-protesta-de-ciclistas-hay-cosas-que-son-inaceptables/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Latercera.com",
+     "title": "Carabineros detiene a sujeto que ray\u00f3 la casa del ministro Quiroz en medio de manifestaciones de ciclistas",
+     "title_en": "Carabineros detain individual who vandalized Minister Quiroz's house amid cyclist protests.",
+     "url": "https://www.latercera.com/nacional/noticia/carabineros-detiene-a-sujeto-que-rayo-la-casa-del-ministro-quiroz-en-medio-de-manifestaciones-de-ciclistas/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-24",
+   "title": "Minister Arrau Addresses Protests at Anglo American",
+   "sum": "Minister Arrau emphasized that citizens do not have the right to impede transit for others during protests at Anglo American. He noted that authorities will closely monitor future demonstrations.",
+   "more": "Different outlets provided content with a similar message regarding the protests and the minister's statement. Cnnchile.com focused on Arrau's warning about the right to free transit, while Latercera.com added details on the number of protesters and arrests. Latercera.com reported that approximately 600 individuals participated in the demonstration, resulting in 11 arrests. Both sources reflect concern about public order during the protests.",
+   "coverage": [
+    {
+     "outlet": "Cnnchile.com",
+     "title": "Ministro Arrau sobre protestas ciudadanas en Anglo American: No da \u201cel derecho a impedir el tr\u00e1nsito a otras personas\u201d",
+     "title_en": "Minister Arrau on Citizen Protests at Anglo American: Does Not Allow 'the Right to Impede Transit for Others'",
+     "url": "https://www.cnnchile.com/pais/ministro-arrau-sobre-protestas-ciudadanas-en-anglo-american-no-da-el-derecho-a-impedir-el-transito-a-otras-personas/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Latercera.com",
+     "title": "Ministro Arrau por protestas en las afueras de Anglo American: \u201cNo tenemos el derecho a impedir el tr\u00e1nsito a otras personas\u201d",
+     "title_en": "Minister Arrau on Protests Outside Anglo American: 'We Do Not Have the Right to Impede Transit for Others'",
+     "url": "https://www.latercera.com/nacional/noticia/ministro-arrau-por-protestas-en-las-afueras-de-anglo-american-no-tenemos-el-derecho-a-impedir-el-transito-a-otras-personas/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-24",
+   "title": "SpaceX Faces Community Opposition in Data Center Development",
+   "sum": "SpaceX is encountering significant resistance in rural Arizona while attempting to establish AI data centers. This situation reflects broader challenges the company faces in its expansion efforts.",
+   "more": "The opposition in Arizona represents a local sentiment against SpaceX's aggressive expansion, highlighting the complexities of integrating advanced technology projects into small communities. While some may support the technological advancements, others prioritize community concerns and environmental issues. This tension suggests a broader struggle for tech companies, including Elon Musk's ventures, to balance innovation with community acceptance.",
+   "coverage": [
+    {
+     "outlet": "Business Insider",
+     "title": "The toughest part of SpaceX\u2019s AI data center push? Winning over humans.",
+     "title_en": "The toughest part of SpaceX\u2019s AI data center push? Winning over humans.",
+     "url": "https://www.businessinsider.com/spacex-ai-data-center-backlash-arizona-resident-support-elon-musk-2026-12",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-24",
+   "title": "Scott Colom's Victory Highlights Ongoing Republican Assault on Voting Rights",
+   "sum": "Scott Colom's win in Mississippi's Senate race is notable due to the high voter turnout for midterm elections. This context underscores the ongoing challenges to voting rights in the state.",
+   "more": "Colom, a Democrat, achieved this victory in a climate marked by significant voter suppression efforts. The high turnout suggests that despite these challenges, voters are mobilizing to exercise their rights. Analysis indicates a broader struggle surrounding election access in Republican-controlled regions, which could shape future electoral outcomes.",
+   "coverage": [
+    {
+     "outlet": "Lawyersgunsmoneyblog.com",
+     "title": "The Republican war on voting rights is still happening",
+     "title_en": "The Republican war on voting rights is still happening.",
+     "url": "https://www.lawyersgunsmoneyblog.com/2026/12/the-republican-war-on-voting-rights-is-still-happening",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-24",
+   "title": "US Companies Seek to Reinstate DEI Programs Post Midterms",
+   "sum": "Following the Democrats' victories in the midterm elections, US companies are looking to revive Diversity, Equity, and Inclusion (DEI) programs. Some firms are even considering the inclusion of groups specifically for men.",
+   "more": "Human resources executives are actively exploring approaches to expand their diversity initiatives while navigating potential backlash from the Trump administration. This shift suggests a renewed focus on inclusivity in corporate practices. The emphasis on including men in DEI programs highlights an evolving conversation around gender representation in the workplace.",
+   "coverage": [
+    {
+     "outlet": "New York Post",
+     "title": "US companies look to revive DEI programs after Democrats\u2019 midterm wins \u2014 with some firms considering groups for men",
+     "title_en": "US companies look to revive DEI programs after Democrats\u2019 midterm wins \u2014 with some firms considering groups for men",
+     "url": "https://nypost.com/2026/12/24/business/us-companies-look-to-revive-dei-programs-after-democrats-midterm-wins-with-some-firms-considering-groups-for-men/",
+     "bias": "Lean Right",
+     "src": "table"
     }
    ]
   }

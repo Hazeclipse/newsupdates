@@ -1,0 +1,262 @@
+{
+ "date": "2026-12-25",
+ "updated": "Dec 26, 16:45 UTC",
+ "stories": [
+  {
+   "cat": "tech",
+   "date": "2026-12-25",
+   "title": "The Year Brands Vowed to Tackle Your Scrolling Issues",
+   "sum": "In 2026, brands began promoting 'anti-doomscrolling hobbies' as a solution to excessive online scrolling. The effectiveness of such products in reducing screen time remains questionable.",
+   "more": "The article questions whether purchasing items like journals or Frisbees can genuinely help individuals break free from their phones. It suggests a skeptical view of the advertising trend that aims to solve a digital dilemma. Different outlets may emphasize various aspects of this issue, whereas some might focus on consumer behavior changes, others could highlight the effectiveness of these products.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
+     "title_en": "The Year Every Brand Promised to Solve Your Scrolling Problem",
+     "url": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-25",
+   "title": "Murder Arrest Made in Birmingham Stabbing Incident",
+   "sum": "A man was found stabbed to death in a house in Birmingham on Christmas Eve. Police have made an arrest in connection with the murder.",
+   "more": "The incident occurred in the Springfield area, prompting an investigation by local authorities. The victim was pronounced dead at the scene, leading to an immediate response from law enforcement. As details emerge, the nature of the arrest and the identity of the suspect have not been disclosed yet.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Murder arrest after man found stabbed in Birmingham house",
+     "title_en": "Murder arrest after man found stabbed in Birmingham house",
+     "url": "https://www.bbc.co.uk/news/articles/cwm22l418qnno",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-25",
+   "title": "Former Bangladeshi Leader Promises Return Amid Fears of Violence",
+   "sum": "Ousted leader Sheikh Hasina claims she will return to Bangladesh despite a death sentence for crimes against humanity. This announcement has raised concerns among the public about potential violence.",
+   "more": "The situation is tense as Hasina's supporters are eager for her return, while many fear that her arrival could stir unrest. The contrasting perspectives highlight the divided opinions about her legacy and the implications of her return. Various outlets focus on the implications of her potential return and the prevailing fears among citizens of conflict.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+     "title_en": "As Bangladesh's ousted leader says she'll return any minute, people fear violence.",
+     "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-25",
+   "title": "GoDaddy CEO Describes Desired Candidate Traits",
+   "sum": "Aman Bhutani, the CEO of GoDaddy, emphasizes the importance of hunger and good judgment in potential hires. He employs improvisation techniques as a part of the interview process.",
+   "more": "Bhutani's comments highlight a unique approach to interviewing, suggesting that he is looking for candidates who display intensity and readiness. His use of improv in interviews aims to assess candidates' quick thinking and adaptability. The framing of Bhutani's statement about candidates potentially looking ready to 'punch you in the face' conveys a strong desire for assertiveness and confidence. This approach may resonate differently with various audiences, potentially seen as either motivating or intimidating.",
+   "coverage": [
+    {
+     "outlet": "Business Insider",
+     "title": "GoDaddy\u2019s CEO says the candidates he wants look like they are almost ready to 'punch you in the face'",
+     "title_en": "GoDaddy\u2019s CEO says the candidates he wants look like they are almost ready to 'punch you in the face'",
+     "url": "https://www.businessinsider.com/godaddys-ceo-looks-for-job-candidates-with-hunger-2026-12",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-25",
+   "title": "Social Security Administration Cuts Ties with State Systems After Cyberattacks",
+   "sum": "The Social Security Administration has severed its connections with state unemployment systems following cyberattacks that affected multiple states. This decision places new claims at risk of experiencing delays.",
+   "more": "Fox News highlights that the cyberattacks impacted a dozen states, prompting the Social Security Administration to act in order to protect sensitive information. The framing here suggests a significant disruption in the processing of unemployment claims due to these cyber threats. Other outlets may focus on the implications for affected individuals and the states involved, although the core issue remains the same.",
+   "coverage": [
+    {
+     "outlet": "Fox News",
+     "title": "Social Security cuts state access after cyberattacks",
+     "title_en": "Social Security cuts state access after cyberattacks",
+     "url": "https://www.foxnews.com/tech/social-security-cuts-state-access-cyberattacks",
+     "bias": "Lean Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-25",
+   "title": "Concerns Rise Over Violence as Ousted Leader Claims Imminent Return",
+   "sum": "Bangladesh's former leader, Sheikh Hasina, insists she will return despite being sentenced to death for crimes against humanity. This statement raises fears of potential violence among the populace.",
+   "more": "The situation is tense as many citizens anticipate possible unrest should Hasina make her return. The framing across different outlets highlights varying levels of concern regarding public safety and political stability. Some emphasize the legal implications of her return, while others focus on the emotional response of the citizens. The fear of violence presents a significant aspect of the current discourse around her potential comeback.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+     "title_en": "As Bangladesh's ousted leader says she'll return any minute, people fear violence.",
+     "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "southasia",
+   "date": "2026-12-25",
+   "title": "Parliamentary Committee Establishes Panel to Address Banking Issues",
+   "sum": "A parliamentary committee has formed a five-member panel to investigate and address issues within the banking sector. The panel will be led by MP Md Saiful Alam from Jamaat-e-Islami.",
+   "more": "The objective of this panel is to identify structural problems affecting the banking system and to propose effective solutions. This move highlights the government's recognition of ongoing challenges in the financial sector. Different media outlets might frame this development in terms of political accountability or broader economic implications, but all agree on the urgency of addressing banking sector woes.",
+   "coverage": [
+    {
+     "outlet": "The Daily Star",
+     "title": "Parliamentary body forms panel to assess banking woes",
+     "title_en": "Parliamentary body forms panel to assess banking woes",
+     "url": "https://www.thedailystar.net/business/economy/news/parliamentary-body-forms-panel-assess-banking-woes-4368961",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-25",
+   "title": "Eisenkot Engages with US Democrats on Support for Israel",
+   "sum": "Eisenkot is seeking broad support from top US Democrats while reaffirming his commitment to Trump's plan for Gaza. He discusses priorities with House Democratic leader Jeffries amid ongoing tensions regarding Israel.",
+   "more": "Eisenkot spoke with various Democratic leaders, emphasizing the importance of dismantling Hamas's capabilities as a primary goal. The discussions reflect a rift within the Democratic Party, particularly with Jeffries, who has previously indicated support for sanctions against violent actions in the West Bank. While Eisenkot focuses on security and support for Israel, the framing of the issues may differ among various Democrats, especially concerning measures taken in the West Bank.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Eisenkot talks with top US Democrats, seeks \u2018broad\u2019 support for Israel",
+     "title_en": "Eisenkot talks with top US Democrats, seeks \u2018broad\u2019 support for Israel.",
+     "url": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Haaretz",
+     "title": "Eisenkot speaks with House Democratic leader Jeffries amid rift over Israel",
+     "title_en": "Eisenkot speaks with House Democratic leader Jeffries amid rift over Israel.",
+     "url": "https://www.haaretz.com/us-news/2026-12-24/ty-article/.premium/eisenkot-speaks-with-house-democratic-leader-jeffries-amid-rift-over-israel/000001a2-a9a9-df37-aff6-bbbb072a0000",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-25",
+   "title": "Insights from a Butler for the Ultra-Wealthy",
+   "sum": "Morgan Richez shares his experiences as a butler for billionaires and now operates a luxury staffing agency. He specializes in providing high-end domestic staff such as nannies and sommeliers.",
+   "more": "Richez's background as a butler has given him valuable insights into the intricate operations of wealthy households. His agency focuses on connecting elite clients with highly skilled professionals to manage their household needs. The article highlights the expectations and demands that come with catering to the ultra-rich, as well as the unique challenges faced by domestic staff in such environments.",
+   "coverage": [
+    {
+     "outlet": "Business Insider",
+     "title": "I was a butler for the uber-rich and help billionaires hire staff. This is how they run their households.",
+     "title_en": "I was a butler for the uber-rich and help billionaires hire staff.",
+     "url": "https://www.businessinsider.com/billionaire-butler-breaks-down-how-they-run-household-staff-rules-2026-12",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-25",
+   "title": "Man Leaves AI Ph.D. Program to Pursue Mandarin in Taiwan Post-Cancer Recovery",
+   "sum": "Ben Silva, after recovering from cancer, reevaluated his pursuit of a doctorate in AI that no longer brought him joy. He chose to relocate to Taiwan to focus on learning Mandarin.",
+   "more": "Silva's decision to leave his doctoral program highlights a personal journey of rediscovery and a desire for meaningful change post-illness. By moving to Taiwan, he aims to embrace a new culture and language. The narrative emphasizes the impact of life-altering experiences on personal and professional choices.",
+   "coverage": [
+    {
+     "outlet": "Business Insider",
+     "title": "I quit my AI Ph.D. after recovering from cancer and moved to Taiwan to learn Mandarin",
+     "title_en": "I quit my AI Ph.D. after recovering from cancer and moved to Taiwan to learn Mandarin",
+     "url": "https://www.businessinsider.com/cambridge-doctorate-quit-after-cancer-relocated-taiwan-learn-mandarin-2026-12",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-25",
+   "title": "The Wartime Clash That Gave America Two Iconic Songs",
+   "sum": "\"God Bless America\" and \"This Land Is Your Land\" emerged from a politically divisive debate during World War II. Despite their contrasting origins, the songs and their creators share common ground.",
+   "more": "The article discusses how the context of World War II influenced the creation of these two prominent American songs. It highlights the political debates of the era that shaped their lyrics and popularity. While \"God Bless America\" is often seen as a patriotic anthem, \"This Land Is Your Land\" carries themes of social justice and inclusivity. The framing of these songs reflects broader discussions about American identity and values.",
+   "coverage": [
+    {
+     "outlet": "The Atlantic",
+     "title": "The Wartime Clash That Gave America Two of Its Most Famous Songs",
+     "title_en": "The Wartime Clash That Gave America Two of Its Most Famous Songs",
+     "url": "https://www.theatlantic.com/ideas/2026/12/irving-berlin-woody-guthrie/689965/?utm_source=feed",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-25",
+   "title": "Senator-Elect Peggy Flanagan's Christmas Painting Sparks Controversy",
+   "sum": "Peggy Flanagan, a senator-elect, has caused a stir by sharing a Christmas Eve painting depicting the Holy Family as illegal immigrants. This post has drawn significant attention during the holiday season.",
+   "more": "The controversy surrounding Flanagan's painting has led to divided opinions, with some praising her artistic expression while others criticize her interpretation of the Holy Family. Reactions vary across different media outlets, with some framing it as a bold statement on immigration issues, while others label it as inappropriate. The incident highlights the intersection of faith and current social issues, drawing both support and backlash from the public.",
+   "coverage": [
+    {
+     "outlet": "Thegatewaypundit.com",
+     "title": "Stupid and Crazy: Lunatic Senator-Elect Peggy Flanagan Shares Christmas Eve Painting of Holy Family as Illegal Immigrants",
+     "title_en": "Stupid and Crazy: Lunatic Senator-Elect Peggy Flanagan Shares Christmas Eve Painting of Holy Family as Illegal Immigrants",
+     "url": "https://www.thegatewaypundit.com/2026/12/stupid-crazy-lunatic-senator-elect-peggy-flanagan-shares/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-25",
+   "title": "Wealthy Texans Show Interest in Florida Luxury Real Estate Market",
+   "sum": "Texas residents with significant wealth are increasingly looking at the luxury real estate market in Florida. This shift follows recent electoral victories by Democrats in Florida's statewide offices.",
+   "more": "Mast Capital, a developer based in Miami, has reported a rise in inquiries from affluent Texans. This trend indicates a potential migration of high-net-worth individuals from Texas to Florida, possibly influenced by political dynamics. The framing highlights the impact of political changes on real estate interests, particularly among wealthy individuals.",
+   "coverage": [
+    {
+     "outlet": "New York Post",
+     "title": "Wealthy Texans eye Florida\u2019s luxury real estate market after Democrats seize statewide offices",
+     "title_en": "Wealthy Texans eye Florida\u2019s luxury real estate market after Democrats seize statewide offices",
+     "url": "https://nypost.com/2026/12/25/business/wealthy-texans-eye-floridas-luxury-real-estate-market-after-democrats-seize-statewide-offices/",
+     "bias": "Lean Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-25",
+   "title": "The Best Queer Films and TV Shows of 2026",
+   "sum": "IndieWire highlights the top queer films and TV shows of 2026. The list includes notable entries such as Lestat on tour and Gillian Anderson's return to horror.",
+   "more": "The article features a mix of genres and themes, showcasing how queer narratives continue to evolve in mainstream media. Notable mentions include 'The Hunting Wives', which engages with contemporary relationship dynamics. The selection is described as diverse, reflecting a wide range of experiences within the LGBTQ+ community. Overall, the recommendations are crafted with an emphasis on both entertainment and representation.",
+   "coverage": [
+    {
+     "outlet": "IndieWire",
+     "title": "The Best Queer Films and TV Shows of 2026",
+     "title_en": "The Best Queer Films and TV Shows of 2026",
+     "url": "https://www.indiewire.com/lists/best-queer-movies-tv-shows-2026/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  }
+ ]
+}
