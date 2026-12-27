@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "updated": "Dec 26, 16:45 UTC",
+ "updated": "Dec 27, 17:12 UTC",
  "stories": [
   {
    "cat": "tech",
@@ -254,6 +254,262 @@
      "title_en": "The Best Queer Films and TV Shows of 2026",
      "url": "https://www.indiewire.com/lists/best-queer-movies-tv-shows-2026/",
      "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-25",
+   "title": "King Charles Warns Against Technology Overriding Humanity in Christmas Address",
+   "sum": "In his Christmas address, King Charles III highlighted the importance of humanity in the face of advancing technology. He warned that new technological developments should not overshadow the essential qualities of humanity.",
+   "more": "The address was delivered from his Highgrove House rural retreat and emphasized a balance between technological progress and human values. Charles expressed concern that technology could 'eclipse' the 'light of humanity within us.' Both Business Insider and Yahoo Entertainment covered the speech, focusing on his warning and the broader implications for society. While both outlets reported on his message, Yahoo provided additional context regarding the setting of the address.",
+   "coverage": [
+    {
+     "outlet": "Business Insider",
+     "title": "King Charles says AI shouldn't eclipse humanity in Christmas address",
+     "title_en": "King Charles says AI shouldn't eclipse humanity in Christmas address.",
+     "url": "https://www.businessinsider.com/king-charles-ai-christmas-speech-2026-12",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "King Charles warns against letting tech 'eclipse' humanity in Christmas message",
+     "title_en": "King Charles warns against letting tech 'eclipse' humanity in Christmas message.",
+     "url": "https://www.yahoo.com/news/world/articles/king-charles-iii-says-technology-172013067.html",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-25",
+   "title": "King's Christmas Broadcast Emphasizes Humanity Over Technology",
+   "sum": "In his Christmas broadcast, the King highlighted the importance of humanity in a world increasingly influenced by technology. The message was notably personal, recorded in the King's private home.",
+   "more": "The emphasis on humanity serves as a reminder of the value of personal connections in the digital age. This message is particularly relevant as society navigates the challenges posed by technological advancements. While the focus on technology's impacts may vary among different news outlets, the core message of prioritizing human values remains consistent across reports.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+     "title_en": "Technology must never eclipse light of humanity, King says in Christmas broadcast.",
+     "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-25",
+   "title": "King Charles III Delivers Annual Christmas Message",
+   "sum": "King Charles III has shared his Christmas Day message with the UK and Commonwealth. The message is a tradition observed each year.",
+   "more": "The message highlights the themes of unity and reflection during the festive season. Various media outlets have noted the King's focus on togetherness, particularly in the context of challenges faced in the past year. Some reports emphasize the significance of the King's message in promoting hope and resilience, while others point out the traditional nature of the broadcast that connects the monarchy with the public.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Watch: The King's Christmas message in full",
+     "title_en": "Watch: The King's Christmas message in full",
+     "url": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-25",
+   "title": "The King's Christmas Message and Technology Concerns",
+   "sum": "The King's Christmas message is highlighted alongside concerns over the rapid advancements in technology. Additionally, the issue of missing cancer waiting time targets is addressed in various publications.",
+   "more": "Different outlets emphasize the King's warnings about the implications of artificial intelligence. Some papers focus more on the societal impact of technology, while others may discuss public health issues like cancer treatment delays. The framing of the King's messages suggests a broader concern for ethical considerations surrounding technological advancements.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "The Papers: 'The King and AI' and 'Cancer waiting time target missed'",
+     "title_en": "The King and AI",
+     "url": "https://www.bbc.co.uk/news/articles/cqe88n01xpn5o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-25",
+   "title": "New Law on Epstein Files Causes Tensions Between Democrats and DOJ",
+   "sum": "A new law related to Jeffrey Epstein's files has led to a conflict between Democrats and the Department of Justice. Representative Robert Garcia has accused the Trump administration of attempting to conceal information.",
+   "more": "The situation highlights ongoing political tensions as Democrats seek transparency regarding Epstein\u2019s connections. The Justice Department's failure to fulfill document requests has intensified accusations of a cover-up by the previous administration. This disagreement reflects broader issues regarding accountability and access to information in high-profile cases.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "New law on Epstein files sparks fight between Democrats and DOJ",
+     "title_en": "New law on Epstein files sparks fight between Democrats and DOJ.",
+     "url": "https://www.nbcnews.com/politics/congress/new-epstein-files-law-democrats-doj-robert-garcia-stanley-woodward-rcna616414",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-25",
+   "title": "Emma Heming Willis Advocates for National Dementia Registry Following Bruce Willis's Diagnosis",
+   "sum": "Emma Heming Willis highlights the urgent need for a national dementia registry in a dementia awareness appeal. Her husband, Bruce Willis, has been diagnosed with frontotemporal dementia (FTD).",
+   "more": "In her appeal, Heming Willis emphasizes that this registry should model those established for other diseases, suggesting a systematic approach to address dementia. She reflects on the challenges faced by families dealing with such diagnoses and the importance of federal resources. Different outlets may frame her advocacy either as a personal story or as a broader public health issue, but the common thread remains the urgent need for awareness and resources in dementia care.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Bruce Willis can no longer say iconic \u2018Die Hard\u2019 line, wife says in dementia awareness appeal",
+     "title_en": "Bruce Willis can no longer say iconic \u2018Die Hard\u2019 line, wife says in dementia awareness appeal",
+     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/bruce-willis-dementia-battle-update-wife-op-ed-plea-rcna616365",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-25",
+   "title": "Russia-Ukraine Christmas Truce Holds Despite No Extension",
+   "sum": "A Christmas ceasefire between Russia and Ukraine is mostly holding, but there are no signs that it will be extended. The truce is set to expire on Friday evening.",
+   "more": "Despite the possibility of an extension, both sides have not indicated any willingness to prolong the ceasefire. The situation remains tense as the expiration deadline approaches. Observers are closely watching for any developments that may emerge before the ceasefire ends.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Russia-Ukraine Christmas truce holds, but an extension is elusive",
+     "title_en": "Russia-Ukraine Christmas truce holds, but an extension is elusive",
+     "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-25",
+   "title": "The Christmas that Disappeared a Power: Gorbachev's Last Call to Bush",
+   "sum": "Thirty-five years ago, Soviet leader Mikhail Gorbachev made a call to U.S. President George H.W. Bush to inform him of his resignation. This event marked a significant moment in the history of the Cold War.",
+   "more": "The article reflects on the implications of Gorbachev's call and how it symbolized the end of an era in international relations. It touches on the historical context of the Cold War and the subsequent changes in global power dynamics. Different outlets may emphasize varying aspects of Gorbachev's leadership and legacy, with some focusing more on the political ramifications while others highlight the human element of his decision.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "La Navidad que desapareci\u00f3 una potencia: la \u00faltima llamada de Gorbachov a Bush",
+     "title_en": "The Christmas that Disappeared a Power: Gorbachev's Last Call to Bush",
+     "url": "https://www.lanacion.com.ar/lifestyle/la-navidad-que-desaparecio-una-potencia-la-ultima-llamada-de-gorbachov-a-bush-nid25122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-25",
+   "title": "Trinidad and Tobago Breaks Diplomatic Relations with Cuba",
+   "sum": "Trinidad and Tobago has severed diplomatic ties with Cuba, leading to a response from the Cuban government. They have rejected this decision and criticized the influence of the United States in the region.",
+   "more": "The Cuban government accused the United States of influencing Trinidad and Tobago's decision to break relations. This reflects ongoing tensions in the region regarding U.S. involvement in Caribbean affairs. Different outlets may frame the story by emphasizing either the diplomatic fallout or the geopolitical implications stemming from U.S. actions.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Trinidad y Tobago rompe relaciones diplom\u00e1ticas con Cuba y La Habana acusa influencia de EEUU",
+     "title_en": "Trinidad and Tobago Breaks Diplomatic Relations with Cuba",
+     "url": "https://www.latercera.com/mundo/noticia/trinidad-y-tobago-rompe-relaciones-diplomaticas-con-cuba-y-la-habana-acusa-influencia-de-eeuu/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-12-25",
+   "title": "Christmas Plans of Kenyan Leaders",
+   "sum": "Kenyan leaders, including President William Ruto, have shared their plans for the Christmas season. Ruto has made a heartfelt call for peace during the festivities.",
+   "more": "There is a focus on the importance of peace and unity during the Christmas period in Ruto's appeal. While details of other leaders' plans may vary, Ruto's message serves as a unifying theme amidst the celebrations. Different outlets may highlight varying aspects of the leaders' activities, but the emphasis on peace remains consistent in Ruto's messaging.",
+   "coverage": [
+    {
+     "outlet": "Nation.africa",
+     "title": "How Sifuna, Ruto, Gachagua and more will spend their Christmas",
+     "title_en": "How Sifuna, Ruto, Gachagua and more will spend their Christmas",
+     "url": "https://nation.africa/kenya/news/how-sifuna-ruto-gachagua-and-more-will-spend-their-christmas--11260524",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-12-25",
+   "title": "State Agencies Involved in Payroll Scandal with Minors",
+   "sum": "State agencies have been accused of hiring minors and falsifying birth dates in a massive payroll scandal involving Sh6.2 billion. This raises significant concerns regarding the integrity of government hiring practices.",
+   "more": "The investigation revealed that various government entities were complicit in manipulating employee records to illegally include underage workers on their payrolls. This scandal not only highlights issues within the hiring processes but also questions the oversight of these agencies. Different media outlets have focused on varying implications of the scandal, with some emphasizing potential legal repercussions for those involved, while others highlight the broader impact on public trust in state institutions.",
+   "coverage": [
+    {
+     "outlet": "Nation.africa",
+     "title": "How State agencies hired minors, faked birth dates in Sh6.2bn payroll scandal",
+     "title_en": "How State agencies hired minors, faked birth dates in Sh6.2bn payroll scandal",
+     "url": "https://nation.africa/kenya/news/state-agencies-hired-minors-faked-birth-dates-payroll-scandal-11260258",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-12-25",
+   "title": "A Christmas of Waiting for Kenya's Missing in Ukraine",
+   "sum": "Many Kenyan families are facing a difficult Christmas as they mourn their missing relatives in Ukraine. The holiday serves as a painful reminder of their absence.",
+   "more": "The article highlights the struggles and emotional toll on families who have loved ones unaccounted for. As Christmas approaches, these families are left with a sense of longing and worry. Different local sources may focus on varying aspects, such as the government\u2019s response or community support for these families, but the core sentiment of grief remains consistent.",
+   "coverage": [
+    {
+     "outlet": "Nation.africa",
+     "title": "A Christmas of waiting for Kenya's captives in Ukraine",
+     "title_en": "A Christmas of Waiting for Kenya's Captives in Ukraine",
+     "url": "https://nation.africa/kenya/news/a-christmas-of-waiting-for-kenya-captives-in-ukraine-11260496",
+     "bias": "Lean Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-25",
+   "title": "Pro-Unification Parties Reach Agreement to Form Government in Northern Cyprus",
+   "sum": "Pro-unification parties in Northern Cyprus have decided to form a governing coalition. This marks the first alignment between the Turkish enclave's president and prime minister on the issue of reunification since 2019.",
+   "more": "The agreement reflects a significant political shift in the region, as previous administrations had been divided on this sensitive topic. Both leaders expressed hope that this coalition would lead to renewed dialogue on reunification efforts. Different media outlets may emphasize the implications of this alignment, focusing on its potential impact on Cyprus's political landscape and relations with Turkey.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Pro-unification parties agree to form Northern Cyprus government",
+     "title_en": "Pro-unification parties agree to form Northern Cyprus government",
+     "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-25",
+   "title": "Ohio Republican Concedes After Ballot Count Discrepancy",
+   "sum": "Ohio Republican Ed Schimmel has conceded a state House seat due to a discrepancy in ballot counting. The election board was ousted following the revelation of 2,567 uncounted ballots.",
+   "more": "Schimmel had initially been certified as the winner by a narrow margin of 40 votes. However, the discovery of the uncounted ballots flipped the results of the election. The situation has led to a significant shake-up within the local elections board, which has subsequently lost its position. This incident underscores ongoing concerns about electoral integrity and the management of ballots in Ohio.",
+   "coverage": [
+    {
+     "outlet": "Zerohedge.com",
+     "title": "\"Declaring The Wrong Winner\": Ohio Republican Concedes Seat Flipped By 2,567 Uncounted Ballots As Entire Elections Board Is Ousted",
+     "title_en": "Declaring The Wrong Winner: Ohio Republican Concedes Seat Flipped By 2,567 Uncounted Ballots As Entire Elections Board Is Ousted",
+     "url": "https://www.zerohedge.com/political/declaring-wrong-winner-ohio-republican-concedes-seat-flipped-2567-uncounted-ballots",
+     "bias": "Right",
      "src": "ai"
     }
    ]
