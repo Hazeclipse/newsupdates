@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "updated": "Dec 27, 17:12 UTC",
+ "updated": "Dec 28, 21:17 UTC",
  "stories": [
   {
    "cat": "crime",
@@ -583,6 +583,217 @@
      "url": "https://www.foxnews.com/politics/from-federal-raids-fiery-hearings-6-moments-defined-capitol-hill-2026",
      "bias": "Lean Right",
      "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-26",
+   "title": "Apple Update Highlights: iOS 27.3 and AirPods Milestone",
+   "sum": "The latest updates from Apple's world feature insights into iOS 27.3 and security improvements with the 27.3.1 updates. Additionally, a significant milestone for AirPods has been noted.",
+   "more": "As 2026 approaches its end, the focus remains on the software developments and hardware milestones within Apple's ecosystem. The discussion around the product of the year reveals a mix of opinions, with different media outlets possibly favoring different Apple products based on their functionalities and user reception. Overall, Apple's consistent updates seem to be well-received, even as they continue to evolve their product line and update software.",
+   "coverage": [
+    {
+     "outlet": "MacRumors",
+     "title": "Top Stories: New Things in iOS 27.3, Apple's 2026 Product of the Year, and More",
+     "title_en": "New Things in iOS 27.3, Apple's 2026 Product of the Year, and More",
+     "url": "https://www.macrumors.com/2026/12/26/top-stories-new-things-ios-27-3/",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-26",
+   "title": "Exploring the Future of Work with Robotic Technologies",
+   "sum": "At the Humanoids Summit, attendees experienced the future of robotics through the use of haptic gloves to control robotic hands. This interaction prompted discussions on the implications of such technologies on the workforce.",
+   "more": "The event showcased cutting-edge robotics and emphasized the importance of understanding how these innovations will impact job markets and labor dynamics. Experts highlighted both the potential benefits and challenges that robotic technologies present to various industries. The framing of this exploration emphasized curiosity and concern about the future interaction between humans and robots.",
+   "coverage": [
+    {
+     "outlet": "CNET",
+     "title": "I Touched the Future With Robotic Hands at the Humanoids Summit",
+     "title_en": "I Touched the Future With Robotic Hands at the Humanoids Summit.",
+     "url": "https://www.cnet.com/tech/computing/humanoid-robotics-physical-ai-haptic-capture-honda-hand/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-26",
+   "title": "Future Phone Upgrades May Change Due to Ongoing RAM Challenges",
+   "sum": "The ongoing RAM shortages are expected to impact the design and pricing of new smartphones through 2027. As a result, consumers might hold onto their current devices longer, potentially saving money.",
+   "more": "CNET highlights that while new phones could become more expensive due to these shortages, the extended usability of current phones might offset some costs. There is a shift in consumer behavior towards retaining older devices as upgrades become less viable. This suggests a potential long-term change in the smartphone market landscape, reflecting both supply chain issues and consumer adaptation.",
+   "coverage": [
+    {
+     "outlet": "CNET",
+     "title": "Your Next Phone Upgrade Might Look Different as RAMageddon Continues Into 2027",
+     "title_en": "Your Next Phone Upgrade Might Look Different as RAMageddon Continues Into 2027",
+     "url": "https://www.cnet.com/tech/mobile/your-next-phone-upgrade-might-look-different-as-ramageddon-continues-into-2027/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-26",
+   "title": "Serbia's Presidential Election Amidst Controversy Over Factory Blasts",
+   "sum": "Voting is ongoing in Serbia's presidential election, which follows deadly explosions at an explosives factory. The frontrunner, Radomir Sai\u010di\u0107, cautioned against hastily blaming Russia for the incident.",
+   "more": "The presidential election is taking place amid heightened tensions following the blasts that resulted in 20 fatalities. While Sai\u010di\u0107 emphasizes the need for caution regarding Russia's involvement, CNN highlights the public speculation surrounding potential Russian sabotage. This framing suggests a division in perspectives on the cause of the explosions, with some media outlets hinting at geopolitical implications.",
+   "coverage": [
+    {
+     "outlet": "Fox News",
+     "title": "Serbian presidential frontrunner says it is too soon to blame Russia for deadly blasts",
+     "title_en": "Serbian presidential frontrunner says it is too soon to blame Russia for deadly blasts.",
+     "url": "https://www.foxnews.com/us/serbian-presidential-frontrunner-says-too-soon-blame-russia-deadly-blasts",
+     "bias": "Lean Right",
+     "src": "table"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Serbia votes in presidential election in the wake of deadly factory blasts | CNN",
+     "title_en": "Serbia votes in presidential election in the wake of deadly factory blasts.",
+     "url": "https://www.cnn.com/2026/12/27/europe/serbia-presidential-election-munitions-factory-explosion-intl",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-26",
+   "title": "DOJ Seeks New Judge for Trump's D.C. Development Lawsuit",
+   "sum": "The Justice Department has requested a new judge to oversee a lawsuit regarding President Trump\u2019s development plans in Washington, D.C. This case could influence the approval of these projects before the incoming Democratic majority in Congress.",
+   "more": "The urgency of the request by the Justice Department highlights the potential political implications of the ruling on Trump's construction plans. The situation underscores the tension between the outgoing administration and the incoming Democratic majority, as they seek to navigate significant development decisions in the capital. Different outlets may frame the request in various lights, with some emphasizing the implications for Trump's legacy and others focusing on the legal process and its timing.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "DOJ asks for new judge in lawsuit over Trump\u2019s D.C. pet projects",
+     "title_en": "DOJ asks for new judge in lawsuit over Trump\u2019s D.C. pet projects.",
+     "url": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-26",
+   "title": "Military Movements Raise Speculations About Possible Attack on Cuba",
+   "sum": "Military assets, including a warship and numerous aircraft, have been deployed near Cuba, prompting speculation about potential U.S. military action against the island. The Pentagon has not provided an explanation for these movements.",
+   "more": "The deployment includes at least 16 aircraft sent to Florida and a naval ship positioned off the coast of Cuba, which has led to increasing discourse surrounding the possibility of military intervention. Different news outlets may frame the situation with varying degrees of urgency or concern regarding the implications of these military movements. The lack of clarification from the Pentagon has intensified the debate among analysts and observers, highlighting fears of escalating tensions between the U.S. and Cuba.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Un buque de guerra, aviones militares y desv\u00edos de vuelos a Miami: los movimientos que alimentan las versiones de un ataque a Cuba",
+     "title_en": "A Warship, Military Aircraft, and Flight Diversions to Miami: Movements Fuel Speculations of an Attack on Cuba",
+     "url": "https://www.lanacion.com.ar/el-mundo/un-buque-de-guerra-aviones-militares-y-desvios-de-vuelos-a-miami-los-movimientos-que-alimentan-las-nid26122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-26",
+   "title": "Alarm on Christmas Eve: Street Closed in Recoleta Due to Historic School Wall Collapse",
+   "sum": "A street in Recoleta has been closed following the collapse of a side wall of the historic Guido Spano School. Evacuations have occurred, causing uncertainty among local residents.",
+   "more": "The incident has led to the closure of Billinghurst Street between Soler and Paraguay. The wall's collapse occurred adjacent to a construction site, raising concerns about safety in the area. Local residents are anxious due to the evacuation of a nearby building, highlighting community fears surrounding structural integrity and ongoing construction operations.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Alarma en Nochebuena: cierran una calle de Recoleta por el derrumbe de la pared lateral de una escuela hist\u00f3rica",
+     "title_en": "Alarm on Christmas Eve: Street Closed in Recoleta Due to Historic School Wall Collapse",
+     "url": "https://www.lanacion.com.ar/sociedad/alarma-en-nochebuena-cierran-una-calle-de-recoleta-por-el-derrumbe-de-la-pared-lateral-de-una-nid26122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-26",
+   "title": "Bipartisan Initiative in U.S. Congress to Prevent Military Intervention in Cuba",
+   "sum": "U.S. Congress members are launching a bipartisan initiative to avoid military intervention in Cuba. The push includes questioning the island's threat to U.S. national security and calls for legislative authorization for any military action.",
+   "more": "The Republican Senator from Louisiana, Bill Cassidy, expressed skepticism regarding the notion that Cuba poses a national security threat. Meanwhile, some Democratic lawmakers are advocating for legislative approval before any armed action can take place. This reflects a division in how different political factions view the potential for military involvement in Cuba.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Congresistas de EE.UU. lanzan una iniciativa bipartidista para intentar evitar una intervenci\u00f3n militar en Cuba",
+     "title_en": "U.S. Congress Members Launch Bipartisan Initiative to Prevent Military Intervention in Cuba",
+     "url": "https://www.latercera.com/mundo/noticia/congresistas-de-eeuu-lanzan-una-iniciativa-bipartidista-para-intentar-evitar-una-intervencion-militar-en-cuba/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-26",
+   "title": "Tragic Crowd Crushes in Nigeria Result in Multiple Deaths",
+   "sum": "A crowd crush in Nigeria has claimed the lives of 21 individuals who were waiting for food and Christmas gifts. This incident follows another crush that occurred the previous day, resulting in at least 19 fatalities.",
+   "more": "The repeated incidents highlight issues related to crowd management and safety during large gatherings. Authorities are facing scrutiny over their ability to prevent such tragedies in the future. Various news outlets have noted the urgency for better crowd control measures particularly during festive seasons when large crowds gather.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+     "title_en": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+     "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-26",
+   "title": "Netanyahu Leads Large Protest Against Israel's New Government",
+   "sum": "Thousands rallied in Tel Aviv against the Israeli government's policies, led by Netanyahu. Clashes with security forces resulted in injuries and arrests.",
+   "more": "The protest drew significant attention, with police reporting injuries to five officers and the arrest of three individuals labeled as 'rioters'. The event highlights ongoing tensions surrounding the government's actions. Different media outlets may emphasize the implications of Netanyahu's influence and the public's response to current governance.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Netanyahu rallies thousands against Israel\u2019s new government in Tel Aviv",
+     "title_en": "Netanyahu rallies thousands against Israel\u2019s new government in Tel Aviv",
+     "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-26",
+   "title": "Zelensky Issues Warning on Potential Russian Attacks Before New Year",
+   "sum": "Ukrainian President Volodymyr Zelensky cautioned about significant Russian strikes possibly occurring before the New Year. This warning follows a surge in missile and drone attacks immediately after a Christmas ceasefire.",
+   "more": "Both Yahoo Entertainment and Hurriyet Daily News reported on Zelensky's warning regarding impending Russian strikes, emphasizing the humanitarian impact of the attacks that have left thousands in Kyiv without heating. The framing between outlets is similar, focusing on the immediate aftermath of the ceasefire and the urgency of Zelensky's warning. Specific details about the situation in Kyiv were highlighted, showcasing the severity of the ongoing conflict.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Zelensky warns of massive Russian strike before New Year's as thousands lose heat",
+     "title_en": "Zelensky warns of massive Russian strike before New Year's as thousands lose heat.",
+     "url": "https://www.yahoo.com/news/world/articles/ukraine-russia-report-violations-christmas-104642149.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Hurriyet Daily News",
+     "title": "Zelensky warns of Russian strikes before New Year",
+     "title_en": "Zelensky warns of Russian strikes before New Year.",
+     "url": "https://www.hurriyetdailynews.com/zelensky-warns-of-russian-strikes-before-new-year-231065",
+     "bias": "Lean Left",
+     "src": "ai"
     }
    ]
   }

@@ -1,0 +1,607 @@
+{
+ "date": "2026-12-27",
+ "updated": "Dec 28, 21:17 UTC",
+ "stories": [
+  {
+   "cat": "tech",
+   "date": "2026-12-27",
+   "title": "Reviving the Potential of Cold Fusion",
+   "sum": "Despite its initial downfall due to scientific scandal, cold fusion is being revisited by physicists. They are exploring its possibilities in the quest for new fundamental laws of nature.",
+   "more": "The article discusses how the initial excitement surrounding cold fusion was overshadowed by controversy, which led to its decline. However, a new wave of physicists is looking to rehabilitate the concept, possibly contributing to advancements in energy research. Various scientific perspectives on cold fusion's feasibility are presented, highlighting differing opinions within the academic community about its potential.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
+     "title_en": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
+     "url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-27",
+   "title": "Comparative Analysis of AT&T and Verizon Cellular Plans",
+   "sum": "AT&T and Verizon are leading providers in the 5G cellular market, each offering distinct plans and features. This article examines the strengths and weaknesses of both carriers.",
+   "more": "The analysis highlights how AT&T and Verizon cater to different customer needs, emphasizing aspects such as coverage, pricing, and additional services. While Wired focuses on a detailed comparison, other sources may offer broader perspectives on market trends or customer experiences. Framing may vary, with some outlets highlighting one carrier's advantages over the other more prominently.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "AT&T vs. Verizon: Strengths and Weaknesses of the Best Plans",
+     "title_en": "AT&T vs. Verizon: Strengths and Weaknesses of the Best Plans",
+     "url": "https://www.wired.com/story/att-vs-verizon/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-27",
+   "title": "Protests Erupt in Israel as Netanyahu Supporters Clash with Police",
+   "sum": "Supporters of former Prime Minister Benjamin Netanyahu clashed with Israeli police, resulting in injuries to multiple officers. The demonstrations were sparked by Netanyahu's call for continued protests against the new government.",
+   "more": "According to Yahoo Entertainment, at least 31 officers were injured during the protests as supporters of Netanyahu blocked a main highway. In contrast, BBC News reports that 13 officers were injured, and highlights the use of stun grenades by riot police as protesters breached police barricades. While both outlets cover the conflict between police and protesters, Yahoo emphasizes the scale of the injuries, whereas BBC focuses on the methods employed by police to control the situation.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "At least 31 officers injured as Netanyahu supporters clash with Israeli police",
+     "title_en": "At least 31 officers injured as Netanyahu supporters clash with Israeli police.",
+     "url": "https://www.yahoo.com/news/world/articles/pro-netanyahu-protesters-clash-israeli-203805695.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "BBC News",
+     "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+     "title_en": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured.",
+     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-27",
+   "title": "Polls Close in Serbia's Presidential Election Following Factory Explosion",
+   "sum": "Polls have closed in Serbia as the country votes for a new president. This election comes on the heels of a devastating factory explosion that resulted in numerous casualties.",
+   "more": "The election campaign was largely impacted by the explosion that killed 20 individuals and injured 1,800, which has contributed to a tense atmosphere leading up to the polls. Different news outlets may focus on the implications of the explosion on the election, highlighting public discontent towards the current administration. This context frames the election not just as a political contest, but as a response to recent tragedies affecting the nation.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Polls close in Serbia's election for new president weeks after Vu\u010di\u0107 ousted",
+     "title_en": "Polls close in Serbia's election for new president weeks after Vu\u010di\u0107 ousted.",
+     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-27",
+   "title": "Anti-Aging Industry Seeks Alternatives to Clinical Trials",
+   "sum": "Austin Biotec is exploring new countries for conducting stem cell injections in women's ovaries. Founder Zack Varkaris aims to bypass extensive clinical trial regulations.",
+   "more": "The article highlights the challenges faced by the anti-aging industry in the U.S. due to stringent clinical trial requirements. Varkaris believes that seeking locations with more lenient regulations could aid in the rapid development of their treatments. The discussion reveals a growing trend among startups to find more favorable environments for innovative medical procedures.",
+   "coverage": [
+    {
+     "outlet": "Business Insider",
+     "title": "Where the anti-aging industry goes to skip big clinical trials",
+     "title_en": "Where the anti-aging industry goes to skip big clinical trials",
+     "url": "https://www.businessinsider.com/where-longevity-startup-founders-skip-clinical-trials-austin-biotec-liberland-2026-12",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-27",
+   "title": "Israel's Prime Minister Escalates Military Actions Amid Domestic Turmoil",
+   "sum": "Israeli Prime Minister Gadi Eisenkot has intensified military operations against Hezbollah, resulting in the death of a high-ranking commander. This escalation follows violent protests at home driven by right-wing factions associated with former Prime Minister Netanyahu.",
+   "more": "Eisenkot's actions appear to be a response to the pressure he faces from internal dissent, highlighting the intersection between domestic and foreign policy challenges. The situation in Israel reflects a complex political landscape where leadership decisions are influenced by protests and political opposition. Reports from different outlets may emphasize varying aspects of Eisenkot's decision, such as the implications for regional stability versus its effects on his administration's credibility.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Facing turmoil at home, Israel\u2019s new leader escalates in Lebanon and kills Hezbollah commander",
+     "title_en": "Facing turmoil at home, Israel\u2019s new leader escalates in Lebanon and kills Hezbollah commander",
+     "url": "https://www.nbcnews.com/world/israel/israel-kills-hezbollah-commander-lebanon-eisenkot-protests-netanyahu-rcna616570",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-27",
+   "title": "Lawmakers Caution Against Military Action in Cuba",
+   "sum": "U.S. lawmakers are advising President Trump against initiating military action in Cuba. This comes as the U.S. increases its military presence in the region.",
+   "more": "Recent military movements, including the sighting of a U.S. warship off Cuba's coast and a surge of military aircraft in Florida, have heightened tensions. Lawmakers expressed concern about the potential consequences of military action. The framing of the issue varies across outlets, with some emphasizing the strategic implications while others focus on diplomatic measures.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+     "title_en": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+     "url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-27",
+   "title": "Speculations of US Military Intervention in Cuba Amidst Trump's Actions",
+   "sum": "Recent military maneuvers, including air restrictions and naval blockades, have fueled speculations about a potential US intervention in Cuba. The date of January 3 is being closely watched.",
+   "more": "The context of these actions draws parallels to Trump's previous strategies during the attempt to capture Maduro in Venezuela. Different media outlets may emphasize varying aspects of this military buildup, with some focusing more on the implications for US-Cuba relations, while others highlight regional security concerns. Observers are particularly interested in how this scenario unfolds given historical precedents.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Los pasos que Trump dio antes de capturar a Maduro y que ya repiti\u00f3 en Cuba",
+     "title_en": "The steps Trump took before capturing Maduro that he has now repeated in Cuba",
+     "url": "https://www.lanacion.com.ar/estados-unidos/los-pasos-que-trump-dio-antes-de-capturar-a-maduro-y-que-ya-repitio-en-cuba-nid27122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-27",
+   "title": "Serbia Holds Presidential Elections Amid Student Movement and Recent Tragedy",
+   "sum": "Serbia is holding presidential elections influenced by a student movement and a recent tragedy in Baric. The academic Radomir Saici\u0107 is leading the student movement's candidacy following the fall of the government of Aleksandar Vu\u010di\u0107.",
+   "more": "The elections are occurring in the backdrop of the explosions at the Prva Iskra factory, which resulted in 20 deaths. There may be differing perspectives on the significance of these elections, with some highlighting the student movement's impact, while others focus on the tragedy's influence on voter sentiment. Media coverage may vary in emphasizing the political aftermath of the explosions versus the students' demands for change.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Serbia celebra elecciones presidenciales marcadas por el movimiento estudiantil y la reciente tragedia en Baric",
+     "title_en": "Serbia Holds Presidential Elections Marked by the Student Movement and Recent Tragedy in Baric",
+     "url": "https://www.latercera.com/mundo/noticia/serbia-celebra-elecciones-presidenciales-marcadas-por-el-movimiento-estudiantil-y-la-reciente-tragedia-en-baric/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-27",
+   "title": "Clashes Erupt Between Protesters and Police in Tel Aviv",
+   "sum": "Protests in Tel Aviv against the new Israeli government have turned violent, resulting in clashes with police. Former Prime Minister Benjamin Netanyahu has called for the continuation of rallies until the current government is removed.",
+   "more": "The BBC highlights that Netanyahu's statements emphasize the need for ongoing protests, framing them as a response to dissatisfaction with the new government. In contrast, DW focuses more on the violence that erupted during the protests and the injuries sustained by police, suggesting a more immediate concern about public order. Both outlets acknowledge Netanyahu's call for nonviolence, but they differ in how they prioritize the narrative of conflict versus ongoing political action.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Demonstrators clash with police at Tel Aviv Protest",
+     "title_en": "Demonstrators clash with police at Tel Aviv Protest",
+     "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "DW (English)",
+     "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+     "title_en": "Pro-Netanyahu protesters clash with police in Tel Aviv",
+     "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-27",
+   "title": "Polls Close in Serbia's Presidential Election Following Recent Tragedy",
+   "sum": "Serbia's presidential election polls have closed amidst a backdrop of tragedy from a recent factory explosion. The event has claimed 20 lives and left 1,800 injured.",
+   "more": "The election campaign has been significantly impacted by the factory disaster, drawing attention away from typical electoral issues. Media coverage has focused on the aftermath of the explosion and its implications for the candidates. Different outlets may emphasize either the election's importance or the need for accountability regarding the explosion.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Polls close in Serbia's election for new president weeks after Vu\u010di\u0107 ousted",
+     "title_en": "Polls close in Serbia's election for new president weeks after Vu\u010di\u0107 ousted.",
+     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-12-27",
+   "title": "Wike Predicts Opposition Candidates Will Fall Short in Rivers in 2027",
+   "sum": "Mr. Wike confidently stated that Atiku and Obi will not secure 25% of the votes in Rivers during the 2027 election. He believes that supporters of President Bola Tinubu will make significant efforts to ensure the defeat of both candidates.",
+   "more": "Wike's comments reflect his belief in the strength of the ruling party's support in Rivers. He emphasizes that the political landscape favors President Tinubu's loyalists and downplays the chances of opposition candidates. This prediction could indicate a broader trend regarding political loyalty and electoral dynamics in the region.",
+   "coverage": [
+    {
+     "outlet": "Premium Times",
+     "title": "2027: Atiku, Obi won\u2019t get 25% votes in Rivers \u2013 Wike",
+     "title_en": "2027: Atiku, Obi won\u2019t get 25% votes in Rivers \u2013 Wike",
+     "url": "https://www.premiumtimesng.com/news/more-news/935037-2027-atiku-obi-wont-get-25-votes-in-rivers-wike.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-12-27",
+   "title": "Peter Obi's Alleged Undeclared Companies and Non-Existent Accounts",
+   "sum": "Peter Obi is facing scrutiny over alleged undeclared companies and non-existent accounts. The discourse includes comments on the need for accountability from both Obi and Tinubu.",
+   "more": "The article highlights the complexities of the accusations against Peter Obi, emphasizing the necessity for him to address the claims. It also points out a statement from Otubanjo, who suggests that both Obi and Tinubu might need to respond to the allegations directed at them. Different outlets may focus on varying aspects of the accountability debate, potentially framing Obi's situation as either a significant scandal or as part of broader political maneuvering.",
+   "coverage": [
+    {
+     "outlet": "Premium Times",
+     "title": "Peter Obi\u2019s non-existent accounts and 12 undeclared companies, By Festus Adedayo",
+     "title_en": "Peter Obi's non-existent accounts and 12 undeclared companies",
+     "url": "https://www.premiumtimesng.com/opinion/935134-peter-obis-non-existent-accounts-and-12-undeclared-companies-by-festus-adedayo.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-12-27",
+   "title": "High Airfares Linked to Operating Costs, Says Budget Office DG",
+   "sum": "Tanimu Yakubu attributes high airfares to factors such as foreign exchange exposure, fuel prices, and other operational costs. He clarifies that these increases are not indicative of failed economic policy.",
+   "more": "The statement emphasizes that the rising costs faced by airlines are due to external economic factors rather than government policy failures. Some outlets may focus more on the implications of these high fares for consumers, while others highlight the budget office's perspective on the true drivers behind costs. This framing can influence public perception of responsibility for fare increases.",
+   "coverage": [
+    {
+     "outlet": "Premium Times",
+     "title": "High airfares reflect airline costs, not failed economic policy \u2013 Budget Office DG",
+     "title_en": "High airfares reflect airline costs, not failed economic policy \u2013 Budget Office DG",
+     "url": "https://www.premiumtimesng.com/business/business-news/935178-high-airfares-reflect-airline-costs-not-failed-economic-policy-budget-office-dg.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-27",
+   "title": "Iraq's Prime Minister Aims to Control Armed Factions",
+   "sum": "Iraq's Prime Minister has committed to bringing armed factions under government control. He has set a six-month timeline to achieve this goal.",
+   "more": "The article discusses the challenges the Prime Minister faces in asserting authority over these factions, which have significant influence in the country. It notes the potential consequences for stability in Iraq if he is successful or if he fails. Different outlets might emphasize various aspects of the political landscape and the reactions from these armed groups.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Can Iraq\u2019s PM bring armed factions under government control?",
+     "title_en": "Can Iraq\u2019s PM bring armed factions under government control?",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-27",
+   "title": "Serbia's Student-Backed Candidate Expected to Win Presidential Election",
+   "sum": "Saicic, supported by students, is projected to win the presidential election in Serbia. This victory would reinforce the achievements of the student-led movement that previously triumphed over Aleksandar Vucic\u2019s party.",
+   "more": "Different outlets emphasize the significance of this election as a potential turning point in Serbian politics. Al Jazeera highlights the role of the student movement in shaping the political landscape, while other reports may focus on the ramifications of a Saicic presidency on Vucic's party and support structure. Overall, there is a notable framing of the election as a challenge to the long-standing political order in Serbia.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Serbia\u2019s student-backed Saicic projected to win presidential election",
+     "title_en": "Serbia\u2019s student-backed Saicic projected to win presidential election",
+     "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-27",
+   "title": "Stampede Claims Lives Ahead of Tiakola's Concert in Cameroon",
+   "sum": "A tragic stampede in Yaound\u00e9, Cameroon, resulted in the deaths of at least 21 people ahead of a concert by French rapper Tiakola. Authorities are investigating the incident, which occurred as crowds gathered for the event.",
+   "more": "Various news outlets report that the crowd surge happened late Saturday evening as thousands of fans were arriving at the concert venue. While Al Jazeera confirmed 21 fatalities, CBC News mentioned that no official death toll had been released initially. Newser also reported on the incident but emphasized the timing as coinciding with the excitement surrounding the concert. The differing reports primarily focus on the confirmation of the death toll and the context surrounding the gathering.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Crowd crush kills at least 21 before rapper Tiakola\u2019s concert in Cameroon",
+     "title_en": "Crowd crush kills at least 21 before rapper Tiakola\u2019s concert in Cameroon",
+     "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "CBC News",
+     "title": "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+     "title_en": "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+     "url": "https://www.cbc.ca/news/world/cameroon-concert-stampede-tiakola-9.7475264",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Newser",
+     "title": "21 Are Killed in Stampede Ahead of Concert in Cameroon",
+     "title_en": "21 Are Killed in Stampede Ahead of Concert in Cameroon",
+     "url": "https://www.newser.com/story/402342/21-are-killed-in-stampede-ahead-of-concert-in-cameroon.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-27",
+   "title": "Six-Year-Old Girl Dies After Amusement Ride Accident in La Grande-Motte",
+   "sum": "A six-year-old girl died on Sunday, December 27, after falling from an amusement ride in La Grande-Motte. The circumstances surrounding the incident are currently unclear.",
+   "more": "Both articles report on the tragic death of a young girl due to an amusement ride accident during a Christmas market event. However, the specific details of the incident remain undisclosed. There is an emphasis on the ongoing investigation into the circumstances leading to the accident. The situation highlights safety concerns regarding amusement rides during public events.",
+   "coverage": [
+    {
+     "outlet": "20 Minutes",
+     "title": "H\u00e9rault\u00a0: Une fillette meurt apr\u00e8s un accident de man\u00e8ge \u00e0 la Grande-Motte",
+     "title_en": "H\u00e9rault: A girl dies after an amusement ride accident in La Grande-Motte.",
+     "url": "https://www.20minutes.fr/faits_divers/4272215-20261227-herault-fillette-meurt-apres-accident-manege-grande-motte",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Le HuffPost",
+     "title": "\u00c0 la Grande Motte, une enfant de six ans meurt apr\u00e8s un accident de man\u00e8ge au march\u00e9 de No\u00ebl",
+     "title_en": "In La Grande Motte, a six-year-old child dies after an amusement ride accident at the Christmas market.",
+     "url": "https://www.huffingtonpost.fr/france/article/a-la-grande-motte-une-enfant-de-six-ans-meurt-apres-un-accident-de-manege-au-marche-de-noel_379403.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-27",
+   "title": "Protesters Clash with Police in Tel Aviv",
+   "sum": "Protests in Tel Aviv have erupted into clashes between demonstrators and police as tensions rise against the new government. Former Prime Minister Benjamin Netanyahu is rallying supporters to continue protests.",
+   "more": "Various reports highlight the intensity of the clashes, noting that supporters of Netanyahu faced off against police, resulting in injuries to several officers. While Netanyahu has called for nonviolence, he simultaneously encourages ongoing demonstrations. Reports from different outlets vary in their focus, with some emphasizing the violence of the protests while others detail the broader political context involving military actions in Lebanon.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Demonstrators clash with police at Tel Aviv Protest",
+     "title_en": "Demonstrators clash with police at Tel Aviv Protest",
+     "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Rt-english.com",
+     "title": "Netanyahu supporters clash with mounted police in Tel Aviv (VIDEOS)",
+     "title_en": "Netanyahu supporters clash with mounted police in Tel Aviv (VIDEOS)",
+     "url": "https://rt-english.com/news/650610-israel-clashes-tel-aviv/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "ABC News (AU)",
+     "title": "Israel strikes Lebanon while protesters clash with police in Tel Aviv",
+     "title_en": "Israel strikes Lebanon while protesters clash with police in Tel Aviv",
+     "url": "https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "DW (English)",
+     "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+     "title_en": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+     "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "CNA",
+     "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
+     "title_en": "Pro-Netanyahu protesters clash with Israeli police, set fires",
+     "url": "https://www.channelnewsasia.com/world/israel-protest-clash-police-set-fire-6737851",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-27",
+   "title": "Clashes Erupt Between Pro-Netanyahu Protesters and Israeli Police",
+   "sum": "Protesters supporting former Israeli Prime Minister Benjamin Netanyahu clashed with police in Tel Aviv, resulting in injuries to officers. The unrest followed Netanyahu's call for continued demonstrations against the new government.",
+   "more": "The clashes led to at least 31 officers being injured, with reports stating that riot police were deployed, using stun grenades as demonstrators broke through barricades. While Yahoo Entertainment reported a higher number of injured officers, the BBC noted 13 injuries among the police. RTE focused on the protesters' actions of blocking a main highway in Tel Aviv as part of their demonstrations. The tension reflects ongoing political unrest in Israel as Netanyahu rallies his supporters.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "At least 31 officers injured as Netanyahu supporters clash with Israeli police",
+     "title_en": "At least 31 officers injured as Netanyahu supporters clash with Israeli police.",
+     "url": "https://www.yahoo.com/news/world/articles/pro-netanyahu-protesters-clash-israeli-203805695.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "BBC News",
+     "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+     "title_en": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured.",
+     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "RTE",
+     "title": "Pro-Netanyahu protesters clash with Israeli police",
+     "title_en": "Pro-Netanyahu protesters clash with Israeli police.",
+     "url": "https://www.rte.ie/news/middle-east/2026/1226/1604083-israel-protests-world/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-27",
+   "title": "Israel Conducts Airstrike Killing Hezbollah Military Leader",
+   "sum": "Israeli Armed Forces reported airstrikes targeting Hezbollah's military leader and facilities near Beirut. The operations included raids on a weapons storage site in the Bekaa Valley.",
+   "more": "The first outlet reported the killing of Hezbollah's military chief alongside attacks on their weapons facilities. Another source framed the incident as an attack on the Hezbollah Chief of Staff, emphasizing the use of an apartment as a refuge. Meanwhile, a third article noted that the targeted individual, Bilal Abu Issa, was identified specifically as head of operations in the airstrike conducted in Mount Lebanon. Differences in reporting highlight the strategic targets of the Israeli airstrikes and the implications for the ongoing conflict.",
+   "coverage": [
+    {
+     "outlet": "Aristeguinoticias.com",
+     "title": "Israel mata al jefe militar de Hezbol\u00e1 en un bombardeo cerca de Beirut",
+     "title_en": "Israel kills Hezbollah's military chief in bombing near Beirut.",
+     "url": "https://aristeguinoticias.com/2712/mundo/israel-mata-al-jefe-militar-de-hezbola-en-un-bombardeo-cerca-de-beirut/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Elconfidencial.com",
+     "title": "Israel ataca al jefe de Estado Mayor de Hizbul\u00e1 en la periferia sur de Beirut",
+     "title_en": "Israel attacks Hezbollah Chief of Staff in southern Beirut.",
+     "url": "https://www.elconfidencial.com/mundo/2026-12-26/ejercito-israeli-elimina-jefe-hizbula-1tps_4494374/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "La Nacion",
+     "title": "El ej\u00e9rcito israel\u00ed asegura haber matado al jefe de Hezbollah en un ataque en el centro de L\u00edbano",
+     "title_en": "Israeli army claims to have killed Hezbollah leader in central Lebanon.",
+     "url": "https://www.lanacion.com.ar/el-mundo/el-ejercito-israeli-asegura-haber-matado-al-jefe-de-hezbollah-en-un-ataque-en-centro-de-libano-nid26122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-27",
+   "title": "Protests Against Israeli Government Leave Police Injured in Tel Aviv",
+   "sum": "A new round of protests against the Israeli government led by Prime Minister Gadi Eisenkot resulted in injuries to 31 police officers in Tel Aviv. At least 67 individuals were reported injured during the clashes.",
+   "more": "The protests were characterized by anti-Arab slogans and significant confrontations on the Ayalon highway. Different outlets highlight the involvement of far-right opposition leaders in inciting the demonstrations. While some reports focus on the number of injuries and arrests, others emphasize the growing violence in response to the government's actions. Notably, the language used varies, with some focusing on the participants' motivations and others on law enforcement's response.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Israel: nueva jornada de protestas contra el gobierno de Eisenkot deja 31 polic\u00edas heridos en Tel Aviv",
+     "title_en": "Israel: new day of protests against Eisenkot's government leaves 31 police wounded in Tel Aviv.",
+     "url": "https://www.latercera.com/mundo/noticia/israel-nueva-jornada-de-protestas-contra-el-gobierno-de-eisenkot-deja-31-policias-heridos-en-tel-aviv/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Europapress.es",
+     "title": "Una nueva jornada de protestas contra el Gobierno de Eisenkot deja 31 polic\u00edas heridos en Tel Aviv",
+     "title_en": "A new day of protests against the Eisenkot Government leaves 31 police injured in Tel Aviv.",
+     "url": "https://www.europapress.es/internacional/noticia-nueva-jornada-protestas-contra-gobierno-eisenkot-deja-31-policias-heridos-tel-aviv-20261227012527.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Elperiodico.com",
+     "title": "Crece la violencia en las protestas instigadas por Netanyahu contra el Gobierno, con 31 polic\u00edas heridos y m\u00e1s de 100 detenidos",
+     "title_en": "Violence grows in protests instigated by Netanyahu against the Government, with 31 police injured and more than 100 arrested.",
+     "url": "https://www.elperiodico.com/es/internacional/20261227/seguidores-netanyahu-enfrentan-policia-cortan-137847367",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-27",
+   "title": "The Economic Year of 2026: Major Events and Impact",
+   "sum": "The year 2026 featured significant events including five interest rate hikes, advancements in AI, and a fuel supply crisis. These occurrences highlighted the interconnectedness of global economies and technologies.",
+   "more": "Different outlets may emphasize various aspects of these events; for instance, some might focus on the implications of AI on job markets, while others concentrate on the geopolitical tensions arising from the fuel supply crisis. The economic ramifications of rising interest rates may also be analyzed differently, with some framing it as a necessary measure for stability, while others see it as a potential risk to growth. Overall, the framing often varies based on the outlet's focus on technological, economic, or geopolitical narratives.",
+   "coverage": [
+    {
+     "outlet": "ABC News (AU)",
+     "title": "Five rate hikes, AI and a fuel supply crisis: the economic year that was",
+     "title_en": "Five rate hikes, AI and a fuel supply crisis: the economic year that was.",
+     "url": "https://www.abc.net.au/news/2026-12-28/inflation-interest-rates-and-ai-generated-familiar-looking-force/107463410",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-27",
+   "title": "Republicans Identify Jon Ossoff as Major Threat for 2028 Presidential Race",
+   "sum": "Republicans have expressed concerns over young Democratic candidate Jon Ossoff, viewing him as a significant competitor for the GOP nominee in the upcoming 2028 presidential election. This sentiment was echoed by attendees at the Turning Point USA's AmericaFest event.",
+   "more": "Conservative voices at the event unanimously identified Ossoff as a major threat, highlighting his potential to galvanize younger voters. The framing among these conservatives suggests a focus on his appealing image and articulate communication skills. While Ossoff is relatively young at 39, his established presence in the Democratic party raises worries for Republican strategists. This concern reflects broader anxieties within the GOP about the changing dynamics of the electorate and emerging political leaders.",
+   "coverage": [
+    {
+     "outlet": "Dailymail.com",
+     "title": "Republicans reveal why young Democratic rising star Jon Ossoff, 39, would be most terrifying for the GOP nominee to battle in 2028: 'Big problem'",
+     "title_en": "Republicans reveal why young Democratic rising star Jon Ossoff would be most terrifying for the GOP nominee to battle in 2028",
+     "url": "https://www.dailymail.com/news/article-16391519/Republicans-reveal-young-Democratic-rising-star-Jon-Ossoff-39-terrifying-GOP-nominee-battle-2028-Big-problem.html",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-27",
+   "title": "DOJ Investigates Texas Voter Registration Backlog",
+   "sum": "The Justice Department is examining a backlog of 500,000 voter registration applications in Texas. This investigation aims to determine whether eligible voters were disenfranchised during the 2026 midterm elections.",
+   "more": "The report highlights concerns about the impact of the backlog on voter participation and electoral integrity. Different outlets may emphasize varying aspects of the investigation, such as the potential implications for upcoming elections or the administrative challenges faced by the state. The focus may also differ on whether this represents a systemic issue within Texas's voting processes or isolated incidents.",
+   "coverage": [
+    {
+     "outlet": "Legalinsurrection.com",
+     "title": "DOJ Probes Texas\u2019 500,000 Backlogged Voter Registrations",
+     "title_en": "DOJ Probes Texas\u2019 500,000 Backlogged Voter Registrations",
+     "url": "https://legalinsurrection.com/2026/12/doj-probes-texas-500000-backlogged-voter-registrations/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-27",
+   "title": "The Unique Experience of Reporting in the US",
+   "sum": "Reporting in the US presents a chaotic yet fascinating experience, highlighting both its flaws and its breathtaking nature. Connecting with voices beyond Washington DC proves essential.",
+   "more": "The piece emphasizes the privilege of the reporting role while navigating the extraordinary events taking place in the US. It suggests that a broader perspective is necessary to truly understand the sentiments across the country. The article reflects a sense of urgency and importance in capturing these moments, indicating that being physically distant from the political center allows for a more authentic connection with the nation.",
+   "coverage": [
+    {
+     "outlet": "The Irish Times",
+     "title": "An extraordinary time, berserk with events: The unforgettable privilege of reporting on the US",
+     "title_en": "An extraordinary time, berserk with events: The unforgettable privilege of reporting on the US",
+     "url": "https://www.irishtimes.com/life-style/people/2026/12/27/an-extraordinary-time-berserk-with-events-the-unforgettable-privilege-of-reporting-on-the-us/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-27",
+   "title": "Chris Christie Considers Third Presidential Run",
+   "sum": "Chris Christie, the former Governor of New Jersey, is contemplating a third presidential campaign after two previous attempts. This potential run is generating attention in political circles.",
+   "more": "Different outlets may frame Christie's decision in various ways, with some emphasizing his underdog status due to past failures, while others may focus on the implications of a crowded Republican primary. The potential reactions from voters and party leaders could also vary, influencing how his campaign is perceived. There is a mix of skepticism and curiosity surrounding his consideration for another bid.",
+   "coverage": [
+    {
+     "outlet": "Thegatewaypundit.com",
+     "title": "Oh Goodie\u2026 Chris Christie Floats Yet Another Presidential Run After Two Failed Campaigns",
+     "title_en": "Oh Goodie\u2026 Chris Christie Floats Yet Another Presidential Run After Two Failed Campaigns",
+     "url": "https://www.thegatewaypundit.com/2026/12/oh-goodie-chris-christie-floats-yet-another-presidential/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  }
+ ]
+}
