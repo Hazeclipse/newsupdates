@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "updated": "Dec 28, 21:17 UTC",
+ "updated": "Dec 29, 18:26 UTC",
  "stories": [
   {
    "cat": "tech",
@@ -600,6 +600,111 @@
      "url": "https://www.thegatewaypundit.com/2026/12/oh-goodie-chris-christie-floats-yet-another-presidential/",
      "bias": "Right",
      "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-27",
+   "title": "Trump Will Not Sign AI Export Control Bill but It Can Become Law",
+   "sum": "President Trump stated he will not sign the AI export control bill, citing concerns over its impact on relations with China. However, he mentioned that the bill could still become law without his signature.",
+   "more": "The coverage from Yahoo Entertainment emphasizes Trump's perspective, expressing his concern about damage to U.S.-China relations. In contrast, ABC News simplifies the narrative by focusing primarily on Trump's decision to let the bill pass without his signature. Both outlets agree on the core facts but differ in the emphasis and framing around Trump's rationale and the implications of the bill.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Trump says he won't sign chips export control bill, but it can become law without him",
+     "title_en": "Trump says he won't sign chips export control bill, but it can become law without him.",
+     "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Abcnews.com",
+     "title": "Trump says he won't sign chip export control bill but will let it become law",
+     "title_en": "Trump says he won't sign chip export control bill but will let it become law.",
+     "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-27",
+   "title": "Trump Reverses Course on Chip Export Control Bill",
+   "sum": "President Trump has stated that he will not sign new export control measures for chips but will allow the bill to become law. This marks a significant change from his earlier commitment to endorse the legislation.",
+   "more": "CNN reports that Trump views the bill as unnecessary and potentially harmful to US-China relations. This framing suggests concern over diplomatic impacts, highlighting a shift in Trump's stance from supporting stricter controls to emphasizing relationship stability. NBC News focuses on the rapid reversal itself, pointing to the unpredictability of Trump's decisions regarding trade policy and international relations.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "In a reversal, Trump says he will not sign new export control bill but will allow it to become law",
+     "title_en": "Trump says he will not sign new export control bill but will allow it to become law",
+     "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump says he won\u2019t sign chip export bill, but will allow it to take effect | CNN Politics",
+     "title_en": "Trump says he won\u2019t sign chip export bill, but will allow it to take effect",
+     "url": "https://www.cnn.com/2026/12/27/politics/trump-ai-chip-bill",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-27",
+   "title": "Labor Reform Created Over 100,000 Jobs, Yet Did Not Compensate for Decline in Formal Private Employment",
+   "sum": "More than 100,000 jobs were created due to labor reform, but this did not offset the decline in formal private employment. Nearly 31,000 companies took advantage of the regime that reduces employer contributions for four years.",
+   "more": "The industry and commerce sectors accounted for 40% of the jobs created and explained 74% of the decline in registered private employment last year. This indicates that while the reform produced new jobs, it was not sufficient to balance losses in other areas. The framing across different outlets may highlight various aspects of the reform's impact, with some focusing on the positive job creation and others on the overall decline in employment.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Se crearon m\u00e1s de 100.000 puestos por la reforma laboral, pero no alcanz\u00f3 a compensar la ca\u00edda del empleo privado formal",
+     "title_en": "Labor Reform Created Over 100,000 Jobs, Yet Did Not Compensate for Decline in Formal Private Employment",
+     "url": "https://www.lanacion.com.ar/economia/se-crearon-mas-de-100000-puestos-por-la-reforma-laboral-pero-no-alcanzo-a-compensar-la-caida-del-nid27122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-27",
+   "title": "Student Movement Candidate Wins Serbian Presidential Elections with 83% of Votes",
+   "sum": "Radomir Saicic, representing the student movement, secured a significant victory in the Serbian presidential elections with 83% of the votes. This win confirms the political change initiated by the student movement's earlier success in the legislative elections on October 25, where they garnered 53% support.",
+   "more": "The strong voter turnout indicates a shift in the political landscape of Serbia, led by younger voters who supported Saicic's candidacy. The victory is not only a personal achievement for Saicic but also signals widespread support for the ideas and policies championed by the student movement. Other outlets may emphasize the implications of this victory on future political dynamics in Serbia, noting how this may inspire similar movements in the region.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Candidato del movimiento estudiantil gana las presidenciales serbias con un 83% de votos",
+     "title_en": "Student Movement Candidate Wins Serbian Presidential Elections with 83% of Votes",
+     "url": "https://www.latercera.com/mundo/noticia/candidato-del-movimiento-estudiantil-gana-las-presidenciales-serbias-con-un-83-de-votos/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-27",
+   "title": "Zelensky Praises Successful Missile Strike on Russia",
+   "sum": "Ukrainian President Zelensky has announced the successful operational use of the country's home-made ballistic missiles. This achievement comes as Ukraine strikes Russian targets using only its own missile technology.",
+   "more": "Zelensky emphasized the significance of this development in bolstering Ukraine's defense capabilities. The use of domestic missiles marks a notable step forward for Ukraine's military strategy. Other outlets may focus on the implications for the ongoing conflict and the international response to Ukraine's growing military independence.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+     "title_en": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+     "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
+     "bias": "Center",
+     "src": "table"
     }
    ]
   }

@@ -1,0 +1,582 @@
+{
+ "date": "2026-12-28",
+ "updated": "Dec 29, 18:26 UTC",
+ "stories": [
+  {
+   "cat": "tech",
+   "date": "2026-12-28",
+   "title": "Springer Nature's Websites Offline Following Cyberattack",
+   "sum": "Springer Nature's websites, including Nature and BioMed Central, have been down for three days due to a cyberattack detected on December 24th. The publisher has acknowledged the situation and is working to restore access.",
+   "more": "According to a report by Bleeping Computer, the publisher revealed the cyberattack in a LinkedIn post, where it also mentioned proactive measures being taken to address the incident. The outage has impacted access to significant academic resources, raising concerns among users. Different outlets may vary in their emphasis on the duration of the downtime or the potential impact on research activities.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "Springer Nature\u2019s websites have been offline for days after a cyberattack",
+     "title_en": "Springer Nature\u2019s websites have been offline for days after a cyberattack",
+     "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-28",
+   "title": "Apple Watch Series 12 Sees Price Drop Ahead of New Year",
+   "sum": "The Apple Watch Series 12 is now available at its best price before the new year. Major retailers like Amazon, Best Buy, and Target are offering substantial discounts on the device.",
+   "more": "This promotional pricing comes as the holiday season winds down, providing an opportunity for consumers to acquire the smartwatch at a lower cost. Different retailers may highlight varying aspects of the sale, such as shipping offers or additional discounts. However, the overall theme across outlets remains focused on the affordability of the Apple Watch Series 12 during this promotional period.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+     "title_en": "The Apple Watch Series 12 is back to its best price ahead of the new year.",
+     "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-28",
+   "title": "Ousted PM Sheikh Hasina Plans Return to Bangladesh After Failed Attempt",
+   "sum": "Former Prime Minister Sheikh Hasina has expressed her intention to return to Bangladesh despite her ongoing exile. The 79-year-old leader remains determined despite facing significant legal challenges, including a death sentence.",
+   "more": "The framing of Hasina's situation varies among different outlets, with some focusing on her legal troubles while others emphasize her resilience and desire to re-enter politics. This divergence highlights the complex political narrative surrounding Hasina's exile and her efforts to regain power. Furthermore, international perspectives on her potential return may also differ, reflecting broader geopolitical considerations.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+     "title_en": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+     "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-28",
+   "title": "Iranian Couple Appeals for Help After Being Sentenced",
+   "sum": "An Iranian couple has signed an open letter requesting assistance amid their imprisonment. They have been incarcerated since January 2025 with a 10-year sentence.",
+   "more": "The couple's appeal highlights their dire situation and seeks international support. The letter is a significant plea, reflecting the broader context of human rights issues in Iran. Various media outlets may focus on different aspects of the couple's case, such as their background or the implications of their imprisonment for other activists.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Couple in Iran sign open letter appealing for help",
+     "title_en": "Couple in Iran sign open letter appealing for help",
+     "url": "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-28",
+   "title": "Samsung's Galaxy Watch Ultra 2 Features Advanced Dive Capabilities",
+   "sum": "Samsung is enhancing its Galaxy Watch Ultra 2 with advanced diving features. This update comes nearly five months after the smartwatch was launched.",
+   "more": "The new features aim to cater to underwater enthusiasts, emphasizing the watch's durability and functionality in extreme conditions. Different outlets may highlight varying aspects of the update, such as its technical specifications or user experiences with scuba diving. CNET focuses on the ruggedness and diving capabilities, while other sources may discuss the watch's overall fitness tracking features in relation to diving.",
+   "coverage": [
+    {
+     "outlet": "CNET",
+     "title": "Samsung\u2019s Galaxy Watch Ultra 2 Is Ready for Scuba Diving",
+     "title_en": "Samsung\u2019s Galaxy Watch Ultra 2 Is Ready for Scuba Diving",
+     "url": "https://www.cnet.com/tech/mobile/samsungs-galaxy-watch-ultra-2-scuba-diving-mares-availability/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-28",
+   "title": "Elizabeth Holmes Appoints New Legal Team",
+   "sum": "Elizabeth Holmes has recruited new lawyers, including notable former Trump attorney Marc Kasowitz. This change comes as her longstanding legal team has withdrawn from her case.",
+   "more": "The shift in legal representation may indicate a strategic overhaul in her defense as she faces legal challenges related to her time at Theranos. Some sources emphasize the implications of hiring a high-profile lawyer like Kasowitz, while others point to the potential impact on her ongoing legal battles. The withdrawal of her longtime attorneys may suggest underlying difficulties in her case management.",
+   "coverage": [
+    {
+     "outlet": "Business Insider",
+     "title": "Elizabeth Holmes has new lawyers, including one who represented Trump",
+     "title_en": "Elizabeth Holmes has new lawyers, including one who represented Trump.",
+     "url": "https://www.businessinsider.com/elizabeth-holmes-new-lawyers-kasowitz-represented-trump-2026-12",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-28",
+   "title": "U.S. Conducts Military Strike on Cuba",
+   "sum": "The United States has carried out a military strike on Cuba, targeting its offensive drone and missile program. President Donald Trump announced the action on Monday morning.",
+   "more": "Trump described the strike as a precision operation aimed at a military facility and naval shipyard in Havana. NBC News reports the strike was initiated in the early hours, while CNN emphasizes the goal of eliminating Cuba's offensive military capabilities. Fox News provides live updates on the situation, indicating the U.S. focus on drone programs specifically.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "U.S. launches military strike on Cuba",
+     "title_en": "U.S. launches military strike on Cuba.",
+     "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "CNN",
+     "title": "US launches strike on Cuba, Trump says | CNN Politics",
+     "title_en": "US launches strike on Cuba, Trump says",
+     "url": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Fox News",
+     "title": "US launches military strikes against Cuba I Live Updates from Fox News Digital",
+     "title_en": "US launches military strikes against Cuba I Live Updates from Fox News Digital.",
+     "url": "https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba",
+     "bias": "Lean Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-28",
+   "title": "Singapore Charges Megaspeed with Illegal Nvidia Chip Transfer",
+   "sum": "Singapore has formally charged Megaspeed International with conspiracy related to the illegal transfer of Nvidia chips. This marks a significant legal action against the company by Singaporean prosecutors.",
+   "more": "Both NBC News and CNN report on the criminal charges laid against Megaspeed International, emphasizing the company's involvement in conspiring to transfer Nvidia chips illegally. However, while NBC focuses on the specifics of the legal proceedings, CNN underscores the broader implications of the case for international trade in technology. The framing in both articles remains consistent, centering on the legal actions taken by Singaporean authorities against the company.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Singapore formally charges Megaspeed with conspiring to illegally transfer Nvidia chips",
+     "title_en": "Singapore formally charges Megaspeed with conspiring to illegally transfer Nvidia chips.",
+     "url": "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Singapore lays criminal charges against Megaspeed for conspiring to illegally transfer Nvidia chips | CNN Business",
+     "title_en": "Singapore lays criminal charges against Megaspeed for conspiring to illegally transfer Nvidia chips.",
+     "url": "https://www.cnn.com/2026/12/28/business/singapore-criminal-charges-megaspeed-nvidia-chips-intl-hnk",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-28",
+   "title": "State Terrorism: Reactions to Havana Military Operation",
+   "sum": "Discussion centers on the term 'state terrorism' in relation to recent military operations in Havana. Various outlets explore the implications and global reactions to these events.",
+   "more": "The framing of the situation as 'state terrorism' has sparked debate among commentators and analysts. Some emphasize the need for international responses while others critique the use of military force. Different media outlets offer varying perspectives, reflecting their regional biases and political alignments. Overall, there is a call for a nuanced understanding of the actions taken by the state and their repercussions.",
+   "coverage": [
+    {
+     "outlet": "Politico",
+     "title": "'State terrorism'...",
+     "title_en": "State terrorism: Reactions to the military operation in Havana",
+     "url": "https://www.politico.com/news/2026/12/28/europe-slams-trumps-attack-on-cuba-as-state-terrorism",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-28",
+   "title": "US Military Actions in Cuba Raise Questions",
+   "sum": "Recent US military actions in Cuba have sparked discussions about the intentions behind the operations. Although there were targeted strikes, the likelihood of a large-scale invasion appears low.",
+   "more": "An airstrike on a military facility and a shipyard in Havana followed a year of pressure on Miguel D\u00edaz-Canel's government. Prior leaks suggested that Senator Marco Rubio opposed a larger operation due to unfavorable conditions. Meanwhile, Donald Trump claimed that F-35 jets targeted a naval shipyard and a military facility tied to drone assembly, while the Pentagon characterized the actions as precision strikes. The framing of the incidents varies between outlets, highlighting different aspects of US military strategy and political implications.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Qu\u00e9 busca Estados Unidos en Cuba y por qu\u00e9 una invasi\u00f3n a gran escala parece lejana",
+     "title_en": "What does the United States seek in Cuba and why a large-scale invasion seems distant.",
+     "url": "https://www.latercera.com/mundo/noticia/que-busca-estados-unidos-en-cuba-y-por-que-una-invasion-a-gran-escala-parece-lejana/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "La Nacion",
+     "title": "Qu\u00e9 se sabe del ataque de Estados Unidos en Cuba y a qu\u00e9 objetivos apunt\u00f3 en la Habana",
+     "title_en": "What is known about the US attack in Cuba and what targets were aimed at in Havana.",
+     "url": "https://www.lanacion.com.ar/estados-unidos/que-se-sabe-del-ataque-de-estados-unidos-en-cuba-y-a-que-objetivos-apunto-en-la-habana-nid28122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-28",
+   "title": "Paulina N\u00fa\u00f1ez Reflects on Her Role as Senate President",
+   "sum": "Senator Paulina N\u00fa\u00f1ez evaluates her presidency of the Senate, expressing a sense of duty fulfilled. She also hinted at a potential presidential candidacy for the upcoming elections.",
+   "more": "N\u00fa\u00f1ez emphasized the importance of learning from mistakes made during the first year of Kast's government, noting that corrective measures were taken along the way. This reflection points towards a focus on accountability and progress. While individual outlets may highlight her presidential aspirations differently, the overall sentiment remains consistent regarding her accomplishments and future ambitions.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Paulina N\u00fa\u00f1ez hace balance de su rol como presidenta del Senado: \u201cMe voy con el deber cumplido\u201d",
+     "title_en": "Paulina N\u00fa\u00f1ez reflects on her role as Senate president: 'I leave fulfilled'",
+     "url": "https://www.latercera.com/politica/noticia/paulina-nunez-hace-balance-de-su-rol-como-presidenta-del-senado-me-voy-con-el-deber-cumplido/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-28",
+   "title": "Ousted PM Sheikh Hasina Vows to Attempt Return to Bangladesh",
+   "sum": "Former Prime Minister Sheikh Hasina, who is currently in exile, has expressed her determination to return to Bangladesh despite facing severe legal challenges, including a death sentence. The 79-year-old leader is set on making another attempt at her political comeback.",
+   "more": "Different outlets have slightly varied their focus on Sheikh Hasina's historical context and the implications of her return. Some emphasize her age and the stakes of her situation, while others concentrate on the political ramifications her return could have on the current government. The differing frames illustrate the complexities surrounding her exile and pending legal issues.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+     "title_en": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+     "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-28",
+   "title": "Macron and UN Criticize US Strikes on Cuba",
+   "sum": "French President Emmanuel Macron and the United Nations have stated that the recent US military strikes on a base in Havana are violations of international law. Several other countries, including Germany, the UK, and Canada, have expressed their concerns regarding the attacks.",
+   "more": "The condemnation from Macron and the UN highlights a growing international outcry against the US's actions in Cuba. Responses from other nations, such as Germany and Canada, signal a unified stance against perceived violations of sovereignty. While some media outlets may focus on the legal implications of the strikes, others might emphasize the geopolitical repercussions in Latin America. This situation demonstrates the complexities of international relations and the varying perspectives on military intervention.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Macron and UN say US strikes on Cuba violated international law",
+     "title_en": "Macron and UN say US strikes on Cuba violated international law",
+     "url": "https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "eastasia",
+   "date": "2026-12-28",
+   "title": "Examining Sanae Takaichi's Relationship with Shinzo Abe",
+   "sum": "Sanae Takaichi's connection to Shinzo Abe is questioned due to her contrasting approach to politics. Unlike Abe, who focused on consensus-building and social interactions, Takaichi prefers to avoid social gatherings.",
+   "more": "This framing highlights a significant difference in political style between Takaichi and Abe. While Abe was known for his engaging and communicative approach, Takaichi's strategy may suggest a shift in political dynamics. The article implies that Takaichi may not fully embody Abe's political legacy due to her preferences in handling relationships and politics.",
+   "coverage": [
+    {
+     "outlet": "The Japan Times",
+     "title": "Is Sanae Takaichi really Shinzo Abe\u2019s protege?",
+     "title_en": "Is Sanae Takaichi really Shinzo Abe\u2019s protege?",
+     "url": "https://www.japantimes.co.jp/commentary/2026/12/28/japan/takaichi-abes-protege/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "southasia",
+   "date": "2026-12-28",
+   "title": "Ousted PM Hasina Arrives at Border",
+   "sum": "Former Prime Minister Hasina of Bangladesh has reached the country's border. This event comes in the wake of her ousting from power.",
+   "more": "The arrival of Hasina at the border has prompted various reactions. Some outlets focus on the implications for stability in Bangladesh, while others highlight the political dynamics surrounding her ousting. Different perspectives may emphasize the impact on her party's future and the potential for protest or unrest among her supporters.",
+   "coverage": [
+    {
+     "outlet": "The Daily Star",
+     "title": "Bangladesh's ousted PM Hasina arrives at border: Reuters",
+     "title_en": "Bangladesh's ousted PM Hasina arrives at border",
+     "url": "https://www.thedailystar.net/news/news/bangladeshs-ousted-pm-hasina-arrives-border-reuters-4371681",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-12-28",
+   "title": "Rand Declines Following US Strike on Cuba",
+   "sum": "The South African rand experienced a decline, reaching its lowest level for 2026, following the news of a US military strike on Cuba. This development affected the rand as well as most other currencies.",
+   "more": "The attack on Cuba has led to significant market reactions, contributing to the rand's depreciation against the dollar. Concerns over geopolitical tensions and their economic ramifications have influenced currency trading. Different outlets may emphasize the broader implications of US foreign policy on global currencies, while others focus on the immediate impact on the rand and other currencies.",
+   "coverage": [
+    {
+     "outlet": "News24",
+     "title": "Rand takes a hit to reach worst 2026 level after US attack on Cuba",
+     "title_en": "Rand takes a hit to reach worst 2026 level after US attack on Cuba",
+     "url": "https://www.news24.com/business/economy/rand-takes-a-hit-to-reach-worst-2026-level-after-us-attack-on-cuba-20261228/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-12-28",
+   "title": "Premium Times Releases Authentic Letter Regarding Peter Obi's Account",
+   "sum": "Premium Times has released a genuine letter from Fidelity Bank to the EFCC concerning Peter Obi's alleged fake account. The publication had previously hesitated to disclose this information due to the ongoing investigation.",
+   "more": "The decision to release the letter marks a significant step in the ongoing legal scrutiny involving Peter Obi. Premium Times had been cautious about the timing of this disclosure, reflecting the complexities of the ongoing investigation. This development could influence public perception of the case as more information becomes available.",
+   "coverage": [
+    {
+     "outlet": "Premium Times",
+     "title": "Peter Obi's Fake Account: PREMIUM TIMES releases authentic Fidelity Bank letter to EFCC",
+     "title_en": "Peter Obi's Fake Account: PREMIUM TIMES releases authentic Fidelity Bank letter to EFCC.",
+     "url": "https://www.premiumtimesng.com/news/top-news/935298-peter-obis-fake-account-premium-times-releases-authentic-fidelity-bank-letter-to-efcc.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-28",
+   "title": "Radomir Saicic Becomes Serbia's New President After First-Round Victory",
+   "sum": "Chemistry professor Radomir Saicic has won the presidency of Serbia in a decisive first-round election. His victory marks a significant shift in the country's political landscape.",
+   "more": "Saicic's win indicates a desire for change among the Serbian electorate, as he represents new leadership following a period of established political figures. His background as a professor may influence his approach to governance, potentially prioritizing education and science-related policies. Different media outlets have emphasized various aspects of his background, with some focusing on his academic credentials while others look at the broader implications of his victory for Serbian politics.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Who is Radomir Saicic, Serbia\u2019s new president?",
+     "title_en": "Who is Radomir Saicic, Serbia\u2019s new president?",
+     "url": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-28",
+   "title": "Political Shift in Serbia as Student-Backed Candidate Wins Presidency",
+   "sum": "Radomir Saicic, an anti-corruption candidate, has been elected as Serbia's president. This victory marks the end of Aleksandar Vucic's extended rule.",
+   "more": "The election results represent a significant political change in Serbia, suggesting a shift in public sentiment towards new leadership. Vucic's long tenure has been challenged by growing discontent regarding governance and corruption. Different outlets may highlight the implications of the student support for Saicic or the socio-political climate leading to Vucic's downfall.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Political earthquake: Serbia elects student-backed professor as president",
+     "title_en": "Political earthquake: Serbia elects student-backed professor as president",
+     "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-28",
+   "title": "Key Malaysian Political Coalition to Stay in Government for Stability",
+   "sum": "A prominent political coalition in Malaysia has agreed to remain in government following the king's directive. This action is aimed at maintaining stability within the country's political landscape.",
+   "more": "The Barisan Nasional coalition, responding to the king's orders, has decided to keep its ministers in positions of power. This decision highlights the influential role of the monarchy in Malaysian governance and the coalition's commitment to stability amid potential political challenges. Other political factions may view this development as an endorsement of the king's authority, which could impact future political dynamics in Malaysia.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
+     "title_en": "Key Malaysian political coalition heeds king, agrees to stay in government",
+     "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-28",
+   "title": "Global Reactions to US Military Action in Cuba",
+   "sum": "The US military strikes on Cuba have faced widespread international condemnation. The actions are viewed by many as a violation of international law and an infringement on Cuba's sovereignty.",
+   "more": "Responses to the US military intervention have come from various countries, with notable criticism from Russia, China, and France. Some politicians have raised concerns regarding the legality of the strikes, urging caution against potential escalation. This situation has ignited a significant debate about international military actions and their implications.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "World reacts to US military attack on Cuba",
+     "title_en": "World reacts to US military attack on Cuba",
+     "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Rt-english.com",
+     "title": "World reacts to US attack on Cuba",
+     "title_en": "World reacts to US attack on Cuba",
+     "url": "https://rt-english.com/news/650705-world-reacts-us-cuba-attack/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "CNA",
+     "title": "World reacts to US military strikes on Cuba announced by Trump",
+     "title_en": "World reacts to US military strikes on Cuba announced by Trump",
+     "url": "https://www.channelnewsasia.com/world/united-states-cuba-military-strikes-trump-reaction-6739396",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-28",
+   "title": "International Reactions to US Strikes on Cuba",
+   "sum": "French President Macron and various countries have condemned US military strikes on Cuba as violations of international law. Concerns have been raised by multiple nations, including Germany, the UK, and Canada.",
+   "more": "The framing of the situation differs between outlets, with BBC News focusing on the collective multinational concern, while Breitbart highlights Macron's condemnation specifically. The emphasis on opposition leader Marine Le Pen's viewpoint in Breitbart underscores domestic political implications in France. Both sources agree on the legal implications but may differ on the extent of the international consensus.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Macron and UN say US strikes on Cuba violated international law",
+     "title_en": "Macron and UN say US strikes on Cuba violated international law",
+     "url": "https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Breitbart News",
+     "title": "French President Macron Condemns America's Limited Strikes on Cuba as Contravening 'International Law'",
+     "title_en": "French President Macron Condemns America's Limited Strikes on Cuba as Contravening 'International Law'",
+     "url": "https://www.breitbart.com/europe/2026/12/28/frances-macron-and-le-pen-condemn-americas-limited-strikes-on-cuba-as-contravening-international-law/",
+     "bias": "Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-28",
+   "title": "French Paracetamol Production Set to Begin in Pharmacies",
+   "sum": "The production of paracetamol 'Made in France' will be available in pharmacies starting in July. This initiative follows a decision to return some medication production to the country post-Covid-19.",
+   "more": "The project for the relocalization of paracetamol in France was initiated by the government in 2020, and it is expected to yield results by 2027. While 20 Minutes emphasizes the immediate availability in July, Le HuffPost highlights the longer timeline for the broader relocalization effort. This reflects differing focuses on both short-term and long-term goals for drug production in France.",
+   "coverage": [
+    {
+     "outlet": "20 Minutes",
+     "title": "M\u00e9dicaments\u00a0: Des bo\u00eetes de parac\u00e9tamol \u00ab\u00a0Made in France\u00a0\u00bb disponibles en pharmacie \u00e0 partir de juillet",
+     "title_en": "Medications: 'Made in France' paracetamol boxes available in pharmacies starting in July.",
+     "url": "https://www.20minutes.fr/sante/4272374-20261228-medicament-boites-paracetamol-made-in-france-pharmacie-partir-juillet",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Le HuffPost",
+     "title": "Le parac\u00e9tamol fran\u00e7ais sera bient\u00f4t disponible en pharmacie, voici \u00e0 partir de quand",
+     "title_en": "French paracetamol will soon be available in pharmacies, here's when.",
+     "url": "https://www.huffingtonpost.fr/sante/article/le-paracetamol-francais-sera-bientot-disponible-en-pharmacie-voici-a-partir-de-quand_379667.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-28",
+   "title": "Reactions to U.S. Military Action Against Cuba",
+   "sum": "Various reactions have emerged following the recent U.S. military action against Cuba. While some protest the attack, others celebrate it as a significant event for the Cuban exile community.",
+   "more": "Chanel Terrero, Spain's representative at Eurovision 2022, expressed support for the opposition in Cuba by sharing the slogan 'Patria y vida' following the attack. In contrast, around 200 people protested in Barcelona, condemning the military action as a criminal act and advocating for Cuba under the slogan 'Neither war nor blockade. Defend Cuba.' Meanwhile, in Miami, hundreds from the Cuban exile community celebrated the U.S. intervention, viewing it positively. This divergence in reactions highlights the polarized views on U.S. involvement in Cuba.",
+   "coverage": [
+    {
+     "outlet": "Formulatv.com",
+     "title": "Chanel Terrero reivindica el lema \"Patria y vida\" tras el ataque de Estados Unidos a Cuba",
+     "title_en": "Chanel Terrero advocates the slogan 'Fatherland and life' after the U.S. attack on Cuba.",
+     "url": "https://www.formulatv.com/noticias/chanel-terrero-lema-patria-vida-ataque-eeuu-cuba-139079/",
+     "bias": null,
+     "src": "none"
+    },
+    {
+     "outlet": "Elperiodico.com",
+     "title": "Unas 200 personas protestan en plaza Sant Jaume contra el ataque de Estados Unidos a Cuba: \"Es una acci\u00f3n criminal\"",
+     "title_en": "About 200 people protest in Plaza Sant Jaume against the U.S. attack on Cuba: 'It's a criminal action.'",
+     "url": "https://www.elperiodico.com/es/barcelona/20261228/200-personas-protestan-sant-jaume-contra-ataque-estados-unidos-a-cuba-137887870",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Nacion.com",
+     "title": "El exilio cubano festeja en Miami el ataque de Estados Unidos en La Habana",
+     "title_en": "The Cuban exile community celebrates the U.S. attack in Havana.",
+     "url": "https://www.nacion.com/el-mundo/el-exilio-cubano-festeja-en-miami-el-ataque-de/TOJ4PIC3ZZGCFM42RXCKSE5HUE/story/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-28",
+   "title": "Radomir Saicic Declares Victory in Serbian Presidential Election",
+   "sum": "Radomir Saicic, a university professor supported by a student-led protest movement in Serbia, has claimed victory in the presidential election. He was the frontrunner in a competitive race.",
+   "more": "According to Al Jazeera, Saicic's victory reflects the influence of the student movement in Serbian politics. DW notes that the election featured a three-way contest involving former Prime Minister Ivica Dacic and businessman Bogoljub Karic, highlighting the competitive nature of the election. Both sources emphasize Saicic\u2019s backing by the student movement, but DW focuses more on the election dynamics between the candidates.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Serbia\u2019s Saicic set to win presidential vote",
+     "title_en": "Serbia\u2019s Saicic set to win presidential vote.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "DW (English)",
+     "title": "Serbia's student movement declares victory in presidential election",
+     "title_en": "Serbia's student movement declares victory in presidential election.",
+     "url": "https://www.dw.com/en/serbias-student-movement-declares-victory-in-presidential-election/a-80299723",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-28",
+   "title": "Hopeful Signs for Manchester United Amid Fan Boycotts",
+   "sum": "Manchester United faces ongoing fan protests that advocate for a boycott of the club's sponsors. Recently, the team achieved a significant victory, improving their standing in the league.",
+   "more": "The Al Jazeera report highlights the protests by fan groups calling for boycotts against Manchester United's sponsors, showing discontent among fans regarding the club's management. In contrast, the ABC article celebrates the team's recent success in a match against Nottingham Forest, which allowed them to rise from the bottom position in the league. This framing presents a juxtaposition between the struggles of the club's reputation among fans and a momentary boost from a successful game.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Glimmer of hope for Manchester United amid fan protests",
+     "title_en": "Glimmer of hope for Manchester United amid fan protests",
+     "url": "https://www.aljazeera.com/sports/2026/12/28/glimmer-of-hope-for-manchester-united-amid-fan-protests",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Www.abc.es",
+     "title": "El Manchester United sale del pozo",
+     "title_en": "Manchester United emerges from the depths",
+     "url": "https://www.abc.es/deportes/futbol/manchester-united-sale-pozo-20261227192359-nt.html",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-28",
+   "title": "America at a Turning Point",
+   "sum": "The article reflects on significant political events that shaped the United States in 2026. It examines how these moments have influenced the nation\u2019s current trajectory.",
+   "more": "The piece provides an analysis of various political decisions and movements, highlighting their implications for the future. It also discusses the social and economic changes that accompanied these moments. Different outlets might emphasize varying aspects of these events, focusing on either the political shifts or the public response to these changes.",
+   "coverage": [
+    {
+     "outlet": "The Atlantic",
+     "title": "America at a Turning Point",
+     "title_en": "America at a Turning Point",
+     "url": "https://www.theatlantic.com/podcasts/2026/12/america-turning-point-politics-2026/689802/?utm_source=feed",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  }
+ ]
+}
