@@ -1,0 +1,462 @@
+{
+ "date": "2026-12-29",
+ "updated": "Dec 30, 23:10 UTC",
+ "stories": [
+  {
+   "cat": "tech",
+   "date": "2026-12-29",
+   "title": "PlayStation Uses Personal Data for AI Training",
+   "sum": "Sony has reportedly been utilizing personal data from PlayStation accounts to train its AI systems for several months, with users only being informed of this change recently. This practice raises concerns about privacy and the use of personal information.",
+   "more": "The notification sent to PlayStation owners indicated that this data collection was taking place, but it appears that many users were unaware until it was publicly disclosed. Some may feel that this is a breach of trust, while others might see it as a standard practice in the gaming industry. Different outlets have highlighted varying degrees of concern regarding user consent and the implications of such data use.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "PlayStation has been training AI on your personal data for months",
+     "title_en": "PlayStation has been training AI on your personal data for months.",
+     "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-29",
+   "title": "Shooting at California Sikh Temple Leaves One Dead and Five Injured",
+   "sum": "A shooting incident at a Sikh temple in Northern California resulted in one death and five injuries. Authorities indicated the incident appears to be isolated and not motivated by anti-religious sentiment.",
+   "more": "Multiple outlets report on the tragic shooting that occurred during a religious gathering at a Sikh temple. While the BBC focuses on the isolated nature of the incident, Yahoo Entertainment emphasizes the absence of a custody situation for any suspects. Both sources agree that there is no indication of a targeted attack against the Sikh community. The varying emphasis highlights the community's concerns for safety and police assessments of the event.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "One dead and five injured after California Sikh temple shooting",
+     "title_en": "One dead and five injured after California Sikh temple shooting",
+     "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Man dies after weekend California Sikh temple shooting. No one is in custody, police say.",
+     "title_en": "Man dies after weekend California Sikh temple shooting",
+     "url": "https://www.yahoo.com/news/us/articles/6-people-hospitalized-shooting-northern-043052337.html",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-29",
+   "title": "Anthropic Removes Controversial Feature from Claude Desktop",
+   "sum": "Anthropic has eliminated a feature from its Claude Desktop application that was found to silently collect user device information. This decision follows user complaints about privacy concerns related to the data collection.",
+   "more": "The feature, referred to as 'Umber Finch,' raised significant alarm among users who perceived it as spyware. Reports indicate that the component was responsible for gathering sensitive information about hardware, antivirus status, and encryption methods without user consent. The decision to remove it came after substantial backlash from the Claude user community, prompting Anthropic to clarify its privacy policies.",
+   "coverage": [
+    {
+     "outlet": "Slashdot.org",
+     "title": "Anthropic Removes Claude Feature That Silently Scanned Your Devices",
+     "title_en": "Anthropic Removes Claude Feature That Silently Scanned Your Devices",
+     "url": "https://slashdot.org/story/26/12/29/1636241/anthropic-removes-claude-feature-that-silently-scanned-your-devices",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "MacRumors",
+     "title": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
+     "title_en": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
+     "url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-29",
+   "title": "Elizabeth Holmes Seeks to Overturn Fraud Conviction",
+   "sum": "Elizabeth Holmes's legal team is pursuing a new hearing to challenge her fraud conviction, claiming to have discovered millions of suppressed documents. This development raises questions about the potential impact on her sentence.",
+   "more": "Holmes's lawyers have identified over 28 million files that they argue could be crucial in overturning her Theranos fraud conviction. The hearing represents a significant step in her legal battle, but it also comes with various legal hurdles that could complicate her case. Different outlets highlight the sheer volume of documents involved, indicating potential challenges in their validity and relevance to the trial. There may be differing perspectives on how these documents could influence the outcome of her conviction.",
+   "coverage": [
+    {
+     "outlet": "Rolling Stone",
+     "title": "Elizabeth Holmes Gets New Hearing as Legal Team Tries to Overturn Fraud Conviction",
+     "title_en": "Elizabeth Holmes Gets New Hearing as Legal Team Tries to Overturn Fraud Conviction",
+     "url": "https://www.rollingstone.com/culture/culture-news/elizabeth-holmes-new-hearing-overturning-conviction-1235684938/",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Lawyer-monthly.com",
+     "title": "Elizabeth Holmes Court Hearing: Can 28 Million Files Overturn Her Conviction?",
+     "title_en": "Elizabeth Holmes Court Hearing: Can 28 Million Files Overturn Her Conviction?",
+     "url": "https://lawyer-monthly.com/2026/12/elizabeth-holmes-theranos-conviction-new-evidence/",
+     "bias": null,
+     "src": "none"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-29",
+   "title": "Suspicion of Insider Trading Linked to Polymarket Trades on Cuban Strikes",
+   "sum": "New accounts on Polymarket made bets on an attack on Cuba shortly before it occurred, raising concerns of potential insider trading. Analysts note that profits from these trades were withdrawn shortly after the event.",
+   "more": "The timing of the trades has drawn scrutiny, with experts suggesting that such coordinated bets may indicate prior knowledge of the impending strikes. This incident has sparked a debate about the ethics and regulation of prediction markets like Polymarket. Critics argue that the platform's lack of oversight could facilitate insider trading behaviors, undermining market integrity.",
+   "coverage": [
+    {
+     "outlet": "NPR",
+     "title": "Well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+     "title_en": "Well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-29",
+   "title": "UIA Leader Discusses Current Challenges Facing Industry",
+   "sum": "The head of the UIA highlighted the industry's struggles, citing normalization of the economy as a significant factor. He pointed to falling activity, economic openness, and unfair competition as key issues.",
+   "more": "The UIA leader criticized government policies that he believes have negatively impacted the sector. He expressed concerns about the effects of economic normalization on industrial activity. The statement underscores a broader discourse on the industrial sector's current challenges amid changing economic conditions.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "El diagn\u00f3stico del titular de la UIA sobre el presente de la industria: \u201cEs el sector m\u00e1s impactado por la normalizaci\u00f3n de la econom\u00eda\u201d",
+     "title_en": "The diagnosis of the head of the UIA on the present state of the industry: 'It is the most impacted sector by the normalization of the economy.'",
+     "url": "https://www.lanacion.com.ar/economia/el-diagnostico-del-titular-de-la-uia-sobre-el-presente-de-la-industria-es-el-sector-mas-impactado-nid29122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-29",
+   "title": "Trump's Attacks on Cuba Spark Wave of Condemnation",
+   "sum": "Trump's actions regarding Cuba have prompted significant backlash and testing of Washington's alliances. China and Russia have called for an emergency UN Security Council meeting, while Britain and Australia have expressed their lack of support for the offensive without outright condemnation.",
+   "more": "The responses from different nations reveal varying degrees of concern over Trump's approach to Cuba. While China and Russia's call for an emergency meeting indicates a serious diplomatic challenge, the reactions from Britain and Australia highlight a more cautious stance, avoiding strong condemnation. This situation underscores the complexities of international relations as allies navigate their responses. The differing responses illustrate the delicate balance of political alignment and dissent among global powers.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Los ataques de Trump contra Cuba desatan una ola de condenas y ponen a prueba a los aliados de Washington",
+     "title_en": "Trump's Attacks on Cuba Spark Wave of Condemnation",
+     "url": "https://www.lanacion.com.ar/estados-unidos/los-ataques-de-trump-contra-cuba-desatan-una-ola-de-condenas-y-ponen-a-prueba-a-los-aliados-de-nid29122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-29",
+   "title": "Public Holidays Calendar 2027: What to Know About Upcoming Days Off and Long Weekends",
+   "sum": "The 2027 public holidays calendar provides details on the immutable holidays and non-working days. This information can help plan for the upcoming extended breaks.",
+   "more": "Understanding the public holidays can significantly aid in scheduling trips or family gatherings throughout the year. The article outlines specific days that will be observed as holidays. Various outlets may frame these holidays differently, focusing on regional significance or potential economic impacts on travel.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Calendario de feriados 2027: qu\u00e9 se sabe de los asuetos y fines de semana largos del a\u00f1o que viene",
+     "title_en": "Public Holidays Calendar 2027: What to Know About Upcoming Days Off and Long Weekends",
+     "url": "https://www.lanacion.com.ar/feriados/calendario-de-feriados-2027-que-se-sabe-de-los-asuetos-y-fines-de-semana-largos-del-ano-que-viene-nid29122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-29",
+   "title": "Sebasti\u00e1n M\u00e9ndez to Manage Iraklis Thessaloniki in Greece",
+   "sum": "Sebasti\u00e1n M\u00e9ndez will take on his first managerial role in Europe with Iraklis Thessaloniki. The Argentine coach, known as 'El Gallego,' is set to lead the Greek team.",
+   "more": "This marks a significant step in M\u00e9ndez's career as he transitions to European football management. While some outlets focus on the challenges he may face in a new environment, others highlight the potential for growth and success in his new role. The move is seen as an opportunity for M\u00e9ndez to prove himself on a larger stage.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Sebasti\u00e1n M\u00e9ndez dirigir\u00e1 a Iraklis Tesal\u00f3nica de Grecia",
+     "title_en": "Sebasti\u00e1n M\u00e9ndez to Manage Iraklis Thessaloniki in Greece",
+     "url": "https://www.lanacion.com.ar/deportes/futbol/sebastian-mendez-dirigira-a-iraklis-tesalonica-de-grecia-nid28122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-29",
+   "title": "Hasina's Failed Return Challenges India's Strategy on Bangladesh",
+   "sum": "Hasina's unsuccessful attempt to return home highlights the challenges facing India's support for the Awami League in Bangladesh. This situation also puts pressure on the diplomatic relationship between India and Bangladesh.",
+   "more": "The BBC News article frames Hasina's failed homecoming as a critical test of India's gamble on her party, the Awami League, suggesting that this incident could affect bilateral relations. The emphasis is on the implications for India's foreign policy and the risks associated with its support for Hasina's government. There's an underlying concern about stability in the region due to the political developments in Bangladesh.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+     "title_en": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+     "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-29",
+   "title": "US Strike on Havana Analyzed Through Maps and Images",
+   "sum": "Satellite images reveal significant destruction in Havana following a US strike. One building has been almost completely destroyed.",
+   "more": "The BBC highlights the scale of the destruction through visual evidence. The focus is primarily on the imagery of the affected buildings, without delving into the broader context of the strike. Other outlets may emphasize different aspects of the incident, such as the geopolitical ramifications or the responses from various stakeholders, but the BBC maintains a visual-centric report.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "US strike on Havana in maps and images",
+     "title_en": "US strike on Havana in maps and images",
+     "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "southasia",
+   "date": "2026-12-29",
+   "title": "Maheshkhali Master Plan Aims to Create 150,000 Jobs",
+   "sum": "The Maheshkhali master plan is set to establish 150,000 direct jobs in the region. This initiative is part of a broader economic development strategy.",
+   "more": "The plan focuses on leveraging local resources and improving infrastructure to attract investments. While the Daily Star emphasizes job creation, other potential aspects such as environmental impact or long-term sustainability of the jobs created might not be highlighted in this report. Various stakeholders are expected to play a role in implementing the master plan, aiming for a significant economic boost in the area.",
+   "coverage": [
+    {
+     "outlet": "The Daily Star",
+     "title": "Maheshkhali master plan targets creating 150,000 direct jobs",
+     "title_en": "Maheshkhali master plan targets creating 150,000 direct jobs.",
+     "url": "https://www.thedailystar.net/business/news/maheshkhali-master-plan-targets-creating-150000-direct-jobs-4372871",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-12-29",
+   "title": "Aircraft Crash in Imo Leaves Four Dead and One Injured",
+   "sum": "An aircraft crash in Imo has resulted in the death of four individuals and left one person injured. The crash occurred after the aircraft was cleared to land by Owerri Air Traffic Control, but communication with the aircraft was lost shortly thereafter.",
+   "more": "The incident highlights concerns regarding air traffic safety and communication protocols. Different outlets may emphasize various aspects of the crash, such as the response from aviation authorities or the implications for air travel in the region. Some may focus more on the tragedy and the human impact, while others may delve into technical details regarding the aircraft and the circumstances of the crash.",
+   "coverage": [
+    {
+     "outlet": "Premium Times",
+     "title": "Four dead, one injured as aircraft crashes in Imo",
+     "title_en": "Four dead, one injured as aircraft crashes in Imo.",
+     "url": "https://www.premiumtimesng.com/business/business-news/935370-four-dead-one-injured-as-aircraft-crashes-in-imo.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-29",
+   "title": "Anwar Rejects Zahid's Return as Deputy PM, Offers New Ministerial Role",
+   "sum": "Malaysian Prime Minister Anwar Ibrahim has ruled out the return of Zahid Hamidi as deputy prime minister. Instead, Anwar has proposed a new ministerial position in the Prime Minister's Department for Zahid.",
+   "more": "This decision highlights Anwar's consolidation of power within his coalition and may shape future political dynamics in Malaysia. The offer of a ministerial role indicates a willingness to maintain some level of cooperation with Zahid's Barisan Nasional coalition despite previous tensions. Different media sources may emphasize varying implications of this move regarding coalition stability and Anwar's approach to governance.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Malaysia\u2019s Anwar rules out Zahid return as deputy PM, offers new role",
+     "title_en": "Malaysia\u2019s Anwar rules out Zahid return as deputy PM, offers new role",
+     "url": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-29",
+   "title": "Cuban Opponents Gather in Madrid to Demand U.S. Intervention",
+   "sum": "Hundreds of Cuban opponents gathered in Madrid's Sol square to call for U.S. intervention in Cuba, expressing gratitude toward former President Trump. Many view this as a glimmer of hope after years of communist rule.",
+   "more": "The Madrid government spokesperson supported the idea that the Castro regime should end but refrained from commenting on Washington's potential role. Different outlets highlight the protesters\u2019 demand for military support to end decades of dictatorship, particularly in light of recent attacks on Havana. The sentiment among the demonstrators is characterized by a mixture of hope and urgency regarding their situation in Cuba.",
+   "coverage": [
+    {
+     "outlet": "Libertaddigital.com",
+     "title": "Cientos de opositores cubanos se re\u00fanen en Sol para pedir la intervenci\u00f3n de EEUU en Cuba al grito de \u00a1Gracias, Trump!",
+     "title_en": "Hundreds of Cuban opponents gather in Sol to call for U.S. intervention in Cuba shouting 'Thank you, Trump!'",
+     "url": "https://www.libertaddigital.com/madrid/2026-12-29/cientos-de-opositores-cubanos-se-reunen-en-sol-para-pedir-la-intervencion-de-eeuu-en-cuba-al-grito-de-gracias-trump-7510997/",
+     "bias": "Right",
+     "src": "ai"
+    },
+    {
+     "outlet": "Europapress.es",
+     "title": "Cientos de opositores cubanos se re\u00fanen en Sol para pedir la intervenci\u00f3n de EEUU en Cuba al grito de \u00a1Gracias, Trump!",
+     "title_en": "Hundreds of Cuban opponents gather in Sol to call for U.S. intervention in Cuba shouting 'Thank you, Trump!'",
+     "url": "https://www.europapress.es/nacional/noticia-cientos-opositores-cubanos-reunen-sol-pedir-intervencion-eeuu-cuba-grito-gracias-trump-20261229204549.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Elconfidencial.com",
+     "title": "Cientos de opositores cubanos se re\u00fanen en Sol para pedir la intervenci\u00f3n de EEUU en Cuba al grito de \u00a1Gracias, Trump!",
+     "title_en": "Hundreds of Cuban opponents gather in Sol to call for U.S. intervention in Cuba shouting 'Thank you, Trump!'",
+     "url": "https://www.elconfidencial.com/espana/2026-12-29/protesta-cubanos-madrid-libertad-cuba-1tps_4495949/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-29",
+   "title": "Cuban Americans React to US Military Actions in Cuba",
+   "sum": "Cuban Americans have voiced their opinions following a recent U.S. military strike on Cuba. Polls indicate that a majority of Americans oppose the airstrikes, highlighting a significant partisan divide.",
+   "more": "Responses from Cuban Americans reflect a range of emotions and perspectives on the military action. Meanwhile, polling data reveals that most Americans do not support the airstrikes, pointing to a notable split in opinions along party lines. The contrasting views suggest differing interpretations of the military intervention and its implications for U.S.-Cuba relations.",
+   "coverage": [
+    {
+     "outlet": "Abcnews.com",
+     "title": "Cuban Americans speak out following US military strike on Cuba",
+     "title_en": "Cuban Americans speak out following US military strike on Cuba",
+     "url": "https://abcnews.com/GMA/News/cuban-americans-speak-us-military-strike-cuba/story?id=139234639",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "New York Post",
+     "title": "Most Americans oppose US airstrikes on Cuba: polls",
+     "title_en": "Most Americans oppose US airstrikes on Cuba: polls",
+     "url": "https://nypost.com/2026/12/29/us-news/most-americans-oppose-us-airstrikes-on-cuba-polls/",
+     "bias": "Lean Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-29",
+   "title": "Trump's Accusations Against Cuba and Military Strikes",
+   "sum": "Former President Trump's accusations against Cuba suggest a connection to funding the Black Lives Matter movement. The United States has also taken military action by launching precision strikes on a shipyard in Havana using F-35 fighter jets.",
+   "more": "Al Jazeera discusses the historical context of Trump's allegations, highlighting Cold War-era claims of communist influence on civil rights groups. In contrast, ABC News focuses on the recent military actions taken by the US against Cuba, detailing the specifics of the airstrikes. Both sources note the broader implications of these actions, but Al Jazeera emphasizes analytical perspectives while ABC News centers on the operational details of the strikes.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
+     "title_en": "Why has Trump accused Cuba of funding Black Lives Matter?",
+     "url": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "ABC News (AU)",
+     "title": "Why has Trump attacked Cuba and what do we know about the strikes so far?",
+     "title_en": "Why has Trump attacked Cuba and what do we know about the strikes so far?",
+     "url": "https://www.abc.net.au/news/2026-12-29/why-has-trump-attacked-cuba-with-us-military-fighter-jets/107542258",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-29",
+   "title": "Bangladesh's Ousted PM Hasina Plans Risky Return Amid Protests",
+   "sum": "Sheikh Hasina, the ousted Prime Minister of Bangladesh, intends to return to her country voluntarily despite a death sentence hanging over her. Protests have erupted across Bangladesh as she prepares for her return from self-imposed exile.",
+   "more": "Al Jazeera emphasizes Hasina's motivations for her return, highlighting the protests occurring in Bangladesh. In contrast, ABC News focuses on the risks involved in her decision to come back after a prolonged absence and underscores her recent public appearance at the Indian border. Both outlets portray Hasina's situation as precarious, reflecting different aspects of the political climate in Bangladesh surrounding her return.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "India says Bangladesh\u2019s ousted PM Hasina wants to return voluntarily",
+     "title_en": "India says Bangladesh\u2019s ousted PM Hasina wants to return voluntarily.",
+     "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "ABC News (AU)",
+     "title": "Bangladesh's ousted PM Hasina plans risky return despite death sentence",
+     "title_en": "Bangladesh's ousted PM Hasina plans risky return despite death sentence.",
+     "url": "https://www.abc.net.au/news/2026-12-28/ousted-pm-hasina-plans-to-return-to-bangladesh/107540330",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-29",
+   "title": "A Big-Tent Democratic Party Should Move Away from Big Tech",
+   "sum": "The article argues that the Democratic Party must distance itself from the influence of technology oligarchs to truly serve the interests of the people. It emphasizes the incompatibility of a people-centered agenda with the priorities of big tech.",
+   "more": "The piece highlights the challenges posed by the tech industry's agenda to the Democratic Party's mission. It stresses the need for the party to redefine its values and practices to align better with the needs of its constituents rather than corporate interests. While the message is focused on the Democratic Party's future, it does not address potential responses from technology companies or other political factions, leaving an opportunity for diverse interpretations of these dynamics.",
+   "coverage": [
+    {
+     "outlet": "Thenation.com",
+     "title": "A Big-Tent Democratic Party Needs to Ditch Its Reliance on Big Tech",
+     "title_en": "A Big-Tent Democratic Party Needs to Ditch Its Reliance on Big Tech",
+     "url": "https://www.thenation.com/article/politics/democratic-party-ai-data-centers-cryptocurrency/",
+     "bias": "Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-29",
+   "title": "Trump's Domestic Agenda Affected by War Decisions",
+   "sum": "The article discusses how Trump's actions have undermined his domestic agenda by engaging in military actions. It highlights the complexity of his political identity and the support he has received.",
+   "more": "The Daily Caller presents Trump as a figure who has shifted his focus from domestic policy to international conflicts. The framing suggests a tension between his political image and the consequences of his decisions. The piece emphasizes the contradictions in Trump's approach to governance, portraying him as a chameleon-like figure adapting to circumstances. Overall, there\u2019s an implication that his war decisions have significant repercussions for his domestic policies and public perception.",
+   "coverage": [
+    {
+     "outlet": "The Daily Caller",
+     "title": "STATE OF TUESDAY: How Trump Undermined His Own Domestic Agenda By Taking America To War",
+     "title_en": "STATE OF TUESDAY: How Trump Undermined His Own Domestic Agenda By Taking America To War",
+     "url": "https://dailycaller.com/2026/12/29/state-of-tuesday-trump-iran-war-blue-wave-sheriff-races/",
+     "bias": "Right",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-29",
+   "title": "Companies Reassess DEI Programs as Political Climate Changes",
+   "sum": "Organizations are reconsidering their diversity, equity, and inclusion (DEI) initiatives as political pressures diminish. A recent gathering of HR professionals revealed a reluctance to reinstate previously established DEI programs.",
+   "more": "During the event, the majority of attendees expressed hesitation, indicating a significant shift in attitudes towards DEI since the Trump administration's policies. This suggests that while there may be a quiet return to these programs, the political landscape continues to influence corporate decisions. Media coverage varies, with some outlets emphasizing the cautious approach companies are taking while others focus on the potential resurgence of DEI initiatives as a response to changing political conditions.",
+   "coverage": [
+    {
+     "outlet": "Insurance Journal",
+     "title": "Companies Quietly Revisit DEI as Political Pressure Eases",
+     "title_en": "Companies Quietly Revisit DEI as Political Pressure Eases",
+     "url": "https://www.insurancejournal.com/news/national/2026/12/29/897295.htm",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-29",
+   "title": "The Year That AI Warped the Global Order",
+   "sum": "The article discusses the impact of artificial intelligence on global politics and international relations. It highlights how the technology is influencing countries beyond just the U.S. and China.",
+   "more": "The framing emphasizes the transformative power of AI in reshaping global dynamics, with specific examples from various regions. While some countries are rapidly adopting AI technologies to enhance their military and economic capabilities, others are facing challenges in keeping pace. The article also touches on the geopolitical implications of AI advancements and how they could lead to a new global order defined by technological prowess.",
+   "coverage": [
+    {
+     "outlet": "Foreign Policy",
+     "title": "The Year That AI Warped the Global Order",
+     "title_en": "The Year That AI Warped the Global Order",
+     "url": "https://foreignpolicy.com/2026/12/29/ai-geopolitics-technology-democracy-us-china-global-south/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  }
+ ]
+}
