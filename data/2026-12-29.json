@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "updated": "Dec 30, 23:10 UTC",
+ "updated": "Dec 31, 18:21 UTC",
  "stories": [
   {
    "cat": "tech",
@@ -454,6 +454,227 @@
      "title_en": "The Year That AI Warped the Global Order",
      "url": "https://foreignpolicy.com/2026/12/29/ai-geopolitics-technology-democracy-us-china-global-south/",
      "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-29",
+   "title": "Co-op Ram-Raid Gang Sentenced for Theft from Shops",
+   "sum": "A gang involved in ram-raid attacks on Co-op stores has been sentenced. They stole over \u00a350,000 from various locations between January and March 2025.",
+   "more": "The sentencing comes after a series of coordinated attacks that alarmed local communities and prompted increased security measures at the shops. The court highlighted the impact of these crimes on both the businesses and their customers. News coverage varies, with some outlets emphasizing the scale of the theft while others focus on the gang's methods and the legal consequences faced by the perpetrators.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Co-op ram-raid gang sentenced for shop attacks",
+     "title_en": "Co-op ram-raid gang sentenced for shop attacks",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-29",
+   "title": "Cuba Strikes Highlight Divisions Among 2028 Presidential Candidates",
+   "sum": "Cuba's recent strikes reveal differing perspectives among potential candidates for the 2028 presidential election. Traditionally, such candidates concentrate on domestic matters.",
+   "more": "The strikes have prompted some presidential hopefuls to address foreign policy and its implications for the U.S., while others remain focused on domestic challenges. The division indicates a broader debate about prioritizing international relations versus local concerns. Various outlets may emphasize differing candidate responses to the strikes, affecting public perception on their campaign strategies.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Cuba strikes expose divisions among potential 2028 presidential candidates",
+     "title_en": "Cuba strikes expose divisions among potential 2028 presidential candidates",
+     "url": "https://www.nbcnews.com/politics/2028-election/cuba-strikes-2028-presidential-candidates-rcna616906",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-29",
+   "title": "The Curious Behavior of Argentine Municipalities: Payment vs. Digital Services",
+   "sum": "A report reveals the disparity in the digitalization of Argentine municipalities, highlighting an 88% level of development in online payments compared to only 39% in digital management. More than 70% of the evaluated governments show a medium or low level of digitalization.",
+   "more": "The findings indicate a clear preference for online payment systems over comprehensive digital services, suggesting that municipalities may prioritize revenue collection over enhancing user experience. This trend points to potential inefficiencies in how local governments operate, potentially impacting service quality for citizens. Different outlets may interpret this focus on payments as either a pragmatic response to fiscal pressures or as a sign of neglect towards broader digital advancements in public service.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "\u00bfCobrar o facilitarte la vida? Un informe revela la curiosa conducta de los municipios argentinos",
+     "title_en": "To Charge or to Make Life Easier? A Report Reveals the Curious Behavior of Argentine Municipalities.",
+     "url": "https://www.lanacion.com.ar/economia/cobrar-o-facilitarte-la-vida-un-informe-revela-la-curiosa-conducta-de-los-municipios-argentinos-nid29122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-29",
+   "title": "US Military Action in Cuba Compared to Venezuela",
+   "sum": "The US military strike in Havana is taking place nearly a year after the seizure of Venezuelan leader Nicol\u00e1s Maduro. Analysts suggest that this intervention may not have the same outcome as the previous one in Venezuela.",
+   "more": "The article discusses the differing contexts and implications of the US actions in Cuba and Venezuela. It highlights the complexities of the political situations in both countries. Additionally, the piece emphasizes how the historical relationships and local dynamics differ, potentially influencing the effectiveness and responses to US military actions.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Why US strike on Cuba won't play out like its attack on Venezuela",
+     "title_en": "Why US strike on Cuba won't play out like its attack on Venezuela",
+     "url": "https://www.bbc.co.uk/news/articles/c6p99y8k31xgo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-29",
+   "title": "US-Cuba Rivalry Escalates with Precision Strike",
+   "sum": "The US has conducted a precision strike in Havana, marking a significant escalation in a rivalry that has persisted for over sixty years. This action highlights ongoing tensions between the two nations.",
+   "more": "The strike represents a pivotal moment in US-Cuba relations, which have been characterized by conflict and hostility since the Cold War. Analysts indicate that this event may lead to further complications in diplomatic ties and could provoke a reaction from the Cuban government. While some outlets emphasize the historical context of this rivalry, others focus on the immediate implications of the strike.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "How the rivalry between the US and Cuba began",
+     "title_en": "How the rivalry between the US and Cuba began",
+     "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-29",
+   "title": "Eleven-Year-Old Recognized as Mongolia's Top Buddhist Leader",
+   "sum": "An eleven-year-old child has been publicly recognized by the Dalai Lama as Mongolia's latest top Buddhist leader. This recognition ties the child to the esteemed Bogd lineage.",
+   "more": "The Dalai Lama's acknowledgement has significant implications for the religious landscape in Mongolia, highlighting the importance of youth leadership in Buddhism. This event has garnered attention not only within Mongolia but also from international audiences who follow the spiritual community. Different outlets may emphasize the historical context of the Bogd lineage or the potential impact of this young leader on future generations of Buddhists.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+     "title_en": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+     "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-29",
+   "title": "Iran Issues Warning to South Korea Regarding Naval Operations",
+   "sum": "Iran has cautioned South Korea about its expanded naval operations near the Strait of Hormuz. This follows South Korea's parliamentary decision to extend its naval unit's mandate in the region.",
+   "more": "Iran has expressed concerns about South Korea's increased naval presence, suggesting that such actions could lead to 'consequences.' The warning comes in the context of South Korea\u2019s decision to aid ship transits in waters south of Oman. The framing in different outlets highlights Iran's stern stance while acknowledging South Korea's intentions to enhance maritime security.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+     "title_en": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+     "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-29",
+   "title": "Ethnic Violence in Manipur, India Claims Seven Lives",
+   "sum": "Seven individuals have been killed in a recent outbreak of ethnic violence in Manipur, India. The former chief minister of Manipur is calling for action following a deadly ambush amid the ongoing ethnic tensions in the region.",
+   "more": "The incident underscores the persistent ethnic strife in Manipur, which has been a source of conflict for years. Local leaders are voicing concerns about inadequate government responses and the safety of their communities. This call to action reflects deeper issues within the state's governance and security measures, as ethnic groups continue to clash over various grievances.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Seven killed as ethnic violence flares in India\u2019s Manipur",
+     "title_en": "Seven killed as ethnic violence flares in India\u2019s Manipur",
+     "url": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-29",
+   "title": "Cuba Calls for UN Action Following US Strikes",
+   "sum": "Cuba's Permanent Representative to the UN has requested urgent meetings of the UN Security Council and General Assembly in response to US military strikes. China and Russia have expressed concerns about US actions destabilizing international order.",
+   "more": "The request was made by Cuba's representative Ernesto Soberon Guzman after early morning strikes by the US on a military base in Havana. In contrast, China and Russia have framed the US actions as a threat to global stability. This situation highlights the ongoing tensions between the US and other nations regarding international law and military intervention.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "UN Security Council members spar over US strike on Cuba, international law",
+     "title_en": "UN Security Council members spar over US strike on Cuba, international law",
+     "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Naturalnews.com",
+     "title": "Cuba Demands UN Security Council Action After U.S. Strikes on Havana Base",
+     "title_en": "Cuba Demands UN Security Council Action After U.S. Strikes on Havana Base",
+     "url": "https://www.naturalnews.com/2026-12-29-cuba-demands-unsc-action-after-us-strikes.html",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-29",
+   "title": "Netanyahu Refuses to Vacate Prime Minister's Residence",
+   "sum": "Israeli Prime Minister Benjamin Netanyahu is not leaving the prime minister's residence, citing security reasons. Meanwhile, Israeli Prime Minister Gadi Eisenkot is staying at a hotel in Jerusalem.",
+   "more": "Both CBS News and Mediaite report on Netanyahu's decision to remain in the official residence despite the change in leadership. The framing, however, varies slightly between outlets; CBS emphasizes Netanyahu's reasoning related to security, while Mediaite focuses on the impact of this decision on Gadi Eisenkot's accommodations.",
+   "coverage": [
+    {
+     "outlet": "CBS News",
+     "title": "Netanyahu refusing to leave prime minister's residence citing security",
+     "title_en": "Netanyahu refusing to leave prime minister's residence citing security.",
+     "url": "https://www.cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot/",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Mediaite",
+     "title": "Netanyahu Refuses to Leave the Israeli Prime Minister\u2019s Residence, Forcing Gadi Eisenkot to Stay in a Hotel: Report",
+     "title_en": "Netanyahu Refuses to Leave the Israeli Prime Minister\u2019s Residence, Forcing Gadi Eisenkot to Stay in a Hotel: Report",
+     "url": "https://www.mediaite.com/media/news/netanyahu-refuses-to-leave-the-israeli-prime-ministers-residence-forcing-gadi-eisenkot-to-stay-in-a-hotel-report/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-29",
+   "title": "Cuba's Possible Responses to U.S. Attacks and Protests in Mexico",
+   "sum": "Cuban experts suggest that Havana has limited options to respond to U.S. bombings. In Mexico, protesters express their concerns against U.S. military interventions in the region.",
+   "more": "According to BBC Mundo, experts indicate that Cuba's capacity to retaliate against the U.S. attacks is restricted. Meanwhile, Aristeguinoticias.com highlights public demonstrations in Mexico where citizens gathered to protest outside the U.S. Embassy, fearing further military actions in their territory. This coverage underscores the differing focuses: BBC emphasizes Cuba's military limitations, while Aristeguinoticias concentrates on the Mexican public's reaction and fears regarding foreign intervention.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "3 posibles respuestas de Cuba al ataque de EE.UU.",
+     "title_en": "3 Possible Responses of Cuba to U.S. Attacks",
+     "url": "https://www.bbc.com/mundo/articles/cv2dd3drjkrwo",
+     "bias": "Center",
+     "src": "table"
+    },
+    {
+     "outlet": "Aristeguinoticias.com",
+     "title": "Protestan en M\u00e9xico contra el ataque de EE.UU. a Cuba",
+     "title_en": "Protests in Mexico Against U.S. Attack on Cuba",
+     "url": "https://aristeguinoticias.com/2812/mexico/protestan-en-mexico-contra-el-ataque-de-ee-uu-a-cuba/",
+     "bias": "Lean Left",
      "src": "ai"
     }
    ]

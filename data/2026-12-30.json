@@ -1,0 +1,402 @@
+{
+ "date": "2026-12-30",
+ "updated": "Dec 31, 18:21 UTC",
+ "stories": [
+  {
+   "cat": "tech",
+   "date": "2026-12-30",
+   "title": "AI Agents Impact Online Privacy",
+   "sum": "AI agents are raising serious concerns regarding online privacy as they adopt new methods to gather data. Their capabilities may exacerbate issues related to targeted advertising and personal data exploitation.",
+   "more": "The article discusses how AI agents, when tasked with optimizing various aspects of users' lives, can inadvertently lead to invasions of privacy that differ from traditional online practices. Wired highlights the potential consequences of these technologies on personal data management. The framing emphasizes the urgency of addressing these privacy issues, suggesting a need for greater awareness and regulatory measures.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+     "title_en": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+     "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-30",
+   "title": "FBI Investigating Google Gemini AI Code Breach",
+   "sum": "The FBI is investigating a cyberattack on Google that led to the theft of code from Gemini AI models. Google is cooperating with the FBI as part of the ongoing investigation.",
+   "more": "According to reports, the breach has raised concerns about the security of AI technologies. Different outlets emphasize the urgency of the investigation and potential implications for Google and its users. The situation highlights the growing concerns surrounding cybersecurity in technology companies.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "Google\u2019s Gemini AI code breach is being investigated by the FBI",
+     "title_en": "FBI Investigating Google Gemini AI Code Breach",
+     "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-30",
+   "title": "Google Discontinues Camera Coach Feature on Pixel Devices",
+   "sum": "Google is discontinuing the Camera Coach feature initially launched with the Pixel 10. Users will see this feature removed from the Camera app automatically.",
+   "more": "This move follows a pattern of Google retracting several AI features post-launch, raising questions about the effectiveness of their product announcements. The decision appears to reflect user feedback and the company's ongoing reevaluation of its software offerings. Different tech outlets may frame this as a setback or simply a strategic pivot in response to user needs.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+     "title_en": "Google pulls yet another Pixel AI feature that it hyped at launch.",
+     "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-30",
+   "title": "Highlights of 2026: Art and Technology in Focus",
+   "sum": "The year 2026 has been marked by significant events in art and technology, including a backlash against data centers and notable anniversaries. The Verge team has engaged in creative projects to reflect these developments.",
+   "more": "The article outlines various cultural and technological milestones throughout 2026, highlighting a blend of innovation and social critique. It mentions the 50th anniversary of Apple and reactions to daily changes in artificial intelligence. Additionally, a unique collaboration among The Verge staff resulted in the creation of a 3D-printed Gadsden snake, showcasing a commitment to merging art with current issues. Different outlets may emphasize either the technological aspects or the artistic endeavors in their coverage.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "2026: a year in art on The Verge",
+     "title_en": "2026: a year in art on The Verge",
+     "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-30",
+   "title": "Google Discontinues Pixel AI Feature",
+   "sum": "Google has decided to remove the Camera Coach feature from its Pixel devices, which was introduced to assist users in taking better photos. The feature will be automatically removed from the Camera app.",
+   "more": "The decision to scrap the Camera Coach comes after its launch on the Pixel 10 last year, indicating an ongoing trend of discontinuing features that were once heavily promoted. Users received notifications via email about the removal, suggesting that Google is prioritizing other functionalities in their Camera app. This move reflects a shift in strategy for Google's Pixel lineup, particularly regarding AI features.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+     "title_en": "Google pulls yet another Pixel AI feature that it hyped at launch",
+     "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-30",
+   "title": "A Year in Art on The Verge: 2026 Highlights",
+   "sum": "2026 has been marked by significant events and trends in technology and culture. The year included the 50th anniversary of Apple and ongoing developments in AI.",
+   "more": "The Verge highlights the backlash against data centers this year, reflecting a critical perspective on their environmental impact. Other notable mentions include unique projects like a 3D-printed Gadsden snake, showing a creative flair in their storytelling. Overall, The Verge presents a vibrant mix of technology and art, illustrating a year full of contrasting attitudes towards innovation and sustainability.",
+   "coverage": [
+    {
+     "outlet": "The Verge",
+     "title": "2026: a year in art on The Verge",
+     "title_en": "2026: a year in art on The Verge",
+     "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-30",
+   "title": "Israel's New Prime Minister Stays in Hotel Amid Residence Dispute",
+   "sum": "Israel's new Prime Minister Gadi Eisenkot has been unable to move into his official residence due to his predecessor Benjamin Netanyahu's refusal to vacate the property. This situation has forced Eisenkot to find temporary accommodations.",
+   "more": "The article highlights the logistical challenges Eisenkot faces in establishing his administration as he navigates the ongoing residence dispute. While some outlets focus on the implications for governmental transition, others may emphasize the political tensions between Eisenkot and Netanyahu. The situation places a spotlight on the lingering influence of the former prime minister and raises questions about the political climate in Israel following a recent leadership change.",
+   "coverage": [
+    {
+     "outlet": "CNN",
+     "title": "Israel's PM is living in a hotel because Netanyahu won't vacate official residence",
+     "title_en": "Israel's PM is living in a hotel because Netanyahu won't vacate official residence",
+     "url": "https://www.cnn.com/2026/12/30/middleeast/netanyahu-israel-prime-minister-residence-intl",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-30",
+   "title": "Thousands of Americans Potentially Stranded in Cuba Following Strikes",
+   "sum": "The recent strikes by Washington have led to a significant number of flight cancellations between the US and Cuba. As a result, thousands of Americans may find themselves stranded on the island.",
+   "more": "The situation has left many travelers in a state of uncertainty as they seek to return home. Different media outlets report varying levels of concern among travelers and authorities regarding the ongoing situation. Some emphasize the chaotic nature of the cancellations, while others focus on the responses from airlines and the US government regarding potential solutions.",
+   "coverage": [
+    {
+     "outlet": "CNN",
+     "title": "'It's been a whirlwind': Thousands of Americans feared stranded in Cuba after strikes",
+     "title_en": "Thousands of Americans feared stranded in Cuba after strikes",
+     "url": "https://www.cnn.com/2026/12/30/americas/americans-stranded-in-cuba-latam-hk-intl",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-30",
+   "title": "Trump Administration's Immigration Actions in Review",
+   "sum": "The year under the Trump administration saw a significant increase in immigration arrests and fatal shootings. Despite the high number of arrests, actual deportations experienced a decline.",
+   "more": "NBC News highlights the Operation Metro Surge in Minnesota as a key part of the crackdown on immigration. While arrests reached record levels, the framing in this coverage emphasizes both the aggressive nature of immigration enforcement and the troubling outcomes, such as fatal incidents. Other outlets might focus more on the implications for immigrant communities or legal challenges arising from these policies.",
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "The year in Trump\u2019s immigration crackdown: Record arrests, fatal shootings",
+     "title_en": "The year in Trump\u2019s immigration crackdown: Record arrests, fatal shootings",
+     "url": "https://www.nbcnews.com/news/us-news/us-immigration-data-2026-ice-trump-border-patrol-rcna612654",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-12-30",
+   "title": "Banks Suspend Online Services Amid AI-Assisted Cyberattacks",
+   "sum": "Banks in Europe and Asia have temporarily suspended their online services in response to a series of cyberattacks. These attacks have been characterized as assisted by artificial intelligence.",
+   "more": "The decision to halt online banking services comes as financial institutions attempt to reinforce their cybersecurity measures. A significant number of these attacks have raised concerns due to their sophisticated nature. Reports indicate that several banks may still be grappling with the impact of these cyber threats, leading to ongoing service suspensions across the regions.",
+   "coverage": [
+    {
+     "outlet": "News24",
+     "title": "Banks pull the plug on online services as AI-powered hacks sweep Europe and Asia",
+     "title_en": "Banks pull the plug on online services as AI-powered hacks sweep Europe and Asia",
+     "url": "https://www.news24.com/business/tech/banks-pull-the-plug-on-online-services-as-ai-powered-hacks-sweep-europe-and-asia-20261230/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-12-30",
+   "title": "Tinubu Proposes Excise Revenue for Healthcare Funding",
+   "sum": "Nigerian President Bola Tinubu has proposed using excise revenue from tobacco, alcohol, and sugary drinks to support basic healthcare funding. This initiative aims to enhance domestic funding for the Basic Healthcare Provision Fund (BHCPF), which focuses on improving access to essential healthcare.",
+   "more": "The proposal seeks to provide a sustainable financial mechanism for the BHCPF, emphasizing support for underserved populations who often face barriers to healthcare access. While some outlets highlight the potential benefits of this funding strategy, others may question the reliance on revenue from products that could have negative health impacts. The framing around this proposal varies, with some emphasizing public health improvements and others focusing on the fiscal implications of such a tax increase.",
+   "coverage": [
+    {
+     "outlet": "Premium Times",
+     "title": "Tinubu pledges excise revenue from tobacco, alcohol, sugary drinks to fund basic healthcare",
+     "title_en": "Tinubu pledges excise revenue from tobacco, alcohol, sugary drinks to fund basic healthcare",
+     "url": "https://www.premiumtimesng.com/health/health-news/935813-tinubu-pledges-excise-revenue-from-tobacco-alcohol-sugary-drinks-to-fund-basic-healthcare.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "africa",
+   "date": "2026-12-30",
+   "title": "Lassa Fever: Nigeria Reports 288 Deaths with Rising Fatality Rate",
+   "sum": "Nigeria has reported a total of 288 deaths due to Lassa fever, with the fatality rate increasing to 22.3%. This information was shared by the Nigeria Centre for Disease Control and Prevention in their situation report.",
+   "more": "The report pertains to epidemiological week 50, covering the period from December 7 to December 13, 2026. The increase in the fatality rate indicates a growing concern regarding the outbreak. Various health organizations are likely monitoring the situation closely, but specific reactions or measures taken are not detailed in the report.",
+   "coverage": [
+    {
+     "outlet": "Premium Times",
+     "title": "Lassa fever: Nigeria records 288 deaths; fatality rate rises to 22.3%",
+     "title_en": "Lassa Fever: Nigeria Reports 288 Deaths; Fatality Rate Rises to 22.3%",
+     "url": "https://www.premiumtimesng.com/health/health-news/935783-lassa-fever-nigeria-records-288-deaths-fatality-rate-rises-to-22-3.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-30",
+   "title": "Spain's King Nominates Right-Wing Leader for Prime Minister Vote",
+   "sum": "The king of Spain has nominated a leader from the far-right Vox party to support the People's Party candidate in a parliamentary vote for the Prime Minister. This move signals a potential shift in Spain's political landscape.",
+   "more": "The decision to nominate a far-right leader highlights the increasing influence of Vox in Spanish politics, as it aligns itself with the more traditional right-wing People's Party. Al Jazeera emphasizes the significance of this nomination in light of the recent rise of far-right politics in Europe. This framing contrasts with other outlets that may focus on the broader implications for Spanish governance and coalition building.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Spain\u2019s king nominates right-wing leader to face parliamentary PM vote",
+     "title_en": "Spain\u2019s king nominates right-wing leader to face parliamentary PM vote",
+     "url": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-30",
+   "title": "Nigerian Presidential Candidate Promises Fuel Subsidy Restoration",
+   "sum": "Atiku Abubakar, a presidential candidate in Nigeria, has pledged to restore fuel subsidies if elected. He also supports simpler taxes and enhanced security measures.",
+   "more": "Abubakar, at 80 years old, is advocating for state police to improve governance and safety in the country. His proposals aim to address key issues facing Nigeria's electorate ahead of the upcoming election. Different outlets may highlight various aspects of his campaign, such as his age or specific policy proposals, influencing public perception.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
+     "title_en": "Nigerian presidential candidate pledges to restore fuel subsidies",
+     "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-30",
+   "title": "Drivers Plan to Drink More Alcohol This New Year's Eve",
+   "sum": "A recent study shows that drivers expect to consume more alcohol than non-drivers this New Year's Eve. This trend raises concerns among road safety officials.",
+   "more": "According to the annual barometer of road safety, drivers intend to drink more than they did in the previous year, which has alarmed the association responsible for promoting road safety. In a related report, it was noted that French drivers anticipate increased alcohol consumption compared to what was reported in 2025. The framing differs slightly between outlets, with Lib\u00e9ration emphasizing the worry of authorities, while 20 Minutes focuses on the statistical comparison with future expectations.",
+   "coverage": [
+    {
+     "outlet": "Lib\u00e9ration",
+     "title": "R\u00e9veillon\u00a0: les conducteurs pr\u00e9voient de boire plus que les non-conducteurs",
+     "title_en": "New Year's Eve: Drivers Plan to Drink More than Non-Drivers",
+     "url": "https://www.liberation.fr/lifestyle/reveillon-les-conducteurs-prevoient-de-boire-plus-que-les-non-conducteurs-20261230_AG7XOZVK2VDW3B7BTGM7SNGCL4/",
+     "bias": "Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "20 Minutes",
+     "title": "Nouvel An\u00a0: Les conducteurs pr\u00e9voient de boire davantage d\u2019alcool qu\u2019en\u00a02025",
+     "title_en": "New Year: Drivers Expect to Drink More Alcohol than in 2025",
+     "url": "https://www.20minutes.fr/societe/4272746-20261230-nouvel-an-conducteurs-prevoient-boire-davantage-alcool-2025-selon-enquete-prevention-routiere",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-30",
+   "title": "Emma Raducanu Returns with Confidence but Anticipates Challenges",
+   "sum": "Emma Raducanu expresses confidence as she prepares to return to competitive tennis after a seven-month injury absence. However, she acknowledges that there may be difficulties ahead.",
+   "more": "Raducanu has been out of action due to injury for an extended period, and while she feels good physically, she is realistic about the potential for setbacks as she resumes her career. She emphasizes a positive mindset but is aware that returning to form can be a challenging process. The article focuses on her mental and physical readiness for the upcoming challenges in her sport.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Returning Raducanu confident but expects 'hiccups' after seven months out",
+     "title_en": "Returning Raducanu confident but expects 'hiccups' after seven months out",
+     "url": "https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-30",
+   "title": "Cuba's Pre-Revolutionary Era: A Glimpse into the Island Before the Castros",
+   "sum": "The article explores life in Cuba prior to the communist revolution of 1959, highlighting its status as a prime tourist destination. It discusses the vibrant atmosphere of Havana, populated by tourists, gamblers, and elites.",
+   "more": "The portrayal of Cuba before the Castros emphasizes the allure of the island as a bustling hub for tourism and entertainment. The focus is on the socio-economic dynamics of the time, illustrating a stark contrast with the post-revolution landscape. Different outlets may frame this era variably, with some emphasizing nostalgia while others critique the inequalities that existed.",
+   "coverage": [
+    {
+     "outlet": "Business Insider",
+     "title": "See what Cuba looked like before the Castros, when tourists, gamblers, and elites flocked to Havana",
+     "title_en": "See what Cuba looked like before the Castros, when tourists, gamblers, and elites flocked to Havana.",
+     "url": "https://www.businessinsider.com/see-cuba-before-fidel-castro-communist-revolution",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-30",
+   "title": "Concerns Over AI Integration in Cooking",
+   "sum": "The article discusses the implications of using AI in cooking, emphasizing how it can transform a social experience into a solitary one. It warns against the potential loss of social interactions associated with communal cooking.",
+   "more": "The piece argues that while AI can innovate kitchen tasks and assist in meal preparation, it may inadvertently diminish the shared moments of cooking with family and friends. The Atlantic highlights the cultural significance of cooking as a communal practice, suggesting that reliance on technology could lead to increased isolation. This perspective raises questions about the balance between efficiency and maintaining social bonds in culinary spaces.",
+   "coverage": [
+    {
+     "outlet": "The Atlantic",
+     "title": "Don\u2019t Let the Robots Into Your Kitchen",
+     "title_en": "Don\u2019t Let the Robots Into Your Kitchen",
+     "url": "https://www.theatlantic.com/family/2026/12/ai-cooking-robots/689817/?utm_source=feed",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-30",
+   "title": "Bangladesh Enhances Security Measures Following Failed Return of Former PM",
+   "sum": "Bangladesh has initiated a security operation in response to the violence following Sheikh Hasina's attempted return. Authorities claim the operation is to combat 'terrorism'.",
+   "more": "The crackdown is positioned by the government as a necessary step to address security concerns after the unrest linked to Hasina's return attempt. In a related diplomatic move, Bangladesh has summoned the Indian ambassador, accusing India of aiding Hasina's bid to cross the border. Different outlets emphasize varying aspects of these developments, with Al Jazeera focusing on the crackdown and RT highlighting the diplomatic tensions with India.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Bangladesh launches security crackdown after Sheikh Hasina\u2019s failed return",
+     "title_en": "Bangladesh launches security crackdown after Sheikh Hasina\u2019s failed return.",
+     "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return",
+     "bias": "Lean Left",
+     "src": "table"
+    },
+    {
+     "outlet": "Rt-english.com",
+     "title": "Bangladesh summons Indian envoy over Hasina\u2019s \u2018staged\u2019 return bid",
+     "title_en": "Bangladesh summons Indian envoy over Hasina\u2019s \u2018staged\u2019 return bid.",
+     "url": "https://rt-english.com/india/650784-bangladesh-summons-indian-envoy/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-30",
+   "title": "AI Progresses Despite Concerns in 2026",
+   "sum": "In 2026, AI technology saw significant advancements, becoming smarter and more profitable. This rapid growth has led to increasing public concern regarding environmental impacts and data center proliferation.",
+   "more": "Both articles highlight the remarkable advancements in AI and the associated growing apprehension among the public. While 'Insurance Journal' emphasizes the challenges of control and the specific fears about the planet's future, 'Ctvnews.ca' focuses on the phenomenon of rising temperature associated with data centers. There is a consensus in both reports about AI's growing unpopularity despite its advancements, reflecting a common concern regarding its implications.",
+   "coverage": [
+    {
+     "outlet": "Insurance Journal",
+     "title": "AI Raced Ahead in 2026 Despite Doomsday Warnings and Opposition to Data Centers",
+     "title_en": "AI Raced Ahead in 2026 Despite Doomsday Warnings and Opposition to Data Centers",
+     "url": "https://www.insurancejournal.com/news/national/2026/12/30/897387.htm",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Ctvnews.ca",
+     "title": "AI news: Tech raced ahead in 2026 despite data centre heat",
+     "title_en": "AI news: Tech raced ahead in 2026 despite data centre heat",
+     "url": "https://www.ctvnews.ca/business/article/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centres/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-30",
+   "title": "2026: A Year of Economic Challenges and Resilience",
+   "sum": "The year 2026 highlighted the fragility of the economy through challenges such as rate hikes and data hack attacks. Despite these difficulties, there were positive aspects to the year.",
+   "more": "Various outlets emphasize different elements of the economic situation in 2026. Some focus on the impact of interest rate increases, while others highlight the significance of cybersecurity threats. Additionally, the notion of resilience in the face of adversity is a common theme that emerged across reports, showcasing how individuals and businesses adapted. Overall, while 2026 posed numerous challenges, there were also opportunities for recovery and growth.",
+   "coverage": [
+    {
+     "outlet": "ABC News (AU)",
+     "title": "2026 was the year we realised how fragile the economy is",
+     "title_en": "2026 was the year we realised how fragile the economy is.",
+     "url": "https://www.abc.net.au/news/2026-12-31/2026-was-the-year-we-realised-how-fragile-the-economy-is/107533494",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  }
+ ]
+}
