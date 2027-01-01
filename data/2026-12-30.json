@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "updated": "Dec 31, 18:21 UTC",
+ "updated": "Jan 01, 18:40 UTC",
  "stories": [
   {
    "cat": "tech",
@@ -394,6 +394,281 @@
      "title_en": "2026 was the year we realised how fragile the economy is.",
      "url": "https://www.abc.net.au/news/2026-12-31/2026-was-the-year-we-realised-how-fragile-the-economy-is/107533494",
      "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-30",
+   "title": "Deportation Review Hearing Scheduled for Mother of Nowak's Killer",
+   "sum": "A review hearing regarding the deportation of the mother of Henry Nowak's killer is set to take place next week. This hearing is expected to draw public attention due to the circumstances surrounding the case.",
+   "more": "The article highlights the ongoing legal processes surrounding the family's situation. There may be differing opinions regarding the implications of the mother's potential deportation, with some seeing it as a critical issue of justice and others viewing it through a lens of humanitarian concern. The upcoming hearing has raised questions about the balance between legal accountability and familial ties. Coverage may vary in how it portrays the emotional impact on those involved.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Deportation review hearing for mum of Nowak killer",
+     "title_en": "Deportation review hearing for mum of Nowak killer",
+     "url": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-30",
+   "title": "Democrats Target Prediction Markets for 2028 Attacks",
+   "sum": "Democrats are focusing on prediction markets, potentially impacting their future in political races. The criticism from future candidates might create significant challenges for this industry.",
+   "more": "The growing discontent among potential Democratic contenders indicates a shift in how prediction markets are perceived within the party. This backlash could lead to new regulations or limitations on these markets as they face scrutiny from influential political figures. Some may argue that this criticism may stem from a desire to control the narrative and avoid speculation that could harm their campaigns.",
+   "coverage": [
+    {
+     "outlet": "Politico",
+     "title": "'They are everywhere': Dems target prediction markets for '28 attacks",
+     "title_en": "'They are everywhere': Dems target prediction markets for '28 attacks.",
+     "url": "https://www.politico.com/news/2026/12/30/prediction-markets-2028-contenders-criticism-01221346",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-30",
+   "title": "Trump Enacts Ban on Trading Death Bets in Prediction Markets",
+   "sum": "President Trump has signed legislation banning prediction markets from offering bets related to death. This measure specifically targets trades associated with terrorism, war, U.S. military operations, and individual fatalities.",
+   "more": "The decision aims to regulate the morality and ethical implications of betting on sensitive subjects. Critics argue that such markets can exploit tragic events for profit, while supporters claim they can provide valuable information. Various media outlets highlight differing views on the effectiveness of banning such trades, with some emphasizing the need for regulation and others advocating for individual choice in trading.",
+   "coverage": [
+    {
+     "outlet": "Politico",
+     "title": "Trump signs ban on prediction market death bets",
+     "title_en": "Trump signs ban on prediction market death bets",
+     "url": "https://www.politico.com/news/2026/12/30/trump-signs-ban-on-prediction-market-death-bets-01231024",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-30",
+   "title": "Mass Deportations and Uncertainty for Thousands of Cuban Immigrants in ICE Custody in the U.S.",
+   "sum": "Mass deportations are taking place, leaving many Cuban immigrants in a state of uncertainty while in ICE custody. Flights to Cuba are suspended until January 1, and a level 3 alert has been issued regarding travel implications.",
+   "more": "The article highlights the legal constraints and the current status of air travel restrictions. It notes the potential implications for those traveling and what the law allows regarding deportations. Different outlets may emphasize the impact of these actions on immigrant communities, as well as the legal contexts surrounding deportations and travel restrictions.",
+   "coverage": [
+    {
+     "outlet": "La Nacion",
+     "title": "Deportaciones masivas y el limbo en el que pueden quedar miles de inmigrantes cubanos en custodia del ICE en EE.UU.",
+     "title_en": "Mass deportations and the limbo for thousands of Cuban immigrants in ICE custody in the U.S.",
+     "url": "https://www.lanacion.com.ar/estados-unidos/migraciones/deportaciones-masivas-y-el-limbo-en-el-que-pueden-quedar-miles-de-inmigrantes-cubanos-en-custodia-nid30122026/",
+     "bias": "Right",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-30",
+   "title": "Opposition Raises Concerns Over Mayors' Ineligibility in Governor Elections",
+   "sum": "The opposition is expressing worries about the ineligibility of mayors in upcoming governor elections. Claudio Orrego, the authority of the RM, intends to discuss this issue in future meetings with sector leaders.",
+   "more": "These concerns reflect ongoing tensions within the political landscape regarding the role of mayors during governor elections. Various parties may have differing views on the implications of mayoral ineligibility, as some may see it as a necessary measure for fair competition, while others may argue it hinders local representation. Claudio Orrego's proactive approach highlights a desire for dialogue and potential reform. The situation continues to develop as the election date approaches.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Oposici\u00f3n reactiva preocupaci\u00f3n por inhabilidades de alcaldes en elecciones de gobernadores",
+     "title_en": "Opposition Raises Concerns Over Mayors' Ineligibility in Governor Elections",
+     "url": "https://www.latercera.com/politica/noticia/oposicion-activa-preocupacion-por-inhabilidades-de-alcaldes-en-elecciones-de-gobernadores/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-30",
+   "title": "New Year Honours: MBEs Awarded to Winter Olympians and Formula One Driver",
+   "sum": "Matt Weston and Tabby Stoecker, both Winter Olympic gold medallists, along with Formula One driver Lando Norris, have been honored with MBEs. This recognition is part of the New Year Honours list.",
+   "more": "The New Year Honours list is a tradition in the UK where individuals are recognized for their contributions to society in various fields. Weston and Stoecker are celebrated for their achievements in winter sports, while Norris is recognized for his accomplishments in motorsport. Different media outlets may focus more on the significance of these honours in terms of national pride or the individuals' personal journeys.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "MBEs for Weston, Stoecker and Norris in New Year Honours",
+     "title_en": "MBEs for Weston, Stoecker and Norris in New Year Honours",
+     "url": "https://www.bbc.co.uk/sport/articles/cre33l4leyvyo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-30",
+   "title": "Mothers Advocating for Online Safety Recognized in New Year Honours",
+   "sum": "Three mothers have been awarded MBEs for their efforts in advocating for children's online safety. Ruth Moss, Lorin LaFave Gordon, and Kim Campbell have been instrumental in pushing for significant changes in this area.",
+   "more": "The recognition of these mothers highlights the increasing importance of safeguarding children in the digital environment. Each of these women has made substantial contributions through their advocacy work, bringing attention to the risks children face online. This award not only honors their individual efforts but also emphasizes the collective movement toward improved online safety measures.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Mums who pushed for online safety changes get New Year Honours",
+     "title_en": "Mums who pushed for online safety changes get New Year Honours",
+     "url": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-30",
+   "title": "New Year Honours List Features Nick Park and Others",
+   "sum": "The New Year Honours list includes notable figures such as Nick Park, Shirley Ballas, and Lando Norris. Additionally, it recognizes Winter Olympians, comedian Sarah Millican, and advocates for social media restrictions for those under 16.",
+   "more": "The honourees span various fields including sports, entertainment, and social activism. This year's list highlights not only individual achievements but also social causes, reflecting a broader recognition of community efforts. Some outlets may focus more on the achievements of comedians and entertainers, while others might emphasize the significance of social media advocacy for youth.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Nick Park, Shirley Ballas and Lando Norris lead New Year Honours list",
+     "title_en": "Nick Park, Shirley Ballas and Lando Norris lead New Year Honours list",
+     "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-30",
+   "title": "Israeli President Condemns Racism Amid Attacks on Palestinian Citizens",
+   "sum": "Israeli President Isaac Herzog has condemned racist attacks against Palestinian citizens of Israel. He emphasized a stance of zero tolerance towards any form of racism.",
+   "more": "Herzog's statements reflect a response to recent incidents targeting the Arab minority in Israel. His condemnation is significant in the context of ongoing tensions and highlights the need for unity and respect among citizens. Different outlets may emphasize varying aspects of his message, but the core focus remains on combating racism.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+     "title_en": "Israeli president condemns racism after attacks on Palestinian citizens.",
+     "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-30",
+   "title": "Cuban Reactions to US Strikes in Havana",
+   "sum": "Cuban leaders are calling for unity in response to the recent US attacks on Havana. Residents express fear and uncertainty following the bombings.",
+   "more": "In a neighborhood close to the site of the bombing, locals described their terror and anxiety after the strikes. The articles emphasize a sense of urgency among Cuban leaders to rally their people, highlighting a call for solidarity. Various outlets convey the sentiments of the public and leadership differently, with some focusing more on immediate fears while others discuss long-term implications and accountability of the US actions.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "How are Cubans reacting to the US attack on Havana?",
+     "title_en": "How are Cubans reacting to the US attack on Havana?",
+     "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-30",
+   "title": "Dune: Part Three to Be Released in China Following Controversy",
+   "sum": "Dune: Part Three is set to be released in China on December 31 after a delay due to a controversy involving the Dalai Lama. The film will be screened following listings from state-run media.",
+   "more": "Reports indicate that the movie's costume manager was involved in a controversy that delayed the release. While both Deadline and DW confirm the film's release date, the framing in these outlets differs slightly in the way they present the Dalai Lama controversy, with DW emphasizing its impact on the release timeline. On the other hand, Deadline focuses more on the official confirmation by Chinese authorities regarding the screening.",
+   "coverage": [
+    {
+     "outlet": "Deadline",
+     "title": "\u2018Dune: Part Three\u2019 Set For China Cinema Release After Dalai Lama Controversy",
+     "title_en": "\u2018Dune: Part Three\u2019 Set For China Cinema Release After Dalai Lama Controversy",
+     "url": "https://deadline.com/2026/12/dune-part-three-china-release-dalai-lama-controversy-1237260084/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "DW (English)",
+     "title": "Dune: Part Three to screen in China after delay due to Dali Lama row",
+     "title_en": "Dune: Part Three to screen in China after delay due to Dali Lama row",
+     "url": "https://www.dw.com/en/dune-part-three-to-screen-in-china-after-delay-due-to-dali-lama-row/a-80319130",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-30",
+   "title": "Netanyahu Refuses to Leave Official Residence for Eisenkot",
+   "sum": "Former Israeli Prime Minister Benjamin Netanyahu is resisting vacating the official residence designated for Prime Minister Eisenkot. He justifies his decision by stating he is conducting security upgrades to his personal residence.",
+   "more": "According to reports from EL PA\u00cdS and Elperiodico.com, Netanyahu's refusal to leave the official residence in Jerusalem has been highlighted, with emphasis on his claims regarding necessary security improvements. The framing in both outlets focuses on the conflict between Netanyahu's personal interests and the transition to Eisenkot. However, Elperiodico.com adds details that he continues to live at the official residence, intensifying the narrative around his unwillingness to facilitate the transition.",
+   "coverage": [
+    {
+     "outlet": "EL PA\u00cdS",
+     "title": "Netanyahu se niega a abandonar la residencia destinada al primer ministro Eisenkot",
+     "title_en": "Netanyahu refuses to vacate the residence intended for Prime Minister Eisenkot.",
+     "url": "https://elpais.com/internacional/2026-12-30/netanyahu-se-niega-a-abandonar-la-residencia-destinada-al-primer-ministro-eisenkot.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Elperiodico.com",
+     "title": "Netanyahu se niega a abandonar la residencia oficial del primer ministro en Jerusal\u00e9n para dejar paso a Eisenkot",
+     "title_en": "Netanyahu refuses to leave the official residence of the Prime Minister in Jerusalem for Eisenkot.",
+     "url": "https://www.elperiodico.com/es/internacional/20261230/netanyahu-niega-abandonar-residencia-oficial-primer-ministro-jerusalen-eisenkot-137937740",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-30",
+   "title": "US Advises Citizens in Cuba to Stay Where They Are Amid Rising Tensions",
+   "sum": "The US government has advised its citizens in Cuba to remain in their current locations due to increasing tensions on the island. The alert also warned of potential flight cancellations, delays, and disruptions in travel.",
+   "more": "Both Latercera.com and Europapress.es reported on the US advisory for citizens in Cuba, emphasizing the need to limit public presence amidst growing unrest. The framing is consistent across both outlets, focusing on the precautionary measures and the possibility of travel disruptions. However, the specifics of the alerts and the reasoning behind the advisory differ slightly in wording but not in content.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "EEUU pide a sus ciudadanos en Cuba que \u201cpermanezcan donde est\u00e9n\u201d ante el aumento de las tensiones en la isla",
+     "title_en": "US asks its citizens in Cuba to 'stay where they are' amid rising tensions on the island",
+     "url": "https://www.latercera.com/mundo/noticia/eeuu-pide-a-sus-ciudadanos-en-cuba-que-permanezcan-donde-esten-ante-el-aumento-de-las-tensiones-en-la-isla/",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Europapress.es",
+     "title": "EEUU pide a sus ciudadanos en Cuba que \"permanezcan donde est\u00e9n\" ante el aumento de las tensiones en la isla",
+     "title_en": "US asks its citizens in Cuba to 'stay where they are' amid rising tensions on the island",
+     "url": "https://www.europapress.es/internacional/noticia-eeuu-pide-ciudadanos-cuba-permanezcan-donde-esten-aumento-tensiones-isla-20261230075305.html",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-30",
+   "title": "Khanna and Beshear Expected to Announce 2028 Presidential Campaigns",
+   "sum": "A report indicates that California Congressman Ro Khanna and outgoing Kentucky Governor Andy Beshear are poised to officially announce their intentions to run in the 2028 presidential election. Their entry marks an early start to the race.",
+   "more": "The report highlights how these two candidates are among the first to declare their ambitions for the upcoming presidential cycle. Differences in their political backgrounds and regional support may shape their campaign strategies. Additionally, their announcements could influence the wider field of potential Democratic candidates.",
+   "coverage": [
+    {
+     "outlet": "New York Magazine",
+     "title": "Khanna and Beshear Set to Become the First 2028 Presidential Candidates",
+     "title_en": "Khanna and Beshear Set to Become the First 2028 Presidential Candidates.",
+     "url": "https://nymag.com/intelligencer/article/khanna-beshear-set-to-become-first-2028-presidential-candidates.html",
+     "bias": "Lean Left",
      "src": "ai"
     }
    ]

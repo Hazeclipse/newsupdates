@@ -1,0 +1,351 @@
+{
+ "date": "2026-12-31",
+ "updated": "Jan 01, 18:40 UTC",
+ "stories": [
+  {
+   "cat": "tech",
+   "date": "2026-12-31",
+   "title": "The Resurgence of QR Code Criticism",
+   "sum": "After gaining popularity during the pandemic, QR codes in restaurants are facing renewed criticism. Concerns over privacy and security for diners are at the forefront of this backlash.",
+   "more": "As restaurants moved to QR codes to reduce contact during the pandemic, many customers enjoyed the convenience. However, as dining resumes to normal, many are reevaluating the risks involved with QR codes. Some diners feel uncomfortable with the privacy implications, while others express a desire for traditional menus to return. This has sparked a debate on whether the benefits of QR codes outweigh the potential security threats.",
+   "coverage": [
+    {
+     "outlet": "Wired",
+     "title": "The QR Code Backlash Is Back",
+     "title_en": "The QR Code Backlash Is Back",
+     "url": "https://www.wired.com/story/the-qr-code-backlash-is-back/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-31",
+   "title": "Former Panama President Sentenced to 10 Years in Prison for Money Laundering",
+   "sum": "Ricardo Martinelli, the former president of Panama, has received a 10-year prison sentence for money laundering. The conviction was announced while he was not present in court.",
+   "more": "Both news outlets report Martinelli's conviction for money laundering, specifically highlighting his involvement with the Brazilian construction company Odebrecht during his presidency from 2009 to 2014. Al Jazeera specifies that Martinelli took bribes from Odebrecht, providing context to the legal case against him. Meanwhile, Yahoo focuses more broadly on the sentencing without delving into specific details about the bribe allegations.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "Ex-Panama president hit with 10-year jail term for money laundering",
+     "title_en": "Ex-Panama president hit with 10-year jail term for money laundering",
+     "url": "https://www.yahoo.com/news/world/articles/ex-panama-president-hit-10-062721976.html",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
+     "title_en": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
+     "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-31",
+   "title": "Atlanta Rapper Lil Tony Arrested on Murder Charges",
+   "sum": "Rapper Lil Tony has been arrested on felony murder charges related to a shooting incident in Atlanta. The police have established a connection between him and the event that occurred in June 2025.",
+   "more": "In addition to the murder charge, Lil Tony faces charges of aggravated assault and possession of a firearm during the commission of a felony. His legal troubles stem from a deadly shooting that took place in his hometown. While both outlets report on the same incident, Pitchfork emphasizes the murder charge itself, whereas Rolling Stone details additional charges and provides context about the rapper's age and background.",
+   "coverage": [
+    {
+     "outlet": "Pitchfork",
+     "title": "Atlanta Rapper Lil Tony Arrested on Murder Charge",
+     "title_en": "Atlanta Rapper Lil Tony Arrested on Murder Charge",
+     "url": "https://pitchfork.com/story/atlanta-rapper-lil-tony-arrested-on-murder-charge/",
+     "bias": "Left",
+     "src": "ai"
+    },
+    {
+     "outlet": "Rolling Stone",
+     "title": "Atlanta Rapper Lil Tony Arrested on Felony Murder Charges",
+     "title_en": "Atlanta Rapper Lil Tony Arrested on Felony Murder Charges",
+     "url": "https://www.rollingstone.com/music/music-news/atlanta-rapper-lil-tony-arrested-felony-murder-charges-1235685804/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "namerica",
+   "date": "2026-12-31",
+   "title": "Federal Panel Meeting to Approve Trump Projects Before Congress Shift",
+   "sum": "A federal panel established by the Trump administration is expected to hold a final meeting to approve key projects before Democrats assume control of Congress. The meeting highlights ongoing efforts to implement the president's agenda in the final days of his term.",
+   "more": "The chairman of the panel admitted that the meeting is crucial for advancing initiatives aimed at reshaping government operations under Trump's leadership. This situation has drawn attention to the political maneuvering typical of a transitioning administration. Different news outlets emphasize the urgency of the meeting as a last effort to cement the Trump legacy before the change in congressional leadership.",
+   "coverage": [
+    {
+     "outlet": "CNN",
+     "title": "Last-ditch meeting expected to OK Trump projects before Dems take control of Congress",
+     "title_en": "Last-ditch meeting expected to OK Trump projects before Dems take control of Congress",
+     "url": "https://www.cnn.com/2026/12/31/politics/trump-washington-projects-capital-planning-commission",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-31",
+   "title": "Eisenkot Invites Milei to Visit Israel, Highlights Strategic Alliance with Argentina",
+   "sum": "Israeli Prime Minister expresses gratitude to Argentine President for efforts regarding hostage release in Gaza. The meeting also emphasizes the strategic alliance between Israel and Argentina.",
+   "more": "The invitation from Israel's Prime Minister signifies a strengthening of bilateral relations, particularly in the context of security concerns related to Iran. Different outlets may focus on the implications of this strategic alliance, including potential military cooperation or economic ties. The framing varies, with some emphasizing gratitude for humanitarian efforts, while others might highlight the geopolitical implications of the alliance.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Eisenkot invita a Milei a visitar Israel y destaca \u201calianza estrat\u00e9gica\u201d con Argentina",
+     "title_en": "Eisenkot invites Milei to visit Israel and highlights 'strategic alliance' with Argentina.",
+     "url": "https://www.latercera.com/mundo/noticia/eisenkot-invita-a-milei-a-visitar-israel-y-destaca-alianza-estrategica-con-argentina/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-31",
+   "title": "Key Events Shaping the Agenda for 2027 in Chile and the World",
+   "sum": "The second year of Jos\u00e9 Antonio Kast's administration in Chile will focus on key national events alongside ongoing judicial matters involving several individuals. Internationally, various elections are expected to draw attention as well.",
+   "more": "The article emphasizes both domestic and international issues that will influence the agenda in 2027, highlighting the administration\u2019s key priorities. Judicial cases involving figures like Luis Hermosilla, Manuel Monsalve, and Cathy Barriga are anticipated to be significant within Chile. On the global stage, upcoming elections are framed as pivotal events that could have lasting effects. The focus illustrates a blend of political and legal challenges in a changing electoral landscape.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Los hechos que marcan la agenda 2027 en Chile y el mundo",
+     "title_en": "Key events shaping the agenda for 2027 in Chile and the world",
+     "url": "https://www.latercera.com/nacional/noticia/los-hechos-que-marcan-la-agenda-2027-en-chile-y-el-mundo/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "samerica",
+   "date": "2026-12-31",
+   "title": "Iv\u00e1n Moreira Criticizes US Tariff on Refined Copper as Punishment for Chile",
+   "sum": "Iv\u00e1n Moreira views the 15% tariff imposed by the United States on refined copper as a punishment for Chile. He comments on the inconsistency of the U.S. government describing Chile as a strategic partner while imposing such tariffs.",
+   "more": "Moreira, the Vice President of the Senate, expressed that the actions of the U.S. government do not align with the notion of partnership they assert. He highlights the lack of generosity from the U.S. toward Chile despite their claims of a strategic relationship. This statement reflects broader concerns within Chile regarding economic ties and the implications of U.S. trade policies.",
+   "coverage": [
+    {
+     "outlet": "Latercera.com",
+     "title": "Iv\u00e1n Moreira considera \u201cun castigo\u201d por parte de EE.UU. a Chile el arancel del 15% al cobre refinado",
+     "title_en": "Iv\u00e1n Moreira Considers US Tariff a Punishment for Chile",
+     "url": "https://www.latercera.com/politica/noticia/ivan-moreira-considera-un-castigo-por-parte-de-eeuu-a-chile-el-arancel-del-15-al-cobre-refinado/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-31",
+   "title": "Bus Accident in Turkey Results in 23 Deaths and 25 Injuries",
+   "sum": "A tour bus accident in eastern Turkey has claimed the lives of 23 individuals and left 25 others injured. The bus fell from a height of 50 meters in a mountainous area.",
+   "more": "The incident is being reported by various news outlets, including BBC News, which highlights the severity of the crash. The focus on the height from which the bus fell indicates the potential danger of the region. Different coverage may emphasize the rescue operations or the response from local authorities following the tragedy.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+     "title_en": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+     "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "europe",
+   "date": "2026-12-31",
+   "title": "Cubans Demand Change Amid US Strikes",
+   "sum": "Cubans in Havana express their desire for change in the wake of US strikes. Their calls for transformation reflect deep-seated frustrations within the community.",
+   "more": "Residents are vocal about their dissatisfaction with the current situation, emphasizing the impact of external actions such as US strikes. Their stories reveal personal and collective hopes for improvements in their lives and governance. Media outlets may frame the narrative differently, with some focusing on the geopolitical aspects while others highlight the human stories of the Cubans affected.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "'This is no way to live': Cubans call for change after US strikes",
+     "title_en": "This is no way to live: Cubans call for change after US strikes",
+     "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "region": "mideast",
+   "date": "2026-12-31",
+   "title": "Ex-Panama President Martinelli Receives 10-Year Sentence for Money Laundering",
+   "sum": "Martinelli, who served as Panama's president from 2009 to 2014, has been sentenced to a decade in prison. The sentence is related to his acceptance of bribes from the Brazilian construction company Odebrecht.",
+   "more": "This conviction highlights ongoing corruption issues related to the Odebrecht scandal, which has implicated numerous leaders across Latin America. The media framing around Martinelli's case focuses on the broader implications for political accountability in Panama. While some outlets emphasize the impact on Panama's governance, others highlight the significance of addressing corruption in the region.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
+     "title_en": "Ex-Panama president Martinelli sentenced to 10 years for money laundering.",
+     "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-31",
+   "title": "Storm \u00c9ric: Orange Alert Issued for Multiple Departments in France",
+   "sum": "An orange alert has been extended to 63 departments in France due to Storm \u00c9ric, with strong winds expected. The storm will affect the western part of the country overnight before moving to the northern half.",
+   "more": "The storm is bringing significant wind gusts and rough seas, prompting caution from authorities. In a separate report, an orange alert is also predicted in six departments for January 1, 2027, indicating ongoing concerns regarding wind and flooding. While both reports highlight storm impacts and alert statuses, the specifics regarding timing and affected areas differ between the outlets.",
+   "coverage": [
+    {
+     "outlet": "20 Minutes",
+     "title": "Temp\u00eate \u00c9ric\u00a0: La vigilance orange s'\u00e9tend, 63 d\u00e9partements plac\u00e9s en alerte pour la journ\u00e9e de vendredi",
+     "title_en": "Storm \u00c9ric: Orange alert extended, 63 departments on alert for Friday.",
+     "url": "https://www.20minutes.fr/societe/4272848-20261231-tempete-eric-six-departements-places-vigilance-orange",
+     "bias": "Center",
+     "src": "ai"
+    },
+    {
+     "outlet": "Le HuffPost",
+     "title": "Temp\u00eate \u00c9ric\u00a0: une vigilance orange pr\u00e9vue dans six d\u00e9partements pour le premier jour de l\u2019ann\u00e9e 2027",
+     "title_en": "Storm \u00c9ric: Orange alert expected in six departments for the first day of 2027.",
+     "url": "https://www.huffingtonpost.fr/france/article/tempete-eric-une-vigilance-orange-prevue-dans-six-departements-pour-le-premier-jour-de-l-annee-2027_380987.html",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "French protests",
+   "date": "2026-12-31",
+   "title": "Concerns Over Britain's Energy Security and Rising Costs",
+   "sum": "Britain is facing challenges regarding its energy security and the escalating costs associated with maintaining its energy system. These issues are leading to fears of potential blackouts.",
+   "more": "The ongoing debate highlights the delicate balance between ensuring a reliable energy supply and managing financial implications for consumers and the economy. Analysts are warning that without significant reforms or investments, the situation could worsen, increasing the risk of outages. Various news outlets emphasize the urgency of tackling these issues, with some framing it as a crisis while others focus on the potential for solutions through policy changes.",
+   "coverage": [
+    {
+     "outlet": "BBC News",
+     "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+     "title_en": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+     "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo",
+     "bias": "Center",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-31",
+   "title": "Data Centers Continue to Receive Approval Despite Voter Backlash",
+   "sum": "Although there was significant opposition to data centers expressed in the November elections, approvals for these facilities are ongoing. Newly elected officials responding to this backlash will not assume their positions until January.",
+   "more": "The situation highlights a disconnect between voter sentiment and immediate policy decisions. Even with pushback from constituents, current decision-makers continue to authorize data center projects. This trend may change once the newly elected officials take office, potentially influencing future approvals and policies related to data centers.",
+   "coverage": [
+    {
+     "outlet": "CNET",
+     "title": "Data Centers Are Still Getting Approved Despite Voters\u2019 November Rebukes",
+     "title_en": "Data Centers Are Still Getting Approved Despite Voters\u2019 November Rebukes",
+     "url": "https://www.cnet.com/news/politics/what-election-data-centers-lame-duck-interim/",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-31",
+   "title": "Avalanche in Kashmir Claims At Least 65 Lives",
+   "sum": "An avalanche in a remote village of Indian-controlled Kashmir has resulted in the deaths of at least 65 people, according to officials. This tragic event has sparked responses from local authorities and government officials.",
+   "more": "The minister of science and technology and earth sciences, Jitendra Singh, confirmed the fatalities during a press briefing. Emergency services are likely to be mobilized to assist in recovery efforts. Local responses to the disaster may vary, with some outlets focusing on the immediate impacts on the community, while others highlight the need for improved safety measures in avalanche-prone areas. The event underscores the vulnerability of remote villages to natural disasters and the importance of timely governmental intervention.",
+   "coverage": [
+    {
+     "outlet": "Yahoo Entertainment",
+     "title": "At least 65 people killed by avalanche in remote Himalayan village, officials say",
+     "title_en": "At least 65 people killed by avalanche in remote Himalayan village, officials say",
+     "url": "https://www.yahoo.com/news/world/articles/least-60-trapped-avalanche-sweeps-090241938.html",
+     "bias": "Center",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "Protests around the world",
+   "date": "2026-12-31",
+   "title": "Federal Panel Set to Approve Trump Projects Before Change in Congressional Control",
+   "sum": "A federal panel appointed by the Trump administration is expected to hold a final meeting to approve various projects before Democrats take control of Congress. This meeting underscores the urgency of solidifying Trump's initiatives.",
+   "more": "The chairman of the panel recognized the board's task in advancing the president's agenda, indicating a crucial moment for the Trump administration. Media coverage highlights the board's efforts to push through last-minute approvals as a significant political maneuver. While some reports emphasize the strategic timing of these approvals, others focus on the implications of a Democratic takeover in Congress.",
+   "coverage": [
+    {
+     "outlet": "CNN",
+     "title": "Last-ditch meeting expected to OK Trump projects before Dems take control of Congress",
+     "title_en": "Last-ditch meeting expected to OK Trump projects before Dems take control of Congress",
+     "url": "https://www.cnn.com/2026/12/31/politics/trump-washington-projects-capital-planning-commission",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-31",
+   "title": "JD Vance's Absence During Trump's Cuba Strike Announcement Raises Questions",
+   "sum": "JD Vance was notably absent when Trump announced strikes on Cuba, sparking curiosity about his lack of public presence. Despite support from Trump, Rubio, and Hegseth for the attacks, Vance has remained out of the spotlight.",
+   "more": "This absence has led to discussions about Vance's political positioning and his relationship with the Trump administration. Many observers are questioning whether this indicates a potential rift or strategic decision on his part. Some outlets frame this as a significant oversight in political support for the administration's actions.",
+   "coverage": [
+    {
+     "outlet": "Al Jazeera English",
+     "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
+     "title_en": "Why was JD Vance missing when Trump announced the Cuba strikes?",
+     "url": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes",
+     "bias": "Lean Left",
+     "src": "table"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-31",
+   "title": "Global Call for Peace in 2027",
+   "sum": "Amid ongoing conflicts, there is a unanimous call for a commitment to peace as the world enters 2027. The lessons learned from the Ukraine crisis and global governance issues highlight the urgency of avoiding another world war.",
+   "more": "The article emphasizes the necessity of international cooperation and dialogue to ensure stability. It reflects on the implications of past conflicts and the responsibility of nations to work towards a peaceful future. Different outlets may emphasize various aspects of this call for peace, such as the urgency of political reform or the need for humanitarian efforts.",
+   "coverage": [
+    {
+     "outlet": "Rt-english.com",
+     "title": "The world has one New Year\u2019s resolution: Avoid another world war",
+     "title_en": "The world has one New Year\u2019s resolution: Avoid another world war.",
+     "url": "https://rt-english.com/news/650860-between-war-and-peace-2026/",
+     "bias": "Lean Left",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "topic": "U.S. midterm elections",
+   "date": "2026-12-31",
+   "title": "Washington State Sees Surge in Background Checks Ahead of New Gun Controls",
+   "sum": "Background checks in Washington surged in November 2026 as residents attempted to complete transactions before new gun control measures take effect. This increase is driven by the approaching deadline of May 1, 2027.",
+   "more": "The article underscores the urgency felt by residents in Washington State in response to impending changes in gun legislation. It suggests a significant uptick in activity related to gun purchases as individuals seek to secure their firearms before the new laws are enforced. Other news outlets may present similar stories with varying emphasis on the societal implications or legal context of this increase in background checks.",
+   "coverage": [
+    {
+     "outlet": "Breitbart News",
+     "title": "Background Checks Surge in Washington State as Residents Race to Beat Gun Controls",
+     "title_en": "Background Checks Surge in Washington State as Residents Race to Beat Gun Controls",
+     "url": "https://www.breitbart.com/2nd-amendment/2026/12/31/background-checks-surge-washington-state-residents-race-to-beat-gun-controls/",
+     "bias": "Right",
+     "src": "table"
+    }
+   ]
+  }
+ ]
+}
